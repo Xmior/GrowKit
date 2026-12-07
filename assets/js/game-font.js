@@ -49,6 +49,8 @@ const GameFont = {
 
     return {
       lineHeight,
+      // one glyph as it is in the atlas (the emoji glyphs from U+0100 on are already coloured)
+      glyph: (code) => (glyphs.get(code) && glyphs.get(code).w ? tinted(glyphs.get(code), code, "#fff") : null),
       // Word wraps text into lines of { code, color } and keeps colour codes across lines
       layout(text, scale, maxWidth, defaultCode = null) {
         const base = defaultCode && colors[defaultCode] ? colors[defaultCode] : null;

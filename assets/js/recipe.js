@@ -5,7 +5,7 @@ const treeRoot = document.getElementById("recipe_tree");
 const stage = document.getElementById("recipe_stage");
 const lines = document.getElementById("recipe_lines");
 const SEED_ACTION = 19;
-const MAX_LAYERS = 3; // deeper layers open on click; otherwise Dirt alone would list almost every recipe
+let MAX_LAYERS = 3; // deeper layers open on click or with the Depth setting; Dirt alone would list almost every recipe
 const USES_PER_LAYER = 200;
 const SVG_NS = "http://www.w3.org/2000/svg";
 let byId = new Map();
@@ -13,6 +13,8 @@ let byName = new Map();
 let root = null;
 let currentId = null;
 let mode = "make";
+let zoom = 1;
+const trail = [];
 const usedIn = new Map();
 
 function ingredientsOf(id) {
@@ -135,6 +137,9 @@ function nodeElement(node) {
   name.className = "recipe-name";
   name.textContent = item.name;
   card.append(tile, name);
+  card.title = `${item.name}${node.parts.length ? " · click to open or close, double-click to make it the top" : " · no recipe (a base item)"}`;
+  card.addEventListener("dblclick", (e) => { e.preventDefault(); searchBox.value = item.name; showItem(node.id, "make"); });
+  if (node.looped) name.append(" ↺");
   wrap.append(card);
   if (node.parts.length && !node.open) {
     const more = document.createElement("a");
@@ -180,11 +185,41 @@ function drawLines() {
 
 function render() {
   treeRoot.replaceChildren(root ? nodeElement(root) : "");
+  stage.style.zoom = zoom;
+  document.getElementById("zoom_val").textContent = `${Math.round(zoom * 100)}%`;
   drawLines();
+  renderShop();
 }
 
-function showItem(id, nextMode = mode) {
+// Every base item (one with no recipe) the full tree needs, counted, and how many splices it takes
+function renderShop() {
+  const box = document.getElementById("recipe_shop");
+  if (!root || !root.parts.length) { box.hidden = true; return; }
+  const need = new Map();
+  let splices = 0, cut = false;
+  const walk = (id, path, depth) => {
+    if (depth > 40) { cut = true; return; }
+    const parts = path.includes(id) ? [] : ingredientsOf(id);
+    if (!parts.length) { need.set(id, (need.get(id) || 0) + 1); return; }
+    splices++;
+    for (const p of parts) walk(p, [...path, id], depth + 1);
+  };
+  walk(root.id, [], 0);
+  box.hidden = false;
+  box.querySelector("summary").textContent = `What you need from scratch: ${[...need.values()].reduce((a, b) => a + b, 0)} seeds, ${splices} splices`;
+  const list = document.getElementById("recipe_shop_list");
+  list.replaceChildren(...[...need].sort((a, b) => b[1] - a[1]).map(([id, n]) => {
+    const c = usesCard(id);
+    c.querySelector(".recipe-name").prepend(`${n}× `);
+    return c;
+  }));
+  if (cut) list.append(Object.assign(document.createElement("p"), { textContent: "This recipe is very deep, so only the first 40 layers were counted." }));
+}
+
+function showItem(id, nextMode = mode, fromBack = false) {
   const item = byId.get(id);
+  if (!fromBack && currentId !== null && (currentId !== id || mode !== nextMode)) trail.push([currentId, mode]);
+  document.getElementById("recipe_back").disabled = !trail.length;
   currentId = id;
   mode = nextMode;
   document.getElementById("mode_make").setAttribute("aria-pressed", mode === "make");
@@ -206,6 +241,15 @@ function showItem(id, nextMode = mode) {
 function findItem(text) {
   const query = text.trim().toLowerCase();
   if (!query) return null;
+  const exact = findExact(query);
+  if (exact !== null) return exact;
+  // otherwise the shortest name that contains what was typed
+  let best = null;
+  for (const [name, id] of byName) if (name.includes(query) && ingredientsOf(id).length && (best === null || name.length < byId.get(best).name.length)) best = id;
+  return best;
+}
+
+function findExact(query) {
   if (/^\d+$/.test(query)) {
     const number = Number(query);
     const item = byId.get(number);
@@ -227,6 +271,30 @@ document.getElementById("mode_uses").addEventListener("click", () => {
   if (currentId !== null) showItem(currentId, "uses");
 });
 new ResizeObserver(drawLines).observe(treeRoot);
+const $r = (id) => document.getElementById(id);
+$r("recipe_depth").addEventListener("change", (e) => { MAX_LAYERS = Number(e.target.value); if (currentId !== null) showItem(currentId, mode, true); });
+$r("recipe_expand").addEventListener("click", () => { if (!root) return; openLayers(root, Number($r("recipe_depth").value) + 3); render(); });
+$r("recipe_collapse").addEventListener("click", () => { if (!root) return; root.open = false; openNode(root); root.kids.forEach((k) => { k.open = false; }); render(); });
+const setZoom = (z) => { zoom = Math.max(.3, Math.min(2, Math.round(z * 10) / 10)); render(); };
+$r("zoom_in").addEventListener("click", () => setZoom(zoom + .1));
+$r("zoom_out").addEventListener("click", () => setZoom(zoom - .1));
+$r("zoom_fit").addEventListener("click", () => { stage.style.zoom = 1; const w = stage.scrollWidth; setZoom(Math.min(1, document.getElementById("recipe_scroll").clientWidth / w)); });
+$r("recipe_back").addEventListener("click", () => { const last = trail.pop(); if (last) { searchBox.value = byId.get(last[0]).name; showItem(last[0], last[1], true); } });
+$r("recipe_random").addEventListener("click", () => {
+  const ids = [...byName.values()].filter((id) => ingredientsOf(id).length);
+  const id = ids[Math.floor(Math.random() * ids.length)];
+  searchBox.value = byId.get(id).name; showItem(id, "make");
+});
+$r("recipe_link").addEventListener("click", async (e) => {
+  try { await navigator.clipboard.writeText(location.href); e.target.textContent = "Copied!"; } catch { e.target.textContent = "Copy failed"; }
+  setTimeout(() => { e.target.textContent = "Copy link"; }, 1400);
+});
+document.addEventListener("keydown", (e) => { if (e.altKey && e.key === "ArrowLeft") $r("recipe_back").click(); });
+window.addEventListener("hashchange", () => {
+  const m = location.hash.match(/^#(uses-)?(\d+)$/);
+  if (m && byId.has(Number(m[2])) && Number(m[2]) !== currentId) { searchBox.value = byId.get(Number(m[2])).name; showItem(Number(m[2]), m[1] ? "uses" : "make"); }
+});
+searchBox.addEventListener("keydown", (e) => { if (e.key === "Enter") searchBox.dispatchEvent(new Event("change")); });
 
 window.onItemsDecoded = (data) => {
   const items = data.items.filter((item) => item.name);

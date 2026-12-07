@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="player-tributedat">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>player_tribute.dat · GrowKit Docs</title>
+<meta name="description" content="The four lists on the Player Tribute screen.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">player_tribute.dat</h1>
+<p class="wk-sub">File format</p>
+
+<aside class="infobox">
+<p class="infobox-caption">player_tribute.dat</p>
+<dl>
+<dt>Location</dt><dd><code>cache/player_tribute.dat</code></dd>
+<dt>Records</dt><dd>4 texts, no header</dd>
+<dt>Text</dt><dd>Latin-1, <code>u16</code> length</dd>
+</dl>
+<ul><li><a href="../../tribute.html">Read or edit one</a></li></ul>
+</aside>
+<p><code>player_tribute.dat</code> holds the text of the Player Tribute screen: four lists of players.</p>
+
+<h2 id="layout">File layout</h2>
+<p>Four records, one after another, with no header:</p>
+<table><thead><tr><th>Bytes</th><th>Field</th></tr></thead><tbody>
+<tr><td class="num">2</td><td>Text length (<code>u16</code>, little-endian)</td></tr>
+<tr><td class="num">n</td><td>Text, Latin-1</td></tr>
+</tbody></table>
+<ul><li>A text can be at most 65,535 bytes.</li><li>Characters outside Latin-1 can't be stored.</li></ul>
+
+<h2 id="sections">Sections</h2>
+<p>In file order. The titles and descriptions come from the client's Player Tribute screen.</p>
+<table><thead><tr><th>#</th><th>Title</th><th>Shown under the title</th></tr></thead><tbody>
+<tr><td>1</td><td>Epic Players</td><td>All epic quests completed and item sponsored.</td></tr>
+<tr><td>2</td><td>Exceptional Mentors</td><td>2,000 apprentices level 20 mentored.</td></tr>
+<tr><td>3</td><td>Charity Champions</td><td>Grow4Good Top Donors</td></tr>
+<tr><td>4</td><td>Grow Pass Leaders</td><td>Top 3 players on the Grow Pass leaderboard</td></tr>
+</tbody></table>
+<p>The texts use the game's colour codes, such as <code>`2</code>, and are drawn as they are.</p>
+<p class="wk-cats"><b>Pages:</b> <a href="../savedat/">save.dat</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

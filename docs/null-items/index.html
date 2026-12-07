@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="null-items">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Null Items · GrowKit Docs</title>
+<meta name="description" content="Every null item in items.dat, what the client calls it, and items that were removed, renamed or swapped.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Null Items</h1>
+<p class="wk-sub">Cut content</p>
+
+<aside class="infobox">
+<p class="infobox-caption">Null Items</p>
+<dl>
+<dt>Name in items.dat</dt><dd><code>null_item&lt;ID&gt;</code></dd>
+<dt>Real names from</dt><dd>The client's <code>eItemID</code> enum (strings from v4.18), older and beta items.dat files</dd>
+</dl>
+<ul>
+<li>This page has removed items.</li>
+<li>This page has renamed items.</li>
+</ul>
+</aside>
+
+<p>A <b>null item</b> is an items.dat entry named <code>null_item&lt;ID&gt;</code>, with no texture or description: the ID is taken, but the item isn't in the game. Some were cancelled, some removed, some are placeholders for items still to come.</p>
+<p>The public items.dat hides what they were, but the client keeps a name for nearly every ID in its item enum (<code>eItemID</code>), and older or beta items.dat files sometimes still have the real name.</p>
+
+
+<p id="null_summary">Loading...</p>
+<p class="notice">Sprites come from older and beta textures where an items.dat once gave the item a cell; the rest have none yet. A sprite saved as <code>assets/docs/null-items/&lt;ID&gt;.png</code> is shown instead.</p>
+<div id="null_groups"></div>
+
+<h2 id="swapped">Swapped for another item</h2>
+<p>IDs whose name and sprite became a different item from one items.dat to the next (not a spelling fix). A null item that later gets a name is how items normally arrive, so those are not listed.</p>
+<div id="null_swapped"></div>
+
+<h2 id="enum">Client names that changed</h2>
+<p>From v4.18 the client carries every item enum name. These names were in a client and later left it; the names are in ID order, so a removed name's neighbours give its ID.</p>
+<div id="null_enum"></div>
+
+<h2 id="snapshots">items.dat files used</h2>
+<details class="pve-group"><summary>The items.dat files, oldest first</summary><div id="null_snaps"></div></details>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><span id="null_sources">The item enum</span>, the same names as the Windows client's debug symbols.</li>
+<li>The current items.dat and <span id="null_snapcount">every</span> older, event and beta items.dat in the archive.</li>
+<li>The <code>ITEM_ID_</code> strings of every Android client from <span id="null_enumrange">v4.18</span>, the first build that carries them.</li>
+<li>The <a href="https://growtopia-iceberg.fandom.com/wiki/Null_Items" rel="noopener">Iceberg Wiki's Null Items page</a>, for more background on some of them.</li>
+</ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../itemsdat/">items.dat</a><a href="../pve/">PvE and Dungeons</a><a href="../tmnt/">TMNT Update</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/docs-null-items.js"></script>
+</body>
+</html>

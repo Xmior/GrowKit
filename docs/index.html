@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../" data-section="docs/" data-doc="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrowKit Docs</title>
+<meta name="description" content="How Growtopia's files work, and what changed in each client.">
+<link rel="icon" type="image/png" href="../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">GrowKit Docs</h1>
+<p class="wk-sub">Main page</p>
+
+<aside class="infobox">
+<img class="infobox-img" src="../assets/docs/buildo-v001/interface/large/game_title.png" alt="The Growtopia logo" style="background:#9fd3f0;padding:10px 6px">
+<p class="infobox-caption">Growtopia</p>
+<dl>
+<dt>Developers</dt><dd>Robinson Technologies, Hamumu Software, Ubisoft</dd>
+<dt>Engine</dt><dd>Proton SDK</dd>
+<dt>Platforms</dt><dd>Android, iOS, Windows, macOS</dd>
+<dt>Released</dt><dd>January 2013</dd>
+</dl>
+<ul>
+<li>File formats, field by field.</li>
+<li>What changed in each client.</li>
+<li>Cut and unused content.</li>
+</ul>
+</aside>
+
+<p>These pages explain the files Growtopia reads and writes, what changed inside each client, and what was cut from the game. Everything comes from the clients' own code and strings, the Windows client's debug symbols, or real files; where something is a guess, the page says so.</p>
+
+<h2 id="formats">File formats</h2>
+<ul class="subpages">
+<li><a href="itemsdat/">items.dat</a><p>Every item's definition: textures, types, seeds, flags. Versions 1 to 27 and what each added.</p></li>
+<li><a href="item-types/">Item types</a><p>Every item type, material, collision, clothing slot, visual effect and flag value.</p></li>
+<li><a href="savedat/">save.dat</a><p>The client's settings file, a Proton VariantDB.</p></li>
+<li><a href="player-tributedat/">player_tribute.dat</a><p>The four lists on the Player Tribute screen.</p></li>
+<li><a href="packets/">Game packets</a><p>How the client's and the server's messages are laid out.</p></li>
+</ul>
+
+<h2 id="clients">Clients</h2>
+<ul class="subpages">
+<li class="is-main"><a href="clients/">Client changes</a><p>What changed inside each Android, iOS, macOS, Steam and Ubisoft Connect client.</p></li>
+<li><a href="indev-timeline/">Indev Timeline (2012)</a><p>Every 2012 timeline entry, from the six concept pictures to v1.00, and what each photo shows.</p></li>
+<li><a href="buildo-v001/">Buildo v0.01 (2012)</a><p>The Windows prototype of November 2012, when the game was still called Buildo.</p></li>
+<li><a href="localized-beta/">Localized Beta</a><p>The 2020 test build with a language setting.</p></li>
+<li><a href="console/">Console Versions</a><p>Switch, PS4 and Xbox One (2019–2020): the builds, what was different, and files no other client has.</p></li>
+<li><a href="epic/">Epic Games Store</a><p>The Windows version Ubisoft set up on Epic in August 2023 and never released.</p></li>
+<li><a href="admin-debug/">ADMIN &amp; DEBUG Clients</a><p>The developers' own builds: the v1.41 and v2.55 ADMIN clients still missing, and the v4.37 ADMIN DEBUG client compared with the normal v4.37.</p></li>
+</ul>
+
+<h2 id="cut">Cut content</h2>
+<ul class="subpages">
+<li><a href="pve/">PvE and Dungeons</a><p>The dungeon update built into the client and never launched.</p></li>
+<li><a href="tmnt/">TMNT Update</a><p>The cancelled Teenage Mutant Ninja Turtles collaboration, and how it became the Aliens update.</p></li>
+<li><a href="null-items/">Null Items</a><p>Items in items.dat that are not in the game, and what the client calls them.</p></li>
+<li><a href="removed-features/">Removed Features</a><p>Features the client gained and later lost.</p></li>
+<li><a href="blank-files/">Blank Files</a><p>Textures that have been empty since they first appeared.</p></li>
+</ul>
+
+<h2 id="game">Game</h2>
+<ul class="subpages">
+<li><a href="special-events/">Special Events</a><p>Every Special Event in the 2017 server, and how /spawnevent starts one.</p></li>
+<li><a href="commands/">Commands</a><p>Player, staff, developer and telnet commands.</p></li>
+</ul>
+
+<h2 id="community">Community</h2>
+<ul class="subpages">
+<li><a href="staff/">Staff History</a><p>Every developer, Ubisoft team member, moderator and guardian, with when they joined and left and their own items.</p></li>
+<li><a href="growmojis/">Growmojis</a><p>How Growmojis work as font letters, and every one in the game, including some never given out.</p></li>
+<li><a href="rtfont/">RTFONT and Chat</a><p>The game's fonts and chat colour codes, and every change to them since the first builds.</p></li>
+</ul>
+
+<h2 id="hash">The Proton hash</h2>
+<p>Many of these files are checked with a 32-bit hash from the Proton SDK. It starts at <code>0x55555555</code> and, for every byte, rotates left by 5 and adds the byte:</p>
+<pre><code>hash = 0x55555555
+for each byte b:
+    hash = (hash &gt;&gt;&gt; 27) + (hash &lt;&lt; 5) + b   // 32-bit wraparound</code></pre>
+<p>The <a href="../hash.html">Proton Hash</a> tool computes it for any file.</p>
+</article>
+</main>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/docs.js"></script>
+</body>
+</html>

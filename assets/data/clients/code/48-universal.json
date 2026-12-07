@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["AvatarRenderData::UpdateDanceGuitar()","fff?89","game/pom.rttex","MemorySerializeStringLarge(std::string&, unsigned char*, int&, bool, unsigned int)","WorldObjectMap::CountObjectsWithCentersInWorldRect(CL_Rectf, int, int)"],"removed":["MemorySerializeStringLarge(std::string&, unsigned char*, int&, bool)"],"new":false}}

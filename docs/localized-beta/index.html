@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="localized-beta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Localized Beta · GrowKit Docs</title>
+<meta name="description" content="A 2020 test build of Growtopia with a language setting: Turkish, Arabic and Simplified Chinese.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Localized Beta</h1>
+<p class="wk-sub">Test build</p>
+
+<aside class="infobox">
+<img class="infobox-img px" src="../../assets/docs/localized-beta/gui_language_select.png" alt="The language select screen" style="background:#2b3a55">
+<p class="infobox-caption">Localized Beta</p>
+<dl>
+<dt>Platform</dt><dd>Android</dd>
+<dt>Built</dt><dd>April 2020</dd>
+<dt>Between</dt><dd>v3.30.2 and v3.32</dd>
+<dt>Languages</dt><dd>English, Turkish, Arabic, Simplified Chinese</dd>
+</dl>
+<ul>
+<li>This build has a feature no release has.</li>
+<li>This build has translated graphics.</li>
+</ul>
+</aside>
+
+<p>In April 2020 Ubisoft built a separate Android test version of Growtopia to try out a language setting. It could show the game in English, Turkish, Arabic or Simplified Chinese: menus, dialogs, item names and descriptions, and even the large banner images. The feature never reached the public game; none of the Android releases in the archive has any of its code or files.</p>
+
+<h2 id="build">The build</h2>
+<table class="wikitable">
+<tbody>
+<tr><td>Package</td><td><code>com.ubisoft.growtopia.test</code>, a separate app that installs beside the real one</td></tr>
+<tr><td>Version</td><td>1.5 (version code 7), its own numbering</td></tr>
+<tr><td>Built</td><td>19 April 2020 (the date of every file in the package)</td></tr>
+<tr><td>Libraries</td><td>32-bit and 64-bit ARM in one APK</td></tr>
+<tr><td>Size</td><td>1,766 files, 142 MB unpacked</td></tr>
+<tr><td>Closest release</td><td>v3.30.2 (code 220): 92.7% of their strings are the same, more than with any other release. v3.35 (24 April 2020) is next at 92.2%.</td></tr>
+</tbody>
+</table>
+<p>The game data is newer than the code:</p>
+<ul>
+<li>The language files name items up to 9464 (Powerful Ponytail Hair, Easter 2020), the last before v3.35 added the PvE items from 9488.</li>
+<li>The code lacks render objects that v3.30.2 already has: Heart Locket, Galaxy Aura, Punch Hair, Radiant Doom Staff, Lightning Gauntlets, Cloud Cape and more.</li>
+</ul>
+<p>So it was branched off before v3.30.2 and given the item data of mid-April 2020.</p>
+
+<h2 id="languages">Languages</h2>
+<p>Four languages, each a string table in <code>assets/data/languages/</code> and a font in <code>assets/data/FontInfo.xml</code>:</p>
+<table class="wikitable">
+<thead><tr><th>Language</th><th>File</th><th>Strings</th><th>Still in English</th><th>Font</th><th>Characters</th></tr></thead>
+<tbody>
+<tr><td>English</td><td><code>english.xml</code></td><td class="num">20,889</td><td class="num">—</td><td><code>gothicb.ttf</code></td><td>32–255</td></tr>
+<tr><td>Turkish</td><td><code>turkish.xml</code></td><td class="num">20,889</td><td class="num">3,344</td><td><code>arabic_turkish.ttf</code></td><td>160–383</td></tr>
+<tr><td>Arabic</td><td><code>arabic.xml</code></td><td class="num">20,889</td><td class="num">3,329</td><td><code>arabic_turkish.ttf</code></td><td>1536–1791</td></tr>
+<tr><td>Simplified Chinese</td><td><code>simp_chinese.xml</code></td><td class="num">20,889</td><td class="num">2,974</td><td><code>simp_chinese.ttf</code></td><td>19968–40959</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Each file has the same 20,889 strings in 168 sections. A string has a section, an enum name, a number and the text, such as <code>&lt;string enum="ADD_MENU_BUTTON_TEXT_3" id="10020" value="MAĞAZA" /&gt;</code> ("STORE").</li>
+<li>The biggest sections are item names and descriptions (<code>ITEMS</code>, 9,347: <code>ITEM_2</code> "Dirt", <code>ITEM_2_DESC</code> "Yep, it's dirt."), battle pets (887), Startopia scenarios (849) and playmods (699).</li>
+<li>"Still in English" counts strings identical to the English file: names and text left untranslated.</li>
+<li><code>assets/data/ColorCode.xml</code> moves the chat colour codes (<code>`0</code>–<code>`9</code>, <code>`!</code> and the rest) out of the code into a file.</li>
+</ul>
+<div class="gallery">
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/gui_language_select.png" alt="English, Simplified Chinese, Arabic and Turkish names" width="272" height="128"><figcaption><code>gui_language_select.rttex</code>, the language picker</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/btn_language.png" alt="Language button" width="64" height="64"><figcaption><code>btn_language.rttex</code>, the main menu button</figcaption></figure>
+</div>
+
+<h3 id="banners">Translated banners</h3>
+<p>The large text images (game over, epic, guild level up, network error, promotions, Guild and Startopia banners) come in three more versions each, <code>_TR</code>, <code>_AR</code> and <code>_SC</code>: 72 images.</p>
+<div class="gallery">
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/game_over.png" alt="GAME OVER" width="480" height="101"><figcaption><code>game_over.rttex</code></figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/game_over_TR.png" alt="OYUN BİTTİ!" width="480" height="101"><figcaption><code>game_over_TR.rttex</code></figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/game_over_AR.png" alt="Game over in Arabic" width="480" height="101"><figcaption><code>game_over_AR.rttex</code></figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/game_over_SC.png" alt="Game over in Chinese" width="480" height="101"><figcaption><code>game_over_SC.rttex</code></figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/epic_TR.png" alt="Epic in Turkish" width="480" height="82"><figcaption><code>epic_TR.rttex</code></figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/localized-beta/epic_SC.png" alt="Epic in Chinese" width="480" height="82"><figcaption><code>epic_SC.rttex</code></figcaption></figure>
+</div>
+
+<h2 id="code">The code</h2>
+<p>Compared with v3.30.2 and v3.35, the test build's library has these parts that neither release has:</p>
+<ul>
+<li><strong>A TrueType font renderer.</strong> The game's own bitmap font (<code>RTFont</code>) only has Latin letters, so the build draws all text with FreeType instead: <code>FTFont</code> and <code>App::LoadFTFont(Localization::ELanguages)</code>, which loads the font of the chosen language from <code>FontInfo.xml</code> (<code>FontData</code>).</li>
+<li><strong>The string tables.</strong> <code>LocalizationManager</code>, <code>StringTable</code> and <code>Section</code> read the language file with TinyXML (the whole <code>TiXml*</code> library is new), <code>Localization::LanguageIdMap</code> turns names like <code>turkish</code> into a language, and <code>GetLocTextMessage</code>, <code>GetProcessedString</code> and <code>processParameter</code> fill in a translated text's parameters.</li>
+<li><strong>Text keys instead of text.</strong> 980 strings in the code are keys like <code>LOC_KEY{TILE,GET_SILK_WORM_STRING_TEXT_13}</code> in place of English text, looked up in the string table when shown. The server could send keys too: battle pet names, for example, come as <code>Brown Tripatosaurus</code> followed by its key <code>LOC_KEY{BATTLE_PET_DEF,PET_NAME_TEXT_4042}</code>.</li>
+<li><strong>Choosing a language.</strong> <code>CreateLanguageSelectionMenu</code>, <code>CloseLanguageSelectionMenu</code> and <code>AddMainMenuLanguageSelectionBtn</code> for the picker; <code>LoadLanguage</code>, <code>CheckDefaultLanguage</code> and <code>GetSysLangString</code> to start in the phone's language; <code>LangLoadingComponent</code> and <code>AddLoadingScreen</code> while a language loads.</li>
+<li><strong>Translated files.</strong> <code>GetLocalizedFilenameForClient</code>, <code>GetLocalizedFilenameForServer</code> and <code>AddLocalizedFileToDownloadQueue</code> swap a file for its <code>_TR</code>, <code>_AR</code> or <code>_SC</code> version, from the package or the file server.</li>
+<li><code>ColorCodeData</code> for <code>ColorCode.xml</code>, and a few small additions: <code>ItemInfo::IsCosmicPowerItem</code>, <code>ItemInfoManager::GetItemsByRarity</code>, a reworked <code>TabComponent</code>.</li>
+</ul>
+
+<h2 id="files">Files</h2>
+<p>Against v3.30.2: 1,477 files the same, 172 changed, 117 only in the test build and 197 only in the release.</p>
+<ul>
+<li><strong>Only in the test build:</strong> the language and font files above, <code>btn_language</code> and <code>gui_language_select</code>, the 72 translated banners, new store button images and growmoji sheets, a few event textures of April 2020, and <code>player_longweapon1</code>: the long weapon sprites of the PvE update, which v3.35 brought to the public a week later.</li>
+<li><strong>Only in the release:</strong> the GetSocial invite screens (<code>assets/getsocial-ui-internal/</code>), some sounds and newer textures: the test build has no invite feature.</li>
+<li><strong>Changed:</strong> the library, Java code and manifest, and textures that were updated between the branch and April 2020.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul><li>The Localized Beta test APK (its file name was given by whoever shared it), compared file by file and string by string with every Android release in the archive.</li></ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../clients/">Client changes</a><a href="../removed-features/">Removed Features</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["ParticleSystem::RenderSpecific(CL_Vec2<float>, int, int)","WorldTileMap::UpdateVisuals(unsigned short, unsigned short, bool)"],"removed":["3z_M'zyN&z","WorldTileMap::UpdateVisuals(unsigned short, unsigned short)"],"new":false}}

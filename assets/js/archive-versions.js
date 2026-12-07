@@ -16,7 +16,9 @@ const SPRITES = {
   date: ["tiles_page2", 27, 22], whatsNew: ["tiles_page2", 28, 18], systems: ["tiles_page14", 31, 26],
 };
 const PLATFORM_SPRITES = { iOS: "ios", Android: "android", MacOS: "macos", Windows: "version", "Steam (Win)": "systems", "UbiConnect (Win)": "systems" };
-const STATUS_NAMES = { found: "Found", lost: "Lost", unsure: "Might Exist", none: "Doesn't Exist" };
+const STATUS_NAMES = { found: "Found", lost: "Lost", unsure: "Might Exist", none: "Doesn't Exist", unknown: "Unknown" };
+// The stores' own Windows builds: shown when the archive has one (ClientArchive/pc_unpack.py)
+const STORE_PLATFORMS = { "Steam (Win)": "Steam", "UbiConnect (Win)": "Ubisoft Connect" };
 const STATUS_PLATFORMS = ["Android", "iOS", "Windows", "MacOS"];
 // Stretches where no client came out and the numbers jumped ahead, newest and oldest version of each
 const VERSION_SKIPS = [
@@ -25,6 +27,7 @@ const VERSION_SKIPS = [
   { name: "Version Skip 1", from: "v3.03", to: "v3.19" },
 ];
 let data = null;
+let extra = { versions: {}, specials: [] };
 let shown = [];
 let drawn = 0;
 
@@ -53,6 +56,20 @@ function buildItems() {
   return items;
 }
 
+// console, localized beta and Ubisoft Connect builds go in by date, between the versions around them
+function withSpecials(items) {
+  const dateOf = (entry) => extra.versions[(entry.row || entry.rows?.[0])?.version]?.date || null;
+  const out = [];
+  const left = [...extra.specials].sort((a, b) => b.date.localeCompare(a.date));
+  for (const entry of items) {
+    const d = dateOf(entry);
+    while (left.length && d && d < left[0].date) out.push({ special: left.shift() });
+    out.push(entry);
+  }
+  out.push(...left.map((special) => ({ special })));
+  return out;
+}
+
 const versionLink = (row) => {
   const item = document.createElement("li");
   const link = document.createElement("a");
@@ -64,7 +81,7 @@ const versionLink = (row) => {
 };
 
 function renderList() {
-  listBox.replaceChildren(...shown.map((entry) => {
+  listBox.replaceChildren(...shown.filter((entry) => !entry.special).map((entry) => {
     if (entry.row) return versionLink(entry.row);
     const item = document.createElement("li");
     const fold = document.createElement("details");
@@ -170,28 +187,6 @@ function whatsNew(notes) {
   return box;
 }
 
-function downloads(row) {
-  const box = document.createElement("div");
-  box.className = "version-downloads";
-  for (const { platform, image, label } of DOWNLOADS) {
-    const build = row.builds[platform];
-    const files = build?.files?.length ? build.files : platform === "Android" && row.details?.androidLink ? [{ url: row.details.androidLink, name: label }] : [];
-    files.forEach((file, i) => {
-      const link = document.createElement("a");
-      link.href = file.url;
-      link.rel = "noopener";
-      link.title = file.name;
-      const picture = document.createElement("img");
-      picture.src = IMAGES + image;
-      picture.loading = "lazy";
-      picture.alt = files.length > 1 ? `${label} (${i + 1})` : label;
-      link.append(picture);
-      box.append(link);
-    });
-  }
-  return box;
-}
-
 function statusLines(row) {
   const box = document.createElement("div");
   box.className = "version-status";
@@ -203,34 +198,117 @@ function statusLines(row) {
     chip.textContent = `${platform}: ${STATUS_NAMES[status]}`;
     box.append(chip);
   }
+  for (const [platform, label] of Object.entries(STORE_PLATFORMS)) {
+    const build = row.builds[platform];
+    if (build?.status !== "found") continue;
+    const chip = document.createElement("span");
+    chip.className = "version-chip is-found";
+    chip.textContent = `${label}: Found`;
+    box.append(chip);
+    for (const file of build.files || []) {
+      const link = document.createElement("a");
+      link.href = file.url;
+      link.title = file.name;
+      link.textContent = `${label} files`;
+      box.append(" ", link);
+    }
+  }
   return box;
 }
 
+const MONTH_FMT = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+const fmtDate = (iso) => (iso ? MONTH_FMT.format(new Date(`${iso}T00:00:00Z`)) : "");
+const mb = (n) => `${(n / 1048576).toFixed(1)} MB`;
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null && v !== false) k === "text" ? (e.textContent = v) : e.setAttribute(k, v);
+  e.append(...kids.filter(Boolean));
+  return e;
+};
+// availability dots: the four store platforms plus the stores' own Windows builds
+const DOT_NAMES = { Android: "A", iOS: "i", Windows: "W", MacOS: "M", "Steam (Win)": "S", "UbiConnect (Win)": "U" };
+function dots(row) {
+  const box = el("span", { class: "vc-dots" });
+  for (const [platform, letter] of Object.entries(DOT_NAMES)) {
+    if (row.notReleased?.includes(platform)) continue;
+    const status = row.builds[platform]?.status || "unknown";
+    if ((platform === "Steam (Win)" || platform === "UbiConnect (Win)") && status !== "found") continue;
+    box.append(el("span", { class: `vc-dot is-${status}`, title: `${platform}: ${STATUS_NAMES[status]}`, text: letter }));
+  }
+  return box;
+}
+
+function story(x) {
+  const parts = [];
+  if (x.why) parts.push(el("p", { class: "vc-why" }, el("strong", { text: "Why it came out: " }), x.why));
+  if (x.came?.length) {
+    const chips = el("div", { class: "vc-came" });
+    for (const [title, link] of x.came) {
+      const href = link && !/^https?:/.test(link) ? `../${link}` : link;
+      chips.append(href ? el("a", { class: "vc-chip", href, rel: "noopener", text: title }) : el("span", { class: "vc-chip", text: title }));
+    }
+    parts.push(chips);
+  }
+  if (x.added) {
+    const names = { sounds: "new sounds", textures: "new textures", other: "other new files" };
+    const box = el("details", { class: "vc-added" });
+    const counts = Object.entries(x.added).map(([k, list]) => `${list.length} ${names[k]}`);
+    box.append(el("summary", { text: `What was added to the ${x.addedFrom || ""} client: ${counts.join(", ")}` }));
+    for (const [k, list] of Object.entries(x.added)) {
+      box.append(el("p", { class: "vc-added-head", text: names[k][0].toUpperCase() + names[k].slice(1) }), el("p", { class: "vc-files" }, ...list.flatMap((n) => [el("code", { text: n }), " "])));
+    }
+    box.append(el("p", { class: "vc-muted" }, "File by file: ", el("a", { href: `../docs/clients/?platform=${encodeURIComponent(x.addedFrom || "Android")}`, text: "client changes" }), "."));
+    parts.push(box);
+  }
+  if (x.itemsdat != null) parts.push(el("p", { class: "vc-muted", text: `This client reads a new items.dat format: version ${x.itemsdat}.` }));
+  return parts;
+}
+
+function downloadBar(row, x) {
+  const bar = el("div", { class: "vc-dl" });
+  const button = (href, label, sub, kind, title) => bar.append(el("a", { class: `vc-btn is-${kind}`, href, rel: "noopener", title: title || label }, el("span", { text: label }), sub ? el("small", { text: sub }) : null));
+  for (const { platform } of DOWNLOADS) {
+    const build = row.builds[platform];
+    const files = build?.files?.length ? build.files : platform === "Android" && row.details?.androidLink ? [{ url: row.details.androidLink, name: "APK" }] : [];
+    files.forEach((f, i) => button(f.url, platform === "Android" ? "Android APK" : platform, files.length > 1 ? `${i + 1} of ${files.length}` : "archive.org", platform.toLowerCase(), f.name));
+  }
+  for (const [name, url] of x.apks || []) button(url, "Android APK", /64-bit/.test(name) ? "64-bit" : /32-bit/.test(name) ? "32-bit" : "archive.org", "android", name);
+  for (const [name, url, size, mac] of x.official || []) button(url, mac ? "Official Mac installer" : "Official Windows installer", `${name} · ${mb(size)}`, "official", `${name} from Ubisoft's own servers`);
+  for (const [platform, label] of Object.entries(STORE_PLATFORMS)) {
+    const build = row.builds[platform];
+    if (build?.status === "found") for (const f of build.files || []) button(f.url, `${label} files`, "file list", "store", f.name);
+  }
+  return bar.children.length ? bar : el("p", { class: "vc-muted vc-nodl", text: "No download archived for this version yet." });
+}
+
 function card(row) {
-  const box = document.createElement("article");
-  box.className = "version-card";
-  box.id = row.version;
   const d = row.details || {};
-  const head = document.createElement("header");
-  head.className = "version-head";
-  const icon = document.createElement("img");
-  icon.src = d.icon || "../assets/img/favicon_hd.png";
-  icon.alt = "";
-  icon.loading = "lazy";
+  const x = extra.versions[row.version] || {};
+  const box = el("article", { class: "version-card vc", id: row.version });
+  const icon = el("img", { src: d.icon || "../assets/img/favicon_hd.png", alt: "", loading: "lazy", class: "vc-icon" });
   icon.addEventListener("error", () => { icon.src = "../assets/img/favicon_hd.png"; }, { once: true });
-  const title = document.createElement("h2");
-  title.textContent = `Growtopia Version ${row.version}`;
-  head.append(icon, title);
-  const parts = [head, fact("Version", row.version, "version")];
-  if (d.date) parts.push(fact("Update Date", d.date, "date"));
-  const platforms = document.createElement("div");
-  platforms.className = "version-platforms";
+  const date = x.date ? fmtDate(x.date) : d.date || "";
+  box.append(el("header", { class: "vc-head" }, icon, el("h2", {}, el("span", { class: "vc-v", text: row.version }), date ? el("span", { class: "vc-date", text: date }) : null), dots(row)));
+  box.append(...story(x));
+  box.append(downloadBar(row, x));
+  const more = el("details", { class: "vc-more" }, el("summary", { text: "Platforms, build numbers and notes" }));
+  const platforms = el("div", { class: "version-platforms" });
   platforms.append(...platformFields(row));
-  parts.push(statusLines(row), platforms, whatsNew(d.notes || {}));
-  if (d.systems) parts.push(fact("Operating System(s)", d.systems, "systems"));
-  if (d.extra) parts.push(fact("Extra Info", d.extra));
-  parts.push(downloads(row));
-  box.append(...parts);
+  more.append(statusLines(row), platforms);
+  if (d.systems) more.append(fact("Operating System(s)", d.systems, "systems"));
+  if (d.extra) more.append(fact("Extra Info", d.extra));
+  box.append(whatsNew(d.notes || {}), more);
+  return box;
+}
+
+function specialCard(sp) {
+  const box = el("article", { class: `version-card vc vc-special is-${sp.kind}` });
+  const tag = { console: "Console", beta: "Test build", ubisoft: "Ubisoft Connect" }[sp.kind] || "Build";
+  box.append(el("header", { class: "vc-head" }, el("span", { class: "vc-tag", text: tag }), el("h2", {}, el("span", { class: "vc-v", text: sp.title }), el("span", { class: "vc-date", text: fmtDate(sp.date) }))));
+  box.append(el("p", { class: "vc-why", text: sp.text }));
+  const bar = el("div", { class: "vc-dl" });
+  for (const [label, href] of sp.links) bar.append(el("a", { class: `vc-btn ${/download/i.test(label) ? "is-android" : "is-store"}`, href, rel: "noopener" }, el("span", { text: label })));
+  box.append(bar);
   return box;
 }
 
@@ -252,7 +330,7 @@ function skipSection(entry) {
 
 function drawMore(until = drawn + BATCH) {
   const next = shown.slice(drawn, until);
-  cardsBox.append(...next.map((entry) => (entry.row ? card(entry.row) : skipSection(entry))));
+  cardsBox.append(...next.map((entry) => (entry.special ? specialCard(entry.special) : entry.row ? card(entry.row) : skipSection(entry))));
   drawn += next.length;
 }
 
@@ -269,6 +347,26 @@ function goToSelected() {
     fold.open = true;
   }
   document.getElementById(version)?.scrollIntoView();
+}
+
+// Year chips and a version box above the cards
+function tools() {
+  const years = new Map();
+  for (const entry of shown) {
+    const v = entry.row?.version || entry.rows?.[0]?.version;
+    const y = extra.versions[v]?.date?.slice(0, 4);
+    if (y && !years.has(y)) years.set(y, v);
+  }
+  const box = document.getElementById("vc_years");
+  box.replaceChildren(...[...years].sort((a, b) => b[0] - a[0]).map(([y, v]) => el("a", { class: "vc-year", href: `#${encodeURIComponent(v)}`, text: y })));
+  const find = document.getElementById("vc_find");
+  const list = document.getElementById("vc_versions");
+  list.replaceChildren(...data.rows.map((r) => el("option", { value: r.version })));
+  find.addEventListener("change", () => {
+    const q = find.value.trim().replace(/^v?/i, "v");
+    const row = data.rows.find((r) => r.version === q) || data.rows.find((r) => r.version.startsWith(q));
+    if (row) location.hash = encodeURIComponent(row.version);
+  });
 }
 
 addEventListener("hashchange", () => {
@@ -288,10 +386,14 @@ addEventListener("resize", drawIfNear);
 (async () => {
   const info = document.getElementById("versions_info");
   try {
-    data = await fetch("../assets/data/gtarchive/clients.json").then((r) => r.json());
-    info.textContent = `${data.rows.length} versions. List by Caferius, last updated ${data.updated}.`;
-    shown = buildItems();
+    [data, extra] = await Promise.all([
+      fetch("../assets/data/gtarchive/clients.json").then((r) => r.json()),
+      fetch("../assets/data/gtarchive/clients-extra.json").then((r) => (r.ok ? r.json() : extra)).catch(() => extra),
+    ]);
+    info.textContent = `${data.rows.length} versions, plus console, test and Ubisoft Connect builds. List by Caferius, last updated ${data.updated}.`;
+    shown = withSpecials(buildItems());
     renderList();
+    tools();
     drawMore();
     goToSelected();
     drawIfNear();

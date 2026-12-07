@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="packets">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game packets · GrowKit Docs</title>
+<meta name="description" content="How the client and the game server's messages are laid out.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Game packets</h1>
+<p class="wk-sub">Network format</p>
+
+<aside class="infobox">
+<p class="infobox-caption">Game packets</p>
+<dl>
+<dt>Transport</dt><dd><a href="http://enet.bespin.org/">ENet</a> (reliable UDP)</dd>
+<dt>Byte order</dt><dd>Little-endian</dd>
+<dt>Header</dt><dd><code>u32</code> message type</dd>
+<dt>Game packet</dt><dd>56-byte <code>GameUpdatePacket</code></dd>
+<dt>Function calls</dt><dd>Proton variant list</dd>
+</dl>
+<ul>
+<li>This page has the client's own names.</li>
+<li>This page has the NPC events.</li>
+</ul>
+</aside>
+<p>The client and the game server talk over ENet; each ENet packet is one message. This page lays out those messages with the names the client itself uses.</p>
+
+<h2 id="messages">Message types</h2>
+<p>Every message starts with a <code>u32</code> message type, <code>eNetMessageType</code>. What follows depends on the type.</p>
+<table><thead><tr><th>Value</th><th>Type</th><th>Body</th></tr></thead><tbody><tr><td class="num">0</td><td><code>UNKNOWN</code></td><td>Unused / unknown.</td></tr><tr><td class="num">1</td><td><code>SERVER_HELLO</code></td><td>Sent by the server when the connection opens. The client answers with its login text.</td></tr><tr><td class="num">2</td><td><code>GENERIC_TEXT</code></td><td>Text: lines of <code>key|value</code>.</td></tr><tr><td class="num">3</td><td><code>GAME_MESSAGE</code></td><td>Text: lines of <code>key|value</code>, starting with <code>action|…</code>.</td></tr><tr><td class="num">4</td><td><code>GAME_PACKET</code></td><td>Binary game packet (below).</td></tr><tr><td class="num">5</td><td><code>ERROR</code></td><td>Error.</td></tr><tr><td class="num">6</td><td><code>TRACK</code></td><td>Text: analytics events.</td></tr><tr><td class="num">7</td><td><code>CLIENT_LOG_REQUEST</code></td><td>Server asks the client for its log.</td></tr><tr><td class="num">8</td><td><code>CLIENT_LOG_RESPONSE</code></td><td>The client's log.</td></tr><tr><td class="num">9</td><td><code>WORLD_SNAPSHOT_STATE</code></td><td>World snapshot: state.</td></tr><tr><td class="num">10</td><td><code>WORLD_SNAPSHOT_EVENT</code></td><td>World snapshot: event.</td></tr><tr><td class="num">11</td><td><code>WORLD_SNAPSHOT_INPUT</code></td><td>World snapshot: input.</td></tr></tbody></table>
+<ul><li>Text bodies are Latin-1 lines of <code>key|value</code>, separated by <code>\n</code>.</li><li>A value can hold more <code>|</code>-separated parts.</li></ul>
+
+<h2 id="game-packet">Game packet</h2>
+<p>A <code>GAME_PACKET</code> message (type 4) carries a 56-byte <code>GameUpdatePacket</code>, then <code>extendedDataSize</code> bytes of extra data. Each packet type uses the fields its own way, so a field's name is only a hint outside the packet it was named for (see <a href="#npc">NPCs</a> for an example).</p>
+<table><thead><tr><th>Offset</th><th>Size</th><th>Type</th><th>Field</th></tr></thead><tbody><tr><td class="num">0</td><td>1</td><td>u8</td><td><code>packetType</code></td></tr><tr><td class="num">1</td><td>1</td><td>u8</td><td><code>m_objectFlags</code></td></tr><tr><td class="num">2</td><td>1</td><td>u8</td><td><code>byte_remove</code></td></tr><tr><td class="num">3</td><td>1</td><td>u8</td><td><code>byte_add</code></td></tr><tr><td class="num">4</td><td>4</td><td>i32</td><td><code>m_destinationNetID</code></td></tr><tr><td class="num">8</td><td>4</td><td>i32</td><td><code>m_enemyPlayerID</code></td></tr><tr><td class="num">12</td><td>4</td><td>u32</td><td><code>m_flags</code></td></tr><tr><td class="num">16</td><td>4</td><td>float</td><td><code>m_rotation</code></td></tr><tr><td class="num">20</td><td>4</td><td>i32</td><td><code>m_parm1</code></td></tr><tr><td class="num">24</td><td>8</td><td>vec2 (2 floats)</td><td><code>pos</code></td></tr><tr><td class="num">32</td><td>8</td><td>vec2 (2 floats)</td><td><code>speed</code></td></tr><tr><td class="num">40</td><td>4</td><td>float</td><td><code>rotation</code></td></tr><tr><td class="num">44</td><td>4</td><td>i32</td><td><code>x</code></td></tr><tr><td class="num">48</td><td>4</td><td>i32</td><td><code>y</code></td></tr><tr><td class="num">52</td><td>4</td><td>u32</td><td><code>extendedDataSize</code></td></tr></tbody></table>
+<h3 id="game-packet-example">Example: punching a block</h3>
+<p>Below is a whole <code>GAME_PACKET</code> message as it would look when you punch the block at column 10, row 20 with your fist. The values are made up to show the layout (no real capture is used), but the layout is the client's. Point at a byte to see its field.</p>
+<div class="hexmap" data-src="assets/data/docs/packet-example.json" data-open data-caption="A 60-byte message: the 4-byte message type, then the 56-byte game packet."></div>
+<ul><li>Offsets are from the start of the structure; add 4 for the message type in front of it.</li><li><code>packetType</code> is the game packet type below.</li><li><code>m_destinationNetID</code> and <code>m_enemyPlayerID</code> are player net IDs; <code>x</code> and <code>y</code> are usually tile positions; <code>pos</code> and <code>speed</code> are positions and velocities in pixels.</li></ul>
+
+<h2 id="packet-types">Game packet types</h2>
+<p><code>eNetGamePacketType</code>, the first byte of a game packet.</p>
+<table><thead><tr><th>Value</th><th>Type</th></tr></thead><tbody><tr><td class="num">0</td><td><code>STATE</code></td></tr><tr><td class="num">1</td><td><code>CALL_FUNCTION</code></td></tr><tr><td class="num">2</td><td><code>UPDATE_STATUS</code></td></tr><tr><td class="num">3</td><td><code>TILE_CHANGE_REQUEST</code></td></tr><tr><td class="num">4</td><td><code>SEND_MAP_DATA</code></td></tr><tr><td class="num">5</td><td><code>SEND_TILE_UPDATE_DATA</code></td></tr><tr><td class="num">6</td><td><code>SEND_TILE_UPDATE_DATA_MULTIPLE</code></td></tr><tr><td class="num">7</td><td><code>TILE_ACTIVATE_REQUEST</code></td></tr><tr><td class="num">8</td><td><code>TILE_APPLY_DAMAGE</code></td></tr><tr><td class="num">9</td><td><code>SEND_INVENTORY_STATE</code></td></tr><tr><td class="num">10</td><td><code>ITEM_ACTIVATE_REQUEST</code></td></tr><tr><td class="num">11</td><td><code>ITEM_ACTIVATE_OBJECT_REQUEST</code></td></tr><tr><td class="num">12</td><td><code>SEND_TILE_TREE_STATE</code></td></tr><tr><td class="num">13</td><td><code>MODIFY_ITEM_INVENTORY</code></td></tr><tr><td class="num">14</td><td><code>ITEM_CHANGE_OBJECT</code></td></tr><tr><td class="num">15</td><td><code>SEND_LOCK</code></td></tr><tr><td class="num">16</td><td><code>SEND_ITEM_DATABASE_DATA</code></td></tr><tr><td class="num">17</td><td><code>SEND_PARTICLE_EFFECT</code></td></tr><tr><td class="num">18</td><td><code>SET_ICON_STATE</code></td></tr><tr><td class="num">19</td><td><code>ITEM_EFFECT</code></td></tr><tr><td class="num">20</td><td><code>SET_CHARACTER_STATE</code></td></tr><tr><td class="num">21</td><td><code>PING_REPLY</code></td></tr><tr><td class="num">22</td><td><code>PING_REQUEST</code></td></tr><tr><td class="num">23</td><td><code>GOT_PUNCHED</code></td></tr><tr><td class="num">24</td><td><code>APP_CHECK_RESPONSE</code></td></tr><tr><td class="num">25</td><td><code>APP_INTEGRITY_FAIL</code></td></tr><tr><td class="num">26</td><td><code>DISCONNECT</code></td></tr><tr><td class="num">27</td><td><code>BATTLE_JOIN</code></td></tr><tr><td class="num">28</td><td><code>BATTLE_EVENT</code></td></tr><tr><td class="num">29</td><td><code>USE_DOOR</code></td></tr><tr><td class="num">30</td><td><code>SEND_PARENTAL</code></td></tr><tr><td class="num">31</td><td><code>GONE_FISHIN</code></td></tr><tr><td class="num">32</td><td><code>STEAM</code></td></tr><tr><td class="num">33</td><td><code>PET_BATTLE</code></td></tr><tr><td class="num">34</td><td><code>NPC</code></td></tr><tr><td class="num">35</td><td><code>SPECIAL</code></td></tr><tr><td class="num">36</td><td><code>SEND_PARTICLE_EFFECT_V2</code></td></tr><tr><td class="num">37</td><td><code>ACTIVE_ARROW_TO_ITEM</code></td></tr><tr><td class="num">38</td><td><code>SELECT_TILE_INDEX</code></td></tr><tr><td class="num">39</td><td><code>SEND_PLAYER_TRIBUTE_DATA</code></td></tr><tr><td class="num">40</td><td><code>FTUE_SET_ITEM_TO_QUICK_INVENTORY</code></td></tr><tr><td class="num">41</td><td><code>PVE_NPC</code></td></tr><tr><td class="num">42</td><td><code>PVPCARD_BATTLE</code></td></tr><tr><td class="num">43</td><td><code>PVE_APPLY_PLAYER_DAMAGE</code></td></tr><tr><td class="num">44</td><td><code>PVE_NPC_POSITION_UPDATE</code></td></tr><tr><td class="num">45</td><td><code>SET_EXTRA_MODS</code></td></tr><tr><td class="num">46</td><td><code>ON_STEP_ON_TILE_MOD</code></td></tr></tbody></table>
+
+
+<h2 id="npc">NPCs</h2>
+<p>Game packet type 34, <code>NPC</code>, moves the world's NPCs: Halloween ghosts, the ghost jar and capture machine, bees, the piñata, Thanksgiving turkeys and more. The client handles it in <code>GameLogicComponent::HandleNPCEvent</code>, which reads the packet's fields as follows (from the v4.03 Android library, the last with full names):</p>
+<table>
+<tr><th>Offset</th><th>Field</th><th>Used as</th></tr>
+<tr><td class="num">1</td><td><code>m_objectFlags</code></td><td>NPC type (<code>eNPCType</code>) for ADD; the capture machine's ID for SUCKED; the effect for BURP</td></tr>
+<tr><td class="num">2</td><td><code>byte_remove</code></td><td>NPC ID, one byte</td></tr>
+<tr><td class="num">3</td><td><code>byte_add</code></td><td>Event (<code>eNPCEvent</code>)</td></tr>
+<tr><td class="num">24</td><td><code>pos</code></td><td>Position</td></tr>
+<tr><td class="num">32</td><td><code>speed</code></td><td>Destination</td></tr>
+<tr><td class="num">40</td><td><code>rotation</code></td><td>A float value (<code>m_floatval</code>)</td></tr>
+<tr><td class="num">44</td><td><code>x</code></td><td>First int value (<code>m_intval1</code>); the player's net ID for BURP</td></tr>
+<tr><td class="num">48</td><td><code>y</code></td><td>Second int value (<code>m_intval2</code>)</td></tr>
+<tr><td class="num">52</td><td><code>extendedDataSize</code></td><td>Size of the NPC list, for FULL_STATE</td></tr>
+</table>
+
+<h3 id="npc-events">Events</h3>
+<p><code>eNPCEvent</code>, with the client's spelling. "What v4.03 does" is the client's handling; events above 9 are ignored by that version, so ATTACK and PREPARE_TO_ATACK came later.</p>
+<table>
+<tr><th>Value</th><th>Event</th><th>What v4.03 does</th></tr>
+<tr><td class="num">0</td><td><code>NPC_EVENT_FULL_STATE</code></td><td>Replaces the NPC list with the one in the extra data (<a href="#npc-list">below</a>).</td></tr>
+<tr><td class="num">1</td><td><code>NPC_EVENT_DELETE</code></td><td>Removes the NPC with that ID.</td></tr>
+<tr><td class="num">2</td><td><code>NPC_EVENT_ADD</code></td><td>Adds an NPC of the given type, ID, position, destination, ints and float.</td></tr>
+<tr><td class="num">3</td><td><code>NPC_EVENT_MOVE</code></td><td>Sets its destination and float value; it moves there by itself. A Boss Ghost sent <code>x</code> = 800 also reacts.</td></tr>
+<tr><td class="num">4</td><td><code>NPC_EVENT_SUCKED</code></td><td>Removes captured ghosts: the NPC with that ID if it is a ghost (not the Boss Ghost), or a capture NPC whose ID is in <code>m_objectFlags</code>. Each one leaves a puff (particle 44), unless <code>y</code> is 4.</td></tr>
+<tr><td class="num">5</td><td><code>NPC_EVENT_BURP</code></td><td>An effect on the player whose net ID is in <code>x</code> (<a href="#npc-burp">below</a>).</td></tr>
+<tr><td class="num">6</td><td><code>NPC_EVENT_TELEPORT</code></td><td>Puts the NPC straight at the position, with a new destination.</td></tr>
+<tr><td class="num">7</td><td><code>NPC_EVENT_DIE</code></td><td>Plays its death at the position.</td></tr>
+<tr><td class="num">8</td><td><code>NPC_EVENT_PUNCH</code></td><td>Nothing.</td></tr>
+<tr><td class="num">9</td><td><code>NPC_EVENT_OUCH</code></td><td>A hit reaction: particles on the Piñata and the Hunted Turkey.</td></tr>
+<tr><td class="num">10</td><td><code>NPC_EVENT_ATTACK</code></td><td>Ignored (not handled yet).</td></tr>
+<tr><td class="num">11</td><td><code>NPC_EVENT_PREPARE_TO_ATACK</code></td><td>Ignored (not handled yet).</td></tr>
+</table>
+
+<h3 id="npc-burp">BURP effects</h3>
+<p>Despite the name, event 5 has nothing to do with an NPC: it plays an effect on a player, chosen by <code>m_objectFlags</code>.</p>
+<table>
+<tr><th><code>m_objectFlags</code></th><th>Effect</th></tr>
+<tr><td class="num">1</td><td>Particle 204 at the player; if it is you and you are in state 21, you touch something deadly.</td></tr>
+<tr><td class="num">2</td><td>Popcorn (<code>StartPopcorn</code>).</td></tr>
+<tr><td class="num">3</td><td>Puke (<code>StartPuke</code>), its kind in <code>byte_remove</code>.</td></tr>
+<tr><td class="num">4</td><td>Emotion 21 for <code>byte_remove</code> seconds, puke particles, and <code>audio/barf.wav</code>.</td></tr>
+<tr><td>other</td><td>A burp (<code>StartBurp</code>), its kind in <code>byte_remove</code>.</td></tr>
+</table>
+
+<h3 id="npc-list">The NPC list</h3>
+<p>For FULL_STATE, the extra data is a <code>u8</code> count, then one 30-byte record per NPC (<code>ClientNPCList::Serialize</code>, <code>ClientNPC::Serialize</code>):</p>
+<table>
+<tr><th>Bytes</th><th>Type</th><th>Field</th></tr>
+<tr><td class="num">1</td><td><code>u8</code></td><td>Type (<code>m_type</code>)</td></tr>
+<tr><td class="num">1</td><td><code>u8</code></td><td>ID (<code>m_id</code>)</td></tr>
+<tr><td class="num">8</td><td>2 × <code>f32</code></td><td>Position (<code>m_pos</code>)</td></tr>
+<tr><td class="num">8</td><td>2 × <code>f32</code></td><td>Destination (<code>m_dest</code>)</td></tr>
+<tr><td class="num">4</td><td><code>i32</code></td><td><code>m_intval1</code></td></tr>
+<tr><td class="num">4</td><td><code>i32</code></td><td><code>m_intval2</code></td></tr>
+<tr><td class="num">4</td><td><code>f32</code></td><td><code>m_floatval</code></td></tr>
+</table>
+
+<h3 id="npc-types">NPC types</h3>
+<p><code>eNPCType</code>, from the Windows client's debug symbols (2026). The client groups some with <code>IsAGhost</code> and <code>IsGhostCaptureNPC</code>; the last two are NPCs set up from the server's XML files.</p>
+<table>
+<tr><th>Value</th><th>Type</th><th>Value</th><th>Type</th></tr>
+<tr><td class="num">0</td><td><code>NPC_NONE</code></td><td class="num">11</td><td><code>NPC_BOSS_GHOST</code></td></tr>
+<tr><td class="num">1</td><td><code>NPC_GHOST</code></td><td class="num">12</td><td><code>NPC_MIND_CONTROL_GHOST</code></td></tr>
+<tr><td class="num">2</td><td><code>NPC_GHOST_JAR</code></td><td class="num">13</td><td><code>NPC_GHOST_BE_GONE</code></td></tr>
+<tr><td class="num">3</td><td><code>NPC_BEE_SWARM</code></td><td class="num">14</td><td><code>NPC_HUNTED_TURKEY</code></td></tr>
+<tr><td class="num">4</td><td><code>NPC_HARVEST_GHOST</code></td><td class="num">15</td><td><code>NPC_TRICKSTER</code></td></tr>
+<tr><td class="num">5</td><td><code>NPC_GROWGA</code></td><td class="num">16</td><td><code>NPC_THANKSGIVING_TURKEY_BOSS</code></td></tr>
+<tr><td class="num">6</td><td><code>NPC_GHOST_SHARK</code></td><td class="num">17</td><td><code>NPC_THANKSGIVING_TURKEY_BOSS_FEATHER_PROJECTILE</code></td></tr>
+<tr><td class="num">7</td><td><code>NPC_XMAS_GHOST</code></td><td class="num">18</td><td><code>NPC_ATTACKER_MINION_TURKEY</code></td></tr>
+<tr><td class="num">8</td><td><code>NPC_BLAST</code></td><td class="num">19</td><td><code>NPC_BEACH_ENEMY</code></td></tr>
+<tr><td class="num">9</td><td><code>NPC_PINATA</code></td><td class="num">20</td><td><code>NPC_XML_CONFIGURED</code></td></tr>
+<tr><td class="num">10</td><td><code>NPC_GHOST_CAPTURE_MACHINE</code></td><td class="num">21</td><td><code>NPC_XML_RENDERED</code></td></tr>
+</table>
+<ul>
+<li>The cancelled PvE mode had its own enemies and its own packets (<code>NET_GAME_PACKET_PVE_NPC</code>, <code>PVE_NPC_POSITION_UPDATE</code>); see <a href="../pve/">PvE and Dungeons</a>.</li>
+<li>The 2026 symbols also have a component-based NPC system (<code>NPCPlatformPatrol</code>, <code>NPCFlyingChase</code>, <code>NPCPlatformDash</code>, <code>NPCTeleport</code>, <code>NPCSpawn</code>…) for the XML-configured NPCs.</li>
+</ul>
+
+<h2 id="call-function">Function calls</h2>
+<p>A <code>CALL_FUNCTION</code> packet (type 1) asks the client to run one of its named functions, such as <code>OnConsoleMessage</code>. The extra data is a variant list: the function name, then its arguments.</p>
+<table><thead><tr><th>Bytes</th><th>Field</th></tr></thead><tbody>
+<tr><td class="num">1</td><td>number of entries</td></tr>
+<tr><td class="num">1</td><td>entry index (0 is the function name)</td></tr>
+<tr><td class="num">1</td><td>variant type (below)</td></tr>
+<tr><td class="num">…</td><td>the value; then the next entry's index, type and value</td></tr>
+</tbody></table>
+<p>The variant types are the same ones <a href="../savedat/">save.dat</a> uses:</p>
+<table><thead><tr><th>Value</th><th>Type</th><th>Value bytes</th></tr></thead><tbody><tr><td class="num">0</td><td><code>UNUSED</code></td><td>Not set</td></tr><tr><td class="num">1</td><td><code>FLOAT</code></td><td>4 bytes</td></tr><tr><td class="num">2</td><td><code>STRING</code></td><td>u32 length, then the text</td></tr><tr><td class="num">3</td><td><code>VECTOR2</code></td><td>8 bytes: x, y</td></tr><tr><td class="num">4</td><td><code>VECTOR3</code></td><td>12 bytes: x, y, z</td></tr><tr><td class="num">5</td><td><code>UINT32</code></td><td>4 bytes</td></tr><tr><td class="num">6</td><td><code>ENTITY</code></td><td>A pointer inside the client; not sent</td></tr><tr><td class="num">7</td><td><code>COMPONENT</code></td><td>A pointer inside the client; not sent</td></tr><tr><td class="num">8</td><td><code>RECT</code></td><td>16 bytes: x, y, width, height</td></tr><tr><td class="num">9</td><td><code>INT32</code></td><td>4 bytes</td></tr></tbody></table>
+
+<h2 id="functions">Function names</h2>
+<p>Functions the server can call. Most run on the world (<code>GameLogicComponent</code>):</p>
+<p class="docs-names"><code>OnAchievementCompleted</code> <code>OnAchievementListLogon</code> <code>OnAchievementProgress</code> <code>OnActivateMenusRequest</code> <code>OnActivatePVENPCManager</code> <code>OnAddNotification</code> <code>OnAutoSetChatToWorldRequest</code> <code>OnCaptchaFailed</code> <code>OnCardBattleDialogRequest</code> <code>OnClashEventIsActiveChanged</code> <code>OnClearAllTutorialArrows</code> <code>OnClearNPCMessage</code> <code>OnClearTutorialArrow</code> <code>OnCommunityHubRequest</code> <code>OnConsoleMessage</code> <code>OnDailyChallengeRequest</code> <code>OnDailyRewardRequest</code> <code>OnDeactivatePVENPCManager</code> <code>OnDisabledParticleList</code> <code>OnEmoticonDataChanged</code> <code>OnFTUECameraLock</code> <code>OnFTUEWorldSwitchSetActive</code> <code>OnFailedToEnterWorld</code> <code>OnForceTradeEnd</code> <code>OnFriendOnlineID</code> <code>OnHelpRequest</code> <code>OnHideDialogMessage</code> <code>OnHideMenusRequest</code> <code>OnItemEffect</code> <code>OnNPCDamageFromServer</code> <code>OnOpenTapjoyTV</code> <code>OnParticleEffect</code> <code>OnParticleEffectV2</code> <code>OnPartyUIUpdate</code> <code>OnPaw2018SkinColor1Changed</code> <code>OnPaw2018SkinColor2Changed</code> <code>OnPersistentNPCMessage</code> <code>OnPinchMod</code> <code>OnPlanterActivated</code> <code>OnPlayerLeveledUp</code> <code>OnReceivedZodiacMode</code> <code>OnReconnect</code> <code>OnRender</code> <code>OnRequestNativeAppReview</code> <code>OnRequestWorldSelectMenu</code> <code>OnResetInventoryPosRequest</code> <code>OnRestorePurchases</code> <code>OnSDBroadcast</code> <code>OnSendIAPConfirmation</code> <code>OnSetBaseWeather</code> <code>OnSetBetaMode</code> <code>OnSetBetaSilent</code> <code>OnSetBux</code> <code>OnSetCurrentWeather</code> <code>OnSetDungeonToken</code> <code>OnSetMissionTimer</code> <code>OnSetRoleSkinsAndTitles</code> <code>OnSetVouchers</code> <code>OnShowDialogMessage</code> <code>OnSpawn</code> <code>OnStartTrade</code> <code>OnStorePurchaseResult</code> <code>OnStoreRequest</code> <code>OnStorylineStatsUpdate</code> <code>OnSurveyRequest</code> <code>OnTalkBubble</code> <code>OnTextOverlay</code> <code>OnThrowToStartMenu</code> <code>OnToggleBetaMode</code> <code>OnTradeStatus</code> <code>OnTriggerCrashlyticsNFE</code> <code>OnTutorialArrow</code> <code>OnUbiClubRewardGiven</code> <code>OnUbiclubRequest</code> <code>OnUpdate</code> <code>OnUpdatePVENPC</code> <code>OnUpdateRespawnTimeout</code> <code>OnUpdateThanksGivingBossUI</code> <code>OnWinterRallyRequest</code> <code>OnWorldMenuFTUEMessageRequest</code> <code>OnWrongDetails</code> <code>OnZoomCamera</code></p>
+<p>Some run on one player (<code>NetAvatar</code>):</p>
+<p class="docs-names"><code>OnAction</code> <code>OnAddRemoveItemTag</code> <code>OnAvatarBePaintBalled</code> <code>OnBalloonBunnyUpdate</code> <code>OnBannerBandolier</code> <code>OnBillboardChange</code> <code>OnCernuousMask</code> <code>OnChallengeFlags</code> <code>OnChangeAirBalloonStyle</code> <code>OnChangeDeathAnim</code> <code>OnChangePlasmaGlobeHeartStyle</code> <code>OnChangePureBeingMode</code> <code>OnChangeRespawnAnim</code> <code>OnChangeRoleIcon</code> <code>OnChangeRoleSkin</code> <code>OnChangeSkin</code> <code>OnCountdownEnd</code> <code>OnCountdownStart</code> <code>OnCountryState</code> <code>OnDataConfig</code> <code>OnDaylightDragon</code> <code>OnDisguiseChanged</code> <code>OnEqAura</code> <code>OnEquipNewItem</code> <code>OnFactionDataChanged</code> <code>OnFashionShowUpdate</code> <code>OnFlagMay2019</code> <code>OnGuildDataChanged</code> <code>OnHitVFX</code> <code>OnInfinityAura</code> <code>OnInfinityCrown</code> <code>OnInfinityWeapon</code> <code>OnInvis</code> <code>OnItemVariablesHasChanged</code> <code>OnMadHatterUpdate</code> <code>OnMinokawaWings</code> <code>OnMusicalMaestro</code> <code>OnNameChanged</code> <code>OnPaintTile</code> <code>OnPianoWingsUpdate</code> <code>OnPineapplePizzaPaddleUpdate</code> <code>OnPlayPositioned</code> <code>OnRaceEnd</code> <code>OnRaceStart</code> <code>OnRiftCape</code> <code>OnRiftWings</code> <code>OnScarfOfSeasons</code> <code>OnSetClothing</code> <code>OnSetFreezeState</code> <code>OnSetFriendOfWorldOwner</code> <code>OnSetItemTransform</code> <code>OnSetRoleSkinsAndIcons</code> <code>OnSetSpikeCheck</code> <code>OnSuperSupportState</code> <code>OnTeaSoakedUpdate</code> <code>OnTileBePaintballed</code> <code>OnTransmutateLinkDataModified</code> <code>OnWepSfx</code></p>
+<p>A few run on screens outside the world:</p>
+<p class="docs-names"><code>OnActiveAuctionUpdate</code> <code>OnDialogRequest</code> <code>OnDialogRequestRML</code> <code>OnEventButtonDataSet</code> <code>OnFtueButtonDataSet</code> <code>OnGemsCountChange</code> <code>OnRedirectServer</code> <code>OnSendToServer</code> <code>OnSetNpcXMLIndexes</code></p>
+
+<h2 id="tile-flags">Tile flags</h2>
+<p><code>eTileFlags</code>, the 16-bit flags of each tile.</p>
+<table><thead><tr><th>Bit</th><th>Flag</th></tr></thead><tbody><tr><td class="num">0x1</td><td><code>HAS_EXTRA_DATA</code></td></tr><tr><td class="num">0x2</td><td><code>HAS_PARENT</code></td></tr><tr><td class="num">0x4</td><td><code>WAS_SPLICED</code></td></tr><tr><td class="num">0x8</td><td><code>WILL_SPAWN_SEEDS_TOO</code></td></tr><tr><td class="num">0x10</td><td><code>IS_SEEDLING</code></td></tr><tr><td class="num">0x20</td><td><code>FLIPPED_X</code></td></tr><tr><td class="num">0x40</td><td><code>IS_ON</code></td></tr><tr><td class="num">0x80</td><td><code>IS_OPEN_TO_PUBLIC</code></td></tr><tr><td class="num">0x100</td><td><code>BG_IS_ON</code></td></tr><tr><td class="num">0x200</td><td><code>FG_ALT_MODE</code></td></tr><tr><td class="num">0x400</td><td><code>IS_WET</code></td></tr><tr><td class="num">0x800</td><td><code>GLUED</code></td></tr><tr><td class="num">0x1000</td><td><code>ON_FIRE</code></td></tr><tr><td class="num">0x2000</td><td><code>PAINTED_RED</code></td></tr><tr><td class="num">0x4000</td><td><code>PAINTED_GREEN</code></td></tr><tr><td class="num">0x8000</td><td><code>PAINTED_BLUE</code></td></tr></tbody></table>
+
+<h2 id="character-flags">Character flags</h2>
+<p><code>eCharacterModFlags</code>, the player's physics and effect flags.</p>
+<table><thead><tr><th>Bit</th><th>Flag</th></tr></thead><tbody><tr><td class="num">0x1</td><td><code>GHOST</code></td></tr><tr><td class="num">0x2</td><td><code>DOUBLE_JUMP</code></td></tr><tr><td class="num">0x4</td><td><code>RENDER_EYES_ONLY</code></td></tr><tr><td class="num">0x8</td><td><code>NO_ARMS</code></td></tr><tr><td class="num">0x10</td><td><code>NO_FACE</code></td></tr><tr><td class="num">0x20</td><td><code>NO_HEAD_AND_TORSO</code></td></tr><tr><td class="num">0x40</td><td><code>DEVIL_HORNS</code></td></tr><tr><td class="num">0x80</td><td><code>HALO</code></td></tr><tr><td class="num">0x100</td><td><code>HIGH_JUMP</code></td></tr><tr><td class="num">0x200</td><td><code>FIREPROOF</code></td></tr><tr><td class="num">0x400</td><td><code>SPIKEPROOF</code></td></tr><tr><td class="num">0x800</td><td><code>FROZEN</code></td></tr><tr><td class="num">0x1000</td><td><code>WORLD_LOCKED</code></td></tr><tr><td class="num">0x2000</td><td><code>DUCT_TAPED</code></td></tr><tr><td class="num">0x4000</td><td><code>STINKY</code></td></tr><tr><td class="num">0x8000</td><td><code>SPARKLY</code></td></tr><tr><td class="num">0x10000</td><td><code>ZOMBIFIED</code></td></tr><tr><td class="num">0x20000</td><td><code>ON_FIRE</code></td></tr><tr><td class="num">0x40000</td><td><code>SHADOW_HAUNTED</code></td></tr><tr><td class="num">0x80000</td><td><code>IRRADIATED</code></td></tr><tr><td class="num">0x100000</td><td><code>SPOTLIGHT</code></td></tr><tr><td class="num">0x200000</td><td><code>PINEAPPLE1</code></td></tr><tr><td class="num">0x400000</td><td><code>PINEAPPLE2</code></td></tr><tr><td class="num">0x800000</td><td><code>PINEAPPLE_AURA</code></td></tr><tr><td class="num">0x1000000</td><td><code>SSUPPORTER</code></td></tr><tr><td class="num">0x2000000</td><td><code>SUPER_PINEAPPLE_AURA</code></td></tr><tr><td class="num">0x4000000</td><td><code>BALLOON_WAR_SHIELD</code></td></tr><tr><td class="num">0x8000000</td><td><code>SOAKED</code></td></tr><tr><td class="num">0x10000000</td><td><code>NEON_GUM1</code></td></tr><tr><td class="num">0x20000000</td><td><code>NEON_GUM2</code></td></tr><tr><td class="num">0x40000000</td><td><code>NEON_GUM3</code></td></tr><tr><td class="num">0x80000000</td><td><code>NEON_GUM4</code></td></tr></tbody></table>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Enum names, values and the packet structure: the Windows client's debug symbols (March 2026).</li>
+<li>NPC handling: <code>GameLogicComponent::HandleNPCEvent</code>, <code>ClientNPCList::GotPacket</code>, <code>ClientNPC::GotPacket</code> and the two <code>Serialize</code> functions in the v4.03 Android library.</li>
+<li>The variant list: the Proton SDK, the open-source engine the client is built on.</li>
+</ul>
+<p>Sign-in messages are not documented here.</p>
+<p class="wk-cats"><b>Pages:</b> <a href="../itemsdat/">items.dat</a><a href="../savedat/">save.dat</a><a href="../pve/">PvE and Dungeons</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/docs-hexmap.js"></script>
+</body>
+</html>

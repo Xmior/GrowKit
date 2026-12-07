@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="pve">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PvE and Dungeons · GrowKit Docs</title>
+<meta name="description" content="The dungeon update that was built into the client and never launched.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">PvE and Dungeons</h1>
+<p class="wk-sub">Cut content</p>
+
+<aside class="infobox">
+<img class="infobox-img" src="../../assets/docs/pve/dun_trees_mainbg.png" alt="The dungeon background's main layer">
+<p class="infobox-caption">PvE and Dungeons</p>
+<dl>
+<dt>First in the client</dt><dd>v3.35 (April 2020)</dd>
+<dt>Status</dt><dd>Never opened to players</dd>
+<dt>Boss</dt><dd>The Giant Eye</dd>
+<dt>Entry world</dt><dd>DUNGEONHUB</dd>
+</dl>
+<ul>
+<li>This update has unused items.</li>
+<li>This update has unused graphics.</li>
+<li>This update has unused text.</li>
+<li>This update has a working boss render.</li>
+</ul>
+</aside>
+
+<p>A player-versus-enemy mode built into the client from v3.35 (April 2020): dungeon worlds with enemies and a boss, parties of up to four, three weapon classes, character skills, dungeon tokens and rewards. It was built over several updates and never opened to players.</p>
+<p>The code was later removed, and most of its textures were never inside the app at all, only on the game's file server.</p>
+<div class="notice notice-todo"><ul><li>Find textures for the PvE weapons and armor.</li><li>Find what the server sent to open and close the boss's shell.</li></ul></div>
+
+<h2 id="hub">Entering a dungeon</h2>
+<p>Dungeons were reached from a hub world, <b>DUNGEONHUB</b>, with small rooms that each asked for a ticket; a party of up to four went through a room together into a dungeon. World names come from the server, so the client has no string for the hub, but it has the pieces:</p>
+<ul>
+<li>Party invites and health bars (<code>PVEPartyUIHelper</code>).</li>
+<li>A dungeon door item, <code>PVE_DUNGEON_DOOR</code> (10126).</li>
+<li>Two entry items, <code>PVE_RARE_ACCESS_TOKEN</code> (10398) and <code>PVE_EPIC_ACCESS_TOKEN</code> (10400).</li>
+</ul>
+
+<h2 id="items">PvE items</h2>
+<p>IDs 9488 to 10400 are a block of <code>null_item</code> entries in items.dat: the PvE items. The public items.dat never had their real data, not even in August 2020 while the mode was being built. Their names survive in the client's item enum (<code>eItemID</code>):</p>
+<ul><li>Some shipped textures match the names by look: the reaper and the angel in <code>pv_rspdt</code> fit <code>RESPAWN_DEATH</code> and <code>RESPAWN_ANGEL</code>, the black wings and three-headed dragon in <code>pv_rwds</code> fit <code>DEATH_ANGEL_WINGS</code> and <code>HYDRA_SPIRIT_CAPE</code>. The code doesn't link them, so this is a guess.</li></ul>
+<div id="pve_items">Loading...</div>
+
+<h2 id="weapons">Weapons</h2>
+<p>The item enum has 63 PvE weapons: for each class (Warrior, Archer, Mage) a starter weapon and Tier 1 to 5 in four rarities, Common, Uncommon, Rare and Unique.</p>
+<table class="wikitable">
+<thead><tr><th>IDs</th><th>What</th></tr></thead>
+<tbody>
+<tr><td>9488–9552</td><td>Rare and Unique weapons of all three classes and tiers, and the three starters, in no order (Archer Tier 4 Unique, Archer Tier 3 Unique, Archer Tier 5 Unique, …, Mage Tier 5 Unique at 9552). Archer Tier 1 Unique is outside the block, at 9480.</td></tr>
+<tr><td>9786–9844</td><td>Common and Uncommon weapons in order: Warrior Tier 1–5, then Archer, then Mage.</td></tr>
+</tbody>
+</table>
+<ul>
+<li>The first block was made before the classes: in v3.38, <code>IsPvEWeaponMage(int)</code> says yes to every ID from 9488 to 9552, while <code>IsPvEWeaponWarrior</code> and <code>IsPveWeaponArcher</code> always say no. By v4.03 all three always say no.</li>
+<li><b>Mage Tier 5 Unique (9552) is the Moon Beam Staff</b>, the only weapon with its own drawing code: <code>MoonBeamStaffRenderObject</code> and its punch, <code>AvatarRenderData::OnPunchStart_MoonBeamStaff</code> (Android v3.46–v4.13). No other PvE weapon has a render object in any build from v3.30 on, so the rest were plain hand items. Each Unique weapon probably had a name like this one; only this one survives.</li>
+</ul>
+<p class="notice">The seven dungeon rewards have render objects too (Hermes Head Gear, Springy Legs, Death Angel Wings, Anti-Matter Hammer, Hydra Spirit Cape, Summoning Horns, Scorpion Lord Staff). <code>HShakingWeaponRenderObject</code> and <code>MisteriousWeaponRenderObject</code> belong to older, non-PvE items.</p>
+
+<h2 id="equipment">Equipment and stats</h2>
+<p>PvE weapons and armor had a type, a tier, levels and stats, sent by the server as text and read by the client's parsers (<code>Equipment</code>, <code>EquipmentLevel</code>, <code>PvEStatMod</code>, <code>PvECharacterBaseStats</code>, <code>PvECharacterStatBlock</code>; Android v3.65–v4.34). The keys come from the parsers, the numbers from running them in the emulator, the enum names from the Windows symbols.</p>
+<h3 id="equipment-format">The text format</h3>
+<table class="wikitable">
+<thead><tr><th>Part</th><th>Format</th><th>Keys</th></tr></thead>
+<tbody>
+<tr><td>A piece of equipment (<code>Equipment::ParseFromStr</code>)</td><td>fields split by <code>;</code>, each <code>key:value</code></td><td><code>type</code> (below), <code>tier</code> (1–5, <code>PvEEquipmentTier</code>), <code>max_level</code>, <code>levels</code>: the levels, split by <code>*</code></td></tr>
+<tr><td>One level (<code>EquipmentLevel</code>)</td><td>split by <code>,</code>, each <code>key=value</code></td><td><code>lv</code> the level, <code>stat</code> its stat changes, <code>upgrade</code> the cost to reach it, <code>refund</code> what you get back</td></tr>
+<tr><td>A stat change (<code>PvEStatMod</code>)</td><td>split by <code>/</code>, each <code>key&gt;value</code></td><td><code>type</code> a stat name (below), <code>mod</code> the amount</td></tr>
+<tr><td>A character's base stats per level (<code>PvECharacterBaseStats</code>)</td><td>levels split by <code>*</code>, fields by <code>;</code>, <code>key:value</code></td><td><code>lv</code>, <code>stats</code>: a list of <code>stat=value</code> split by <code>,</code> (<code>PvECharacterStatBlock</code>)</td></tr>
+</tbody>
+</table>
+<h3 id="equipment-types">Equipment types</h3>
+<table class="wikitable">
+<thead><tr><th>Key</th><th>Value</th><th>Enum (<code>PvEEquipmentType</code>)</th></tr></thead>
+<tbody>
+<tr><td><code>melee</code></td><td class="num">0</td><td><code>WEAPON_MELEE</code></td></tr>
+<tr><td><code>ranged</code></td><td class="num">1</td><td><code>WEAPON_RANGED</code></td></tr>
+<tr><td><code>auto</code></td><td class="num">2</td><td><code>WEAPON_AUTOAIM</code>, a weapon that aims by itself</td></tr>
+<tr><td><code>armor_fighter</code></td><td class="num">3</td><td><code>ARMOR_FIGHTER</code></td></tr>
+<tr><td><code>armor_ranger</code></td><td class="num">4</td><td><code>ARMOR_RANGER</code></td></tr>
+<tr><td><code>armor_mage</code></td><td class="num">5</td><td><code>ARMOR_MAGE</code></td></tr>
+</tbody>
+</table>
+<p>The three weapon types match the three classes of the PvE items (Warrior, Archer, Mage) and the three NPC attack types (<code>PVE_MELEE</code>, <code>PVE_RANGED</code>, <code>PVE_AUTOAIM</code>).</p>
+<h3 id="equipment-stats">Stats</h3>
+<table class="wikitable">
+<thead><tr><th>Value</th><th>Key</th><th>Enum (<code>PvECharacterStatType</code>)</th></tr></thead>
+<tbody>
+<tr><td class="num">0</td><td>—</td><td><code>PVE_STAT_HEALTH</code></td></tr>
+<tr><td class="num">1</td><td>—</td><td><code>PVE_STAT_DEFENSE</code></td></tr>
+<tr><td class="num">2</td><td><code>attack</code></td><td><code>PVE_STAT_ATTACKDAMAGE</code></td></tr>
+<tr><td class="num">3</td><td><code>range</code></td><td><code>PVE_STAT_ATTACKRANGE</code></td></tr>
+<tr><td class="num">4</td><td><code>att_rate</code></td><td><code>PVE_STAT_ATTACKRATE</code></td></tr>
+<tr><td class="num">5</td><td><code>crit</code></td><td><code>PVE_STAT_CRITCHANCE</code></td></tr>
+<tr><td class="num">6</td><td>—</td><td><code>PVE_STAT_MOVEMENT</code></td></tr>
+<tr><td class="num">7</td><td><code>drop_rare</code></td><td><code>PVE_STAT_DROP_RARE</code></td></tr>
+<tr><td class="num">8</td><td><code>drop_uncommon</code></td><td><code>PVE_STAT_DROP_UNCOMMON</code></td></tr>
+<tr><td class="num">9</td><td><code>drop_common</code></td><td><code>PVE_STAT_DROP_COMMON</code></td></tr>
+<tr><td class="num">10–14</td><td>—</td><td><code>PVE_STAT_DROP_RATE_TIER1</code>–<code>5</code></td></tr>
+<tr><td class="num">15–19</td><td>—</td><td><code>PVE_STAT_DAMAGE_TIER1</code>–<code>5</code></td></tr>
+<tr><td class="num">20–24</td><td>—</td><td><code>PVE_STAT_DEFENCE_TIER1</code>–<code>5</code></td></tr>
+<tr><td class="num">25</td><td>—</td><td><code>PVE_STAT_CURRENT_SAVED_WEAPON</code></td></tr>
+<tr><td class="num">26</td><td><code>dmg_fire</code></td><td><code>PVE_STAT_DAMAGEMOD_FIRE</code></td></tr>
+<tr><td class="num">27</td><td><code>res_fire</code></td><td><code>PVE_STAT_RESISTANCEMOD_FIRE</code></td></tr>
+<tr><td class="num">28</td><td><code>dmg_water</code></td><td><code>PVE_STAT_DAMAGEMOD_WATER</code></td></tr>
+<tr><td class="num">29</td><td><code>res_water</code></td><td><code>PVE_STAT_RESISTANCEMOD_WATER</code></td></tr>
+<tr><td class="num">30</td><td><code>dmg_earth</code></td><td><code>PVE_STAT_DAMAGEMOD_EARTH</code></td></tr>
+<tr><td class="num">31</td><td><code>res_earth</code></td><td><code>PVE_STAT_RESISTANCEMOD_EARTH</code></td></tr>
+<tr><td class="num">32</td><td><code>invulnerable</code></td><td><code>PVE_STAT_INVULNERABLE</code></td></tr>
+<tr><td class="num">33</td><td><code>knockback</code></td><td><code>PVE_STAT_KNOCKBACK</code></td></tr>
+</tbody>
+</table>
+<p class="notice">The client reads <code>hp</code>, <code>def</code> and <code>mov</code> back as names for 0, 1 and 6 (<code>GetStatNameFromStr</code>), but no key turns into them, so they could only come from the character's base stats. That same function has the earth pair the wrong way round: it names 30 <code>res_earth</code> and 31 <code>dmg_earth</code>, while the key reader and the enum agree on 30 for damage and 31 for resistance. Fire, water and earth were the three elements. The tiered stats 10–24 belong to the character skills below.</p>
+<h3 id="skills">Character skills</h3>
+<p>Sixteen of the stats were skills the player could level up (<code>GetStatDisplayName</code>, <code>GetStatDesc</code>, read by calling them in the emulator; the client's spelling "Proficency" kept). The text shows the bonus in colour with chat colour codes: <code>`4</code> red, <code>`2</code> green.</p>
+<table class="wikitable">
+<thead><tr><th>Stat</th><th>Skill</th><th>Description in the client</th></tr></thead>
+<tbody>
+<tr><td class="num">5</td><td>Eagle Eye</td><td>Increases your chance of a Critical hit. Critical Chance 2%</td></tr>
+<tr><td class="num">10–14</td><td>Tier 1–5 Scavenger</td><td>Increases the chances of rarer drops when a Tier N Weapon drops. Common 60%, Uncommon 35%, Rare 5% (in red). At level 5 will unlock Tier N Common Weapons as starter weapons.</td></tr>
+<tr><td class="num">15–19</td><td>Tier 1–5 Weapon Proficency</td><td>Increases the damage of all Tier N Weapons. 10% (in green)</td></tr>
+<tr><td class="num">20–24</td><td>Tier 1–5 Armor Proficency</td><td>Increases the bonus health given by all Tier N Armor. 10% (in green)</td></tr>
+</tbody>
+</table>
+<p class="notice">Every other stat answers "N/A" for its name and description: those were only for equipment and base stats, not skills. The numbers in the texts are fixed in v4.03's strings, so they were placeholders for the first level at most.</p>
+
+<h2 id="slots">Dungeon item slots</h2>
+<p>Dungeon items had a limited number of inventory slots, counted by <code>PlayerItems</code> (Android v3.35–v4.13). An item is a dungeon item when a flag bit in its data is set (<code>ItemInfo::IsDungeonItem</code>, only on a server with protocol 1,000,000 or higher).</p>
+<table class="wikitable">
+<thead><tr><th>Function</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>PlayerItems::isAllowedToAddDungeonItemSlot(int)</code></td><td>Whether that many more dungeon items still fit.</td></tr>
+<tr><td><code>PlayerItems::ScanRefreshDungeontemCount()</code></td><td>Counts the dungeon items in the inventory again (the missing "I" is in the client's name).</td></tr>
+<tr><td><code>PlayerItems::SlotCountForDungeon()</code></td><td>How many dungeon item slots are free.</td></tr>
+<tr><td><code>PlayerItems::IncreaseDungeonItem(int)</code></td><td>Takes slots when dungeon items are added; if that goes over the limit it logs that more PvE items were added than fit.</td></tr>
+<tr><td><code>PlayerItems::ReduceDungeonItem(int)</code></td><td>Frees slots when dungeon items leave; going below zero logs an error and resets the count.</td></tr>
+<tr><td><code>PlayerItems::HasDungeonWeapon()</code></td><td>Whether the inventory holds a dungeon item that is a weapon (from v3.46).</td></tr>
+</tbody>
+</table>
+
+<h2 id="store">Store pack</h2>
+<p>An in-app purchase for the update, <code>pve_iap_pack</code>, a $1.99 consumable:</p>
+<ul><li>The library names it from v3.66 (<code>rt_grope_pve_iap_pack</code>).</li><li>Its entry in the store's fallback price list, <code>interface/iapFallbacks.json</code>, was never removed: it is in every Android build from v4.32 and every iOS build from v4.31 on.</li></ul>
+<pre class="pve-code">{"id":"pve_iap_pack","type":"consumable","title":"pve_iap_pack","tier":"2","currency":"1","currency_sigle":"$ USD","currency_iso":"USD","price":"1.99"}</pre>
+
+<h2 id="links">How it fits together</h2>
+<p>The pieces come from different parts of the client but fit one design:</p>
+<ul>
+<li><strong>Three classes.</strong> The weapons are Warrior, Archer and Mage (<code>WEAPON_WARRIOR_*</code>, <code>WEAPON_ARCHER_*</code>, <code>WEAPON_MAGE_*</code>). Their equipment types are <code>melee</code>, <code>ranged</code> and <code>auto</code> (aiming by itself), the armor types <code>armor_fighter</code>, <code>armor_ranger</code> and <code>armor_mage</code>, and the enemies attack in the same three ways (<code>PVE_MELEE</code>, <code>PVE_RANGED</code>, <code>PVE_AUTOAIM</code>). The starter sets (<code>MAGE_STARTER_SET_PANTS</code> and so on) and the three starter weapons give a new player one class.</li>
+<li><strong>Five tiers.</strong> Weapons and armor come in Tier 1 to 5 (<code>tier</code>, <code>PvEEquipmentTier</code>). Each tier has three skills, one per stat: Tier N Scavenger (<code>PVE_STAT_DROP_RATE_TIERN</code>), Tier N Weapon Proficency (<code>PVE_STAT_DAMAGE_TIERN</code>) and Tier N Armor Proficency (<code>PVE_STAT_DEFENCE_TIERN</code>), stats 10–24.</li>
+<li><strong>Four rarities.</strong> Every weapon is Common, Uncommon, Rare or Unique. The drop stats <code>drop_common</code>, <code>drop_uncommon</code> and <code>drop_rare</code> raise the chances of each, and Tier N Scavenger raises them for that tier's weapons ("Common 60%, Uncommon 35%, Rare 5%"). At level 5, Scavenger also unlocks that tier's Common weapons as starter weapons, so the Common weapons (9786–9844) are the ones a player could start with.</li>
+<li><strong>Skills and stats.</strong> The skills are stats the player levels up: Eagle Eye is the critical chance stat (<code>crit</code>, 5), the proficiencies multiply weapon damage (<code>attack</code>) and armor health (<code>hp</code>). Equipment levels change stats with <code>stat</code> lines (<code>type&gt;attack/mod&gt;…</code>), cost something to reach (<code>upgrade</code>) and give some back (<code>refund</code>).</li>
+<li><strong>Elements.</strong> Fire, water and earth each have a damage stat and a resistance stat (26–31), and <code>invulnerable</code> and <code>knockback</code> (32, 33) are the last two; these come only from equipment.</li>
+<li><strong>Keeping items.</strong> Weapons and armor would have been dungeon items (<code>ItemInfo::IsDungeonItem</code>) with their own limited inventory slots (<a href="#slots">above</a>), and <code>PVE_STAT_CURRENT_SAVED_WEAPON</code> (25) keeps which weapon the player had.</li>
+<li><strong>Getting in.</strong> The hub's rooms take a ticket, probably the Rare and Epic access tokens (10398, 10400); dungeon tokens (<code>DungeonToken</code>) and the $1.99 <code>pve_iap_pack</code> were most likely how they were paid for, and the rewards (Hydra Spirit Cape and the rest) and the death and respawn effects came out of the dungeons.</li>
+</ul>
+
+<h2 id="boss">The Giant Eye boss</h2>
+<p>The only boss in the code is <code>PVE_BOSS_GIANT_EYE</code>:</p>
+<ul>
+<li>It sits against the right wall of the boss room: half of a giant eye behind two shell halves, with 14 tentacles in front.</li>
+<li>When it becomes vulnerable the shells swing open and the tentacles curl away; when hit, it flashes.</li>
+</ul>
+<p>Drawn below with the client's own rules (<code>PVE_Boss::LoadSurfacesEyeball</code>, <code>RenderBackLayer</code>, <code>RenderFrontLayer</code>, <code>PVE_Boss_Tentacle::Render</code> in v4.03). Click the boss to hit it.</p>
+<div class="pve-player">
+<canvas id="pve_boss" width="600" height="1000" aria-label="Animated Giant Eye boss"></canvas>
+<div class="pve-controls" role="group" aria-label="Boss controls">
+<button type="button" class="btn-sm" data-act="toggle">Open shell</button>
+<button type="button" class="btn-sm" data-act="hit">Hit</button>
+<button type="button" class="btn-sm" data-act="reset">New tentacles</button>
+<label><input type="checkbox" data-act="anchors"> Show anchor points</label>
+</div>
+</div>
+
+<h3 id="boss-parts">How it is put together</h3>
+<p>Every part is placed relative to <code>P</code>, the point on the wall the eye is centred on, in pixels.</p>
+<table><thead><tr><th>Part</th><th>Texture</th><th>Placed at</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Eye</td><td><code>pv_bos1_body3</code>, frames of 128×256</td><td><code>P</code>, right-centre anchor, 2× scale</td><td>Always frame 0, the plain eye. The red second frame is in the texture but no v4.03 code draws it.</td></tr>
+<tr><td>Upper shell</td><td><code>pv_bos1_body</code>, 128×128</td><td><code>P</code>, bottom-right anchor, 2×</td><td>Rotates 0° closed, 45° open.</td></tr>
+<tr><td>Lower shell</td><td><code>pv_bos1_body2</code>, 128×128</td><td><code>P</code>, top-right anchor, 2×</td><td>Rotates 0° closed, −45° open.</td></tr>
+<tr><td>4 tentacles</td><td><code>pv_bos1_tent1</code>, 4 frames of 256×64</td><td><code>P + (10, 150·i − 250)</code></td><td>Fire a shot on a 1 in 750 chance each frame. Drawn last, on top.</td></tr>
+<tr><td>6 tentacles</td><td><code>pv_bos1_tent2</code>, 4 frames of 160×64</td><td><code>P + (10, 100·i − 250)</code></td><td>1 in 375.</td></tr>
+<tr><td>4 tentacles</td><td><code>pv_bos1_tent3</code>, 4 frames of 128×64</td><td><code>P + (−random(15, 60), 75·i − 125)</code></td><td>1 in 187. Drawn first, at the back.</td></tr>
+</tbody></table>
+<ul>
+<li><strong>Tentacles</strong> are anchored at their right-centre point and swing between −45° and 45°, bouncing back at each end. Each one starts at a random angle, with a random speed of 1 or 2 degrees per game step (a step is 20 ms, so 50 or 100 degrees a second), a random direction and a random starting frame. The frame advances every 200 ms through 4 frames.</li>
+<li><strong>Opening</strong> (<code>ToggleVulnerability</code>): the shells swing open over 300 ms and every tentacle curls down to −90° at twice its speed. Closing swings the shells shut over 300 ms and the tentacles start swinging again. When to open and close is the server's call.</li>
+<li><strong>Hit</strong> (<code>OnHit</code>): a 300 ms flash. The eye and shells are tinted from white to red and get a fading additive glow; the tentacles get an additive glow that grows until the flash ends.</li>
+</ul>
+
+<h2 id="death-respawn">Death and respawn effects</h2>
+<p>Six PvE rewards are effects, not clothes: three deaths (<code>SeasonsCloseDeathRender</code>, <code>ComingHomeDeathRender</code>, <code>DeathStandingDeathRender</code>) and three respawns (<code>NaturesBlessingRespawnRender</code>, <code>BornFireRespawnRender</code>, <code>AngelOfMercyRespawnRender</code>). They only run on a server with protocol 1,000,000 or higher, which public servers never sent.</p>
+<p>The player below replays the draw calls of the v4.03 library itself, run in an emulator, with the same textures, rotation, colours and blending.</p>
+<div class="pve-player">
+<canvas id="pve_avatar" width="320" height="320" aria-label="Death and respawn effect"></canvas>
+<div class="pve-controls" role="group" aria-label="Effect controls">
+<label>Effect <select id="pve_avatar_effect">
+<option value="0_3">Respawn: Angel of Mercy</option>
+<option value="0_2">Respawn: Born of Fire</option>
+<option value="0_1">Respawn: Nature's Blessing</option>
+<option value="3_0">Death: Death Standing</option>
+<option value="2_0">Death: Coming Home</option>
+<option value="1_0">Death: Seasons Close</option>
+</select></label>
+<button type="button" class="btn-sm" id="pve_avatar_play">Pause</button>
+<button type="button" class="btn-sm" id="pve_avatar_restart">Restart</button>
+<span id="pve_avatar_time" class="pve-range"></span>
+</div>
+</div>
+<p class="notice">Respawn recordings start with an ordinary death, and death recordings end with an ordinary respawn, so each effect is shown on its own. Some particle cells in <code>particles5</code> are empty in every copy we have; those particles draw nothing here, as they would have in the client with these textures.</p>
+
+<h2 id="play">Try the items</h2>
+<p>Walk, jump and punch while wearing a PvE item. Every pose is a recording of the v4.03 client drawing the item in that state (standing, walking, rising, falling, punching, both directions); the page only moves the avatar.</p>
+<div class="pve-play" id="pve_play" tabindex="0" aria-label="Controllable Growtopian">
+<canvas id="pve_play_canvas" aria-label="Growtopian in a small world"></canvas>
+<div class="pve-touch pve-touch-left">
+<button type="button" data-key="left" aria-label="Move left">&#9664;</button>
+<button type="button" data-key="right" aria-label="Move right">&#9654;</button>
+</div>
+<div class="pve-touch pve-touch-right">
+<button type="button" data-key="punch" aria-label="Punch" class="pve-punch">&#9994;</button>
+<button type="button" data-key="jump" aria-label="Jump">&#9650;</button>
+</div>
+</div>
+<div class="pve-controls" role="group" aria-label="Item">
+<label>Wearing <select id="pve_play_item"></select></label>
+<span class="pve-range">Keys: &larr; &rarr; or A D to walk, &uarr; W or Space to jump, F or X to punch (click the box first)</span>
+</div>
+<p class="notice" id="pve_play_note"></p>
+<p class="notice">Walking speed, acceleration and gravity are a default character state from the server (speed 250, acceleration 1000, gravity 1000); a jump starts at 450 pixels a second, as the client's own jump did in the emulator. Items with no texture of their own show their cells as boxes. A texture can be given for any of them in <code>assets/data/docs/pve-item-textures.json</code>: <code>{"9952": {"texture": "assets/docs/pve/your_texture.png", "x": 0, "y": 0, "cellWidth": 32, "cellHeight": 32}}</code>, where <code>x</code>, <code>y</code> is the item's own cell.</p>
+
+<h2 id="renders">Render reference</h2>
+<p>What the v4.03 client draws for each PvE item, so missing textures can be matched to it. Each item was given a marker texture at cell (10, 20) and a clothing slot from its name, then worn standing, jumping and punching in the emulator.</p>
+<ul><li>"Item cell" is the item's own cell; "item cell + x, y" is that many cells after it.</li><li>A plain cell is picked by the render object itself.</li><li>Other textures are loaded by name, with absolute cells.</li></ul>
+<div id="pve_renders">Loading...</div>
+<h3 id="renders-npcs">Enemies</h3>
+<p><code>PVE_NPC::SetAnimFrames</code> picks the frames by item ID. The three levels of an enemy share their cells. All four enemies sit on one sheet, a row each, in 3-frame animations; Drone, Ram and Turret have no attack lists.</p>
+<div id="pve_render_npcs"></div>
+<h3 id="renders-icons">Death and respawn icons</h3>
+<p>The picture each effect shows in the death and respawn picker (<code>DeathRespawnRender::m_iconImagePath</code>, <code>m_iconImageSize</code>, <code>m_IconImageCoord</code>).</p>
+<div id="pve_render_icons"></div>
+
+<h2 id="textures">Textures</h2>
+<p>The <code>pv_bos1_</code> and <code>dun_</code> textures were never in an app package; the client asked the file server for them. Only <code>pv_rspdt</code>, <code>pv_rspdt2</code>, <code>pv_rwds</code> and the token icon shipped, and they still do.</p>
+<div class="pve-textures" id="pve_textures"></div>
+
+<h2 id="timeline">Timeline</h2>
+<p>When each part first and last appears in the Android clients, up to v4.59. From v4.60 the clients carry the later, separate Dungeons update, which reuses some PvE names, so those builds are left out.</p>
+<div id="pve_timeline">Loading...</div>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>The strings and symbol names of every Android client from Google Play (the timeline is built from them).</li>
+<li>The v4.03 Android library, read and run in an emulator, for the boss, the renders, the effects and the stats.</li>
+<li>The Windows client's debug symbols (2026) for the enum names.</li>
+<li>The textures in the archive's Removed PvE Textures collection.</li>
+<li>The macOS clients up to v4.29, which have the same PvE strings over the same versions and nothing more.</li>
+</ul>
+<p>Nothing here comes from the server, so how the mode was meant to play is only what the client shows.</p>
+<p class="wk-cats"><b>Pages:</b> <a href="../null-items/">Null Items</a><a href="../removed-features/">Removed Features</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/docs-pve.js"></script>
+<script src="../../assets/js/docs-pve-avatar.js"></script>
+<script src="../../assets/js/docs-pve-play.js"></script>
+</body>
+</html>

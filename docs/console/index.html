@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="console">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Console Versions · GrowKit Docs</title>
+<meta name="description" content="Growtopia on Nintendo Switch, PlayStation 4 and Xbox One (2019–2020): the builds, what was different, and the files no other client has.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Console Versions</h1>
+<p class="wk-sub">Clients</p>
+
+<aside class="infobox">
+<img class="infobox-img px" src="../../assets/docs/console/trophies/icon0.png" alt="The PlayStation 4 trophy set icon" style="background:#fff">
+<p class="infobox-caption">Growtopia (consoles)</p>
+<dl>
+<dt>Platforms</dt><dd>Nintendo Switch, PlayStation 4, Xbox One</dd>
+<dt>Publisher</dt><dd>Ubisoft</dd>
+<dt>Released</dt><dd>18 July 2019</dd>
+<dt>Servers closed</dt><dd>30 July 2020</dd>
+<dt>Code base</dt><dd>Mobile v3.00 (early 2019)</dd>
+<dt>Price</dt><dd>Free to play</dd>
+</dl>
+<ul>
+<li>These builds have files no other client has.</li>
+<li>These builds have server files.</li>
+<li>These builds have trophies and Ubisoft Club rewards.</li>
+<li>These builds have their own controls.</li>
+</ul>
+</aside>
+
+<p>Growtopia came out on Nintendo Switch, PlayStation 4 and Xbox One on 18 July 2019, with its own servers, controller support, a required Ubisoft account and Ubisoft Club rewards. It drew too few players: in January 2020 Ubisoft stopped major updates and events on consoles, and the servers closed on 30 July 2020.<sup class="ref"><a href="#ref1">[1]</a></sup><sup class="ref"><a href="#ref2">[2]</a></sup></p>
+<p>The builds are preserved in the <a href="https://archive.org/details/GrowtopiaConsole" rel="noopener">GrowtopiaConsole</a> collection on archive.org. Their game files are in the <a href="../../archive/cdn-files.html">Files Archive</a> as the Switch, PS4 and Xbox One apps.</p>
+
+<h2 id="history">History</h2>
+<ul>
+<li><b>February 2019:</b> the PS4 build is packaged (<code>c_date=20190225</code> in its <code>param.sfo</code>).</li>
+<li><b>18 July 2019:</b> release on all three consoles, free to play.<sup class="ref"><a href="#ref1">[1]</a></sup></li>
+<li><b>June–November 2019:</b> updates: PS4 1.01 to 1.04, Switch 1.0.1 to 1.0.4, Xbox One 1.0.0.2 (<a href="#versions">below</a>).</li>
+<li><b>19 January 2020:</b> no more major updates or annual events for consoles, "due to limited resources".<sup class="ref"><a href="#ref1">[1]</a></sup></li>
+<li><b>27 April 2020:</b> the console service is to end; purchases are disabled, though Gems already bought can still be spent.<sup class="ref"><a href="#ref1">[1]</a></sup><sup class="ref"><a href="#ref2">[2]</a></sup></li>
+<li><b>30 July 2020:</b> the servers close and accounts can no longer log in. There was no way to move a console account to mobile or PC.<sup class="ref"><a href="#ref2">[2]</a></sup></li>
+</ul>
+
+<h2 id="builds">Builds in the archive</h2>
+<table>
+<tr><th>Platform</th><th>Package</th><th>Version</th><th>Date</th><th>What is readable</th></tr>
+<tr><td>PS4 (EU)</td><td><code>EP0001-CUSA14348_00-GROWTOPIAMASTER0</code></td><td>01.00</td><td class="num">25 Feb 2019</td><td>Unpacked: the package's own 95 files (38 MB), with <code>eboot.bin</code> and the trophy file (<a href="#ps4-content">below</a>), and the full file list (<code>CUSA14348.gp4</code>, 1,757 files)</td></tr>
+<tr><td>PS4 (EU, US, JP)</td><td>CUSA14348, CUSA14331, CUSA14365</td><td>01.02–01.04</td><td class="num">Jun–Oct 2019</td><td>Encrypted update packages; <code>param.sfo</code> and the change log are readable</td></tr>
+<tr><td>Switch</td><td><code>010065F00BE6C000</code></td><td>1.0.0 (v0)</td><td class="num">Jul 2019</td><td>The game data (romfs, 1,712 files)</td></tr>
+<tr><td>Switch</td><td><code>010065F00BE6C800</code></td><td>1.0.4 (v262144)</td><td class="num">4 Nov 2019</td><td>Encrypted update; its XML descriptions are readable</td></tr>
+<tr><td>Xbox One</td><td><code>GrowHD16CC7D78WW_1.0.0.2_x64</code></td><td>1.0.0.2</td><td class="num">23 Oct 2019</td><td>The whole game folder (1,909 files) and <code>GT_Durango_Retail.exe</code></td></tr>
+</table>
+<div class="notice notice-todo"><ul><li>Switch 1.0.1–1.0.3 and the Xbox One 1.0.0.0–1.0.0.1 builds are missing.</li><li>The Switch executable (in the encrypted program NCA) is not unpacked.</li><li>The PS4 base package is unpacked, but it only carries 95 files. The other paths in <code>CUSA14348.gp4</code> (the textures, sounds and interface shared with the mobile game) are not in it.</li></ul></div>
+
+<h2 id="ps4-content">The unpacked PS4 package</h2>
+<p>The PS4 01.00 base package (<code>EP0001-CUSA14348_00-GROWTOPIAMASTER0</code>) unpacks to 95 files, 38 MB. 82 of them are in the build's file list <code>CUSA14348.gp4</code>; the rest are system files the packager adds (<code>sce_discmap.plt</code>, <code>sce_sys/about/right.sprx</code>, the <code>.dds</code> pictures, PlayGo chunks and the licence). It is not the whole game: the textures, sounds and menus shared with the mobile version are listed in the <code>.gp4</code> but not packed here.</p>
+<div class="gallery">
+<figure class="thumb"><a href="../../assets/docs/console/ps4/pic0.jpg"><img src="../../assets/docs/console/ps4/pic0.jpg" width="420" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>sce_sys/pic0.png</code>, the background on the PS4 home screen (1920×1080)</figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/icon0.png"><img src="../../assets/docs/console/ps4/icon0.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>sce_sys/icon0.png</code>, the game's tile (512×512)</figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/saveicon.png"><img src="../../assets/docs/console/ps4/saveicon.png" width="180" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>saveicon/icon0.png</code>, the save data icon</figcaption></figure>
+</div>
+<table>
+<tr><th>Path</th><th>Files</th><th>What it is</th></tr>
+<tr><td><code>eboot.bin</code></td><td class="num">1</td><td>The game, 15.8 MB (<a href="#executables">below</a>).</td></tr>
+<tr><td><code>sce_module/</code></td><td class="num">3</td><td>Sony's libraries shipped with the game: <code>libc.prx</code>, <code>libSceFios2.prx</code> (file I/O) and <code>libSceNpToolkit2.prx</code> (PSN).</td></tr>
+<tr><td><code>libfmod*.prx</code></td><td class="num">4</td><td>FMOD and FMOD Studio, each in a release and a logging (<code>L</code>) build.</td></tr>
+<tr><td><code>sce_sys/</code></td><td class="num">22</td><td><code>param.sfo</code>, the trophy file, the pictures above, PlayGo chunk files, <code>shareparam.json</code> (share settings, game version 01.00), <code>pronunciation.xml</code> for voice commands, <code>nptitle.dat</code>/<code>npbind.dat</code>. The licence files and <code>keystone</code> are not reproduced.</td></tr>
+<tr><td><code>game/</code></td><td class="num">21</td><td>Textures that are newer than the shared set: 14 of them are <code>_beta</code> sheets (<a href="#ps4-beta">below</a>).</td></tr>
+<tr><td><code>interface/</code></td><td class="num">17</td><td>Store buttons (sheets 20 and 24–26, several as <code>_beta</code>), <code>news_banner</code>, the Ubisoft Club images, <code>tut08_chat_HD</code> and the two "tap to continue" images (✕ and the Japanese ○).</td></tr>
+<tr><td><code>data/navigation/</code></td><td class="num">6</td><td>The Ubisoft account menus as controller navigation maps: which button is highlighted when you press up or down, and which menu B goes back to (<code>UPlayMainMenu</code>, <code>UPlayLoginMenu</code>, <code>UPlayCreateAccountMenu</code>, <code>UPlayCreateAccountForm</code>, <code>UPlayLegalOptinsMenu</code>, <code>LegalSummaryMenu</code>).</td></tr>
+<tr><td><code>audio/mp3/theme_orbis.mp3</code></td><td class="num">1</td><td>The PS4 title music.</td></tr>
+<tr><td><code>cache/items.dat</code></td><td class="num">2</td><td>items.dat version 10, 6,734 items (and an empty <code>dummy.txt</code>).</td></tr>
+<tr><td><code>shaders/windows/</code></td><td class="num">10</td><td>Compiled Direct3D 9 and GLSL shaders from the Windows build, packed by mistake; the PS4 does not use either.</td></tr>
+<tr><td><code>videos.txt</code>, <code>influencer_videos.txt</code>, <code>feature_worlds.txt</code></td><td class="num">3</td><td>Menu lists: the four "Growtorials" buttons (Basics, Doors, Security, Farming) and a "Coming soon" one, one influencer video, and one featured world left from a test ("20181120 by NDARK for test", world OPENWORLD).</td></tr>
+<tr><td><code>rules.txt</code>, <code>file_hashes.txt</code>, <code>exclude.txt</code></td><td class="num">3</td><td>The rules, every game file's Proton hash (1,222), and the file types left out of packages.</td></tr>
+<tr><td><code>grender_config.txt</code></td><td class="num">1</td><td>"Seth's config file for GRender", the server tool that draws world pictures, shipped by mistake. It notes that turning on the beta message "also enables all the BETA items", which is why beta sheets are packed.</td></tr>
+<tr><td><code>ProfanityFilters.txt</code></td><td class="num">1</td><td>The chat filter's word list (not reproduced).</td></tr>
+</table>
+
+<h3 id="ps4-beta">Beta textures</h3>
+<p>The package carries the beta server's newer sheets next to the normal ones, so items that were still being tested could be drawn. Click a sheet to open it at full size.</p>
+<div class="gallery">
+<figure class="thumb"><a href="../../assets/docs/console/ps4/tiles_page13_beta.png"><img src="../../assets/docs/console/ps4/tiles_page13_beta.png" width="260" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>tiles_page13_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/amorkasd_beta.png"><img src="../../assets/docs/console/ps4/amorkasd_beta.png" width="260" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>amorkasd_beta</code>, item box icons</figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_cosmetics1_beta.png"><img src="../../assets/docs/console/ps4/player_cosmetics1_beta.png" width="260" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_cosmetics1_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_cosmetics1_icon_beta.png"><img src="../../assets/docs/console/ps4/player_cosmetics1_icon_beta.png" width="260" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_cosmetics1_icon_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/fish_page1_beta.png"><img src="../../assets/docs/console/ps4/fish_page1_beta.png" width="200" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>fish_page1_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/particles2_beta.png"><img src="../../assets/docs/console/ps4/particles2_beta.png" width="200" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>particles2_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_feet8_beta.png"><img src="../../assets/docs/console/ps4/player_feet8_beta.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_feet8_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_feet9.png"><img src="../../assets/docs/console/ps4/player_feet9.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_feet9</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_hair5_beta.png"><img src="../../assets/docs/console/ps4/player_hair5_beta.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_hair5_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_hair_monthly1.png"><img src="../../assets/docs/console/ps4/player_hair_monthly1.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_hair_monthly1</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_longhanditem1_beta.png"><img src="../../assets/docs/console/ps4/player_longhanditem1_beta.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_longhanditem1_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_pants3_beta.png"><img src="../../assets/docs/console/ps4/player_pants3_beta.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_pants3_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_shirt_monthly1_beta.png"><img src="../../assets/docs/console/ps4/player_shirt_monthly1_beta.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_shirt_monthly1_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/player_sit_beta.png"><img src="../../assets/docs/console/ps4/player_sit_beta.png" width="128" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>player_sit_beta</code></figcaption></figure>
+</div>
+<h3 id="ps4-store">Store and news art</h3>
+<div class="gallery">
+<figure class="thumb"><a href="../../assets/docs/console/ps4/news_banner.png"><img src="../../assets/docs/console/ps4/news_banner.png" width="360" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>news_banner</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons_beta.png"><img src="../../assets/docs/console/ps4/store_buttons_beta.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons20_beta.png"><img src="../../assets/docs/console/ps4/store_buttons20_beta.png" width="110" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons20_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons24.png"><img src="../../assets/docs/console/ps4/store_buttons24.png" width="110" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons24</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons25.png"><img src="../../assets/docs/console/ps4/store_buttons25.png" width="110" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons25</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons25_beta.png"><img src="../../assets/docs/console/ps4/store_buttons25_beta.png" width="110" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons25_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons26.png"><img src="../../assets/docs/console/ps4/store_buttons26.png" width="110" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons26</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/store_buttons26_beta.png"><img src="../../assets/docs/console/ps4/store_buttons26_beta.png" width="110" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>store_buttons26_beta</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/tut08_chat_HD.png"><img src="../../assets/docs/console/ps4/tut08_chat_HD.png" width="220" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>tut08_chat_HD</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/Club_Badge.png"><img src="../../assets/docs/console/ps4/Club_Badge.png" width="220" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>club/Club_Badge</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/Club_PopUp.png"><img src="../../assets/docs/console/ps4/Club_PopUp.png" width="220" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>club/Club_PopUp</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/Club_Reward.png"><img src="../../assets/docs/console/ps4/Club_Reward.png" width="220" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>club/Club_Reward</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/console/ps4/Club_Template.png"><img src="../../assets/docs/console/ps4/Club_Template.png" width="220" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>club/Club_Template</code></figcaption></figure>
+</div>
+
+<h2 id="versions">Version history</h2>
+<h3 id="versions-ps4">PlayStation 4</h3>
+<p>From the update package's own <code>changeinfo.xml</code> and the archive's notes:</p>
+<table>
+<tr><th>Version</th><th>Date</th><th>Changes</th></tr>
+<tr><td>01.00</td><td class="num">Feb 2019</td><td>Base game (SDK 6.008).</td></tr>
+<tr><td>01.01</td><td></td><td>"Communication security added"; world screenshots with the <code>/renderworld</code> command.</td></tr>
+<tr><td>01.02</td><td class="num">24 Jun 2019</td><td>Bug fixes and general improvements.</td></tr>
+<tr><td>01.03</td><td class="num">17 Jul 2019</td><td>A Wi-Fi connectivity fix.</td></tr>
+<tr><td>01.04</td><td class="num">17 Oct 2019</td><td>Content update (SDK 6.508, firmware 7.00 required).</td></tr>
+</table>
+<h3 id="versions-switch">Nintendo Switch</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Notes</th></tr>
+<tr><td>1.0.0 (v0)</td><td class="num">2019</td><td>Base game.</td></tr>
+<tr><td>1.0.1, 1.0.2</td><td class="num">5 Jul 2019</td><td>Not archived.</td></tr>
+<tr><td>1.0.3</td><td class="num">27 Sep 2019</td><td>Not archived.</td></tr>
+<tr><td>1.0.4</td><td class="num">4 Nov 2019</td><td>Nintendo SDK 6.4.0, NVN and OpenGL; needs a Nintendo account with online service; one language listed, British English.</td></tr>
+</table>
+
+<h2 id="differences">What was different</h2>
+<p>All three consoles share one code base, split from the mobile game around v3.00: the PS4 build's text matches Android v2.997–v2.998 most closely, the October 2019 Xbox build v3.00–v3.021. They never got the later mobile updates.</p>
+<h3 id="ubisoft">Ubisoft account and Club</h3>
+<ul>
+<li>A Ubisoft account was required: "Growtopia is an always online game and requires you to be logged in to a Ubisoft account to play." The consoles have their own sign-up, log-in and legal menus (<code>UPlayMainMenu</code>, <code>UPlayLoginMenu</code>, <code>UPlayCreateAccountForm</code>, <code>UPlayLegalOptinsMenu</code>).</li>
+<li>Ubisoft Club: challenges, badges and rewards, with a Club button on the main menu. <code>ChallengeIdMapping.xml</code> ties 30 achievements to Club challenges, <code>BadgeIdMapping.xml</code> four challenges to badges, and <code>RewardIdMapping.xml</code> seven rewards: a wallpaper pack, a subscription, two colour variations, a unique item, skin colours and Gems.</li>
+</ul>
+<div class="gallery">
+<figure class="thumb"><img src="../../assets/docs/console/tex/Club_Badge0.png" width="280" alt="Club badge unlocked"><figcaption><code>Club_Badge0</code> (Xbox)</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/tex/Club_Challenge0.png" width="280" alt="Club challenge"><figcaption><code>Club_Challenge0</code> (Xbox)</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/tex/Club_Reward0.png" width="280" alt="Club reward"><figcaption><code>Club_Reward0</code> (Xbox)</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/tex/ubiclub_exclusive_item.png" width="280" alt="Ubisoft Club exclusive item"><figcaption><code>ubiclub_exclusive_item</code> (PS4)</figcaption></figure>
+</div>
+<h3 id="controls">Controls</h3>
+<p><code>data/inputmapping.xml</code> (Switch and Xbox; the button names are the Switch's, and the PS4 code uses the same names):</p>
+<table>
+<tr><th>Button</th><th>Action</th></tr>
+<tr><td>A</td><td>Jump; select item in the inventory</td></tr>
+<tr><td>B</td><td>Back / punch</td></tr>
+<tr><td>X</td><td>Toggle inventory; exit screens</td></tr>
+<tr><td>Y</td><td>Social portal; equip or unequip in the inventory</td></tr>
+<tr><td>L, R</td><td>Browse the hotbar</td></tr>
+<tr><td>ZL</td><td>Toggle wrench / punch</td></tr>
+<tr><td>ZR</td><td>Punch / wrench / place</td></tr>
+<tr><td>Plus</td><td>In-game menu</td></tr>
+<tr><td>Minus</td><td>Events and leaderboards</td></tr>
+<tr><td>D-pad</td><td>Up: zoom in, trash; Down: zoom out, item info; Left: drop; Right: chat and log</td></tr>
+<tr><td>Left stick</td><td>Move; browse menus</td></tr>
+<tr><td>Right stick</td><td>Move the pointer</td></tr>
+</table>
+<ul>
+<li>Every menu has a navigation file (<code>data/navigation/*.xml</code>) that says which button the pad moves to from each button, since there is no touch screen or mouse. The options menu has a Controller Mapping screen.</li>
+<li>Text is typed with the system keyboard (<code>SoftKeyboardOp</code>).</li>
+<li>The Japanese PS4 version confirms with ○ instead of ✕, so it has its own "continue" image, <code>taptocontinue_hd_ps_jp.rttex</code>.</li>
+<li>The Xbox main menu has a Switch Profile button (<code>MainMenu_Durango.xml</code>).</li>
+</ul>
+<div class="gallery">
+<figure class="thumb"><img src="../../assets/docs/console/tex/taptocontinue_hd.png" width="260" alt="Continue with cross"><figcaption><code>taptocontinue_hd</code></figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/tex/taptocontinue_hd_ps_jp.png" width="260" alt="Continue with circle"><figcaption><code>taptocontinue_hd_ps_jp</code> (PS4 Japan)</figcaption></figure>
+</div>
+<h3 id="parental">Parental settings</h3>
+<p>A parental menu with a password (<code>ParentalMenu.xml</code>): hide public broadcasts, show chat only from friends, hide player text on signs and bulletin boards, hide in-app purchases, swear filter, block friend requests, block guild invites, hide guild flags.</p>
+<h3 id="psplus">PlayStation Plus</h3>
+<p>The PS4 build checks for a PlayStation Plus membership (<code>CheckForPlayStationMember</code>, <code>sceNpCheckPlus</code>) and lists these daily benefits for members:</p>
+<ul><li>100 Gems on log-in every day.</li><li>10 Seasonal Tokens on log-in every day.</li><li>A 1% chance of double XP.</li></ul>
+<h3 id="trophies">Trophies</h3>
+<p>The PS4 trophy file (<code>sce_sys/trophy/trophy00.trp</code>) has 12 trophies. Their names and descriptions are encrypted; the icons are not, and they are the game's own achievement badges.</p>
+<div class="gallery">
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop000.png" width="96" alt=""><figcaption>0</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop001.png" width="96" alt=""><figcaption>1</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop002.png" width="96" alt=""><figcaption>2</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop003.png" width="96" alt=""><figcaption>3</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop004.png" width="96" alt=""><figcaption>4</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop005.png" width="96" alt=""><figcaption>5</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop006.png" width="96" alt=""><figcaption>6</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop007.png" width="96" alt=""><figcaption>7</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop008.png" width="96" alt=""><figcaption>8</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop009.png" width="96" alt=""><figcaption>9</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop010.png" width="96" alt=""><figcaption>10</figcaption></figure>
+<figure class="thumb"><img class="px" src="../../assets/docs/console/trophies/trop011.png" width="96" alt=""><figcaption>11</figcaption></figure>
+</div>
+<h3 id="other">Other</h3>
+<ul>
+<li>A seizure warning and an autosave notice ("Do not turn off your game when you see this icon") in the code.</li>
+<li>The PS4 build has its own title music, <code>audio/mp3/theme_orbis.mp3</code> ("Orbis" is the PS4's code name, "Durango" the Xbox One's).</li>
+<li>The PS4 build ships an items.dat: version 10, 6,734 items.</li>
+</ul>
+
+<h2 id="new-files">Files no other client has</h2>
+<p>Compared with every Android, iOS and macOS client and every CDN cache in the archive:</p>
+<table>
+<tr><th>Build</th><th>Same as another client</th><th>New path</th><th>Known path, new content</th></tr>
+<tr><td>Switch 1.0.0</td><td class="num">1,612</td><td class="num">1</td><td class="num">19</td></tr>
+<tr><td>Xbox One 1.0.0.2</td><td class="num">1,785</td><td class="num">5</td><td class="num">27</td></tr>
+<tr><td>PS4 1.00 (file list)</td><td colspan="3">9 game paths no other client or cache has</td></tr>
+</table>
+<ul>
+<li><b>New paths:</b> <code>audio/mp3/theme_orbis.mp3</code>; the Ubisoft Club images (<code>interface/large/club/Club_Badge</code>, <code>Club_PopUp</code>, <code>Club_Reward</code>, <code>Club_Template</code> on PS4; <code>interface/large/Club/Club_Badge0</code>, <code>Club_Challenge0</code>, <code>Club_Reward0</code>, <code>club_template</code> on Xbox); <code>interface/store_buttons24</code> and <code>store_buttons25</code>; <code>interface/tutorial/taptocontinue_hd_ps_jp</code> and <code>tut08_chat_HD</code>; <code>interface/large/rules_hd.txt</code>.</li>
+<li><b>New content:</b> mostly <code>_beta</code> textures of early 2019 (<code>tiles_page9_beta</code>, <code>tiles_page14_beta</code>, <code>player_cosmetics1_beta</code>, <code>store_buttons16_beta</code> to <code>store_buttons27_beta</code> and more), and <code>news_banner_hd</code>, the Ghastly Robe banner.</li>
+</ul>
+<figure class="thumb center"><img src="../../assets/docs/console/tex/news_banner_hd.png" width="480" alt="Ghastly Robe banner"><figcaption><code>interface/large/news_banner_hd.rttex</code></figcaption></figure>
+
+<h2 id="server-files">Server files in the packages</h2>
+<p>The console packages were built from a folder that also held the game server's own files, and some of them shipped:</p>
+<table>
+<tr><th>File</th><th>In</th><th>What it is</th></tr>
+<tr><td><code>config.txt</code></td><td>Xbox</td><td>The game server's configuration (455 lines): its ports (logon 16999, base 17000, admin 4587), the beta-mode message, the update download servers (the old <code>growtopiagame.com</code>, Amazon S3 and Ubisoft's <code>static2.ubi.com</code> commented out, <code>beta.growtopiagame.com</code> in use), the database host <code>abu-vm-008</code>, event and season settings, and the server's anti-cheat settings.</td></tr>
+<tr><td><code>grender_config.txt</code></td><td>all</td><td>"Seth's config file for GRender", the program that draws world pictures: its database, cache folder and the <code>holiday_frames/</code> path.</td></tr>
+<tr><td><code>holiday_frames/*.png</code></td><td>Switch, Xbox</td><td>12 frames GRender draws around a world picture for each holiday (<a href="#frames">below</a>). PS4 1.01 added the <code>/renderworld</code> command to show these pictures.</td></tr>
+<tr><td><code>local_config.txt</code></td><td>Switch, Xbox</td><td>Where the server keeps its world files (<code>add_world_path|mapdata|0</code>).</td></tr>
+<tr><td><code>ban.txt</code></td><td>Switch, Xbox</td><td>A server ban list: 170 lines of IP address, times and player name. It holds real players' data and is not reproduced here.</td></tr>
+<tr><td><code>news.txt</code>, <code>rules.txt</code>, <code>videos.txt</code>, <code>feature_worlds.txt</code>, <code>influencer_videos.txt</code></td><td>all (<code>news.txt</code>: Switch, Xbox)</td><td>The server's dialogs: an April 22nd Gazette (a daily quest survey, the Epoch Machine as item of the month), the rules, the Growtorials videos, and a test featured world ("20181120 by NDARK for test").</td></tr>
+<tr><td><code>file_hashes.txt</code></td><td>all</td><td>Every game file with its Proton hash (1,222 on PS4).</td></tr>
+<tr><td><code>ProfanityFilters.txt</code></td><td>PS4, Xbox</td><td>The chat filter's word list (not reproduced).</td></tr>
+<tr><td><code>exclude.txt</code></td><td>PS4, Xbox</td><td>File types left out of packages (<code>.psd</code>, <code>.png</code>, <code>.fbx</code>, <code>.rtpak</code>…).</td></tr>
+<tr><td><code>shaders/</code></td><td>all</td><td>The bgfx shaders for every platform, with their sources and <code>BuildShaders.bat</code> on Switch.</td></tr>
+</table>
+
+<h3 id="frames">Holiday frames</h3>
+<div class="gallery">
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/christmas.png" width="160" alt=""><figcaption>christmas</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/halloween.png" width="160" alt=""><figcaption>halloween</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/valentines.png" width="160" alt=""><figcaption>valentines</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/easter.png" width="160" alt=""><figcaption>easter</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/stpatricksday.png" width="160" alt=""><figcaption>stpatricksday</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/cinco.png" width="160" alt=""><figcaption>cinco</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/summer.png" width="160" alt=""><figcaption>summer</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/pineapple.png" width="160" alt=""><figcaption>pineapple</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/anniversary.png" width="160" alt=""><figcaption>anniversary</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/appreciation.png" width="160" alt=""><figcaption>appreciation</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/harvest.png" width="160" alt=""><figcaption>harvest</figcaption></figure>
+<figure class="thumb"><img src="../../assets/docs/console/holiday_frames/thanksgiving.png" width="160" alt=""><figcaption>thanksgiving</figcaption></figure>
+</div>
+
+<h2 id="executables">Executables</h2>
+<table>
+<tr><th>Platform</th><th>File</th><th>Format</th><th>Build</th></tr>
+<tr><td>PS4 01.00</td><td><code>eboot.bin</code> (15.8 MB)</td><td>Decrypted ELF, FreeBSD x86-64; no section table or symbols</td><td><code>GT_ORBIS_Release</code>, <code>GROW_ORBIS_CL392121</code>, Clang 6.0.1</td></tr>
+<tr><td>Xbox One 1.0.0.2</td><td><code>GT_Durango_Retail.exe</code> (7.3 MB)</td><td>PE32+ x86-64, linked 23 October 2019</td><td><code>GROW_DURANGO_CL443833</code></td></tr>
+<tr><td>Switch 1.0.4</td><td>In the encrypted program NCA</td><td>—</td><td>Nintendo SDK 6.4.0 (<code>programinfo.xml</code>)</td></tr>
+</table>
+<ul>
+<li>The changelist numbers (CL392121 in February, CL443833 in October) are the source control revisions the builds were made from.</li>
+<li>Each also ships FMOD's libraries (<code>libfmod*.prx</code> on PS4, <code>fmod*.dll</code> on Xbox) and Ubisoft's online services library; the Xbox one, <code>Microsoft.Xbox.Services.dll</code>, is Xbox Live.</li>
+<li>Text in the code no other client has: the PS4 and Xbox system dialogs, the Ubisoft Club and PlayStation Plus text above, the parental menu, the controller mapping and "Please reconnect the Xbox One Wireless Controller."</li>
+</ul>
+
+<h2 id="references">References</h2>
+<ol class="references">
+<li id="ref1">Wikipedia, <a href="https://en.wikipedia.org/wiki/Growtopia" rel="noopener">Growtopia</a>.</li>
+<li id="ref2">TheSixthAxis, <a href="https://www.thesixthaxis.com/2020/06/16/growtopia-server-shutdown-ps4-xbox-switch-july/" rel="noopener">Growtopia will be shutting down on consoles at the end of July</a> (16 June 2020), quoting Ubisoft's announcement.</li>
+<li id="ref3">archive.org, <a href="https://archive.org/details/GrowtopiaConsole" rel="noopener">GrowtopiaConsole</a>: the builds, the PS4 update notes (<code>OrbisUpdates.txt</code>) and the Switch update notes (<code>NintendoUpdates.txt</code>).</li>
+</ol>
+<p class="wk-cats"><b>Pages:</b> <a href="../clients/">Client changes</a><a href="../buildo-v001/">Buildo v0.01</a><a href="../localized-beta/">Localized Beta</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="removed-features">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Removed Features · GrowKit Docs</title>
+<meta name="description" content="Features the client gained and later lost, found from strings that appear and then disappear.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+<style>
+.rf-table td:first-child { width: 11em; }
+.rf-table td.num { white-space: nowrap; }
+.rf-ver { font-size: .9em; line-height: 1.6; }
+.rf-ver span { display: inline-block; min-width: 3.6em; opacity: .65; }
+.rf-table code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Removed Features</h1>
+<p class="wk-sub">Cut content</p>
+
+<aside class="infobox">
+<p class="infobox-caption">Removed Features</p>
+<dl>
+<dt>Android</dt><dd>503 builds, v0.92–v5.62</dd>
+<dt>iOS</dt><dd>Readable code v1.00–v2.989 and v3.46–v4.31</dd>
+<dt>macOS</dt><dd>110 builds, v1.44–v5.27</dd>
+</dl>
+</aside>
+
+<p>Features the client gained and later lost: their code or text appears in one build and is gone a few builds later. Found by indexing every string of every macOS client by first and last build, then looking the leftovers up in the Android and iOS apps.</p>
+<ul><li>"Removed" means the client stopped carrying the code or text; a feature can also have lived on the server alone.</li><li>A dash in the iOS column means that build's code can't be read (v2.99–v3.45, and after v4.31).</li><li>The cancelled <a href="../pve/">PvE</a> and <a href="../tmnt/">TMNT</a> updates have pages of their own.</li></ul>
+
+<h2 id="features">Features</h2>
+<table class="wikitable rf-table">
+<thead><tr><th>Feature</th><th>In the client</th><th>What the client shows</th></tr></thead>
+<tbody>
+<tr id="ubiweek"><td><strong>Ubisoft Week transformation items</strong></td><td class="num rf-ver"><span>Android</span> v3.78–v3.93<br><span>iOS</span> v3.78–v3.93<br><span>macOS</span> v3.78–v3.93</td><td><code>UbiWeekTransformItemsRenderObject(eBodyParts, eItemID)</code>: one render object for several items that turn the player into something else, built from the same parts as the TMNT morphs a few versions earlier: <code>UbiWeekTransformItemsTransformationImpl</code> (with <code>ShouldHideAvatar</code>, <code>ToggleReplacementFlags</code>, <code>UpdateReplacementSprite</code>, <code>SetAnimFrames</code>), <code>UbiWeekTransformItemsPunchImpl</code> (a projectile, stamp and shard particles: <code>RenderProjectileParticle</code>, <code>GetStampParticleType</code>, <code>GetShardsParticleType</code>, <code>GetBigShardsParticleType</code>) and <code>UbiWeekTransformItemsRespawnImpl</code>, plus its own effects on damaged and destroyed tiles. The code is gone in v3.95. Six store packs came with it, <code>rt_grope_ubiweek_item1</code> to <code>item6</code>, and their names are still in every build. In v4.18 alone the item enum also names <code>ITEM_ID_UBIWEEK_TOKEN_GACHA_PLACEHOLDER</code>, the slot that became Microphone Madness (see <a href="../null-items/">Null Items</a>).</td></tr>
+<tr id="pghstyle"><td><strong>Plasma Globe Heart style picker</strong></td><td class="num rf-ver"><span>Android</span> v3.61–v3.62<br><span>iOS</span> v3.61–v3.62<br><span>macOS</span> v3.62</td><td>The Plasma Globe Heart (<code>PlasmaGlobeHeartRenderObject</code>, with <code>GetStyle</code>, <code>RenderAura</code>, <code>RenderStar</code>, <code>RenderSpark</code>, <code>CalcPulseGlow</code>) had a style the player could choose: <code>action|PGHStyle</code> and <code>action|uPGHStyle</code> sent the choice, with a <code>clockHour|</code> field (the style may have followed the time of day). All three are gone in v3.63. The style messages (<code>OnRequestPlasmaGlobeHeartStyle</code>, <code>OnEquipedPlasmaGlobeHeartStyle</code>, <code>OnChangePlasmaGlobeHeartStyle</code>) went with them on iOS and macOS but stay in every Android build.</td></tr>
+<tr id="winterlight"><td><strong>Winter Light Launcher</strong></td><td class="num rf-ver"><span>Android</span> v3.50–v3.60<br><span>iOS</span> v3.50–v3.60<br><span>macOS</span> v3.50–v3.52</td><td><code>WinterLightLauncherRenderObject</code> and the message <code>OnWinterLightLauncher</code>: an item with its own drawing code and its own server message, both removed in v3.61.</td></tr>
+<tr id="pveinvite"><td><strong>Old PvE invite menu</strong></td><td class="num rf-ver"><span>Android</span> v3.38–v3.56<br><span>iOS</span> to v3.56<br><span>macOS</span> v3.38–v3.52</td><td><code>PVE_InviteMenu</code> and <code>PVEInviteMenuOLD</code>, "Accept PVE Invite from", <code>action|pveinvite_accept</code>, <code>action|pveinvite_cancel</code>, <code>OnPartyInvite</code>, <code>OnPartyInviteEnd</code>. See <a href="../pve/">PvE</a>.</td></tr>
+<tr id="getsocial"><td><strong>GetSocial friend invites</strong></td><td class="num rf-ver"><span>Android</span> v3.30.2–v3.47<br><span>iOS</span> to v3.47<br><span>macOS</span> v3.32–v3.47</td><td><code>OnAddGetSocialFriend</code> and <code>OnOpenInviteUI</code>, with "Init getsocial." and "Do not init getsocial." from v3.46: inviting friends through the GetSocial service. See also the <a href="../localized-beta/">Localized Beta</a>.</td></tr>
+<tr id="helpmenu"><td><strong>Help menu</strong></td><td class="num rf-ver"><span>Android</span> v2.80–v3.60<br><span>iOS</span> v2.80–v3.60<br><span>macOS</span> v2.80–v3.52</td><td>A help screen of its own: <code>HelpMenuCreate</code>, <code>HelpMenuOnSelect</code>, <code>HelpMenuAddScrollContent</code> (scrolling text, one version taking a table of input controls), <code>HelpMenuOnLegendInput</code>, <code>CreateHelpMenuBottomSection</code>, opened by <code>action|helpmenu</code>. Removed in v3.61.</td></tr>
+<tr id="ringexchange"><td><strong>Ring exchange text</strong></td><td class="num rf-ver"><span>Android</span> v2.85–v3.87<br><span>iOS</span> never<br><span>macOS</span> v2.85–v3.87</td><td>The Android and macOS apps carried the dialog of the ring trade-in: "You can exchange 10 rings of the same type for one ring picked randomly at my discretion. Remember, once the rings go back into my bag you can't take them back!" It is not in any readable iOS build. Gone in v3.89; the server sends the dialog since.</td></tr>
+<tr id="houston"><td><strong>Prices and location from "Houston"</strong></td><td class="num rf-ver"><span>Android</span> v3.00–v3.30.2<br><span>iOS</span> –<br><span>macOS</span> v3.00–v3.02</td><td>Store prices and the player's location were read from a server the code calls Houston: <code>IAPManager::RequestIAPPricesFromHouston</code>, <code>OnHoustonPrices</code>, "Loaded %d items prices from Houston", <code>App::CheckLocationOnHouston</code>, <code>SendToHoustonIOS</code>, <code>SendToHoustonAndroid</code>. Still in the Localized Beta, gone in v3.32.</td></tr>
+<tr id="classicstore"><td><strong>Classic store layout option</strong></td><td class="num rf-ver"><span>Android</span> v3.02<br><span>iOS</span> –<br><span>macOS</span> v3.02</td><td>An option "Use the classic store layout", in one build only.</td></tr>
+<tr id="gemsrain"><td><strong>Gems rain selection</strong></td><td class="num rf-ver"><span>Android</span> v3.02–v4.13<br><span>iOS</span> to v4.13<br><span>macOS</span> v3.02–v4.13</td><td><code>selection|gems_rain</code> and <code>gems_rain</code>: a choice sent to the server, removed in v4.14.</td></tr>
+<tr id="dialog"><td><strong>Dialog commands</strong></td><td class="num rf-ver"><span>Android</span> v2.85–v2.992<br><span>iOS</span> v2.85–v2.989<br><span>macOS</span> v2.85–v2.991</td><td>Commands of the server-built dialogs that were dropped: <code>add_simple_item_picker</code> (v2.85–v2.986, with "Error with add_simple_item_picker parms"), <code>add_youtube_button</code> and <code>add_open_world_button</code> (v2.989–v2.992).</td></tr>
+</tbody>
+</table>
+
+<h2 id="macos">Gone from some apps only</h2>
+<p>These leave one app but stay in another to its newest build.</p>
+<table class="wikitable rf-table">
+<thead><tr><th>Feature</th><th>In the client</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><strong>In-game survey</strong></td><td class="num rf-ver"><span>Android</span> v3.00 on<br><span>iOS</span> v3.46 on (to v4.31, the last readable)<br><span>macOS</span> v3.00–v3.32</td><td>A question dialog: <code>action|surveyanswer</code>, <code>QuestionContainer</code>, the commands <code>add_title</code>, <code>add_description</code>, <code>add_question</code>, and the icons <code>interface/gui_survey_icons.rttex</code>.</td></tr>
+<tr><td><strong>Tapjoy free gems</strong></td><td class="num rf-ver"><span>Android</span> v1.84 on<br><span>iOS</span> v1.84 on (to v4.31)<br><span>macOS</span> v1.84–v2.94</td><td>"Disable Tapjoy earn free gems options": the Tapjoy offer wall for free gems.</td></tr>
+<tr><td><strong>Plasma Globe Heart style messages</strong></td><td class="num rf-ver"><span>Android</span> v3.61 on<br><span>iOS</span> v3.61–v3.62<br><span>macOS</span> v3.62</td><td>See the style picker above.</td></tr>
+</tbody>
+</table>
+
+<h2 id="old">Older leftovers</h2>
+<table class="wikitable rf-table">
+<thead><tr><th>In the client</th><th>What</th></tr></thead>
+<tbody>
+<tr><td class="num">to v2.45</td><td>Robinson Technologies (RTsoft) links from before Ubisoft, in every app from the first build (and already in the 2012 <a href="../buildo-v001/">Buildo v0.01</a>): "Leave the game and check out Dink Smallwood HD?", "Would you like to check out Dungeon Scroll?", "Mind Wall", "The Dink Network", "Would you like to visit the RTsoft Tanked Forums?", the RTsoft newsletter, RTsoft on Facebook and Twitter, and Ten One Design's "Fling".</td></tr>
+<tr><td class="num">v2.55–v2.984</td><td>The notice shown after the sale: "On February 27, 2017, Ubisoft acquired the Growtopia mobile game and, as a result, we need to replace the previous game terms with Ubisoft's terms", with a summary of the new terms and the address to opt out of arbitration.</td></tr>
+<tr><td class="num">v2.46–v2.982</td><td>Links to <code>growtopiagame.com/forums/</code>, <code>twitter.com/growtopiagame</code> and <code>facebook.com/growtopia</code>; "Visit the Account FAQ page?" lasts to v3.52.</td></tr>
+<tr><td class="num">macOS v2.995</td><td>A developer's test message left in one macOS build, and in no Android or readable iOS build: "Yep this is working... bastard!"</td></tr>
+</tbody>
+</table>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Android: 503 builds from Google Play (v0.92–v5.62).</li>
+<li>iOS: the App Store builds whose code could be read, v1.00–v2.989 and v3.46–v4.31. The rest are encrypted.</li>
+<li>macOS: 110 builds (v1.44–v4.32 and v5.27).</li>
+</ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../buildo-v001/">Buildo v0.01</a><a href="../pve/">PvE and Dungeons</a><a href="../tmnt/">TMNT Update</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

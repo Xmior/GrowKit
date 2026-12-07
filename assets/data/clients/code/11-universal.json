@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["AvatarRenderer::OnNod()","AvatarRenderer::OnShakeHead()","AvatarRenderer::UpdateNod()","AvatarRenderer::UpdateShakeHead()","Canceling http...","game/player_arm_thumbsup.rttex","GameLogicComponent::SendIAPOnNextPing()","type|NORMAL"],"removed":[],"new":false}}

@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["buttonbg|","Entity::RemoveEntitiesByNameThatStartWith(std::string const&, bool)","KillAllOldWords(Entity*)","No Frills Cumbia Kevin MacLeod (`wincompetech.com``)","TYPE_PINATA","WorldObject::ClientInit(float, float)"],"removed":[],"new":false}}

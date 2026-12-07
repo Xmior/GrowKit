@@ -1,0 +1,85 @@
+/* Growtopia Timeline (timeline.html): year bar, season tiles, season header, source chips and a dated vertical feed. */
+.tl-page { display: grid; gap: 14px; }
+
+/* source colours */
+.src-milestone { --c: #ffb347; } .src-release { --c: #4fc3f7; } .src-itemsdat { --c: #b39ddb; } .src-announcement { --c: #81c784; }
+.src-x { --c: #e7e9ea; } .src-discord { --c: #7289da; } .src-youtube { --c: #ff4e45; } .src-twitch { --c: #a970ff; }
+.src-instagram { --c: #e1306c; } .src-facebook { --c: #4a8cff; } .src-votw { --c: #ffd54f; } .src-dev { --c: #ff9e80; } .src-press { --c: #b0bec5; } .src-changelog { --c: #a5d6a7; } .src-wiki { --c: #ffcc80; } .src-wotd { --c: #4dd0e1; }
+
+/* seasons */
+.s-winter { --s: #9fd8ff; --s2: #e8f6ff; } .s-spring { --s: #8fe07a; --s2: #ffd1ec; }
+.s-summer { --s: #ffd23f; --s2: #ff9f43; } .s-autumn { --s: #ff8c42; --s2: #b5541c; }
+
+/* year bar: one column per year, the bar shows how much happened */
+.tl-yearbar { display: flex; gap: 4px; padding: 10px 12px 8px; overflow-x: auto; grid-auto-flow: column; }
+.tl-year { flex: 1 0 52px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; min-height: 64px;
+  padding: 4px 2px; font-size: .9rem; color: #fff !important; text-decoration: none; border-radius: 4px; }
+.tl-year i { display: block; width: 60%; background: rgb(255 255 255 / .55); border-radius: 2px 2px 0 0; }
+.tl-year:hover { background: var(--well); }
+.tl-year.is-on { background: rgb(255 255 255 / .22); color: var(--link) !important; }
+.tl-year.is-on i { background: var(--link); }
+
+/* season tiles */
+.tl-seasons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.tl-season { display: grid; gap: 2px; justify-items: start; padding: 12px 14px; color: #fff !important; text-decoration: none;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--s) 70%, transparent), color-mix(in srgb, var(--s2) 45%, transparent)), var(--box);
+  border: 2px solid #165586; border-radius: 5px; box-shadow: 0 0 0 3px var(--box-rim); transition: transform .12s; }
+.tl-season:hover { transform: translateY(-2px); }
+.tl-season.is-on { box-shadow: 0 0 0 3px var(--link); }
+.tl-season.is-empty { opacity: .5; }
+.tl-sicon { font-size: 1.6rem; line-height: 1; }
+.tl-season b { font-size: 1.15rem; }
+.tl-season small { font-size: .78rem; opacity: .9; }
+.tl-season em { font-style: normal; font-size: .85rem; color: var(--link); }
+
+/* season header */
+.tl-head { gap: 2px; background: linear-gradient(120deg, color-mix(in srgb, var(--s) 55%, transparent), transparent 70%), var(--box); }
+.tl-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0; }
+.tl-head p { margin: 0; }
+.tl-kicker { font-size: .9rem; opacity: .9; }
+
+/* source chips */
+.tl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.tl-chips .tl-chip { all: unset; cursor: pointer; padding: 3px 10px; font-size: .85rem; color: #fff; background: var(--box);
+  border: 2px solid var(--c); border-radius: 999px; }
+.tl-chips .tl-chip small { opacity: .8; }
+.tl-subchips { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; flex-basis: 100%; color: #e1306c; font-size: .85rem; }
+.tl-chips .tl-chip.tl-sub { font-size: .78rem; padding: 2px 8px; }
+.tl-type { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 8px; background: rgba(225, 48, 108, .25); color: #fff; font-size: .75rem; text-transform: none; letter-spacing: 0; }
+.tl-chips .tl-chip[aria-pressed="false"] { opacity: .45; border-style: dashed; }
+
+/* the feed: date column, a line with a dot per event, the card */
+.tl-month { position: sticky; top: 0; z-index: 5; margin: 14px 0 6px; padding: 6px 12px; font-size: 1.2rem;
+  background: rgb(20 40 70 / .92); border-radius: 0 0 8px 8px; box-shadow: 0 2px 6px rgb(0 0 0 / .35); }
+.tl-list { margin: 0; padding: 0; list-style: none; }
+.tl-item { display: grid; grid-template-columns: 76px 34px minmax(0, 1fr); align-items: start; position: relative; }
+.tl-item::before { content: ""; position: absolute; left: 92px; top: 0; bottom: 0; width: 2px; background: rgb(255 255 255 / .5); }
+.tl-when { display: grid; justify-items: end; padding: 8px 8px 0 0; line-height: 1.1; }
+.tl-when b { font-size: 1.4rem; }
+.tl-when span { font-size: .75rem; opacity: .9; white-space: nowrap; }
+.tl-dot { position: relative; z-index: 1; display: grid; place-items: center; width: 30px; height: 30px; margin: 6px 2px 0; font-size: .9rem;
+  color: #10233a; text-shadow: none; background: var(--c); border: 2px solid #fff; border-radius: 50%; }
+.tl-card { margin: 4px 0 10px 8px; padding: 8px 12px; background: var(--box); border: 2px solid #165586; border-left: 6px solid var(--c);
+  border-radius: 5px; box-shadow: 0 0 0 2px var(--box-rim); min-width: 0; }
+.tl-card h3 { margin: 0; font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
+.tl-src { margin: 0 0 2px; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; color: var(--c); }
+.tl-detail { margin: 2px 0 0; font-size: .82rem; opacity: .9; }
+.tl-text { margin: 6px 0 0; font-size: .85rem; font-weight: 400; white-space: pre-line; overflow-wrap: anywhere; }
+.tl-imgs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tl-imgs img { display: block; max-height: 220px; max-width: 100%; border-radius: 4px; border: 2px solid rgb(255 255 255 / .6); }
+.tl-imgs a[data-src] { position: relative; }
+.tl-imgs a[data-src]::after { content: attr(data-src); position: absolute; left: 6px; bottom: 6px; padding: 1px 6px; font-size: .7rem;
+  color: #fff; background: rgb(0 0 0 / .65); border-radius: 3px; }
+.tl-also { margin: 6px 0 0; font-size: .8rem; }
+.tl-also a { color: var(--c) !important; }
+.tl-src-milestone .tl-card h3 { font-size: 1.1rem; }
+
+.tl-pager { display: flex; justify-content: space-between; font-size: 1.05rem; }
+.tl-about ul { margin: 0; padding-left: 1.2em; }
+.tl-about li { margin: 4px 0; font-weight: 400; }
+
+@media (max-width: 700px) {
+  .tl-seasons { grid-template-columns: repeat(2, 1fr); }
+  .tl-item { grid-template-columns: 52px 30px minmax(0, 1fr); }
+  .tl-item::before { left: 66px; }
+}

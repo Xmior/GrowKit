@@ -262,7 +262,7 @@ function otherHosts() {
   return hosts;
 }
 const HOST_NOTES = {
-  "cdn.growtopiagame.com": "An Amazon S3 bucket with the installers from 2017 to 2022, one folder per game version. Its HTTPS certificate does not match the name, so the files are read over http. Listing is off and a missing file also answers 403, so only known paths can be checked. \"File date\" is the date the upload tool stored for the file itself.",
+  "cdn.growtopiagame.com": "An Amazon S3 bucket with the installers from 2017 to 2022, one folder per game version. Its HTTPS certificate does not match the name, so the download links use Amazon's own address for the same bucket (s3.eu-west-1.amazonaws.com/cdn.growtopiagame.com/). Listing is off and a missing file also answers 403, so only known paths can be checked. \"File date\" is the date the upload tool stored for the file itself.",
   "static.growtopiagame.com": "The same server as ubistatic-a.akamaihd.net/0098 (the same upload times come back), so its caches are already in the list on the left. Only files outside the cache folders are listed here.",
 };
 
@@ -275,7 +275,7 @@ function renderHost(host) {
     const name = p.split("/").pop();
     const img = /\.dmg$/i.test(name) ? "download-macos.png" : /\.exe$/i.test(name) ? "download-windows.png" : null;
     return el("tr", {},
-      el("td", {}, el("a", { href: url, rel: "noopener", class: "cdn-host-file" }, img ? el("img", { src: IMAGES + img, alt: "" }) : null, el("span", { text: p }))),
+      el("td", {}, el("a", { href: CDN.download(url), rel: "noopener", class: "cdn-host-file" }, img ? el("img", { src: IMAGES + img, alt: "" }) : null, el("span", { text: p }))),
       el("td", { class: "cell-end", text: CDN.size(size) }),
       el("td", { text: CDN.time(uploaded) }),
       el("td", { text: own ? CDN.time(own) : "-" }));
@@ -317,14 +317,25 @@ function installerList() {
 }
 
 function renderInstallers() {
+  // versions: site/assets/data/cdn/installer-versions.json, built by tools/build-installer-versions.py
+  if (!CDN.installerVersions) {
+    CDN.installerVersions = {};
+    fetch(`${GK.root}assets/data/cdn/installer-versions.json`).then((r) => r.json()).then((d) => { CDN.installerVersions = d; if (state.installers) renderInstallers(); }).catch(() => {});
+  }
+  const how = { folder: "From its cdn.growtopiagame.com folder", size: "Same size as", pair: "Uploaded together", between: "The only release between the installers before and after it" };
+  const versionCell = (it) => {
+    const v = CDN.installerVersions[`${it.name}|${it.size}`];
+    return el("td", { class: "cell-end", text: v ? v[0] : "", title: v ? `${how[v[1]]}: ${v[2]}` : "" });
+  };
   const list = installerList().filter((it) => state.platform === "all" || (state.platform === "mac") === it.mac);
   const where = (p) => (p.cache ? el("a", { href: `#${p.cache}`, text: p.cache }) : el("span", { text: `${p.host} › ${p.folder}` }));
   const rows = list.map((it) => {
     const caches = it.places.filter((p) => p.cache).length;
     const hosts = it.places.filter((p) => p.host);
     return el("tr", {},
-      el("td", {}, el("a", { href: it.first.url, rel: "noopener", class: "cdn-host-file" },
+      el("td", {}, el("a", { href: CDN.download(it.first.url), rel: "noopener", class: "cdn-host-file" },
         el("img", { src: IMAGES + (it.mac ? "download-macos.png" : "download-windows.png"), alt: "" }), el("span", { text: it.name }))),
+      versionCell(it),
       el("td", { class: "cell-end", text: CDN.size(it.size), title: `${it.size.toLocaleString("en")} bytes` }),
       el("td", { text: CDN.time(it.first.uploaded) }),
       el("td", {}, where(it.first)),
@@ -337,9 +348,9 @@ function renderInstallers() {
   $("cache_card").replaceChildren(
     el("header", { class: "version-head" }, el("h2", { text: "Installers" }), tabs),
     el("div", { class: "version-status" }, CDN.chip(`${all.length} different files`), CDN.chip(`${all.filter((i) => !i.mac).length} Windows`), CDN.chip(`${all.filter((i) => i.mac).length} macOS`)),
-    el("p", { class: "version-fact", text: "Every GrowtopiaInstaller.exe and Growtopia.dmg found on ubistatic (next to the caches), static.growtopiagame.com and the old cdn.growtopiagame.com bucket. Files with the same name and size are one installer: Uploaded and First seen in are its earliest copy, the last column says where else it is." }),
+    el("p", { class: "version-fact", text: "Every GrowtopiaInstaller.exe and Growtopia.dmg found on ubistatic (next to the caches), static.growtopiagame.com and the old cdn.growtopiagame.com bucket. Files with the same name and size are one installer: Uploaded and First seen in are its earliest copy, the last column says where else it is. Version comes from the installer's cdn.growtopiagame.com folder, a file of the same size in the archive.org client collections, or the installer uploaded with it; hover it to see which." }),
     el("div", { class: "cdn-table-wrap" }, el("table", { class: "cdn-table" },
-      el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "File" }), el("th", { scope: "col", class: "cell-end", text: "Size" }),
+      el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "File" }), el("th", { scope: "col", class: "cell-end", text: "Version", title: "Hover a version to see how it was found" }), el("th", { scope: "col", class: "cell-end", text: "Size" }),
         el("th", { scope: "col", text: "Uploaded" }), el("th", { scope: "col", text: "First seen in" }), el("th", { scope: "col", class: "cell-end", text: "Also in" }))),
       el("tbody", {}, rows))));
   $("explorer").hidden = true;

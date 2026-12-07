@@ -1,0 +1,42 @@
+/* Dark mode for Ubisoft's Growtopia forum look (vBulletin 4, 2018–2020). Written for this archive; not part of the original
+   style. Turned on by the "Dark mode" button next to "Forum style". The green bars stay green, a little deeper. */
+:root {
+  --d-page: #10150f; --d-panel: #181f17; --d-row: #1d251c; --d-alt: #151b14; --d-post: #1a2219; --d-head: #26321f; --d-quote: #131912;
+  --d-border: #33422c; --d-text: #d6e0d2; --d-muted: #9aab93; --d-strong: #f0f6ec; --d-link: #9fdc6a; --d-link-hover: #c8f0a3;
+}
+.navtabs, ul.floatcontainer { background: var(--d-panel) !important; }
+a.navtab, .navtabs li a.navtab, .forumhead, div.forumhead, .threadlisthead, .posthead, .navtabs .selected a.navtab { background-color: #4f8a2a !important; color: #fff !important; }
+.below_body { filter: brightness(.6); }
+/* ---- shared by both vBulletin 4 looks: page, boxes, rows, posts, profile, archive notes ---- */
+html, body { background: var(--d-page) !important; color: var(--d-text) !important; }
+.body_wrapper, .notices, #pagetitle, .pagetitle, .breadcrumb, #breadcrumb, .threadlist, .threadpagenav, .postdetails, .userinfo,
+.contentright, .member_tabs, .blockbody, .mini_stats, .archive_about, .forumbits, #forums { background: var(--d-panel) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.forumrow, .forumbit_post .forumrow, .forumbit_nopost .forumrow, li.threadbit .rating0, li.threadbit .nonsticky, li.threadbit,
+.threadbit .threadinfo, .threadbit .threadstats, .threadbit .threadlastpost, ul.threadstats, .threadstats.td, .forumrow .td {
+  background: var(--d-row) !important; background-image: none !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.postbody, .postrow, .postcontent, .content, .postbitlegacy .postbody { background: var(--d-post) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.subforumdescription, p.subforumdescription, .forumdescription, .threadmeta, .author, .postdate, .date, .time, .time + *, .smallfont, .shade, .description {
+  background-color: transparent !important; color: var(--d-muted) !important; }
+.blocksubhead, .subsectionhead, h1.blocksubhead, h5.blocksubhead, .prof_blocksubhead { background: var(--d-head) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.block, .mainblock, .subsection, .member_summary, .profile_widgets, #sidebar_container { background: var(--d-alt) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+#footer, .footer { background: var(--d-alt) !important; color: var(--d-muted) !important; border-color: var(--d-border) !important; }
+.body_wrapper a, .notices a, #footer a, .breadcrumb a, .navbit a { color: var(--d-link) !important; }
+.body_wrapper a:hover { color: var(--d-link-hover) !important; }
+h1, h2, h3, h4, .threadtitle a, .forumtitle a, a.title, .username, .username strong { color: var(--d-strong) !important; }
+.bbcode_container .bbcode_quote, .bbcode_quote, .quote_container { background: var(--d-quote) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.bbcode_container .bbcode_code, pre, code { background: #0c1117 !important; color: #cfe3ff !important; border-color: var(--d-border) !important; }
+#archive_notice, .notices li.restore { background: #3b3417 !important; color: #f3e3a3 !important; border-color: #6d5e22 !important; }
+.archive_source, p.archive_source { background: rgb(20 26 34 / .92) !important; color: var(--d-muted) !important; }
+.textbox, input[type="text"], .archive_search_input, select, textarea { background: #0f151c !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.theme_picker { background: rgb(20 26 34 / .9) !important; color: var(--d-text) !important; }
+.spoiler_button, button { background: var(--d-head) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+hr { border-color: var(--d-border) !important; background: var(--d-border) !important; }
+.postbody img.inlineimg, .content img { background-color: transparent !important; }
+.posthead, .posthead *, .forumhead *, .threadlisthead * { color: #fff !important; }
+.navtabs ul.floatcontainer a, .navtabs li ul a { color: var(--d-text) !important; }
+/* plain text inside rows, posts and profile boxes, which the style colours dark grey */
+.forumrow p, .forumrow strong, .forumrow dd, .forumrow li, .threadbit p, .threadbit dd, .threadbit li, .threadbit span:not(.prefix),
+.userinfo dt, .userinfo dd, .postdetails dt, .postdetails dd, .blockbody dt, .blockbody dd, .blockbody li, .blockbody p, .blockbody span,
+#pagetitle p, .pagetitle p, .description, .threadpagenav * { color: var(--d-text) !important; }
+html body .threadbit .threadtitle a.title, html body a.title, html body .forumtitle, html body span.forumtitle, html body .subblocksubhead { color: var(--d-strong) !important; }
+.postpagestats, .body_wrapper figcaption, .body_wrapper figcaption b { color: var(--d-muted) !important; }

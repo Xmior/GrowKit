@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="savedat">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>save.dat · GrowKit Docs</title>
+<meta name="description" content="The client's settings file and how it is stored.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">save.dat</h1>
+<p class="wk-sub">File format</p>
+
+<aside class="infobox">
+<p class="infobox-caption">save.dat</p>
+<dl>
+<dt>Location</dt><dd>The game's data folder</dd>
+<dt>Format</dt><dd>Proton SDK <code>VariantDB</code></dd>
+<dt>Byte order</dt><dd>Little-endian</dd>
+<dt>Version</dt><dd>1</dd>
+</dl>
+</aside>
+<p><code>save.dat</code> holds the client's settings: volumes, zoom, chat options, the last world and so on. It is a Proton SDK <code>VariantDB</code>, a flat list of named values.</p>
+<p class="notice"><b>Warning:</b> this file also holds sign-in data. Never share your save.dat or post it in a bug report. The sign-in fields are not documented here.</p>
+
+<h2 id="layout">File layout</h2>
+<table><thead><tr><th>Bytes</th><th>Field</th></tr></thead><tbody>
+<tr><td class="num">4</td><td>File version (<code>u32</code>), 1 in current clients</td></tr>
+<tr><td class="num">…</td><td>Entries, until an entry type of 0</td></tr>
+</tbody></table>
+<p>Each entry:</p>
+<table><thead><tr><th>Bytes</th><th>Field</th></tr></thead><tbody>
+<tr><td class="num">4</td><td>Value type (<code>u32</code>)</td></tr>
+<tr><td class="num">4</td><td>Name length (<code>u32</code>)</td></tr>
+<tr><td class="num">n</td><td>Name</td></tr>
+<tr><td class="num">…</td><td>Value, sized by its type</td></tr>
+</tbody></table>
+
+<h2 id="types">Value types</h2>
+<table><thead><tr><th>Type</th><th>Value</th><th>Bytes</th></tr></thead><tbody>
+<tr><td>1</td><td>float</td><td class="num">4</td></tr>
+<tr><td>2</td><td>string: <code>u32</code> length, then the text</td><td class="num">4 + n</td></tr>
+<tr><td>3</td><td>2D vector (2 floats)</td><td class="num">8</td></tr>
+<tr><td>4</td><td>3D vector (3 floats)</td><td class="num">12</td></tr>
+<tr><td>5</td><td>u32</td><td class="num">4</td></tr>
+<tr><td>8</td><td>rectangle (4 floats)</td><td class="num">16</td></tr>
+<tr><td>9</td><td>i32</td><td class="num">4</td></tr>
+</tbody></table>
+<p>Types 6 and 7 (entity and component) exist in the Proton SDK but have not been seen in Growtopia's save.dat.</p>
+
+<h2 id="keys">Common settings</h2>
+<p>From a current macOS client. Keys are case-sensitive and can come in any order.</p>
+<table><thead><tr><th>Key</th><th>Type</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>music_vol</code>, <code>sfx_vol</code></td><td>float</td><td>Music and sound volume</td></tr>
+<tr><td><code>zoomSave</code>, <code>rememberZoom</code></td><td>float, u32</td><td>Last zoom, and whether to keep it</td></tr>
+<tr><td><code>graphic_detail</code></td><td>float</td><td>Graphics detail level</td></tr>
+<tr><td><code>lastworld</code></td><td>string</td><td>The last world entered</td></tr>
+<tr><td><code>LastAppVer</code></td><td>float</td><td>Client version that last wrote the file</td></tr>
+<tr><td><code>skinColor</code></td><td>u32</td><td>Chosen skin colour</td></tr>
+<tr><td><code>chatTimestamp</code>, <code>swearFilter</code>, <code>onlyFriendsChat</code></td><td>u32</td><td>Chat options</td></tr>
+<tr><td><code>hide_ui</code>, <code>left_uis_offset</code>, <code>right_uis_offset</code></td><td>u32</td><td>Interface layout</td></tr>
+<tr><td><code>Console.*</code></td><td>float, u32</td><td>Position, size and state of the console window</td></tr>
+<tr><td><code>main_menu_*_colour</code></td><td>u32</td><td>Main menu button colours</td></tr>
+<tr><td><code>respawnAnim</code>, <code>deathAnim</code></td><td>u32</td><td>Chosen animations</td></tr>
+<tr><td><code>totalPlaytime</code></td><td>u32</td><td>Total play time</td></tr>
+<tr><td><code>seed_diary_data</code></td><td>string</td><td>Seed diary progress</td></tr>
+</tbody></table>
+<p class="wk-cats"><b>Pages:</b> <a href="../player-tributedat/">player_tribute.dat</a><a href="../itemsdat/">items.dat</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

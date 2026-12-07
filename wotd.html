@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World of the Day · GrowKit</title>
+<meta name="description" content="Every Growtopia World of the Day winner since 2013, with the day it won and the official posts about it.">
+<link rel="icon" type="image/png" href="assets/img/favicon_hd.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main id="main" class="wrap page">
+<header class="page-head"><h1>World of the Day</h1><p>Every World of the Day winner since the first one in 2013.</p><p><a href="extras.html#archive">Back to Extras</a></p></header>
+<section class="box votw-tools">
+<div class="votw-stats" id="wotd_stats"></div>
+<div class="tool-row votw-filter">
+<input id="wotd_find" type="search" placeholder="Search worlds and creators..." aria-label="Search worlds">
+<select id="wotd_year" aria-label="Year"><option value="">Every year</option></select>
+<select id="wotd_sort" aria-label="Order"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="creator">By creator</option><option value="posts">With official posts</option></select>
+</div>
+<p class="status" id="wotd_status" role="status"></p>
+</section>
+<section class="votw-grid" id="wotd_list" aria-label="Winners"></section>
+<p class="votw-more"><button type="button" id="wotd_more" hidden>Show more</button></p>
+<section class="box votw-creators">
+<h2>Most wins</h2>
+<ol id="wotd_top"></ol>
+</section>
+<section class="box votw-about">
+<h2>About this list</h2>
+<p>A new World of the Day is picked every day from worlds players put forward on the forums, Instagram and Discord; the winner's world goes on the game's front screen for the day. The list comes from the <a href="https://growtopiawiki.com/w/World_Of_The_Day_Winners" target="_blank" rel="noopener">Growtopia Wiki's World Of The Day Winners</a> pages.</p>
+<p>Until 2017 the wiki numbers the worlds in order but gives no dates. Those days come from the Web Archive's copies of growtopiagame.com (its home page showed the day's world) and from the official posts; where two known days are exactly one day apart per world, the worlds in between are dated by that daily step and marked "daily step". From 2018 the wiki gives the day itself.</p>
+<p>The list is checked against the <b>Growtopia Builders</b> Discord's World of the Day channels (one a year), which record every winner with its picture. Where the wiki writes a two- or three-day win as one row per day it is shown once; days only the Builders list has are added; and where the two disagree on a day, the Builders message sent on that day decides.</p>
+<p>The picture is the game's current render of the world, with the day that render last changed under it. Worlds get rebuilt and re-rendered after they win, so older pictures are kept under "Earlier": the Builders Discord's picture (when the render changed after it was posted) and the Web Archive's saved copies of older renders. Each card links the official Instagram, Facebook, X and Discord posts about that world.</p>
+</section>
+</main>
+<script src="assets/js/weathers.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/clouds.js"></script>
+<script src="assets/js/wotd.js"></script>
+</body>
+</html>

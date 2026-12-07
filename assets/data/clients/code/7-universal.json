@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["`!(Can't, you are frozen!)``","SaveDialogPositions()","TileExtra::HasKeyToLock(int, Tile*)","WorldTileMap::GetRandomEmptyTile(int)"],"removed":["TileExtra::HasKeyToLock(int)"],"new":false}}

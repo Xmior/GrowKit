@@ -12,9 +12,19 @@
 <main id="main" class="wrap wrap-wide page">
 <header class="page-head"><h1>Recipe Tree</h1><p id="recipe_info">Loading items...</p></header>
 <section class="box">
-<div class="tool-row search-tools"><input class="search" id="recipe_search" type="search" list="recipe_names" placeholder="Item name or ID..." aria-label="Find an item"><datalist id="recipe_names"></datalist>
+<div class="tool-row search-tools"><input class="search" id="recipe_search" type="search" list="recipe_names" placeholder="Item name or ID, then Enter. Double-click any item in the tree to make it the top..." aria-label="Find an item"><datalist id="recipe_names"></datalist>
 <div class="edit-mode" role="group" aria-label="Recipe view"><button type="button" class="btn-sm" id="mode_make" aria-pressed="true">How to make</button><button type="button" class="btn-sm" id="mode_uses" aria-pressed="false">Made with it</button></div></div>
+<div class="recipe-bar" id="recipe_bar">
+<button type="button" class="btn-sm" id="recipe_back" title="Back (Alt+←)">← Back</button>
+<label class="recipe-depth">Depth <select id="recipe_depth"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<button type="button" class="btn-sm" id="recipe_expand">Open all</button>
+<button type="button" class="btn-sm" id="recipe_collapse">Close all</button>
+<span class="recipe-zoom" role="group" aria-label="Zoom"><button type="button" class="btn-sm" id="zoom_out" aria-label="Zoom out">−</button><span id="zoom_val">100%</span><button type="button" class="btn-sm" id="zoom_in" aria-label="Zoom in">+</button><button type="button" class="btn-sm" id="zoom_fit">Fit</button></span>
+<button type="button" class="btn-sm" id="recipe_random" title="A random recipe">🎲 Random</button>
+<button type="button" class="btn-sm" id="recipe_link" title="Copy a link to this recipe">Copy link</button>
+</div>
 <p id="recipe_status" role="status"></p>
+<details class="recipe-shop" id="recipe_shop" hidden><summary>What you need from scratch</summary><div id="recipe_shop_list"></div></details>
 <div id="recipe_uses" class="recipe-uses" hidden></div>
 <div class="recipe-scroll" id="recipe_scroll"><div class="recipe-stage" id="recipe_stage"><svg class="recipe-lines" id="recipe_lines" aria-hidden="true"></svg><div id="recipe_tree"></div></div></div>
 </section>

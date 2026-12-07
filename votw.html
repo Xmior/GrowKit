@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video of the Week · GrowKit</title>
+<meta name="description" content="Every Growtopia Video of the Week (Growie Award) winner, from the game's own list.">
+<link rel="icon" type="image/png" href="assets/img/favicon_hd.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main id="main" class="wrap page">
+<header class="page-head"><h1>Video of the Week</h1><p>Every Growie Award-winning video, from the game's own /top list.</p><p><a href="extras.html#archive">Back to Extras</a></p></header>
+<section class="box votw-tools">
+<div class="votw-stats" id="votw_stats"></div>
+<div class="tool-row votw-filter">
+<input id="votw_find" type="search" placeholder="Search titles and creators..." aria-label="Search videos">
+<select id="votw_sort" aria-label="Order"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="creator">By creator</option><option value="gone">Removed or broken only</option></select>
+</div>
+<p class="status" id="votw_status" role="status"></p>
+</section>
+<section class="votw-grid" id="votw_list" aria-label="Winners"></section>
+<p class="votw-more"><button type="button" id="votw_more" hidden>Show more</button></p>
+<section class="box votw-creators">
+<h2>Most wins</h2>
+<ol id="votw_top"></ol>
+</section>
+<section class="box votw-about">
+<h2>About this list</h2>
+<p>Video of the Week started with the Cinema Pack on May 16, 2014. The winner gets a Growie Award and their video goes in the game's list of winners (type <code>/top</code>, then Video of the Week winners). This page is that list as the game showed it on <span id="votw_date"></span>, newest first: winner #1 is the first ever, #<span id="votw_total"></span> the latest.</p>
+<p>The game cuts long titles to 48 characters, and a few of its links are cut short or broken; those are kept as the game has them and marked. The game's list has no dates. The day a video won comes from the <a href="https://growtopiawiki.com/w/Video_Of_The_Week_Winners" target="_blank" rel="noopener">Growtopia Wiki's Video Of The Week Winners list</a>, matched to the game's list in order, and otherwise from Growtopia's own weekly "This week's Growie Award goes to…" posts on X, Instagram and Facebook. Winners are picked once a week, so where the known wins before and after are exactly one week apart per winner, the days in between are filled in and marked "weekly step". Other winners show the range their place in the list allows, and every card also shows the day the video was put on YouTube. Videos that are gone from YouTube open their copy on the Web Archive when one exists; a few links the game cut short were repaired by finding the YouTube video with the same title.</p>
+</section>
+</main>
+<script src="assets/js/weathers.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/clouds.js"></script>
+<script src="assets/js/votw.js"></script>
+</body>
+</html>

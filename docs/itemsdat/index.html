@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="itemsdat">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>items.dat · GrowKit Docs</title>
+<meta name="description" content="The item definitions file: its layout, and what each version added.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">items.dat</h1>
+<p class="wk-sub">File format</p>
+
+<aside class="infobox">
+<p class="infobox-caption">items.dat</p>
+<dl>
+<dt>Location</dt><dd><code>cache/items.dat</code></dd>
+<dt>Byte order</dt><dd>Little-endian</dd>
+<dt>Versions</dt><dd>1 to 27</dd>
+<dt>Current</dt><dd>Version 27, 16,580 items (30 November 2026)</dd>
+<dt>Name key</dt><dd><code>PBG892FXX982ABC*</code></dd>
+<dt>Before it</dt><dd><code>game/item_definitions.txt</code> (2012)</dd>
+</dl>
+<ul>
+<li><a href="../../items.html">Decode or encode one</a></li>
+<li><a href="../../archive.html">Old copies in the archive</a></li>
+</ul>
+</aside>
+<p><code>items.dat</code> holds the definition of every item in the game: its name, texture, type, collision, seed colours, flags and more. The game downloads it from the server and keeps it in its <code>cache</code> folder.</p>
+<p>The earliest clients (the 2012 <a href="../buildo-v001/">Buildo v0.01</a> and the first Android builds) ship the item list as text instead, in <code>game/item_definitions.txt</code>.</p>
+<div class="notice notice-todo"><ul><li>Find what the "Unnamed" fields of versions 17 and 24 to 27 are for.</li></ul></div>
+
+<h2 id="layout">File layout</h2>
+<p>All numbers are little-endian. Strings are a <code>u16</code> length followed by that many bytes, with no terminator.</p>
+<table><thead><tr><th>Bytes</th><th>Field</th></tr></thead><tbody>
+<tr><td class="num">2</td><td><code>version</code> (u16)</td></tr>
+<tr><td class="num">4</td><td><code>item_count</code> (u32)</td></tr>
+<tr><td class="num">…</td><td><code>item_count</code> item records, one after another, in item ID order</td></tr>
+</tbody></table>
+<p>Each record's length depends on the file's version, so a reader has to know every version's fields to find where the next item starts.</p>
+
+<h3 id="example">Example: Rock</h3>
+<p>These are the real bytes of item 10, Rock, from the version 27 file. Each colour is one kind of field. Point at a byte to see which field it belongs to; the list under it gives every field's value.</p>
+<div class="hexmap" data-src="assets/data/docs/itemsdat-example.json" data-caption="Item 10 (Rock), 336 bytes, from offset 2915 of a version 27 items.dat."></div>
+<p>Things to notice in it:</p>
+<ul>
+<li>The record starts with the ID, <code>0A 00 00 00</code>: 10 as a little-endian <code>u32</code>.</li>
+<li>Strings are a 2-byte length then the text: <code>04 00</code> then 4 bytes for the name. Those 4 bytes don't read as "Rock" because the name is encrypted (see below).</li>
+<li>An empty string is just <code>00 00</code>. Rock is not a pet, so the four pet strings take 8 bytes and say nothing.</li>
+<li>More than half of the record is fields added by later versions, most of them empty or zero for a plain block.</li>
+</ul>
+
+<h2 id="names">Encrypted names</h2>
+<p>From version 3, each item's name is XORed with the 16-character key <code>PBG892FXX982ABC*</code>. The key position starts at the item's ID:</p>
+<pre><code>name[i] = byte[i] ^ key[(item_id + i) % 16]</code></pre>
+<p>Only the name is encrypted. Every other string is plain Latin-1.</p>
+
+<h2 id="record">Item record (all versions)</h2>
+<table><thead><tr><th>Type</th><th>Field</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>u32</code></td><td>item_id</td><td>Matches the record's position in the file.</td></tr>
+<tr><td><code>u8</code></td><td>editable_type</td><td>Flags, low byte: 0 flippable, 1 editable, 2 seedless, 3 permanent, 4 dropless, 5 no self, 6 no shadow, 7 world locked.</td></tr>
+<tr><td><code>u8</code></td><td>item_category</td><td>Flags, high byte: 0 beta, 1 auto pickup, 2 mod, 3 random grow, 4 public, 5 foreground, 6 holiday, 7 untradeable.</td></tr>
+<tr><td><code>u8</code></td><td>action_type</td><td>The item type (<code>ITEM_TYPE_*</code>): 0 fist, 1 wrench, 3 lock, 17 normal, 18 background, 19 seed, 20 clothes, … up to 145 climb.</td></tr>
+<tr><td><code>u8</code></td><td>hit_sound_type</td><td>Material: 0 wood, 1 glass, 2 rock, 3 metal.</td></tr>
+<tr><td><code>str</code></td><td>name</td><td>Encrypted from version 3.</td></tr>
+<tr><td><code>str</code></td><td>texture</td><td>Texture file, e.g. <code>tiles_page1.rttex</code>.</td></tr>
+<tr><td><code>u32</code></td><td>texture_hash</td><td>Proton hash of the texture file.</td></tr>
+<tr><td><code>u8</code></td><td>item_kind</td><td>Visual effect (<code>m_visualEffect</code>): 4 anim, 9 wavey, 20 colorize, 25 rainbow shift, 34 light source, 44 scroll, …</td></tr>
+<tr><td><code>u32</code></td><td>val1</td><td>Cook time (<code>m_cook</code>).</td></tr>
+<tr><td><code>u8</code> × 2</td><td>texture_x, texture_y</td><td>The item's cell in its texture, in 32-pixel cells.</td></tr>
+<tr><td><code>u8</code></td><td>spread_type</td><td>Image storage: 1 single frame, 2 smart edge, 3 smart edge horizontal, 4 smart cling, 5 smart outer, 6 random, 7 smart edge vertical, 8 smart edge horizontal cave, 9 smart cling 2.</td></tr>
+<tr><td><code>u8</code></td><td>is_stripey_wallpaper</td><td>Layer (<code>m_layer</code>).</td></tr>
+<tr><td><code>u8</code></td><td>collision_type</td><td>0 none, 1 solid, 2 jump through, 3 gateway, 4 if off, 5 one way, 6 VIP, 7 jump down, 8 adventure, 9 if on, 10 faction.</td></tr>
+<tr><td><code>u8</code></td><td>break_hits</td><td>Hit points, stored as hits × 6.</td></tr>
+<tr><td><code>u32</code></td><td>drop_chance</td><td>Seconds before a damaged block heals (<code>m_secondsToHeal</code>). Older tools call it drop chance.</td></tr>
+<tr><td><code>u8</code></td><td>clothing_type</td><td>Body part: 0 hat, 1 shirt, 2 pants, 3 shoes, 4 face, 5 hand, 6 back, 7 hair, 8 chest.</td></tr>
+<tr><td><code>u16</code></td><td>rarity</td><td></td></tr>
+<tr><td><code>u8</code></td><td>max_amount</td><td>Stack limit, usually 200.</td></tr>
+<tr><td><code>str</code></td><td>extra_file</td><td>Extra file such as a sound or animation.</td></tr>
+<tr><td><code>u32</code></td><td>extra_file_hash</td><td>Proton hash of that file.</td></tr>
+<tr><td><code>u32</code></td><td>audio_volume</td><td>Animation time in milliseconds (<code>m_effectTimeMS</code>).</td></tr>
+<tr><td colspan="3"><em>Version 4 and 5 fields go here (see below).</em></td></tr>
+<tr><td><code>u8</code> × 4</td><td>seed_base, seed_overlay, tree_base, tree_leaves</td><td>Sprite indexes for the seed and tree.</td></tr>
+<tr><td><code>u8</code> × 4</td><td>seed_color</td><td>A, R, G, B.</td></tr>
+<tr><td><code>u8</code> × 4</td><td>seed_overlay_color</td><td>A, R, G, B.</td></tr>
+<tr><td><code>u32</code></td><td>(ingredients)</td><td>Old splice ingredients slot. Tools skip it.</td></tr>
+<tr><td><code>u32</code></td><td>grow_time</td><td>Seconds for the tree to grow.</td></tr>
+</tbody></table>
+
+<h2 id="versions">What each version added</h2>
+<p>Fields from each version are appended to the record in order, after the fields above (version 4 and 5 fields sit before the seed fields).</p>
+<table><thead><tr><th>Version</th><th>Added</th><th>Client name</th></tr></thead><tbody>
+<tr><td>1–2</td><td>The record above, names in plain text.</td><td></td></tr>
+<tr><td>3</td><td>Names are encrypted.</td><td></td></tr>
+<tr><td>4</td><td><code>str</code> pet_name, <code>str</code> pet_prefix, <code>str</code> pet_suffix</td><td>Battle pet text</td></tr>
+<tr><td>5</td><td><code>str</code> pet_ability</td><td>Battle pet text</td></tr>
+<tr><td>6</td><td>No new fields.</td><td></td></tr>
+<tr><td>7</td><td><code>u16</code> val2, <code>u16</code> is_rayman, <code>str</code> extra_options</td><td><code>m_renderFx</code> (low and high 16 bits), <code>m_animFrames</code></td></tr>
+<tr><td>8</td><td><code>str</code> texture2, <code>str</code> extra_options2, then an 8-byte block</td><td><code>m_secondaryTexture</code>, <code>m_animFrames2</code>, <code>m_layer2Coords</code></td></tr>
+<tr><td>9</td><td>The block grows to 72 bytes.</td><td>adds <code>m_flags2</code> and <code>m_clientdata</code></td></tr>
+<tr><td>10</td><td>The block grows to 80 bytes.</td><td>adds <code>m_TileRange</code>, <code>m_PileSize</code></td></tr>
+<tr><td>11</td><td><code>str</code> punch_options</td><td><code>m_CustomizedPunchInfoStr</code></td></tr>
+<tr><td>12</td><td>13 bytes</td><td><code>m_numExtraSlots</code> (u32) and 9 bytes of slot data</td></tr>
+<tr><td>13</td><td><code>u32</code></td><td><code>m_lightsourceRange</code></td></tr>
+<tr><td>14</td><td><code>u32</code></td><td>Probably <code>m_originalVersionItemID</code>: Royal items point at their base item.</td></tr>
+<tr><td>15</td><td>25 bytes, then <code>str</code></td><td><code>ChairInfo</code></td></tr>
+<tr><td>16</td><td><code>str</code></td><td><code>configName</code></td></tr>
+<tr><td>17</td><td><code>u32</code></td><td>Unnamed</td></tr>
+<tr><td>18</td><td><code>u32</code></td><td><code>configFileChecksum</code></td></tr>
+<tr><td>19</td><td>9 bytes</td><td><code>RandomSpriteReplacement</code></td></tr>
+<tr><td>20</td><td><code>u8</code></td><td>Avatar parts to hide</td></tr>
+<tr><td>21</td><td>The version 20 byte becomes a <code>u16</code></td><td><code>m_hideAvatarPartsFlag</code> (low byte), <code>IsTransform</code> (high byte)</td></tr>
+<tr><td>22</td><td><code>str</code></td><td><code>m_description</code></td></tr>
+<tr><td>23</td><td><code>u16</code> ingredient1, <code>u16</code> ingredient2</td><td>Splice ingredients</td></tr>
+<tr><td>24</td><td><code>u8</code></td><td>Unnamed</td></tr>
+<tr><td>25</td><td><code>str</code>, then <code>u32</code></td><td>Unnamed</td></tr>
+<tr><td>26</td><td><code>u8</code></td><td>Unnamed</td></tr>
+<tr><td>27</td><td><code>str</code></td><td>Unnamed</td></tr>
+</tbody></table>
+
+<h2 id="timeline">Versions in the archive</h2>
+<p>The oldest archived file for each version. Versions not listed have no archived copy yet.</p>
+<table><thead><tr><th>Version</th><th>Oldest archived file</th><th>Items</th></tr></thead><tbody>
+<tr><td>3</td><td>Aug 2015</td><td class="num">3,008</td></tr>
+<tr><td>5</td><td>May 2017 (beta)</td><td class="num">4,802</td></tr>
+<tr><td>10</td><td>30 Dec 2016 snapshot, Startopia 2018 (console)</td><td class="num">7,068</td></tr>
+<tr><td>11</td><td>St. Patrick's 2019 (console), 25 Aug 2019</td><td class="num">8,004</td></tr>
+<tr><td>14</td><td>DummyCaptchaIcon (undated); oldest dated: Winterfest 2022</td><td class="num">11,988</td></tr>
+<tr><td>15</td><td>St. Patrick's 2023</td><td class="num">13,366</td></tr>
+<tr><td>16</td><td>Early Winterfest 2023</td><td class="num">14,142</td></tr>
+<tr><td>17</td><td>Grow4Good 2024</td><td class="num">14,514</td></tr>
+<tr><td>18</td><td>IOTS May 2024 (client 4.57)</td><td class="num">14,540</td></tr>
+<tr><td>19</td><td>Candyland, November 2024</td><td class="num">14,934</td></tr>
+<tr><td>27</td><td>November 2026</td><td class="num">16,490</td></tr>
+</tbody></table>
+
+<h2 id="clients">Which client reads which version</h2>
+<p>Each client's item reader (<code>ItemInfo::Serialize</code>) only reads a field when the file's version is high enough, using checks such as "read this when the version is 18 or more". The highest version those checks let through is the newest items.dat the client understands. The table is read from every archived Android client's game library. Builds of the same version on other platforms most likely share the reader, but only Android is checked here.</p>
+<p>Older libraries still name the reader in their symbol table. Newer ones are stripped, so there the reader is found by the one place that loads the name key.</p>
+<div id="itemsdat_clients">Loading...</div>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>The client's item reader, <code>ItemInfo::Serialize</code> (macOS arm64 code and every archived Android library).</li>
+<li>Member names from the Windows client's debug symbols (March 2026).</li>
+<li>An unofficial <code>item_definitions.txt</code> (a replacement, not Ubisoft's), compared with a real version 27 file.</li>
+</ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../item-types/">Item types</a><a href="../null-items/">Null Items</a><a href="../buildo-v001/">Buildo v0.01</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/docs-itemsdat.js"></script>
+<script src="../../assets/js/docs-hexmap.js"></script>
+</body>
+</html>

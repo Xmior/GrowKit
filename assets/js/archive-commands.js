@@ -40,7 +40,7 @@ function render() {
 (async () => {
   const info = document.getElementById("commands_info");
   try {
-    groups = await fetch("../assets/data/gtarchive/commands.json").then((r) => r.json());
+    groups = await fetch(`${document.documentElement.dataset.root || "../"}assets/data/gtarchive/commands.json`).then((r) => r.json());
     groupBox.append(...groups.map((group) => new Option(group.name.replace(" Commands", ""), group.name)));
     info.textContent = `${groups.reduce((sum, group) => sum + group.commands.length, 0)} commands in ${groups.length} groups. List by Caferius.`;
     render();

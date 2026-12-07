@@ -73,10 +73,13 @@ function drawSprite(target, source, sx, sy, size) {
 const elementOf = (item) => ELEMENTS[elements[item.action_type === ACTION.seed ? item.item_id - 1 : item.item_id]];
 
 async function openItem(item) {
+  if (item.caferius) return Secrets.openCaferius(item);
   current = item;
   document.getElementById("about_title").textContent = `About ${item.name}`;
   const icon = document.getElementById("about_icon");
   await ItemIcons.draw(icon, item);
+  icon.dataset.id = item.item_id;
+  icon.classList.remove("is-shifty");
   const about = document.getElementById("about_text");
   about.textContent = plain(item.str_version_22 || "");
   if (item.action_type === ACTION.seed) {
@@ -392,15 +395,19 @@ function itemElement(item) {
     el.title = `${item.name} [${item.item_id}]`;
   }
   el.setAttribute("aria-label", `${item.name}, ID ${item.item_id}`);
+  el.dataset.id = item.item_id;
   const icon = document.createElement("canvas");
   icon.className = "item-icon";
   // Each frame leaves exactly 32x32 inside, which grid icons fill; seeds keep their own size
   const fill = view === "grid" && item.action_type !== ACTION.seed;
-  if (fill) {
+  if (item.caferius) {
+    Secrets.drawCaferius(icon, item);
+  } else if (fill) {
     icon.classList.add("item-icon-fill");
     ItemIcons.render(item).then((layer) => {
       icon.width = icon.height = TILE;
       icon.getContext("2d").drawImage(layer, 0, 0);
+      ItemIcons.animate(icon, layer, item);
     });
   } else {
     ItemIcons.draw(icon, item);
@@ -437,6 +444,7 @@ function itemElement(item) {
     results.querySelector(".is-selected")?.classList.remove("is-selected");
     if (view === "grid") el.classList.add("is-selected");
     hideTip();
+    if (Secrets.click(item)) return;
     openItem(item);
   });
   return el;
@@ -538,6 +546,7 @@ function renderCompare() {
     ItemIcons.render(item).then((layer) => {
       icon.width = icon.height = TILE;
       icon.getContext("2d").drawImage(layer, 0, 0);
+      ItemIcons.animate(icon, layer, item);
     });
     tile.append(icon);
     const name = document.createElement("span");
@@ -595,6 +604,15 @@ field("about_compare").addEventListener("click", () => {
 
 function applyFilter() {
   const query = search.value.trim().toLowerCase();
+  if (typeof Secrets !== "undefined" && Secrets.inBox()) {
+    // Caferius' Item Database has its own filters (item-search-secrets.js)
+    filtered = all.filter((item) => (!query || String(item.item_id) === query || item.name.toLowerCase().includes(query)) && Secrets.match(item));
+    const sort = Secrets.sorter();
+    if (sort) filtered.sort(sort);
+    page = 0;
+    render();
+    return;
+  }
   const type = field("filter_type").value;
   const part = field("filter_part").value;
   const element = field("filter_element").value;

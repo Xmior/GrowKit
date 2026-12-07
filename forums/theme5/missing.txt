@@ -1,0 +1,3 @@
+images/quarto/fonts/im-icons.eot
+images/quarto/fonts/im-icons.svg
+images/quarto/fonts/im-icons.woff

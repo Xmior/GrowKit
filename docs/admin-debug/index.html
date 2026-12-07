@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="admin-debug">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADMIN &amp; DEBUG Clients · GrowKit Docs</title>
+<meta name="description" content="Growtopia's internal ADMIN and DEBUG builds: the ones known to have existed, and the v4.37 ADMIN DEBUG client compared with the normal v4.37.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">ADMIN &amp; DEBUG Clients</h1>
+<p class="wk-sub">Clients</p>
+
+<aside class="infobox">
+<img class="infobox-img" src="../../assets/docs/admin-debug/gui_infinity_banner.png" alt="The Infinity Aura banner from the ADMIN DEBUG package">
+<p class="infobox-caption">v4.37 ADMIN DEBUG</p>
+<dl>
+<dt>File</dt><dd><code>GT_x64_Debug.exe</code></dd>
+<dt>Platform</dt><dd>Windows, 64-bit</dd>
+<dt>Store</dt><dd>Ubisoft Connect</dd>
+<dt>Compiled</dt><dd>18 September 2023</dd>
+<dt>Configuration</dt><dd>Debug, unprotected</dd>
+<dt>Normal v4.37</dt><dd>Released 14 September 2023</dd>
+</dl>
+<ul>
+<li>This is the only ADMIN client we have.</li>
+<li>The package has files no released client has.</li>
+</ul>
+</aside>
+
+<p>Growtopia's developers have long built special clients for themselves, marked ADMIN or DEBUG. In the one we can study, v4.37, the main menu code adds the words ADMIN and DEBUG, and the client skips the normal file updates and reads local data files instead of the server's. A few have reached the public over the years. Only one survives today: the <b>v4.37 ADMIN DEBUG</b> client, a Ubisoft Connect build. The others are known only from links, a file hash and people who saw them, and the search for them has gone on for years.</p>
+<p>These builds are not in the <a href="../../archive/clients.html">Client Archive</a>, the <a href="../../archive/cdn-files.html">Files Archive</a> or <a href="../clients/">Client changes</a>. They are documented only on this page.</p>
+
+<h2 id="known">Known clients</h2>
+<table class="wikitable">
+<tr><th>Version</th><th>Where it was found</th><th>Status</th></tr>
+<tr><td><b>v1.41 ADMIN</b></td><td>It could be downloaded from Growtopia's official website for a while. A YouTube video shows it being downloaded.<sup><a href="#ref1">[1]</a></sup> A file on VirusTotal is most likely this client.<sup><a href="#ref2">[2]</a></sup></td><td>Lost</td></tr>
+<tr><td><b>v2.55 ADMIN</b></td><td>It was inside a test package linked from the official website's <code>/temp/</code> folder.<sup><a href="#ref3">[3]</a></sup> The link now returns an error, and the Wayback Machine has no copy.</td><td>Lost</td></tr>
+<tr><td><b>v4.11 ADMIN</b></td><td>We know for certain it existed, but no copy or link to it has been found yet.</td><td>Lost</td></tr>
+<tr><td><b>v4.37 ADMIN DEBUG</b></td><td>A Ubisoft Connect build of v4.37, shared as an archive. The name it was shared under was given by whoever shared it.</td><td>Preserved</td></tr>
+</table>
+<p>If you have v1.41, v2.55 or v4.11 ADMIN, or know where a copy might be, please get in touch. The VirusTotal hash (SHA-256 <code>36c250bb1956b03f6eec988b06288956fcb4df1b8ccb6c335166977086b5b61e</code>) can confirm a v1.41 file.</p>
+
+<h2 id="v141">v1.41 ADMIN</h2>
+<p>No copy of v1.41 ADMIN is known, but VirusTotal kept a report on a Growtopia installer uploaded in September 2013.<sup><a href="#ref2">[2]</a></sup> Its antivirus scan, file details and a run in Tencent's sandbox show what it was. That is most likely the ADMIN client from the official website.</p>
+<table class="wikitable">
+<tr><th>File type</th><td>Windows installer made with NSIS (Nullsoft), 32-bit</td></tr>
+<tr><th>Size</th><td>29.54 MB (30,973,384 bytes), almost all of it the compressed game files appended to the installer</td></tr>
+<tr><th>Uploaded</th><td>13 September 2013, 19:09 UTC: the first and only upload</td></tr>
+<tr><th>Installer compiled</th><td>6 June 2009: the date of the NSIS build itself, not of the game</td></tr>
+<tr><th>Antivirus</th><td>0 of 67 scanners flagged it</td></tr>
+<tr><th>MD5</th><td><code>707471ed925ecd06922514d5a456296f</code></td></tr>
+<tr><th>SHA-1</th><td><code>7f701f21c284d8e6641c032b265523e6bf670366</code></td></tr>
+<tr><th>SHA-256</th><td><code>36c250bb1956b03f6eec988b06288956fcb4df1b8ccb6c335166977086b5b61e</code></td></tr>
+</table>
+<p>In the sandbox, the installer:</p>
+<ul>
+<li>installed to <code>C:\Program Files\Growtopia</code> with <code>Growtopia.exe</code>, <code>Uninstall.exe</code>, <code>audiere.dll</code> (the sound library Growtopia used before FMOD) and <code>zlib1.dll</code>;</li>
+<li>added itself to Windows' program list as "Growtopia (remove only)";</li>
+<li>wrote the sound effects, the music as both <code>audio/mp3</code> and <code>audio/ogg</code>, the note sounds (bass, drum and piano) and the country flags. It also wrote the Century Gothic fonts in four sizes (<code>font_century_gothic</code>, <code>_big</code>, <code>x2</code>, <code>_bigx2</code>) and the interface textures. The report lists only the first 300 files;</li>
+<li>then started the game, which created a <code>log.txt</code> and opened a lock named <code>Growtopia</code> that stops it from being opened twice.</li>
+</ul>
+<p>The report can't show whether the game it installed was an ADMIN build, but the size, the date and the official download fit. A file with the same SHA-256 would settle it.</p>
+
+<h2 id="v437">v4.37 ADMIN DEBUG</h2>
+<p>The package holds a <code>client</code> folder with the game. Folder and package names come from whoever shared it; the executable's name, <code>GT_x64_Debug.exe</code>, matches the debug symbols path written inside it. The executable is a Debug build compiled four days after the normal v4.37. It has no copy protection, so its code and text can be read directly. Its game files are newer than v4.37: they were updated from the server until about December 2023.</p>
+
+<h3 id="package">The package</h3>
+<table class="wikitable">
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><code>client/GT_x64_Debug.exe</code></td><td>The ADMIN DEBUG client (75.1 MB)</td></tr>
+<tr><td><code>client/upc_r2_loader64.dll</code></td><td>Not Ubisoft's: this is Goldberg's UplayEmu, a third-party Ubisoft Connect emulator. Whoever packed the client added it so the game would start without Ubisoft Connect.</td></tr>
+<tr><td><code>client/anzu.dll</code>, <code>fmod64.dll</code>, <code>SecureEngineSDK64.dll</code></td><td>The in-game ads library, the sound library and the copy protection's helper library, as in the normal client</td></tr>
+<tr><td><code>client/data/</code></td><td>Controller and console menus (see <a href="#files">files</a>)</td></tr>
+</table>
+
+<h3 id="binaries">Compared with the normal v4.37</h3>
+<p>The normal v4.37 binaries come from a copy of the v4.37 Windows installer, which installs a 64-bit and a 32-bit client. The text of the protected 64-bit client was read from a memory dump.</p>
+<table class="wikitable cmp">
+<tr><th></th><th>Normal, 64-bit</th><th>Normal, 32-bit</th><th>ADMIN DEBUG, 64-bit</th></tr>
+<tr><th>File</th><td><code>Growtopia.exe</code></td><td><code>Growtopia.exe</code></td><td><code>GT_x64_Debug.exe</code></td></tr>
+<tr><th>Size</th><td>54.5 MB</td><td>25.3 MB</td><td>75.1 MB</td></tr>
+<tr><th>Compiled (UTC)</th><td>14 Sep 2023, 12:58</td><td>14 Sep 2023, 12:49</td><td>18 Sep 2023, 12:09</td></tr>
+<tr><th>Configuration</th><td>Release</td><td>Release</td><td>Debug (incremental linking, "Just My Code")</td></tr>
+<tr><th>Copy protection</th><td>Themida / SecureEngine</td><td>Themida / SecureEngine</td><td>None</td></tr>
+<tr><th>Store</th><td>Standalone</td><td>Standalone</td><td>Ubisoft Connect</td></tr>
+<tr><th>Ubisoft Connect code</th><td>No</td><td>No</td><td>Yes: sign-in tickets, overlay, Uplay profile</td></tr>
+<tr><th>Debug symbols path</th><td>No</td><td>No</td><td><code>U:\GROW\main\grow\bin\GT_x64_Debug.pdb</code></td></tr>
+<tr><th>ADMIN / DEBUG on the main menu</th><td>No</td><td>No</td><td>Yes</td></tr>
+</table>
+<ul>
+<li>The project lives in <code>U:\GROW\main</code>. Game code is in <code>grow\source</code> (for example <code>Component\GameLogicComponent.cpp</code>), shared code in <code>shared</code>, and other companies' libraries in <code>ExternalLibsSources</code> (bgfx, Poco, Ubisoft's <code>ubiservices_cpp-2022.Release.9</code>).</li>
+<li>Debug builds keep the source paths of their checks. The debug client names 175 source files; the normal one names 28.</li>
+</ul>
+
+<h3 id="debug-features">What the debug build does differently</h3>
+<ul>
+<li><b>No file updates.</b> It prints "DEBUG MODE: Skipping file updates..." and keeps its own files. The exception is a server in mod beta mode: then it downloads anyway and says "Use build_media.bat after!", the developers' script for rebuilding the game files.</li>
+<li><b>Local item list.</b> It loads <code>item_definitions.txt</code> from its own folder, "ignoring server requests to update files". When it moves between servers it skips the items download.</li>
+<li><b>Command-line options</b> the normal client doesn't have: <code>-debug</code>, <code>nosound</code>, <code>automated</code>, <code>talktest</code> and <code>setpos</code>, next to the shared <code>server</code>, <code>port</code> and <code>tcplog</code>.</li>
+<li><b>Ubisoft Connect test sign-in.</b> A note in Ubisoft's library says a sign-in method "should only be used during development" and the final game should use a Ubisoft Connect ticket. The options <code>forceUplay</code> and <code>UseUplayProfile</code> switch between them.</li>
+<li><b>Beta items.</b> It has the message "making BETA item!", printed when it builds an item marked BETA.</li>
+</ul>
+
+<h3 id="item-definitions">item_definitions.txt</h3>
+<p>The debug client wants an <code>item_definitions.txt</code> next to it, and the package didn't come with one. The copy shared with it, in a <code>linuxserver</code> folder, is <b>not an original file</b>: it is a replacement put together by the people who got the client running, compiled the way they saw fit. Its items, lines and comments can't be taken as Ubisoft's, so this page doesn't describe them. All the client itself tells us is the file's name and that it is read from the client's own folder.</p>
+
+<h2 id="files">Files compared with the v4.37 installer</h2>
+<p>The installer is a plain NSIS installer: both clients, the Visual C++ runtimes and the game files. The ADMIN package has 2190 files and the installer 2088 (binaries left out).</p>
+<table class="wikitable">
+<tr><th>Result</th><th>Files</th></tr>
+<tr><td>Same in both</td><td>1967</td></tr>
+<tr><td>Different</td><td>94</td></tr>
+<tr><td>Only in the ADMIN package</td><td>125: 71 shaders, 22 data files, 32 textures</td></tr>
+<tr><td>Only in the installer</td><td>27</td></tr>
+</table>
+<ul>
+<li><b>Different:</b> event banners, shop buttons, gazette buttons and item sheets. The ADMIN package has the versions the server sent later in 2023.</li>
+<li><b>Shaders:</b> only the ADMIN package has bgfx's shader sources (<code>.sc</code>) and builds for Android, iOS, macOS, Windows (DirectX 11, OpenGL) and <b>PS4</b> (<code>orbis/pssl</code>). The installer ships only the Windows builds it needs.</li>
+<li><b>Data files:</b> controller mappings and the menus from the <a href="../console/">console versions</a> (start menu, trade, inventory pickers, parental lock, the Ubisoft Connect welcome and link screens), plus ID tables for badges, challenges and rewards.</li>
+<li><b>Only in the installer:</b> Photoshop files left in the package (<code>main_menu.psd</code>, <code>generic_menu.psd</code>, <code>network.psd</code>, <code>sixtybeat_ad.psd</code>, <code>particle/bg.psd</code>), Perforce temporary files (<code>p4j….tmp</code>), the older FMOD libraries and a few textures the ADMIN package no longer has.</li>
+</ul>
+<details><summary>Different files (94)</summary><ul class="cols">
+<li><code>game/az_billboard_vertical.rttex</code></li>
+<li><code>game/particles10.rttex</code></li>
+<li><code>game/particles11.rttex</code></li>
+<li><code>game/particles_large10.rttex</code></li>
+<li><code>game/particles_large11.rttex</code></li>
+<li><code>game/player_cosmetics3.rttex</code></li>
+<li><code>game/player_cosmetics3_icon.rttex</code></li>
+<li><code>game/player_feet16.rttex</code></li>
+<li><code>game/player_feet16_icon.rttex</code></li>
+<li><code>game/player_feet_large1.rttex</code></li>
+<li><code>game/player_longhanditem3.rttex</code></li>
+<li><code>game/player_longhanditem3_icon.rttex</code></li>
+<li><code>game/tf_page3.rttex</code></li>
+<li><code>game/tiles_page16.rttex</code></li>
+<li><code>interface/iapFallbacks.json</code></li>
+<li><code>interface/large/az_16x9_adv1.rttex</code></li>
+<li><code>interface/large/az_16x9_adv2.rttex</code></li>
+<li><code>interface/large/az_3x2_adv1.rttex</code></li>
+<li><code>interface/large/az_3x2_adv2.rttex</code></li>
+<li><code>interface/large/az_4x3_adv1.rttex</code></li>
+<li><code>interface/large/az_4x3_adv2.rttex</code></li>
+<li><code>interface/large/az_8x1_adv1.rttex</code></li>
+<li><code>interface/large/az_8x1_adv2.rttex</code></li>
+<li><code>interface/large/game_title_themed.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_btn03.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_feature_btn03.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_feature_btn07.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_feature_btn08.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_feature_btn09.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_feature_btn10.rttex</code></li>
+<li><code>interface/large/gazette/gazette_5columns_btn01.rttex</code></li>
+<li><code>interface/large/gazette/gazette_5columns_btn02.rttex</code></li>
+<li><code>interface/large/gazette/gazette_5columns_btn03.rttex</code></li>
+<li><code>interface/large/gazette/gazette_5columns_social_btn06.rttex</code></li>
+<li><code>interface/large/gazette/gazette_full_btn.rttex</code></li>
+<li><code>interface/large/gui_event_banner1.rttex</code></li>
+<li><code>interface/large/gui_event_banner2.rttex</code></li>
+<li><code>interface/large/gui_event_banner3.rttex</code></li>
+<li><code>interface/large/gui_event_banner4.rttex</code></li>
+<li><code>interface/large/gui_event_banner_aliens.rttex</code></li>
+<li><code>interface/large/gui_event_banner_brand01.rttex</code></li>
+<li><code>interface/large/gui_event_banner_ubiweek.rttex</code></li>
+<li><code>interface/large/gui_event_beachparty.rttex</code></li>
+<li><code>interface/large/gui_halloween_banner1.rttex</code></li>
+<li><code>interface/large/gui_halloween_banner2.rttex</code></li>
+<li><code>interface/large/gui_lny_banner1.rttex</code></li>
+<li><code>interface/large/gui_lny_banner2.rttex</code></li>
+<li><code>interface/large/gui_lny_banner3.rttex</code></li>
+<li><code>interface/large/gui_pineapple_milestone_rewards.rttex</code></li>
+<li><code>interface/large/gui_shop_buybanner.rttex</code></li>
+<li><code>interface/large/gui_shop_buybanner3.rttex</code></li>
+<li><code>interface/large/gui_shop_cinco_banner1.rttex</code></li>
+<li><code>interface/large/gui_shop_g4g_operationsmile_info.rttex</code></li>
+<li><code>interface/large/gui_shop_g4g_operationsmile_info2.rttex</code></li>
+<li><code>interface/large/gui_shop_garuda.rttex</code></li>
+<li><code>interface/large/gui_shop_grow_pass.rttex</code></li>
+<li><code>interface/large/gui_shop_grow_pass_buy.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple1.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple2.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple3.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple4.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple5.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple6.rttex</code></li>
+<li><code>interface/large/gui_shop_pineapple7.rttex</code></li>
+<li><code>interface/large/gui_shop_summerfest1.rttex</code></li>
+<li><code>interface/large/gui_shop_winter_rally.rttex</code></li>
+<li><code>interface/large/gui_shop_winter_seals.rttex</code></li>
+<li><code>interface/large/gui_store_button_overlays1.rttex</code></li>
+<li><code>interface/large/gui_store_button_overlays7.rttex</code></li>
+<li><code>interface/large/gui_wrench_acv2.rttex</code></li>
+<li><code>interface/large/main_menu_bg_themed.rttex</code></li>
+<li><code>interface/large/news_banner.rttex</code></li>
+<li><code>interface/large/rtg_banner.rttex</code></li>
+<li><code>interface/large/rtg_banner2.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons22.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons24.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons28.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons34.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons37.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons39.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons40.rttex</code></li>
+<li><code>interface/large/tutorial_vid_buttons.rttex</code></li>
+<li><code>interface/large/ubiclub_rewards.rttex</code></li>
+<li><code>interface/large/wtr_lvl10_dleups.rttex</code></li>
+<li><code>interface/large/wtr_lvl11_xualqu.rttex</code></li>
+<li><code>interface/large/wtr_lvl1_salkjd.rttex</code></li>
+<li><code>interface/large/wtr_lvl2_wjcxuy.rttex</code></li>
+<li><code>interface/large/wtr_lvl3_ncuewb.rttex</code></li>
+<li><code>interface/large/wtr_lvl4_wucnea.rttex</code></li>
+<li><code>interface/large/wtr_lvl5_suenfa.rttex</code></li>
+<li><code>interface/large/wtr_lvl6_kjhgrd.rttex</code></li>
+<li><code>interface/large/wtr_lvl7_qucnem.rttex</code></li>
+<li><code>interface/large/wtr_lvl8_mewhvs.rttex</code></li>
+<li><code>interface/large/wtr_lvl9_krdvbn.rttex</code></li>
+</ul></details>
+<details><summary>Textures only in the ADMIN package (32)</summary><ul class="cols">
+<li><code>game/bg_hhvn_car_a.rttex</code></li>
+<li><code>game/bg_hhvn_car_b.rttex</code></li>
+<li><code>game/bg_hhvn_layer1.rttex</code></li>
+<li><code>game/bg_hhvn_layer2.rttex</code></li>
+<li><code>game/bg_hhvn_layer3.rttex</code></li>
+<li><code>game/bg_hhvn_layer4.rttex</code></li>
+<li><code>game/bg_hhvn_sky.rttex</code></li>
+<li><code>game/particles_large12.rttex</code></li>
+<li><code>game/pets/p_boxpet.rttex</code></li>
+<li><code>game/pets/p_cereal.rttex</code></li>
+<li><code>game/pets/p_monca.rttex</code></li>
+<li><code>game/pets/p_turkeyfish.rttex</code></li>
+<li><code>game/player_longhanditem4.rttex</code></li>
+<li><code>game/player_longhanditem4_icon.rttex</code></li>
+<li><code>gamedata/ItemRenderers/InfinityAura.xml</code></li>
+<li><code>interface/flags/ccBadge.rttex</code></li>
+<li><code>interface/flags/ttBadge.rttex</code></li>
+<li><code>interface/ftue_buttons.rttex</code></li>
+<li><code>interface/large/ftue_buttons.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_btn10.rttex</code></li>
+<li><code>interface/large/gazette/gazette_3columns_feature_btn11.rttex</code></li>
+<li><code>interface/large/gui_infinity_banner.rttex</code></li>
+<li><code>interface/large/gui_store_button_overlays9.rttex</code></li>
+<li><code>interface/large/gui_wrench_infa.rttex</code></li>
+<li><code>interface/large/gui_wrench_tf.rttex</code></li>
+<li><code>interface/large/social_buttons05.rttex</code></li>
+<li><code>interface/large/store_buttons/store_buttons41.rttex</code></li>
+<li><code>interface/large/store_buttons37.rttex</code></li>
+<li><code>interface/large/store_buttons41.rttex</code></li>
+<li><code>interface/mainButton.rttex</code></li>
+<li><code>interface/phone.rttex</code></li>
+<li><code>interface/question.rttex</code></li>
+</ul></details>
+<details><summary>Data files only in the ADMIN package (22)</summary><ul class="cols">
+<li><code>data/BadgeIdMapping.xml</code></li>
+<li><code>data/ChallengeIdMapping.xml</code></li>
+<li><code>data/RewardIdMapping.xml</code></li>
+<li><code>data/inputmapping.xml</code></li>
+<li><code>data/navigation/AboutMenu.xml</code></li>
+<li><code>data/navigation/ControllerMappingMenu.xml</code></li>
+<li><code>data/navigation/InventoryMenu.xml</code></li>
+<li><code>data/navigation/ItemPickMenu.xml</code></li>
+<li><code>data/navigation/LegalMenu.xml</code></li>
+<li><code>data/navigation/LegalSummaryMenu.xml</code></li>
+<li><code>data/navigation/MainMenu.xml</code></li>
+<li><code>data/navigation/NotificationPopup.xml</code></li>
+<li><code>data/navigation/OptionsMenu.xml</code></li>
+<li><code>data/navigation/ParentalMenu.xml</code></li>
+<li><code>data/navigation/ParentalVerifyMenu.xml</code></li>
+<li><code>data/navigation/PlayerPickMenu.xml</code></li>
+<li><code>data/navigation/StartMenu.xml</code></li>
+<li><code>data/navigation/TermsConditionsPopupMenu.xml</code></li>
+<li><code>data/navigation/TradeMenu.xml</code></li>
+<li><code>data/navigation/UPlayLinkInitMenu.xml</code></li>
+<li><code>data/navigation/UPlayWelcomeMenu.xml</code></li>
+<li><code>data/test.txt</code></li>
+</ul></details>
+<details><summary>Files only in the installer (27)</summary><ul class="cols">
+<li><code>š€/System.dll</code></li>
+<li><code>audio/mp3/p4j1401613148701825276.tmp</code></li>
+<li><code>audio/mp3/p4j3690794192897856024.tmp</code></li>
+<li><code>audio/notes/p4j796345521334856483.tmp</code></li>
+<li><code>audio/p4j1170496148454168830.tmp</code></li>
+<li><code>fmod.dll</code></li>
+<li><code>fmodex.dll</code></li>
+<li><code>fmodex64.dll</code></li>
+<li><code>game/guild_page1.rttex</code></li>
+<li><code>game/npc2.rttex</code></li>
+<li><code>game/p4j1756046524093965106.tmp</code></li>
+<li><code>game/p4j6873857251397801327.tmp</code></li>
+<li><code>game/p4j821797261403772590.tmp</code></li>
+<li><code>game/tiles_page9_winter.rttex</code></li>
+<li><code>interface/font_icon_font.rtfont</code></li>
+<li><code>interface/font_icon_font.txt</code></li>
+<li><code>interface/large/generic_menu.psd</code></li>
+<li><code>interface/large/main_menu.psd</code></li>
+<li><code>interface/large/network.psd</code></li>
+<li><code>interface/large/p4j3749552312561995731.tmp</code></li>
+<li><code>interface/large/sixtybeat_ad.psd</code></li>
+<li><code>interface/large/sixtybeat_ad.rttex</code></li>
+<li><code>interface/particle/bg.psd</code></li>
+<li><code>interface/social/btn_community_hub.rttex</code></li>
+<li><code>interface/social/com_hub_home.rttex</code></li>
+<li><code>interface/social/social_buttons01.rttex</code></li>
+<li><code>interface/social/social_buttons02.rttex</code></li>
+</ul></details>
+
+<h3 id="gallery">Textures from after v4.37</h3>
+<p>Some of the newer textures in the ADMIN package. Click one to open it at full size.</p>
+<div class="gallery">
+<figure class="thumb"><a href="../../assets/docs/admin-debug/store_buttons41.png"><img src="../../assets/docs/admin-debug/store_buttons41.png" width="420" alt="" loading="lazy"></a><figcaption><code>store_buttons41</code>: Halloween, Thanksgiving, Black Friday and WinterFest 2023 offers</figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/gui_infinity_banner.png"><img src="../../assets/docs/admin-debug/gui_infinity_banner.png" width="320" alt="" loading="lazy"></a><figcaption><code>gui_infinity_banner</code>, the Infinity Aura</figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/gui_wrench_infa.png"><img src="../../assets/docs/admin-debug/gui_wrench_infa.png" width="200" alt="" loading="lazy"></a><figcaption><code>gui_wrench_infa</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/gui_wrench_tf.png"><img src="../../assets/docs/admin-debug/gui_wrench_tf.png" width="200" alt="" loading="lazy"></a><figcaption><code>gui_wrench_tf</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/bg_hhvn_layer2.png"><img src="../../assets/docs/admin-debug/bg_hhvn_layer2.png" width="320" alt="" loading="lazy"></a><figcaption><code>bg_hhvn_layer2</code>, one layer of a snowy background</figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/p_turkeyfish.png"><img src="../../assets/docs/admin-debug/p_turkeyfish.png" width="160" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>p_turkeyfish</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/p_boxpet.png"><img src="../../assets/docs/admin-debug/p_boxpet.png" width="256" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>p_boxpet</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/p_cereal.png"><img src="../../assets/docs/admin-debug/p_cereal.png" width="256" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>p_cereal</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/p_monca.png"><img src="../../assets/docs/admin-debug/p_monca.png" width="256" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>p_monca</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/ccBadge.png"><img src="../../assets/docs/admin-debug/ccBadge.png" width="64" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>flags/ccBadge</code></figcaption></figure>
+<figure class="thumb"><a href="../../assets/docs/admin-debug/ttBadge.png"><img src="../../assets/docs/admin-debug/ttBadge.png" width="64" alt="" loading="lazy" style="image-rendering:pixelated"></a><figcaption><code>flags/ttBadge</code></figcaption></figure>
+</div>
+
+<h2 id="references">References</h2>
+<ol class="references">
+<li id="ref1">YouTube, <a href="https://www.youtube.com/watch?v=UyKTTmQZlvM" rel="noopener">HOW TO DOWNLOAD GROWTOPIA FOR PC?</a></li>
+<li id="ref2">VirusTotal, <a href="https://www.virustotal.com/gui/file/36c250bb1956b03f6eec988b06288956fcb4df1b8ccb6c335166977086b5b61e/details" rel="noopener">36c250bb…b61e</a></li>
+<li id="ref3">growtopiagame.com, <code>https://www.growtopiagame.com/temp/Growtopia64_test_peeyush.zip</code> (no longer available)</li>
+</ol>
+<p class="wk-cats"><b>Pages:</b> <a href="../clients/">Client changes</a><a href="../console/">Console Versions</a><a href="../epic/">Epic Games Store</a><a href="../itemsdat/">items.dat</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

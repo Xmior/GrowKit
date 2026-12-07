@@ -1,0 +1,47 @@
+/* Additions for the archive on the vBulletin 5 page (not part of the forum's own theme). */
+.archive_loading { padding: 20px; text-align: center; }
+.archive_source { margin: 6px 0 10px; font-size: 12px; color: #666; }
+.archive_note { color: #666; font-size: 12px; padding: 8px 10px; }
+.archive_about { line-height: 1.6; padding: 12px 16px; }
+.archive_about p { margin: 0 0 10px; }
+.archive_toplinks a { color: #fff; margin-right: 14px; font-size: 12px; line-height: 30px; }
+.theme_bar { text-align: right; margin: 0 0 6px; }
+.theme_picker { font-size: 11px; color: #333; background: rgba(255,255,255,.85); padding: 2px 6px; border-radius: 3px; display: inline-block; }
+.theme_picker select { font-size: 11px; }
+.js-post__content-text img { max-width: 100%; }
+.b-avatar--thread img { max-width: 100px; max-height: 100px; }
+.archive_missing_img { display: inline-block; font-size: 11px; color: #888; border: 1px dashed #bbb; padding: 1px 5px; margin: 1px; }
+/* spoilers: the forum opened them with inline script, which the archive leaves out */
+.pre-spoiler + div > div { display: none; }
+.pre-spoiler + div > div.open { display: block; }
+.spoiler_button { width: 450px; max-width: 100%; font-size: 14px; margin: 0; padding: 0; cursor: pointer; }
+.archive_profile5 { display: flex; gap: 14px; align-items: flex-start; }
+.archive_profile5 .l-narrow-column { width: 260px; flex: none; }
+.archive_profile5 .l-wide-column { flex: 1; min-width: 0; }
+.archive_profile5 .profile-photo { max-width: 200px; }
+.archive_profile5 dt { font-weight: bold; }
+.archive_profile5 dd { margin: 0 0 6px; }
+.archive_profile5 h3 { margin: 12px 0 6px; }
+.archive_threadlist { margin: 0; padding-left: 18px; }
+.archive_threadlist li { margin: 3px 0; }
+@media (max-width: 700px) { .archive_profile5 { flex-direction: column; } .archive_profile5 .l-narrow-column { width: auto; } }
+.archive_snippet { margin-top: 4px; font-size: 12px; color: #555; line-height: 1.4; }
+.archive_snippet mark { background: #ffe680; color: #222; padding: 0 1px; }
+.archive_avatars { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 4px; }
+.archive_avatar { margin: 0; width: 92px; text-align: center; font-size: 11px; color: #555; }
+.archive_avatar img { width: 80px; height: 80px; object-fit: contain; background: #f2f2f2; border: 1px solid #ccc; border-radius: 3px; display: block; margin: 0 auto 3px; }
+.archive_avatar.current img { border-color: #3e86c8; box-shadow: 0 0 0 2px rgba(62,134,200,.3); }
+.archive_avatar.lost img { visibility: hidden; }
+.archive_avatar.lost a { display: block; width: 80px; height: 80px; margin: 0 auto 3px; background: #e6e6e6; border: 1px dashed #bbb; border-radius: 3px; }
+.archive_avatar.lost a img { display: none; }
+.archive_members { margin: 8px 0 12px; padding: 8px 10px; border: 1px solid #c9d3de; border-radius: 4px; background: rgba(255,255,255,.7); color: #222; }
+.archive_members h3 { margin: 0 0 6px; font-size: 14px; }
+.archive_member_list { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px; }
+.archive_member { display: flex; gap: 8px; align-items: center; padding: 4px; border-radius: 3px; text-decoration: none; color: inherit; }
+.archive_member:hover { background: rgba(62,134,200,.12); }
+.archive_member_av { width: 40px; height: 40px; flex: none; background: #e4e8ec; border-radius: 3px; overflow: hidden; }
+.archive_member_av img { width: 40px; height: 40px; object-fit: cover; }
+.archive_member small { color: #666; }
+.dark_toggle { font-size: 11px; padding: 2px 8px; margin-left: 4px; color: #333; background: rgba(255,255,255,.85); border: 1px solid #bbb; border-radius: 3px; cursor: pointer; vertical-align: middle; }
+.forum-dark .dark_toggle { color: #eee; background: #222b35; border-color: #44505e; }
+.forum-dark .theme_picker { color: #eee; background: rgba(30,36,44,.9); }

@@ -15,12 +15,13 @@
 <nav class="box wiki-nav cdn-nav cdn-search-nav" aria-label="Files">
 <input class="search" id="file_search" type="search" placeholder="Search files..." aria-label="Search files">
 <select id="file_folder" aria-label="Folder"><option value="">All folders</option></select>
-<label class="check check-left"><input type="checkbox" id="only_changed"> <span>Only files that changed</span></label>
+<div class="cdn-nav-row"><label class="check check-left"><input type="checkbox" id="only_changed"> <span>Changed only</span></label>
+<select id="file_sort" aria-label="Sort"><option value="name">A–Z</option><option value="versions">Most versions</option></select></div>
 <p class="cdn-nav-title" id="file_count"></p>
 <ul id="file_list" class="cdn-results"></ul>
 </nav>
 <div class="cdn-main">
-<article class="version-card cdn-card" id="file_card"><p>Pick a file on the left.</p></article>
+<article class="version-card cdn-card" id="file_card"><p>Pick a file on the left. Folders open when you click them, or search to find a file anywhere.</p></article>
 <article class="version-card cdn-card" id="viewer" hidden></article>
 </div>
 </div>
@@ -30,6 +31,7 @@
 <script src="../assets/js/clouds.js"></script>
 <script src="../assets/vendor/pako.min.js"></script>
 <script src="../assets/js/rt-format.js"></script>
+<script src="../assets/js/rtfont-view.js"></script>
 <script src="../assets/js/cdn-common.js"></script>
 <script src="../assets/js/cdn-files.js"></script>
 </body>

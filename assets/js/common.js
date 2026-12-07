@@ -5,17 +5,67 @@ const GK = {
     { href: "rtfont.html", label: "RTFONT" },
     { href: "items.html", label: "items.dat" },
     { href: "search.html", label: "Item Search" },
+    { href: "docs/", label: "Docs" },
     { href: "extras.html", label: "Extras" },
   ],
 
-  // Pages in archive/ sit one folder down from the rest of the site
+  // Pages in archive/ sit one folder down from the rest of the site; deeper pages set <html data-root>
   weatherEnabled: false, // backgrounds are switched off for now; set to true to bring the picker back
-  root: location.pathname.includes("/archive/") ? "../" : "",
+  root: document.documentElement.dataset.root ?? (location.pathname.includes("/archive/") ? "../" : ""),
+
+  // The biggest folders are published as their own GitHub Pages sites, as one site may hold only 1 GB. On github.io
+  // their files are read from there; anywhere else (localhost) from the folders here: [path in the data, local folder,
+  // site on github.io]. Each local folder is its own git repository, left out of this one (.gitignore).
+  split: [
+    ["assets/ipa-files/", "assets/ipa-files/", "GrowKit-files/"],
+    ["assets/data/forums/", "assets/data/forums/", "GrowKit-forums/"],
+    ["assets/timeline/discord/", "media/discord/", "GrowKit-media/discord/"],
+    ["assets/timeline/facebook/", "media/facebook/", "GrowKit-media/facebook/"],
+    ["assets/timeline/instagram/", "media/instagram/", "GrowKit-media/instagram/"],
+  ],
+  // Where the Files Archive reads Growtopia's CDN on github.io, which can't run api/cdn.php: the Cloudflare Worker in
+  // cloudflare/cdn-relay. Its address goes here once it is deployed ("https://growkit-cdn.<account>.workers.dev/").
+  cdnRelay: "https://growkit-cdn.cafyu.workers.dev/",
+  // A site path ("assets/...") as a URL for this page; other URLs come back unchanged
+  url(path) {
+    if (!path || /^[a-z]+:|^\/\//i.test(path)) return path;
+    const hit = this.split.find(([p]) => path.startsWith(p));
+    if (!hit) return this.root + path;
+    const rest = path.slice(hit[0].length);
+    return location.hostname.endsWith(".github.io") ? `${location.origin}/${hit[2]}${rest}` : this.root + hit[1] + rest;
+  },
+
+  // <html data-shell="bar">: pages with their own look (docs, forums) get only the top bar, styled by topbar.css.
+  // data-dark="off" leaves out the dark mode switch on pages that have no dark look.
+  renderBar() {
+    const html = document.documentElement;
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = `${this.root}assets/css/topbar.css`;
+    document.head.append(css);
+    const here = (href) => location.pathname.includes("/" + href.replace(/\.html$/, "")) || (html.dataset.section === href);
+    const links = this.tools.map((t) => `<a href="${this.root}${t.href}"${here(t.href) ? ' aria-current="page"' : ""}>${t.label}</a>`).join('<span aria-hidden="true"> - </span>');
+    const dark = html.dataset.dark !== "off";
+    document.body.insertAdjacentHTML("afterbegin",
+      `<header class="gk-bar"><div class="gk-left"><a class="gk-home" href="${this.root}index.html"><img src="${this.root}assets/img/favicon_hd.png" alt="">GrowKit</a>` +
+      (dark ? `<button class="gk-dark" type="button" aria-label="Toggle dark mode"></button>` : "") +
+      `</div><nav aria-label="Tools">${links}</nav></header><div class="toasts" id="toasts" role="status" aria-live="polite"></div>`);
+    document.body.insertAdjacentHTML("beforeend",
+      `<footer class="gk-foot">Part of <a href="${this.root}index.html">GrowKit</a>, an unofficial community site, not affiliated with Growtopia. Made by <a href="https://github.com/Xmior/" rel="noopener">Xmior aka Caferius</a>.</footer>`);
+    if (dark) {
+      document.body.classList.toggle("dark-mode", this.recall("growkit-dark") === "1");
+      document.querySelector(".gk-dark").addEventListener("click", () => {
+        const on = document.body.classList.toggle("dark-mode");
+        this.remember("growkit-dark", on ? "1" : "0");
+      });
+    }
+  },
 
   renderShell() {
+    if (document.documentElement.dataset.shell === "bar") return this.renderBar();
     const page = location.pathname.split("/").pop() || "index.html";
     const inArchive = Boolean(this.root);
-    const current = (t) => (inArchive ? t.href === "extras.html" : t.href === page);
+    const section = document.documentElement.dataset.section;
+    const current = (t) => (section ? t.href === section : inArchive ? t.href === "extras.html" : t.href === page);
     const links = this.tools
       .map((t) => `<a href="${this.root}${t.href}"${current(t) ? ' aria-current="page"' : ""}>${t.label.replace("&", "&amp;")}</a>`)
       .join("<span aria-hidden=\"true\"> - </span>");

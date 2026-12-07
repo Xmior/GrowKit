@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["PlayerItems::CanFitItem(unsigned int, int*)","server_receipt|","Tile::IsCollidable(int, World*, bool)","validation|"],"removed":["PlayerItems::CanFitItem(unsigned int)","Tile::IsCollidable(int, World*)"],"new":false}}

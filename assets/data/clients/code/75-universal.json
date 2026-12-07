@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":["audio/peep.wav","AvatarRenderer::SetData(AvatarRenderData*)","Tile::IsDisplayBox()","TileExtra::GetBirthSecond()"],"removed":["4Cfff?"],"new":false}}

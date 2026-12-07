@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-root="../" data-shell="bar" data-dark="off">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Forums Archive – download progress</title>
+<link rel="icon" href="favicon/vb5.png" />
+<style>
+  body { font: 14px/1.5 Tahoma, Verdana, sans-serif; background: #e9edf2; color: #222; margin: 0; }
+  .wrap { max-width: 760px; margin: 30px auto; padding: 0 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: #666; margin: 0 0 18px; }
+  .card { background: #fff; border: 1px solid #c9d3de; border-radius: 6px; padding: 14px 16px; margin: 0 0 12px; }
+  .row { margin: 10px 0; }
+  .label { display: flex; justify-content: space-between; font-size: 13px; }
+  .label b { font-weight: 600; }
+  .bar { height: 14px; background: #dde4ec; border-radius: 7px; overflow: hidden; margin-top: 3px; }
+  .bar span { display: block; height: 100%; background: #3e86c8; border-radius: 7px; transition: width .6s; }
+  .bar.green span { background: #4ca35a; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .stat { background: #f4f7fa; border-radius: 5px; padding: 8px 10px; }
+  .stat .n { font-size: 20px; font-weight: 600; }
+  .stat .t { font-size: 12px; color: #666; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: #4ca35a; }
+  .dot.off { background: #c44; }
+  .dot.slow { background: #e0a020; }
+  ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+  a { color: #2a6cb0; }
+  .muted { color: #777; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Forums Archive: download progress</h1>
+  <p class="sub">Updates by itself every 30 seconds. <a href="./">Back to the forums</a></p>
+  <div id="out" class="card">Loading…</div>
+</div>
+<script src="../assets/js/common.js"></script>
+<script>
+  const fmt = (n) => n.toLocaleString("en-US");
+  const ago = (t) => { const s = Math.round(Date.now() / 1000 - t); return s < 90 ? `${s} s ago` : s < 5400 ? `${Math.round(s / 60)} min ago` : `${Math.round(s / 3600)} h ago`; };
+  const dur = (min) => min < 90 ? `${Math.round(min)} min` : min < 2880 ? `${(min / 60).toFixed(1)} hours` : `${(min / 1440).toFixed(1)} days`;
+  const bar = (label, a, b, cls = "") => `<div class="row"><div class="label"><b>${label}</b><span>${fmt(a)} / ${fmt(b)} (${b ? Math.floor(a / b * 100) : 0}%)</span></div>
+    <div class="bar ${cls}"><span style="width:${b ? Math.min(100, a / b * 100) : 0}%"></span></div></div>`;
+  async function load() {
+    let s;
+    try { s = await fetch(`progress.json?${Date.now()}`).then((r) => r.json()); }
+    catch { document.getElementById("out").textContent = "No progress file yet."; return; }
+    const th = s.threads, site = s.site || {};
+    const todo = (th.vb4[1] - th.vb4[0]) + (th.vb5[1] - th.vb5[0]) + (th.rts[1] - th.rts[0] - s.rts_not_growtopia) + (s.later_pages[1] - s.later_pages[0]);
+    const done = th.vb4[0] + th.vb5[0] + th.rts[0] + s.rts_not_growtopia + s.later_pages[0];
+    const stale = Date.now() / 1000 - s.time > 300;
+    const state = !s.running || stale ? ["off", stale ? "status not updating" : "downloads stopped"]
+      : s.rate < 3 ? ["slow", "running, but archive.org is slowing it down"] : ["", "downloading"];
+    document.getElementById("out").innerHTML = `
+      <div class="label"><span><span class="dot ${state[0]}"></span><b>${state[1]}</b></span><span class="muted">updated ${ago(s.time)}</span></div>
+      <div class="stats" style="margin-top:12px">
+        <div class="stat"><div class="n">${fmt((site.with_posts || 0) + s.since_build)}</div><div class="t">threads with their posts${s.since_build ? ` (${fmt(s.since_build)} appear at the next rebuild)` : ""}</div></div>
+        <div class="stat"><div class="n">${fmt(s.last_hour)}</div><div class="t">pages downloaded in the last hour</div></div>
+        <div class="stat"><div class="n">${fmt(site.listed || 0)}</div><div class="t">threads listed on the site</div></div>
+        <div class="stat"><div class="n">${s.rate}</div><div class="t">pages a minute (last 15 min)</div></div>
+        <div class="stat"><div class="n">${s.rate ? dur(todo / s.rate) : "–"}</div><div class="t">left at this speed (${fmt(todo)} pages)</div></div>
+      </div>
+      ${bar("All saved pages downloaded", done, done + todo, "green")}
+      ${bar("vBulletin 4 threads (growtopiagame.com, to 2020)", th.vb4[0], th.vb4[1])}
+      ${bar("vBulletin 5 threads (growtopiagame.com, 2020–2026)", th.vb5[0], th.vb5[1])}
+      ${bar("rtsoft.com threads (2012–2016)", th.rts[0] + s.rts_not_growtopia, th.rts[1])}
+      ${bar("Later pages of threads (page 2, 3…)", s.later_pages[0], s.later_pages[1])}
+      ${bar("Threads on the site with posts", (site.with_posts || 0) + s.since_build, site.listed || 0, "green")}
+      <p class="muted">Order: new 2025–2026 boards, then growtopiagame.com threads nobody else saved, then rtsoft.com, then later pages, then threads
+        Bricole's copy already has. The vBulletin 4 bar counts only pages fetched here: about 9,500 of those threads are already on the site from Bricole's copy.
+        The site is rebuilt every 10 minutes${site.built ? ` (last ${ago(site.built)})` : ""}, so new threads show up then.
+        rtsoft.com threads from RTsoft's other games are counted as done and left out.</p>
+      <p class="muted">Now: ${s.step || "–"} · connection cuts in the last 40 log lines: ${s.trouble}</p>
+      ${s.recent.length ? `<b style="font-size:13px">Just downloaded</b><ul>${s.recent.map((k) => `<li><a href="./#${k.replace(/-p\d+$/, "")}">${k}</a></li>`).join("")}</ul>` : ""}`;
+  }
+  load();
+  setInterval(load, 30000);
+</script>
+</body>
+</html>

@@ -1,0 +1,975 @@
+/*----------------------------
+/---------------------------*/
+@font-face{font-family:CenturyGothic;src:local("Century Gothic"),local("CenturyGothic"),local("URW Gothic Book"),local("Avenir Next Regular"),local("Futura Medium"),local("Arial")}/* the forum shipped Century Gothic itself; the archive uses a local copy or a look-alike */
+@font-face{font-family:CenturyGothicBold;src:local("Century Gothic Bold"),local("CenturyGothic-Bold"),local("URW Gothic Demi"),local("Avenir Next Demi Bold"),local("Futura Bold"),local("Arial Bold")}
+html
+{
+  background-image: url(images/grow/bg/grow_froums_bg.png); 
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-color: #14b2d5;
+}
+body
+{
+  color: #000;
+  margin: 0 auto;
+  font-family: CenturyGothic;
+  line-height: normal;
+}
+body a, body a:hover {
+  color: #5da9e3;
+}
+#pagetitle h1, .blockhead, .forumhead, .navtabs li a.navtab, #forums .L1 .forumhead a, .toplinks, .actionbuttons .group .button, .postbitlegacy .title, .eventbit .title, h2.searchlisthead, .button, forumoptiontitle.blockhead, .birthdays .posthead {
+  font-family: CenturyGothicBold;
+}
+.footer, .footer_time, .navtabs > ul.floatcontainer li a, .navbar_advanced_search li a, .forumbit_nopost .forumhead .forumtitle, .forumbit_nopost .forumhead span, .forumbit_nopost .forumhead .collapse, .forumbit_post .forumhead h2 span, .navtabs > ul.floatcontainer li a, .navbar_advanced_search li a, .textbox, textarea, select, .footer_copyright, .footer_morecopyright, .popupbody, select, input, button, textarea, button, .navbar, .shade.footer_time, .shade.footer_copyright, .shade.footer_morecopyright, #sidebar_container.member_summary .mainblock .usertitle, #sidebar_container.member_summary,dl.tabslight dd a, #sidebar_container.member_summary .blocksubhead.smaller, #sidebar_container.member_summary .blockrow, .userprof, .postbitlegacy .postrow, .threadlisthead,.postbit .posthead .postdate, .postbitlegacy .posthead .postdate, .postbit .posttitle, .postbit .postrow, .bbcode_container div.bbcode_quote, .bbcode_postedby, .eventbit .eventrow, .newcontent_textcontrol {
+ font-family: CenturyGothic;
+}
+.body_wrapper {
+    background: none;
+    border-radius: 0px;
+    /* width: 1024px; */
+    margin: 0 auto;
+    padding: 50px 0px 10px 0px;
+    width: 80%;
+}
+.doc_header
+{
+  min-height: 100px;
+}
+.logo-image
+{
+  margin-left:195px;
+}
+.logo-image img
+{
+  top: 60px;
+  position: relative;
+  right: 150px;
+}
+.toplinks {
+    color: #FFFFFF;
+    /* padding-top: 5px; */
+    /* position: absolute; */
+    right: 0px;
+}
+.toplinks .logindetails {
+  background: none;
+}
+.toplinks ul.nouser li a {
+  background-color: #7cc244;
+}
+.toplinks form input.default-value , .toplinks form input.textbox {
+    color: #777777;
+    padding: 5px;
+    border-radius: 0px;
+    width: 125px;
+    height: 20px;
+    margin: 5px 0;
+}
+.toplinks form input.loginbutton {
+  border: none;
+  background-color: #7cc244;
+    padding: 8px;
+    font-size: 12px;
+    width: 60px;
+    color: white;
+}
+.toplinks ul.nouser li a, ul.platform-list li a {
+    background-color: #7cc244;
+    padding: 8px;
+    border-radius: 0;
+    border: none;
+    padding: 8px;
+    font-size: 12px;
+    color: white;
+    height: auto;
+    margin: 5px 0 5px 5px;
+}
+
+.toplinks .remember {
+    margin: 10px 0 0 15px;
+    font-size: 12px;
+    color: #000;
+}
+.birthdays .posthead {
+  background-color: #7cc244;
+  border: none;
+  font-size: 16px;
+}
+h1, h2, h3, h4, h5, h6, a, p, .threadtitle, .forumtitle, .navtabs li.selected li a, .navtabs li.selected li a:hover, .navtabs li.selected li a.popupctrl, .navtabs li.selected li a.popupctrl:hover
+{
+  color:#333;
+}
+.member_content.userprof.fullwidth {
+    background: #fff;
+    border: none;
+}
+.member_tabs.contentright {
+  padding: 10px 10px 0 0;
+}
+#sidebar_container.member_summary, .moduleinactive_bg, .member_content #sidebar_container, .member_content #sidebar_container, .member_content #sidebar_container div.block, #sidebar_container .underblock {
+  background: #d1d2d4 !important;
+  border: none;
+}
+#sidebar_container .userprof_content .blockrow, #sidebar_container .userprof_content .blockrow {
+  border-radius: unset;
+}
+#sidebar_container .userprof_content a, #sidebar_container .userprof_content a:hover {
+    color: #417394;
+    font-family: CenturyGothic;
+}
+.activitystream_block dd.selected, dd.userprof_module {
+  background-color: #7cc244;
+   border-radius: unset;
+   border: none;
+}
+.activitystream_block dd, dd.userprof_moduleinactive {
+  border: none;
+  border-radius: unset;
+}
+.activitystream_block dd, dd.userprof_moduleinactive {
+  background: #a7a9ac;
+}
+.memberprofiletabunder, #activity_tab_container > div {
+  background-color: #7cc244 !important;
+}
+.forumbit_post .foruminfo .forumdata .forumtitle a, .forumbit_nopost .forumbit_nopost .forumrow .forumtitle a, .threadbit .title
+{
+  color: #333333;
+  font-family: CenturyGothicBold;
+  font-size: 14px;
+}
+.forumbit_post .foruminfo .forumdata .forumtitle, .forumbit_nopost .forumbit_nopost .forumrow .forumtitle, .threadbit .title {
+  margin: 5px 0 5px 0;
+}
+.forumbit_nopost .forumbit_nopost .forumrow .forumdata, .forumbit_post .forumrow .forumdata {
+  font-size: 12px !important;
+}
+#forums .L1 a {
+    font-size: 16px !important;
+}
+#forums .L1 .forumdescription a {
+  font-size: 12px !important;
+}
+.forumbit_post .forumactionlinks li {
+  display: none;
+}
+#forums .L1 p.lastposttitle a.threadtitle, #forums .L1 div.lastpostby, #forums .L1 div.lastpostby a, #forums .L1 p.lastpostdate, #forums .L1 span {
+    font-size: 13px !important;
+    line-height: 16px;
+    text-align: left;
+}
+.above_body
+{
+  background: none; 
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+  margin: 0px auto;
+  /* width: 1064px; */
+  width: 80%;
+  height: 175px;
+}
+.platform-list {
+  width: 100%;
+  float: right;
+}
+.platform-list.logged-in {
+  top: 38px;
+  position: relative;
+}
+.platform-list .social-item a {
+    background-color: transparent !important;
+    position: relative;
+    top: 65px;
+    padding: 5px;
+}
+.platform-list .social-item a.logged-in {
+    top: 411px;
+}
+.platform-list li.social-item {
+  display: inline;
+}
+.navbar
+{
+  background:none;
+  margin: 0px;
+  height:78px;
+  position: relative;
+  top: 25px;
+  /* right: 20px; */
+}
+.navbar a:hover
+{
+  background: #fff !important;
+  color:#333 !important;
+}
+#navtabs
+{
+  height: 35px;
+  padding:0px;
+  float: right;
+}
+.navtabs
+{
+  padding:0px;
+  background: none;
+  border: none;
+}
+.navtabs li {
+  border: none !important;
+}
+.navtabs > ul.floatcontainer li a, .navtabs > ul.floatcontainer li a.popupctrl {
+    color: #000;
+    font-size: 14px;
+    font-family: CenturyGothicBold;
+}
+.navtabs, .navtabs li a.navtab
+{
+    color: #000;
+    font-size: 14px;
+    height: 25px;
+    line-height: 2em;
+    padding: 5px 10px;
+    text-transform: uppercase;
+    border:none;
+    background: #FFF;
+
+}
+.navtabs li a.navtab:hover
+{
+  background: #ffcc03 !important;
+  color: #FFF !important;
+  opacity:1;
+  animation: opacityChange 1s;
+}
+.navtabs > ul.floatcontainer li:hover a.popupctrl {
+  background: #7cc244;
+}
+.navtabs > ul.floatcontainer li:hover a.popupctrl.active, .navtabs > ul.floatcontainer li a.popupctrl.active {
+  background: #7cc244;
+  border-color: #7cc244;
+}
+.navtabs .popupbody li {
+ border-color: #7cc244; 
+}
+.navtabs .popupbody {
+    border: 1px solid #7cc244;
+    background: #7cc244;
+    width: auto;
+}
+ @keyframes opacityChange
+{
+  from{opacity:0.7;}
+  to{opacity:1;}
+}
+
+@-moz-keyframes opacityChange /* Firefox */
+{
+  from{opacity:0.7;}
+  to{opacity:1;}
+}
+
+@-webkit-keyframes opacityChange /* Safari and Chrome */
+{
+  from{opacity:0.7;}
+  to{opacity:1;}
+}
+
+@-o-keyframes opacityChange /* Opera */
+{
+  from{opacity:0.7;}
+  to{opacity:1;}
+} 
+.navtabs li.selected a.navtab
+{
+  padding:5px 10px;
+  background: #7cc244;
+  color: #FFFFFF;
+  top:0px;
+  height:25px;
+}
+.navtabs li.selected
+{
+  height: 35px;
+    border: none;
+}
+.navtabs li.selected li a.popupctrl
+{
+}
+.navtabs ul
+{
+  top: 35px;
+  right: 80px;
+    line-height: 2em;
+    border-top: 5px solid #7cc244;
+    background-color: white;
+    /* left: 40px; */
+    border-radius: 0px;
+    /* width: 1024px; */
+    width: auto;
+}
+.navpopupmenu.popupmenu.nohovermenu .popupctrl, .groupcontrols .textcontrol, a.textcontrol  {
+    background: white !important;
+    padding: 5px !important;
+    font-family: CenturyGothic !important;
+}
+#usercp_content #threadlist .block {
+  margin: 0px;
+}
+.threadpagenav .navpopupmenu.popupmenu.nohovermenu, #threadlist .navpopupmenu.popupmenu.nohovermenu, #subscription_info .navpopupmenu.popupmenu.nohovermenu, .cp_content .navpopupmenu.popupmenu.nohovermenu {
+  top: 0px;
+}
+.threadpagenav .clear + div {
+    margin: 40px 0 0 0 !important;
+}
+
+.threadpagenav .pagination.popupmenu.nohovermenu + div + div, .pagination_bottom .pagination.popupmenu.nohovermenu + div + div {
+  margin: 0px !important;
+}
+
+.below_postlist {
+    display: block;
+    clear: both;
+    position: relative;
+    float: right;
+    margin-top: 0px;
+    margin-bottom: 0px; 
+    width: 100%;
+    background: white;
+    top: -46px;
+}
+
+.noinlinemod.below_postlist .navpopupmenu.popupmenu.nohovermenu {
+  top: -15px;
+}
+.cp_content #threadlist .navpopupmenu.popupmenu.nohovermenu {
+  top: -30px !important;
+}
+.pagination span a.popupctrl, .pagination span.selected a, .pagination span a {
+  font-family: CenturyGothic;
+  color: #000;
+  background: #fff;
+  padding: 1px 5px 1px 5px;
+  border: solid 1px #ffc20a;
+  font-size: 12px;
+}
+.pagination span.selected a {
+  background: #ffc20a;
+}
+.pagination span a:hover {
+  border: solid 1px #ffc20a;
+}
+.pagination span {
+  margin-bottom: 5px;
+}
+.pagination_bottom .clear + div {
+    margin:50px 0 0 0 !important;
+}
+#memberlist + #pagination_bottom {
+    margin-top: -35px;
+}
+.newcontent_textcontrol + #pagination_bottom {
+  margin-top: 40px;
+  margin-left: 10px;
+}
+.below_threadlist .threadpagenav {
+  background: #fff;
+  padding-bottom: 0;
+  margin-top: 0px;
+}
+.navpopupmenu.popupmenu.nohovermenu {
+  margin: 0;
+  padding: 0 10px 0 0;
+  top: -20px !important;
+  float: right;
+}
+.above_postlist, #above_postlist, .above_threadlist {
+  margin-top: 0;
+  margin-left: -5px;
+  height: 0px;
+}
+.above_threadlist .threadpagenav {
+  bottom: 0px;
+  top: 20px;
+  width: 60%;
+}
+.above_threadlist .newcontent_textcontrol {
+  top: 65px;
+  left: 15px;
+}
+.below_threadlist .newcontent_textcontrol {
+  /*top: -40px;*/
+  left: 15px;
+}
+.above_postlist .newcontent_textcontrol {
+  margin-top: 35px;
+  margin-left: 15px;
+}
+.below_threadlist .threadpagenav .pagination {
+  margin-right: 50px;
+  margin-left: 15px;
+  float: left;
+  margin-top: 50px;
+}
+.noinlinemod.below_postlist .newcontent_textcontrol{
+  top: 25px;
+  left: 10px;
+}
+.below_postlist .newcontent_textcontrol {
+    top: 10px;
+    left: 10px;
+}
+.postlistfoot #inlinemod_formctrls.popupmenu {
+  z-index: 1;
+  right: 10px;
+}
+.calendar select, .calendar input, .calendar .textcontrol, #calendar_main .weekcontrols .textcontrol {
+    border: none;
+    border-radius: 0;
+    padding: 3px !important;
+    background: white;
+    font-family: CenturyGothic;
+    border: none !important;
+}
+
+.calendar input, .calendar .textcontrol, #calendar_main .weekcontrols .textcontrol  {
+padding: 5px !important;
+}
+.calendar {
+  margin: 0px;
+}
+.popupgroup#calendarpicker {
+  background: white;
+  padding: 5px;
+  margin-top: 15px;
+}
+#calendar_main .weekcontrols {
+  margin-top: 2px;
+}
+.postbitlegacy .postfoot .textcontrols a.newreply, .postbit .postfoot .textcontrols a.newreply, .postbitlegacy .postfoot .textcontrols a.newreply:hover, .postbit .postfoot .textcontrols a.newreply:hover {
+    background: #ffc20a;
+    padding: 4px;
+    color: #FFF;
+    font-family: CenturyGothic;
+}
+.postbitlegacy .title {
+  border-bottom: 2px solid #ffc20a;
+}
+.popupgroup#calendarpicker .popupmenu a {
+  padding-right: 20px;
+}
+#above_reminders .forumdisplaypopups.popupgroup {
+  top: -35px;
+  position: relative;
+}
+.postbitlegacy .postdetails, .eventbit .eventdetails, .postbitlegacy .userinfo {
+  background: #fff;
+}
+.postbitlegacy .postfoot .textcontrols {
+  border-top: 1px solid #e8eaeb;
+  background: #e9e9e9;
+}
+.thread_controls.toolsmenu, .above_threadlist_controls.toolsmenu {
+  background: #fff;
+  border: none;
+  height: 25px;
+  margin: 0 0 5px 0;
+  padding-top: 15px;
+}
+.above_threadlist_controls {
+  margin: 0px;
+}
+
+.toolsmenu ul {
+  padding: 0;
+}
+.pagination_top  {
+  top: 10px;
+}
+.postbit, .postbitlegacy, .eventbit {
+  border: none;
+}
+.postbit .posthead, .postbitlegacy .posthead, .eventbit .eventhead {
+    background: #7cc244;
+    border: none;
+    margin: 0px;
+}
+.postbitlegacy .posthead .postdate, .posthead .nodecontrols a, .postbitlegacy .posthead .time  {
+  font-family: CenturyGothic !important;
+  font-size: 14px;
+}
+dl.tabslight {
+  border-bottom: none;
+  margin: 0px;
+  margin-top: 15px;
+  padding-left: 0px;
+}
+.globalsearch {
+    position: absolute;
+    width: auto;
+    right: 20px;
+    top: -95px;
+    float: right;
+    clear: left;
+    text-align: right;
+    line-height: 1.0em;
+    display: block;
+}
+.globalsearch .buttoncontainer
+{
+  height: 35px;
+  border: none;
+  width: auto;
+}
+.globalsearch .buttoncontainer span
+{
+  background: #7cc244;
+  height: 20px;
+  border: none;
+  padding: 5px;
+}
+.globalsearch .textboxcontainer span
+{
+    height:30px;
+    width:auto;
+  border: none;
+  PADDING: 0px;
+}
+.globalsearch .textboxcontainer {
+    display: inline-block;
+    float: left;
+    height: 20px;
+    text-align: center;
+    border:none;
+}
+.globalsearch input.textbox
+{
+    height: 20px;
+    border-radius: 0px;
+    border: none;
+    width: 200px;
+    padding: 5px;
+}
+.navbar_advanced_search {
+  position: absolute;
+    color: white !important;
+    top: 30px;
+    width: 100%;
+    right: -20px;
+    font-family: CenturyGothicBold;
+}
+.breadcrumb
+{
+  background: #ffffff;
+  padding: 15px 0px 9px 25px;
+  /* width: 999px; */
+}
+.forumfoot {
+  right: 10px;
+}
+.breadcrumb a, .breadcrumb
+{
+  color: #000 !important;
+}
+#usercp_content .textpad {
+  padding-right: 10px;
+}
+.forumbit_nopost .forumrowdata {
+  display:none;
+}
+.notices, .notices li {
+  margin: 0px;
+}
+#pagetitle {
+  background: #FFF;
+}
+#pagetitle h1 {
+  padding: 5px 10px 5px 10px;
+}
+#pagetitle .description {
+  padding: 0 10px 5px 10px;
+  width: 45%;
+}
+#searchtypeswitcher li a:hover, #searchtypeswitcher li.selected a:hover {
+  background:#E65100!important;
+}
+#searchtypeswitcher li.selected a {
+  background:#ffc20a!important;
+  border-radius: 0;
+}
+#searchtypeswitcher li a {
+  background:#a7a9ac!important;
+  border-radius: 0;
+}
+#searchtypeswitcher {
+    border-bottom: 4px solid #7cc244;
+    margin-top: 5px;
+}
+.forumhead {
+  background: #7cc244 !important;
+  border: none !important;
+}
+.forumhead + .childforum .L2:first-child .forumrow, .forumhead + .L2 .forumrow
+{
+  background: #FFFFFF;
+}
+.forumbit_nopost .forumbit_nopost .forumrow, .forumbit_post .forumrow {
+  border: none;
+}
+.forumbit_post .forumrow, .forumbit_nopost .forumhead, .forumbit_nopost .forumrow, .forumbit_post .forumhead, .forumbits .forumhead
+{
+  box-shadow: 0 0 0 0;
+}
+.forumhead {
+    background: #000;
+    border: 1px solid #999999;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    clear: both;
+    color: #333333;
+    float: left;
+    margin-top: 8px;
+    padding: 0px;
+    width: 100%;
+}
+.forumbit_nopost .subforumdescription
+{
+  background: #d60202;
+  color:#fff;
+}
+h2 span.forumthreadpost
+{
+  width: 15%;
+}
+#charnav {
+  background: #FFF;
+  border: none;
+  margin-bottom: 0px;
+  border-radius: 0px;
+}
+#charnav dd a:hover {
+  background: none;
+  color: #cedfeb;
+}
+#above_memberlist.floatcontainer {
+  background: #FFF;
+  padding: 8px 8px 0 8px;
+}
+#below_buddylist_pagenav {
+  float: right;
+  top: -45px;
+  position: relative;
+  right: 5px;
+  margin-bottom: 0px;
+}
+.newcontent_textcontrol {
+    background: #7cc244;
+    border: none;
+    border-radius:0px;
+    box-shadow: 0 0px 0px #000000;
+    clear: right;
+    color: #333;
+    display: block;
+    float: left;
+    padding: 4px 15px;
+}
+.threadbit .nonsticky, .threadbit .discussionrow
+{
+  background: none;
+}
+.threadbit .alt
+{
+  background: none;
+}
+.popupbody li > a:hover, .popupbody li > label:hover
+{
+  background: #F0F0F0;
+}
+.toplinks ul.isuser .notifications .popupbody li a:hover
+{
+  background: #F0F0F0;
+}
+.threadbit.imod_highlight .deleted, .threadbit.imod_highlight .sticky, .threadbit.imod_highlight .nonsticky, .threadbit.imod_highlight .discussionrow, .threadbit.imod_highlight .alt, .threadbit.imod_highlight .ignored
+{
+  background: #F0F0F0;
+}
+.threadlisthead, h2.searchlisthead, #forum_icon_legend h5 {
+  background:  #7cc244 !important;
+  font-size: 14px;
+  box-shadow: 0 0 0 0;
+  border: none;
+}
+.threadlist {
+  background: #FFFFFF;
+}
+.threadtitle {
+  color: #FFF !important;
+}
+a.threadtitle, .threadtitle .prefix.understate {
+  color: #333 !important;
+}
+/* Removing Shadows */
+.threadbit, .threadlisthead, .forum_info .blockbody, .forum_info .blockhead, #sidebar_container.member_summary, .threadbit.attachments
+{
+  box-shadow: 0 0 0 0;
+  border-radius: 0 !important;
+  border: none;
+  border-bottom: 1px solid #b6b8ba;
+  background: #FFF;
+}
+.threadbit .sticky {
+  border: none;
+}
+.threadbit .nonsticky, .threadbit .deleted, .threadbit .discussionrow, .threadbit .ignored {
+  border:none;
+}
+.threadbit .threadstatus {
+  background-size: 40px;
+}
+.forum_info .blockhead
+{
+  background: #ccc;
+  color: #FFF;
+  border: none;
+}
+#sidebar_container > ul
+{
+  background: rgba(0,0,0, 0.8);
+  box-shadow: 0 0 0 0;
+
+}
+.moduleinactive_bg, .member_content #sidebar_container div.block, #sidebar_container .underblock, #sidebar_container.member_summary, #activity_tab_container > div
+{
+  background: rgba(0,0,0, 0.8);
+}
+#sidebar_container .blocksubhead
+{
+  color: #fff;
+}
+.activitystream_block dd, dd.userprof_moduleinactive
+{
+  background: #ccc;
+}
+.wgo_block 
+{
+  box-shadow: 0 0 0 0;
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  display: block;
+  margin-bottom: 10px;
+  margin-top: 15px;
+}
+.blockhead
+{
+  border: none;
+  box-shadow: 0 0 0 0;
+  font-size: 16px;
+  background: #7cc244 !important;
+  border-radius: 0px !important;
+}
+#usercp_nav .blockbody {
+  border: none;
+}
+.faqblock .blockbody {
+  border: none;
+}
+.blockbody ul.blockrow.faqlinks.faqlinks li {
+    padding: 2px;
+}
+.wgo_block .blockhead {
+    background: #7cc244 !important;
+    color: #FFF;
+    font-size: 16px;
+    border:none;
+}
+.wgo_block .blocksubhead {
+  font-size: 14px;
+    font-family: CenturyGothicBold;
+}
+.wgo_block a {
+  color: #5da9e3 !important;
+}
+.blockbody.settings_form_border {
+  border: none;
+}
+.blockbody.formcontrols {
+    border: none;
+    padding: 10px;
+}
+.blockrow.permissions.formcontrols, .floatcontainer #forum_icon_legend {
+  background: #fff;
+  border: none;
+}
+#usercp_nav .blockrow * a:hover {
+  color: #000 !important;
+}
+.footer a, .footer a:hover, .wgo_block a:hover, .navlinks a, .navlinks a:hover, .navbar_advanced_search a, .navbar_advanced_search a:hover, .below_body a, .below_body a:hover, .lastposttitle a:hover, .threadbit .title, .memberaction.popupmenu a
+{
+  color: #333333 !important;
+}
+.footer
+{
+  box-shadow: 0 0 0 0;
+}
+.below_body
+{
+  background: url(images/grow/bg/grow_bg_footer.png) bottom no-repeat;
+  position: static;
+  /* margin-top: -570px; */
+  background-size: 100%;
+  z-index: -1;
+}
+.noinlinemod.below_postlist {
+  background: #fff;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.navpopupmenu {
+  top: -35px;
+  float: left;
+  text-align: left;
+}
+.navpopupmenu.popupmenu.nohovermenu a.textcontrol {
+    background: white;
+    padding: 5px;
+    font-family: CenturyGothic;
+}
+.body_wrapper .navlinks{
+  margin-top: 15px;
+  background: #fff;
+  border: none;
+  position: relative;
+/*  z-index: 1;*/
+}
+.below_postlist .pagination_bottom .pagination {
+  position: relative;
+  top: 13px;
+  left: 5px;
+  margin-bottom: 1em;
+  margin-top: 1em;
+  float: left;
+}
+
+#below_postlist .pagination_bottom .navpopupmenu.popupmenu.nohovermenu {
+  top: 55px !important;
+}
+.pagination span.prev_next a, .pagination span.first_last a {
+  top: -3px;
+}
+#pagination_bottom.pagination_bottom .navpopupmenu.popupmenu.nohovermenu{
+  top: -7px !important;
+}
+.thread_info.block h4.collapse.blockhead.options_correct, .thread_info h4 {
+    border: none;
+    font-family: CenturyGothic;
+    box-shadow: none;
+
+}
+.thread_info .blockbody, .thread_info h4 {
+  box-shadow: none;
+}
+.footer_time, .below_body .time,.shade.footer_copyright, .shade.footer_morecopyright, .shade.footer_morecopyright a {
+  color: #ffffff !important;
+}
+.footer_select select {
+  border-radius: 0;
+  background: #eaebeb;
+  border: none;
+  padding: 8px;
+  font-size: 14px;
+}
+.blockfoot, .blocksubfoot {
+  border: none;
+  background: #ffffff;
+  height: 50px;
+  padding-left: 10px;
+}
+#pagination_bottom {
+  margin-top: -10px;
+  margin-left: 10px;
+}
+.block {
+  margin: 5px 0 5px 0;
+  position: relative;
+  z-index: 1px;
+}
+.formcontrols input[type="text"], .formcontrols input[type="password"], .formcontrols input[type="email"], .actionbuttons input[type="text"], .actionbuttons input[type="password"] {
+  border-radius: 0px;
+  width: 60%;
+  padding: 7px !important;
+  border-color: #5da9e3;
+}
+.formcontrols textarea {
+  border-radius: 0px;
+}
+.formcontrols .blockrow .primary {
+  width: 60%;
+}
+.formcontrols select {
+  border-radius: 0px;
+  padding: 5px !important;
+  border-color: #5da9e3;
+}
+.actionbuttons input[type="submit"], .actionbuttons input[type="reset"], .formcontrols input[type="submit"], .formcontrols input[type="reset"] {
+  background: #7cc244 !important;
+  border: none !important;
+  padding: 4px !important;
+  font-size: 12px !important;
+  margin: 2px;
+}
+#wgo_legend {
+    display: none;
+}
+.footer_links {
+  margin-top: 10px;
+}
+.footer {
+  border: none;
+  display: none;
+}
+#footer_copyright {
+  display: none;
+}
+.footer .link {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: inline-table;
+}
+.below_body .link li:nth-child(1) {
+    border-left: none;
+}
+.below_body .link li {
+    padding: 0 0 0 10px;
+    border-left: 1px solid #000;
+    display: inline;
+}
+.below_body .link li a { 
+    color: #ffffff !important;
+}
+.below_body .footer_wrapper {
+    clear: both;
+    padding-top: 32%;
+    padding-bottom: 2%;
+}
+.footer_links {
+  text-align: center;
+}
+
+/*
+     FILE ARCHIVED ON 04:19:03 Dec 08, 2019 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 20:53:46 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.414
+  load_resource: 215.147 (2)
+  PetaboxLoader3.resolve: 113.293 (2)
+  PetaboxLoader3.datanode: 68.096 (2)
+  revisit.resolve: 87.22
+*/

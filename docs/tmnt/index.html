@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="tmnt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TMNT Update · GrowKit Docs</title>
+<meta name="description" content="The cancelled Teenage Mutant Ninja Turtles collaboration, and what became of it.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">TMNT Update</h1>
+<p class="wk-sub">Cut content</p>
+
+<aside class="infobox">
+<img class="infobox-img px" src="../../assets/docs/tmnt/morphs.png" alt="The five morphs as released: space dog, badger, mouse, pig and rabbit">
+<p class="infobox-caption">TMNT Update</p>
+<dl>
+<dt>Code added</dt><dd>v3.74 (October 2021)</dd>
+<dt>Partner</dt><dd>Nickelodeon</dd>
+<dt>Status</dt><dd>Cancelled; items released in the Aliens update (14 November 2021)</dd>
+<dt>Items</dt><dd>10928–11072</dd>
+<dt>Weather</dt><dd><code>WEATHER_TYPE_TMNT_CITY</code> (57)</dd>
+</dl>
+<ul>
+<li>This update has unused items.</li>
+<li>This update has an unused weather.</li>
+<li>This update has renamed content.</li>
+</ul>
+</aside>
+
+<p>A cancelled Teenage Mutant Ninja Turtles collaboration with Nickelodeon, added to the client in October 2021: the five heroes as transformations with their own weapons and punches, five villains to fight, the turtles' vehicles and a city weather.</p>
+<p>The finished items came out a month later in the <b>Aliens</b> update (14 November 2021) under new names: the turtles became space animals, the Party Wagon an "Alien Recon Wagon", the Technodrome a "Space Rover". The villains, their superpowers, the Foot Cruiser, the TMNT World Lock, the pod parts, the takeaway door and the weather never came out. Nickelodeon's next collaboration was Star Trek: Prodigy (2022).</p>
+
+<h2 id="morphs">The turtle morphs</h2>
+<p>Each of the five weapons turns its wearer into a character: the Growtopian is hidden and a 64×64 sprite from <code>game/nk_trut.rttex</code> is drawn instead, with its own animations, an animal-shaped punch and a respawn effect. The plan had Leonardo, Raphael, Michelangelo, Donatello and Splinter; v3.76 shipped the space animals on the same rows.</p>
+<div class="pve-player">
+<canvas id="tmnt_morph" width="384" height="256" aria-label="Morph animation"></canvas>
+<div class="pve-controls" role="group" aria-label="Morph controls">
+<label>Character <select id="tmnt_morph_hero">
+<option value="leo">Leonardo: Space Dog</option>
+<option value="raph">Raphael: Space Badger</option>
+<option value="mikey">Michelangelo: Space Mouse</option>
+<option value="donnie">Donatello: Space Pig</option>
+<option value="splinter">Splinter: Space Rabbit</option>
+</select></label>
+<span class="version-tabs" role="group" aria-label="Animation" id="tmnt_morph_anim"></span>
+<label class="check"><input type="checkbox" id="tmnt_morph_flip"> Facing left</label>
+</div>
+</div>
+<p class="notice">Frames, order and timing are the client's (<code>TurtleAnimation</code>, read from the v4.03 library); the sprites are the released v3.76 art. The client draws the weapon in the hand on top of the morph and flips the sprite when facing left.</p>
+
+<h3 id="morphs-classes">Classes</h3>
+<p>One render object serves all five weapons, <code>MysticTonfaRenderObject(eItemID)</code>; in v3.74–v4.13 its methods carry the TMNT names. <code>InitializeTurtleConfig</code> picks the character by item ID and puts together four parts, each nested in the character's class:</p>
+<table class="wikitable tmnt-items">
+<thead><tr><th>Item</th><th>Character class</th><th>Transformation</th><th>Hand item</th><th>Punch</th><th>Respawn</th></tr></thead>
+<tbody>
+<tr><td>10956</td><td><code>TMNTLeo</code></td><td><code>TurtleAnimation&lt;4&gt;</code></td><td><code>Ninjato</code></td><td><code>DogPunch</code></td><td><code>Respawn</code></td></tr>
+<tr><td>10952</td><td><code>TMNTRaphael</code></td><td><code>TurtleAnimation&lt;0&gt;</code></td><td><code>Tonfa</code></td><td><code>BadgerPunch</code></td><td><code>Respawn</code></td></tr>
+<tr><td>10954</td><td><code>TMNTMikey</code></td><td><code>TurtleAnimation&lt;2&gt;</code></td><td><code>Nunchucks</code></td><td><code>MousePunch</code></td><td><code>Respawn</code></td></tr>
+<tr><td>10958</td><td><code>TMNTDonnie</code></td><td><code>TurtleAnimation&lt;6&gt;</code></td><td><code>Staff</code></td><td><code>PigPunch</code></td><td><code>Respawn</code></td></tr>
+<tr><td>10960</td><td><code>TMNTSplinter</code></td><td><code>SplinterAnimation&lt;8&gt;</code></td><td><code>Cane</code></td><td><code>RabbitPunch</code></td><td><code>Respawn</code></td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Transformation</strong> (<code>GetTransformation</code>): a <code>TurtleAnimation&lt;row, frame rate&gt;</code>. The row is the character's first row in <code>nk_trut</code>; the frame lists are <code>GetIdleFrames</code>, <code>GetWalkFrames</code>, <code>GetPunchFrames</code>, <code>GetJumpUpFrames</code>, <code>GetJumpDownFrames</code>, and <code>AppearanceTimeMs</code> (0.8) is how long the change takes. <code>MysticTonfaRenderObject::State</code> tracks it (<code>IsTransformed</code>, <code>IsTransforming</code>, <code>ShouldHideAvatar</code>); <code>ToggleReplacementFlags</code> and <code>GetTransformedCharFlag2019</code> hide the Growtopian's own body parts.</li>
+<li><strong>Hand item</strong> (<code>HandItemImpl</code>): the weapon drawn in the hand. <code>GetFrontFrame</code> is the item's own cell in <code>player_cosmetics2.rttex</code>, which is how each weapon is tied to its character; <code>GetBackFrame</code> is a second piece behind the body, used only by Splinter's cane. Also <code>GetFrontOffset</code>, <code>GetArmOffset</code>, <code>GetItemAngleOffset</code>, <code>GetMannequinArmAngle</code> and <code>DrawHandOverItem</code>.</li>
+<li><strong>Punch</strong> (<code>PunchImpl</code>): <code>GetPunchType</code>, <code>GetParticleType</code> (the animal-shaped effect), <code>GetFireSpot</code> and <code>GetTransformedFireSpotOffset</code> for where it leaves the hand; <code>OnPunchStart</code>, <code>UpdatePunch</code>.</li>
+<li><strong>Respawn</strong>: <code>GetRespawnParticles</code>, the burst drawn when the player comes back.</li>
+</ul>
+<table class="wikitable tmnt-items">
+<thead><tr><th>Character</th><th>Rows</th><th>Weapon cell (front / back)</th><th>Weapon offset</th><th>Punch type</th><th>Punch particle</th><th>Frame time</th></tr></thead>
+<tbody>
+<tr><td>Leonardo</td><td>4, 5</td><td>14, 2 / none</td><td>1, 0</td><td>213</td><td>the default (DogPunch has none of its own)</td><td>100 ms</td></tr>
+<tr><td>Raphael</td><td>0, 1</td><td>11, 1 / none</td><td>1, 0</td><td>207</td><td>1005</td><td>100 ms</td></tr>
+<tr><td>Michelangelo</td><td>2, 3</td><td>11, 2 / none</td><td>2, −2</td><td>215</td><td>1001</td><td>100 ms</td></tr>
+<tr><td>Donatello</td><td>6, 7</td><td>14, 8 / none</td><td>8, −2</td><td>214</td><td>806</td><td>100 ms</td></tr>
+<tr><td>Splinter</td><td>8, 9</td><td>13, 3 / 14, 3</td><td>1, −2</td><td>212</td><td>1004</td><td>200 ms standing, 50 ms walking or punching, 100 ms otherwise (<code>TMNTSplinter::GetFrameRate</code>)</td></tr>
+</tbody>
+</table>
+<p class="notice">Every character's frames: idle is a 36-frame loop over columns 0–7 of its first row; walk is columns 8–13 then 11; jump up is column 14 and jump down column 15; punch is columns 0, 1, 0, 2 of its second row. Columns 3 and 4 of the second row are the character's icon and its respawn burst.</p>
+
+<h3 id="morphs-others">Vehicles and pets</h3>
+<ul>
+<li><code>TMNTPartyWagonRenderObject</code>: a mount that replaces body parts (<code>NeedRenderOverride</code>), with its own punch position and clothing particles.</li>
+<li><code>TinyTechnodromeRenderObject</code>: a pet with its own punch (<code>OnPunchStart</code>, <code>UpdatePunch</code>, <code>SetPunchParticle</code>) and a <code>State</code>.</li>
+<li><code>MouserRenderObject</code> with <code>MouserRenderData</code>, <code>TurtleBlimpRenderObject</code> (drawn through <code>PetRendererRender</code>), and in the Windows symbols <code>ChannelNewsVanRenderObject</code>: pets that follow the player.</li>
+</ul>
+
+<h2 id="weather">TMNT City weather</h2>
+<p>The weather list has a slot for the update, <code>WEATHER_TYPE_TMNT_CITY</code> = 57, between <code>WEATHER_TYPE_ANZU</code> (56) and <code>WEATHER_TYPE_RAD_CITY</code> (58). It is still in the Windows symbols in 2026, but it was never built:</p>
+<ul>
+<li><code>WorldRenderer::ForceBackground</code> (v4.03), which creates a world's background from its weather number, sends 57 to its default case, <code>Background_Default</code>.</li>
+<li>Weather 58 creates <code>Background_RadicalCity</code> (from v3.87) and Star Trek's 61 creates <code>Background_Protostar</code>.</li>
+<li>No class, texture or string for a TMNT city exists in any client in the archive. The city items of the Aliens update (subway, storm drain, street clock, pizza sign) are the closest that came out.</li>
+</ul>
+
+<h2 id="items">Items</h2>
+<p>All in one ID block, 10928–11072. "Today" is the current items.dat name.</p>
+<h3 id="items-heroes">The characters' weapons</h3>
+<table class="wikitable tmnt-items">
+<thead><tr><th>ID</th><th>Client name</th><th>Character</th><th>Today</th></tr></thead>
+<tbody>
+<tr data-id="10956"><td>10956</td><td><code>MYSTIC_ODACHI</code></td><td>Leonardo</td><td data-name></td></tr>
+<tr data-id="10952"><td>10952</td><td><code>MYSTIC_TONFA</code></td><td>Raphael</td><td data-name></td></tr>
+<tr data-id="10954"><td>10954</td><td><code>MYSTIC_KASARI_FUNDO</code></td><td>Michelangelo</td><td data-name></td></tr>
+<tr data-id="10958"><td>10958</td><td><code>MYSTIC_TECH_BO</code></td><td>Donatello</td><td data-name></td></tr>
+<tr data-id="10960"><td>10960</td><td><code>MYSTIC_BASEBALL_BAT</code></td><td>Splinter</td><td data-name></td></tr>
+</tbody>
+</table>
+<h3 id="items-vehicles">Vehicles and pets</h3>
+<table class="wikitable tmnt-items">
+<thead><tr><th>ID</th><th>Client name</th><th>Drawn by</th><th>Today</th></tr></thead>
+<tbody>
+<tr data-id="10990"><td>10990</td><td><code>TMNT_PARTY_WAGON</code></td><td><code>TMNTPartyWagonRenderObject</code></td><td data-name></td></tr>
+<tr data-id="10996"><td>10996</td><td><code>TMNT_TINY_TECHNODROME</code></td><td><code>TinyTechnodromeRenderObject</code></td><td data-name></td></tr>
+<tr data-id="10994"><td>10994</td><td><code>TMNT_MOUSER</code></td><td><code>MouserRenderObject</code></td><td data-name></td></tr>
+<tr data-id="10998"><td>10998</td><td><code>TMNT_TURTLE_BLIMP</code></td><td><code>TurtleBlimpRenderObject</code></td><td data-name></td></tr>
+<tr data-id="11000"><td>11000</td><td><code>TMNT_NEWS_VAN</code></td><td><code>ChannelNewsVanRenderObject</code> (Windows symbols)</td><td data-name></td></tr>
+<tr data-id="10992"><td>10992</td><td><code>TMNT_FOOT_CRUISER</code></td><td>no render code found</td><td data-name></td></tr>
+</tbody>
+</table>
+<h3 id="items-villains">Crime fighting: villains and superpowers</h3>
+<p>Built on the existing crime fighting items (Burglar, Crimewave, villain portraits, superpowers). None came out.</p>
+<table class="wikitable tmnt-items">
+<thead><tr><th>ID</th><th>Client name</th><th>Planned (Iceberg Wiki)</th><th>Today</th></tr></thead>
+<tbody>
+<tr data-id="10928"><td>10928</td><td><code>TMNT_BURGLAR</code></td><td>Foot Soldier, the TMNT Burglar</td><td data-name></td></tr>
+<tr data-id="10930"><td>10930</td><td><code>TMNT_CRIMEWAVE</code></td><td>Foot Clan Wave, from the store</td><td data-name></td></tr>
+<tr data-id="10932"><td>10932</td><td><code>TMNT_VILLAIN_KRANG</code></td><td>Villain Portrait - Krang</td><td data-name></td></tr>
+<tr data-id="10934"><td>10934</td><td><code>TMNT_VILLAIN_THE_SHREDDER</code></td><td>Villain Portrait - The Shredder</td><td data-name></td></tr>
+<tr data-id="10936"><td>10936</td><td><code>TMNT_VILLAIN_BEBOP</code></td><td>Villain Portrait - Bebop</td><td data-name></td></tr>
+<tr data-id="10938"><td>10938</td><td><code>TMNT_VILLAIN_ROCKSTEADY</code></td><td>Villain Portrait - Rocksteady</td><td data-name></td></tr>
+<tr data-id="10940"><td>10940</td><td><code>TMNT_VILLAIN_BAXTER_STOCKMAN</code></td><td>Villain Portrait - Baxter Stockman</td><td data-name></td></tr>
+<tr data-id="10942"><td>10942</td><td><code>SUPERPOWER_TECHNODROME_SMASH</code></td><td>Superpower from Krang</td><td data-name></td></tr>
+<tr data-id="10944"><td>10944</td><td><code>SUPERPOWER_KUROI_YOROI_ARMOR</code></td><td>Superpower from The Shredder</td><td data-name></td></tr>
+<tr data-id="10946"><td>10946</td><td><code>SUPERPOWER_BACONS_UP</code></td><td>Superpower from Bebop</td><td data-name></td></tr>
+<tr data-id="10948"><td>10948</td><td><code>SUPERPOWER_RHINO_CHARGE</code></td><td>Superpower from Rocksteady</td><td data-name></td></tr>
+<tr data-id="10950"><td>10950</td><td><code>SUPERPOWER_SOUPY_FLY</code></td><td>Superpower from Baxter Stockman</td><td data-name></td></tr>
+<tr data-id="11072"><td>11072</td><td><code>TMNT_WORLD_LOCK</code></td><td>A TMNT world lock</td><td data-name></td></tr>
+</tbody>
+</table>
+
+<h3 id="items-city">Pod parts and the takeaway door</h3>
+<p>Also never released: three parts of the Alien Landing Pod, and a door for the Takeaway Joint, whose building and roof did come out.</p>
+<table class="wikitable tmnt-items">
+<thead><tr><th>ID</th><th>Client name</th><th>Today</th></tr></thead>
+<tbody>
+<tr data-id="11400"><td>11400</td><td><code>POD_PART_1</code></td><td data-name></td></tr>
+<tr data-id="11402"><td>11402</td><td><code>POD_PART_2</code></td><td data-name></td></tr>
+<tr data-id="11404"><td>11404</td><td><code>POD_PART_3</code></td><td data-name></td></tr>
+<tr data-id="11432"><td>11432</td><td><code>TAKEAWAY_JOINT_DOOR</code></td><td data-name></td></tr>
+</tbody>
+</table>
+
+<h2 id="aliens">The Aliens update (November 2021)</h2>
+<p>"The Aliens Have Landed" (14 November 2021): Alien Landing Pods, found by harvesting trees with the Alien Scanner on, hold "a piece from the lost Growtopian City" or "something from an unknown Alien Civilization". It released the TMNT weapons and vehicles under new names, with new items made for it (11398–11452), many of them a city: subway, storm drains, sidewalks, a street clock, a takeaway and a pizza sign.</p>
+<table class="wikitable tmnt-items">
+<thead><tr><th>ID</th><th>Client name</th><th>Made for</th><th>Today</th></tr></thead>
+<tbody>
+<tr data-id="10956"><td>10956</td><td><code>MYSTIC_ODACHI</code></td><td>TMNT (Leonardo)</td><td data-name></td></tr>
+<tr data-id="10952"><td>10952</td><td><code>MYSTIC_TONFA</code></td><td>TMNT (Raphael)</td><td data-name></td></tr>
+<tr data-id="10954"><td>10954</td><td><code>MYSTIC_KASARI_FUNDO</code></td><td>TMNT (Michelangelo)</td><td data-name></td></tr>
+<tr data-id="10958"><td>10958</td><td><code>MYSTIC_TECH_BO</code></td><td>TMNT (Donatello)</td><td data-name></td></tr>
+<tr data-id="10960"><td>10960</td><td><code>MYSTIC_BASEBALL_BAT</code></td><td>TMNT (Splinter)</td><td data-name></td></tr>
+<tr data-id="10990"><td>10990</td><td><code>TMNT_PARTY_WAGON</code></td><td>TMNT</td><td data-name></td></tr>
+<tr data-id="10994"><td>10994</td><td><code>TMNT_MOUSER</code></td><td>TMNT</td><td data-name></td></tr>
+<tr data-id="10996"><td>10996</td><td><code>TMNT_TINY_TECHNODROME</code></td><td>TMNT</td><td data-name></td></tr>
+<tr data-id="10998"><td>10998</td><td><code>TMNT_TURTLE_BLIMP</code></td><td>TMNT</td><td data-name></td></tr>
+<tr data-id="11000"><td>11000</td><td><code>TMNT_NEWS_VAN</code></td><td>TMNT</td><td data-name></td></tr>
+<tr data-id="11406"><td>11406</td><td><code>ALIEN_SCANNER</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11398"><td>11398</td><td><code>POD_CHEST</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11408"><td>11408</td><td><code>SPACE_STATION_SIGN</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11410"><td>11410</td><td><code>GEOMETRIC_BENCH</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11412"><td>11412</td><td><code>SUBWAY_SIGN</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11414"><td>11414</td><td><code>SUBWAY_STAIRS</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11416"><td>11416</td><td><code>SUBWAY_WALL</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11418"><td>11418</td><td><code>STREET_SIDEWALK</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11420"><td>11420</td><td><code>STORM_DRAIN_COVER</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11422"><td>11422</td><td><code>TECHNO_GRASS</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11424"><td>11424</td><td><code>SPACE_CONVEYOR_BLOCK</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11426"><td>11426</td><td><code>GREETIGS_EATHLINGS_BLOCK</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11428"><td>11428</td><td><code>TAKEAWAY_JOINT</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11430"><td>11430</td><td><code>TAKEAWAY_JOINT_ROOF</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11434"><td>11434</td><td><code>STREET_CLOCK</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11444"><td>11444</td><td><code>PIZZA_SIGN</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11446"><td>11446</td><td><code>CITY_BENCH</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11448"><td>11448</td><td><code>SPACE_STOWAWAY_MASK</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11450"><td>11450</td><td><code>SPACE_STOWAWAY_SHIRT</code></td><td>Aliens</td><td data-name></td></tr>
+<tr data-id="11452"><td>11452</td><td><code>SPACE_STOWAWAY_PANTS</code></td><td>Aliens</td><td data-name></td></tr>
+</tbody>
+</table>
+
+<h2 id="stp">Star Trek: Prodigy instead</h2>
+<p>The Nickelodeon collaboration that did launch: Star Trek: Prodigy in v3.95 (June 2022), with its own items (<code>STP_*</code>, 12014–12330) and the <code>Background_Protostar</code> weather (<code>game/bg_stp_*.rttex</code>). No TMNT code was reused for it.</p>
+<p class="notice">The Iceberg Wiki calls the Star Trek update the Startopia update in places; the client's names are Protostar and STP.</p>
+
+<h2 id="timeline">Timeline</h2>
+<table class="wikitable">
+<thead><tr><th>Version</th><th>About</th><th>What appears</th></tr></thead>
+<tbody>
+<tr><td>v3.74</td><td>Oct 2021</td><td>The TMNT code: the five hero morphs (<a href="#morphs">below</a>), <code>TMNTPartyWagonRenderObject</code>, <code>TinyTechnodromeRenderObject</code>, <code>MouserRenderObject</code>, <code>TurtleBlimpRenderObject</code>, and <code>OnPunchStartTMNT</code>. The morph texture <code>game/nk_trut.rttex</code> ("nk" for Nickelodeon) ships, but empty: every pixel transparent, hidden ones included. The real art was left for later.</td></tr>
+<tr><td>v3.76</td><td>Nov 2021</td><td>The Aliens update: <code>interface/large/gui_event_banner_aliens.rttex</code>, and <code>nk_trut.rttex</code> now drawn as five space animals. The code keeps its TMNT names to this day.</td></tr>
+<tr><td>v3.87</td><td>Apr 2022</td><td><code>Background_RadicalCity</code>: weather 58, the one after TMNT City (57), gets its own background; TMNT City never does (<a href="#weather">below</a>).</td></tr>
+<tr><td>v3.95</td><td>Jun 2022</td><td>Star Trek: Prodigy: <code>Background_Protostar</code>, <code>game/bg_stp_*.rttex</code>, <code>DrednokChesplateRenderObject</code>; items 12014–12330 (<code>STP_*</code>).</td></tr>
+<tr><td>v4.13</td><td>Jan 2023</td><td>Last Android build with full symbol names; every TMNT class is still there.</td></tr>
+<tr><td>v4.18</td><td>Feb 2023</td><td>The client starts carrying its item enum names as strings, and with them every <code>ITEM_ID_TMNT_*</code> name.</td></tr>
+<tr><td>v5.61</td><td>Oct 2026</td><td>Still there: the class names of every TMNT class and <code>OnPunchStartTMNT</code>. The 2026 Windows client's debug symbols have the same classes, the render object now named <code>MysticTonfaRenderObject</code> (with <code>InitializeTurtleConfig</code>), <code>ChannelNewsVanRenderObject</code>, and <code>WEATHER_TYPE_TMNT_CITY</code>.</td></tr>
+</tbody>
+</table>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>The client's item enum (<code>eItemID</code>) and the Windows client's debug symbols (2026).</li>
+<li>The strings and symbol names of every Android client from Google Play.</li>
+<li>The v4.03 Android library, read and run in an emulator for the animation data.</li>
+<li>The macOS clients v3.74–v5.27, which keep the TMNT class names (<code>TMNTLeo</code>, <code>TMNTSplinter::GetFrameRate</code>, <code>OnPunchStartTMNT</code>) and add nothing more.</li>
+<li>The iOS app archive for textures and dates (dates are when a build appeared, so approximate), and the public items.dat for today's names.</li>
+<li>What each item was for, where the client doesn't say: <a href="https://growtopia-iceberg.fandom.com/wiki/TMNT_Update" rel="noopener">Growtopia's Iceberg Wiki</a>; the Aliens item list: the <a href="https://growtopia.fandom.com/wiki/Update:Aliens/2021" rel="noopener">Growtopia Wiki</a>.</li>
+</ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../null-items/">Null Items</a><a href="../removed-features/">Removed Features</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/item-icons.js"></script>
+<script src="../../assets/js/docs-tmnt.js"></script>
+</body>
+</html>

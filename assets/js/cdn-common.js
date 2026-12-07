@@ -86,9 +86,18 @@ const CDN = {
   url(id, folder, name) {
     return `${this.map.cdn}${id}/${folder}/${name}`;
   },
+  // cdn.growtopiagame.com is an S3 bucket whose certificate does not cover that name, and browsers turn http into https,
+  // so links go to the same bucket through Amazon's own address, which has a valid certificate.
+  download(url) {
+    return url.replace(/^https?:\/\/cdn\.growtopiagame\.com\//, "https://s3.eu-west-1.amazonaws.com/cdn.growtopiagame.com/");
+  },
   // The CDN sends no CORS headers, so the pages read files through the site's relay.
   relay(id, folder, name) {
-    return `${GK.root}api/cdn.php?path=${encodeURIComponent(`0098/${id}/${folder}/${name}`)}`;
+    const path = encodeURIComponent(`0098/${id}/${folder}/${name}`);
+    if (location.hostname.endsWith(".github.io")) {
+      return GK.cdnRelay ? `${GK.cdnRelay}?path=${path}` : "";  // "" until the Worker is deployed
+    }
+    return `${GK.root}api/cdn.php?path=${path}`;
   },
   // Re-renders ask for the same files again, so the last fetches are kept in memory.
   memo: new Map(),
@@ -107,7 +116,9 @@ const CDN = {
     return p;
   },
   async fetchFresh(id, folder, name) {
-    const res = await fetch(this.relay(id, folder, name));
+    const url = this.relay(id, folder, name);
+    if (!url) throw new Error("previews of the CDN's copies aren't set up on this site yet");
+    const res = await fetch(url);
     if (!res.ok) throw new Error(`the CDN answered ${res.status}`);
     const bytes = new Uint8Array(await res.arrayBuffer());
     // A server without PHP hands back the relay's source instead of running it.

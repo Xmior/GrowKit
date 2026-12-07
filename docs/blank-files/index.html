@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="blank-files">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blank Files · GrowKit Docs</title>
+<meta name="description" content="Textures that have been empty since they first appeared, and what they were for.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Blank Files</h1>
+<p class="wk-sub">Cut content</p>
+<p>Textures that have shipped with no visible pixel since they first appeared: every copy in every Android, iOS and macOS build and every CDN cache is the same fully transparent file, with nothing hidden under the transparency (every pixel is transparent white).</p>
+<p>Some are blank on purpose, some wait for art from the file server, and some are pieces of something that was dropped. What each is for comes from the client: the code that loads it, or the items whose <code>extra_file</code> makes the client download it.</p>
+
+<h2 id="dropped">Pieces of something dropped</h2>
+<table class="wikitable blank-table">
+<thead><tr><th>File</th><th>Since</th><th>What it was</th></tr></thead>
+<tbody>
+<tr><td><code>game/pets/p_oats.rttex</code></td><td>v2.89</td><td>The <code>extra_file</code> of item 7654, <strong>Thor's Chariot</strong>. Thor's chariot is pulled by two goats, so "oats" is most likely "goats": a pet sprite for the goats that never got drawn. It came with the first textures of the <code>game/pets/</code> folder, next to the mutton (sheep) pets.</td></tr>
+<tr><td><code>game/bg_im_behindforeground1</code>, <code>behindforeground2</code>, <code>foreground1</code>, <code>mountain</code>, <code>statue</code>, <code>volcano</code></td><td>v4.52</td><td>Layers of <code>Background_FenyxLock</code>, the weather of the Immortals Fenyx Rising collaboration ("im" for Immortals). The class only names the other ten <code>bg_im_*</code> layers (sky, clouds, fog, hill, corners, small temple, foreground 2 and 3), which the Fenyx items download as their <code>extra_file</code>; these six are never named in the code, so they were layers taken out of the design (a mountain, a volcano, a statue and foregrounds).</td></tr>
+<tr><td><code>game/pets/p_sweetcorn_beta.rttex</code></td><td>iOS v4.66</td><td>The beta-server copy of the Sweet Corn Pet (14816, <code>extra_file</code> <code>p_sweetcorn.rttex</code>); the normal copy has art, the beta one never did.</td></tr>
+<tr><td><code>interface/large/main_menu_bg_beta.rttex</code></td><td>iOS v4.23–v5.42</td><td>Beta copy of the main menu background below.</td></tr>
+</tbody>
+</table>
+
+<h2 id="server">Art from the file server</h2>
+<table class="wikitable blank-table">
+<thead><tr><th>File</th><th>Since</th><th>What it was</th></tr></thead>
+<tbody>
+<tr><td><code>game/pv_rwds.rttex</code>, <code>game/pv_rspdt2.rttex</code></td><td>v3.47</td><td>The PvE reward sprites and the second death and respawn sheet. The packages carry empty placeholders; the real art was only on the file server (see <a href="../pve/">PvE and Dungeons</a>).</td></tr>
+<tr><td><code>interface/large/main_menu_bg.rttex</code></td><td>v4.14</td><td>The main menu background. The client looks for <code>main_menu_bg</code> and <code>main_menu_bg_themed</code> (v4.14–v5.14); the themed one is downloaded through an item's <code>extra_file</code> (Turtle Block, 13286), so the packaged plain one stays empty.</td></tr>
+<tr><td><code>interface/ftue_buttons.rttex</code></td><td>v4.41</td><td>Buttons of the first-time player tutorial (FTUE). The code loads <code>interface/large/ftue_buttons.rttex</code>, which Lost Valentine (14248) downloads as its <code>extra_file</code>; the copy in <code>interface/</code> itself is an empty leftover.</td></tr>
+</tbody>
+</table>
+
+<h2 id="purpose">Blank on purpose</h2>
+<table class="wikitable blank-table">
+<thead><tr><th>File</th><th>Since</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><code>interface/large/btn_hit.rttex</code></td><td>v3.02</td><td>Loaded by <code>StorePopUpCreate</code>: an invisible button laid over a store pop-up, so it only needs a size, not a picture.</td></tr>
+<tr><td><code>interface/flags/00.rttex</code></td><td>v4.35</td><td>The flag beside a player's name is <code>interface/flags/&lt;country code&gt;.rttex</code> (<code>NetAvatar::RefreshFlag</code>); <code>00</code> is "no country", so nothing is drawn.</td></tr>
+</tbody>
+</table>
+
+<h2 id="coming">New and still empty</h2>
+<p>Empty in the newest builds; they may get art from the server with an update still to come, as <code>pv_rwds</code> did:</p>
+<table class="wikitable blank-table">
+<thead><tr><th>File</th><th>Since</th><th>What it may be</th></tr></thead>
+<tbody>
+<tr><td><code>game/pets/p_nevermore.rttex</code></td><td>v5.62</td><td>A pet; "Nevermore" is the raven's word in Poe's poem, so probably a raven pet.</td></tr>
+<tr><td><code>interface/large/gui_card_back.rttex</code></td><td>v5.62</td><td>The back of a card, for a card game screen.</td></tr>
+<tr><td><code>interface/large/gui_sales_man_bg.rttex</code>, <code>gui_sales_man_glow.rttex</code>, <code>gui_sales_man_icon.rttex</code></td><td>v5.62</td><td>A screen for Sales-Man, the trader you reach by telephone (53785).</td></tr>
+<tr><td><code>interface/large/gui_store_buy_button_banner.rttex</code>, <code>gui_store_buy_button_overlays1.rttex</code></td><td>v5.60</td><td>Parts of a new store buy button.</td></tr>
+</tbody>
+</table>
+
+<h2 id="sources">Sources</h2>
+<ul><li>Every texture whose copies have the same size in every CDN cache and the same content in every recorded app (Android, iOS, macOS).</li><li>Files only on the CDN, with no copy in an app, are not covered.</li></ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../null-items/">Null Items</a><a href="../removed-features/">Removed Features</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

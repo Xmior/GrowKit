@@ -18,7 +18,8 @@ const ItemIcons = (() => {
     return sheets.get(path);
   }
 
-  const sheetPath = (texture) => `assets/game/${String(texture).replace(/\.rttex$/i, ".png")}`;
+  const root = document.documentElement.dataset.root ?? "";
+  const sheetPath = (texture) => `${root}assets/game/${String(texture).replace(/\.rttex$/i, ".png")}`;
 
   // Same mapping as the client's icon lookup
   function iconCell(item) {
@@ -175,17 +176,17 @@ const ItemIcons = (() => {
   }
 
   async function drawItem(ctx, item) {
-    const empty = await loadSheet("assets/img/empty.png");
+    const empty = await loadSheet(root + "assets/img/empty.png");
     const id = Number(item.item_id);
     if (isDino(item)) {
-      const sheet = await loadSheet("assets/game/petleo.png");
+      const sheet = await loadSheet(root + "assets/game/petleo.png");
       const seed = findItem(id + 1);
       if (!sheet || !seed) return drawEmpty(ctx, empty);
       return drawDino(ctx, sheet, item, seed.seed_color);
     }
     const action = Number(item.action_type);
     if (action === 19 && !NOT_DRAWN_AS_SEEDS.has(id)) {
-      const seeds = await loadSheet("assets/game/seed.png");
+      const seeds = await loadSheet(root + "assets/game/seed.png");
       if (!seeds) return drawEmpty(ctx, empty);
       drawTinted(ctx, seeds, Number(item.seed_base), 0, item.seed_color);
       // The overlay is blended at 60% over the base: every seed icon on growtopiawiki.com matches this
@@ -196,7 +197,7 @@ const ItemIcons = (() => {
     }
     const seed = findItem(id + 1);
     if (action === 129 && seed) {
-      const roots = await loadSheet("assets/game/rts.png");
+      const roots = await loadSheet(root + "assets/game/rts.png");
       if (!roots) return drawEmpty(ctx, empty);
       drawCell(ctx, roots, Number(seed.seed_base), 0, seed.seed_color);
       drawCell(ctx, roots, Number(seed.seed_overlay), 1, seed.seed_overlay_color);
@@ -242,6 +243,36 @@ const ItemIcons = (() => {
     }
   }
 
+  // Rainbow items (item kind 25: Shifty Block, Neon Gum...). WorldRenderer::OnUpdate turns a hue by 20 degrees a second;
+  // a tile adds 5 * x + 8 * y to it, and the colour is HSV(hue, 1, 1) multiplied over the picture (WorldRenderer::DrawTile).
+  const RAINBOW_KIND = 25;
+  function rainbow(now, extra = 0) {
+    const h = (((now / 1000) * 20 + extra) % 360) / 60, i = Math.floor(h), f = h - i, q = 1 - f;
+    const [r, g, b] = [[1, f, 0], [q, 1, 0], [0, 1, f], [0, q, 1], [f, 0, 1], [1, 0, q]][i % 6];
+    return [Math.round(r * 255), Math.round(g * 255), Math.round(b * 255)];
+  }
+  function multiply(ctx, src, rgb, x = 0, y = 0, w = src.width, h = src.height) {
+    const t = multiply.c ||= document.createElement("canvas"); t.width = src.width; t.height = src.height;
+    const g = t.getContext("2d");
+    g.globalCompositeOperation = "source-over"; g.drawImage(src, 0, 0);
+    g.globalCompositeOperation = "multiply"; g.fillStyle = `rgb(${rgb})`; g.fillRect(0, 0, t.width, t.height);
+    g.globalCompositeOperation = "destination-in"; g.drawImage(src, 0, 0);
+    g.globalCompositeOperation = "source-over";
+    ctx.drawImage(t, x, y, w, h);
+  }
+  const live = new Set();
+  function tick(now) {
+    for (const a of live) {
+      if (!a.canvas.isConnected) { if (a.seen) live.delete(a); continue; }
+      a.seen = true;
+      const ctx = a.canvas.getContext("2d");
+      ctx.clearRect(0, 0, a.canvas.width, a.canvas.height);
+      if (a.shadow) addShadow(ctx, a.layer);
+      multiply(ctx, a.layer, rainbow(now));
+    }
+    if (live.size) requestAnimationFrame(tick); else tick.on = false;
+  }
+
   async function draw(canvas, item) {
     const layer = document.createElement("canvas");
     layer.width = layer.height = TILE;
@@ -252,6 +283,13 @@ const ItemIcons = (() => {
     const ctx = canvas.getContext("2d");
     addShadow(ctx, layer);
     ctx.drawImage(layer, 0, 0);
+    animate(canvas, layer, item, true);
+  }
+  // keeps a rainbow item's canvas changing colour while it is on the page
+  function animate(canvas, layer, item, shadow = false) {
+    if (Number(item.item_kind) !== RAINBOW_KIND) return;
+    live.add({ canvas, layer, shadow });
+    if (!tick.on) { tick.on = true; requestAnimationFrame(tick); }
   }
 
   // Frame by action type, as a cell number of gui_itembox.png read left to right; anything else is 0.
@@ -281,5 +319,5 @@ const ItemIcons = (() => {
   }
 
   // lookup(id) gives the item with that ID; many icons take their colours from the next item, the seed
-  return { draw, render, loadSheet, sheetPath, iconOverride: (id) => ICON_CELLS[id], isDino, dinoCells, loadBoxFrames, boxClass, setLookup: (lookup) => { findItem = lookup; } };
+  return { draw, render, animate, rainbow, multiply, RAINBOW_KIND, loadSheet, sheetPath, iconOverride: (id) => ICON_CELLS[id], isDino, dinoCells, loadBoxFrames, boxClass, setLookup: (lookup) => { findItem = lookup; } };
 })();

@@ -91,6 +91,8 @@
   background: repeating-linear-gradient(45deg, #ffd23f 0 12px, #ffbf00 12px 24px); box-shadow: inset 0 -6px 0 rgb(0 0 0 / .2);
 }
 .hint-back { align-content: center; gap: 4px; background: #fff7e2; color: #2a1170; text-shadow: none; transform: rotateY(180deg); }
+.show-page.dark-mode .hint-back { background: #2d1c68; color: #ffeeb8; }
+.show-page.dark-mode .hint-label { color: #ff8fcb; }
 .hint-card.open .hint-front { transform: rotateY(-180deg); }
 .hint-card.open .hint-back { transform: rotateY(0); }
 .hint-label { color: #c1127a; font-size: .7rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
@@ -197,3 +199,32 @@
 .miss { display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 4px; color: #fff; background: rgb(139 29 75 / .55); border: 2px solid #000; border-radius: 8px; font-size: .9rem; }
 .miss-icon { flex: none; width: 40px; height: 40px; image-rendering: pixelated; border-radius: 4px; background: repeating-conic-gradient(#222 0 25%, #2c2c2c 0 50%) 0 0 / 20px 20px; }
 .miss-icon.light { background-size: 20px 20px; }
+
+/* Tighter layout: the game is on screen without scrolling. Marquee and podiums are smaller, and on wide screens
+   the hint wall sits next to the board and keys. */
+.show { max-width: 1100px; gap: 14px; }
+.show-marquee { padding: 14px 18px 12px; grid-template-columns: auto 1fr; justify-items: start; text-align: left; column-gap: 18px; }
+.show-marquee .show-kicker { grid-column: 2; }
+.show-title { grid-row: 1 / span 2; font-size: clamp(2.2rem, 7vw, 3.6rem); }
+.show-sub { grid-column: 2; margin: 0; font-size: .95rem; }
+.show-podiums { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.podium { padding: 8px 12px; }
+.podium-num { width: 34px; height: 34px; font-size: 1.2rem; }
+.podium-name { font-size: 1.1rem; }
+.show-stage { gap: 14px; padding: 16px; }
+.name-board, #word { animation: q-pop .3s ease; }
+@keyframes q-pop { from { transform: scale(.97); opacity: .6; } }
+.hint-card.just .hint-back { animation: q-glow 1s ease; }
+@keyframes q-glow { 0%, 60% { box-shadow: 0 0 0 4px var(--q-bulb), 0 0 22px var(--q-bulb); } }
+.sprite-view { transition: box-shadow .3s; }
+@media (min-width: 900px) {
+  .show-stage:has(#hints:not([hidden])) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; justify-items: stretch; }
+  .show-stage:has(#hints:not([hidden])) > .scoreboard,
+  .show-stage:has(#hints:not([hidden])) > .reveal,
+  .show-stage:has(#hints:not([hidden])) > .show-next { grid-column: 1 / -1; justify-self: center; }
+  .show-stage:has(#hints:not([hidden])) > #hints { grid-column: 1; grid-row: 2 / span 4; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .show-stage:has(#hints:not([hidden])) > #word,
+  .show-stage:has(#hints:not([hidden])) > #feedback,
+  .show-stage:has(#hints:not([hidden])) > #keys,
+  .show-stage:has(#hints:not([hidden])) > .show-actions { grid-column: 2; }
+}

@@ -5,6 +5,7 @@ const searchBox = document.getElementById("clients_search");
 const platformBox = document.getElementById("clients_platform");
 const statusBox = document.getElementById("clients_status");
 const STATUS_NAMES = { found: "Found", lost: "Lost", unsure: "Might Exist", none: "Doesn't Exist", unknown: "Unknown" };
+// Store builds: only those downloaded from Steam and Ubisoft Connect before Growtopia left them (ClientArchive/pc_unpack.py)
 const NOT_ARCHIVED = new Set(["Steam (Win)", "UbiConnect (Win)"]);
 let data = null;
 
@@ -13,7 +14,7 @@ function buildCell(build, name) {
   if (!build) return cell;
   cell.className = `client-cell is-${build.status}`;
   cell.title = STATUS_NAMES[build.status];
-  if (name && NOT_ARCHIVED.has(name) && build.status !== "none") {
+  if (name && NOT_ARCHIVED.has(name) && !["none", "found"].includes(build.status)) {
     cell.className = "client-cell is-outside";
     cell.title = "Not in archiving project";
   }
@@ -34,7 +35,7 @@ function buildCell(build, name) {
     download.href = file.url;
     download.rel = "noopener";
     download.title = file.name;
-    download.textContent = "Download";
+    download.textContent = file.label || "Download";
     cell.append(download);
   }
   return cell;

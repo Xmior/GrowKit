@@ -2,10 +2,12 @@
 // so units here (screen fractions, per-second particle speeds, 1080p padding) are read from how the files use them.
 const Weather = (() => {
   const picker = document.getElementById("weather_select");
-  const camera = document.getElementById("weather_camera");
-  const canvas = document.getElementById("weather_canvas");
-  const status = document.getElementById("weather_status");
-  const ctx = canvas.getContext("2d");
+  // on the World Viewer page there is no picker: Weather.paint draws a scene onto the world view's own canvas
+  const embedded = !picker;
+  let camera = embedded ? { value: 0 } : document.getElementById("weather_camera");
+  let canvas = embedded ? document.createElement("canvas") : document.getElementById("weather_canvas");
+  const status = embedded ? { textContent: "" } : document.getElementById("weather_status");
+  let ctx = canvas.getContext("2d");
   const REF_HEIGHT = 1080;
   const ANCHORS = { DOWN_LEFT: [0, 1], DOWN_CENTER: [0.5, 1], UPPER_LEFT: [0, 0], LEFT_CENTER: [0, 0.5], CENTER: [0.5, 0.5] };
   const images = new Map();
@@ -1773,20 +1775,59 @@ const Weather = (() => {
     }
   }
 
+  if (!embedded) {
   picker.addEventListener("change", () => show(picker.value));
 
-  // Renders one frame at 1920x1080 for the PNG, then returns to the preview size
-  document.getElementById("weather_png").addEventListener("click", () => {
-    if (!scene) return;
-    const name = picker.value.replace(/^legacy:/, "").replace(/\W+/g, "_");
-    const previous = [canvas.width, canvas.height];
-    canvas.width = 1920;
-    canvas.height = 1205;
-    drawFrame(0);
-    canvas.toBlob((blob) => GK.download(blob, `weather_${name}.png`), "image/png");
-    [canvas.width, canvas.height] = previous;
-    drawFrame(0);
-  });
-  start();
-  return { show, draw: drawFrame, get scene() { return scene; } };
+    // Renders one frame at 1920x1080 for the PNG, then returns to the preview size
+    document.getElementById("weather_png").addEventListener("click", () => {
+      if (!scene) return;
+      const name = picker.value.replace(/^legacy:/, "").replace(/\W+/g, "_");
+      const previous = [canvas.width, canvas.height];
+      canvas.width = 1920;
+      canvas.height = 1205;
+      drawFrame(0);
+      canvas.toBlob((blob) => GK.download(blob, `weather_${name}.png`), "image/png");
+      [canvas.width, canvas.height] = previous;
+      drawFrame(0);
+    });
+    start()
+  }
+
+  // Embedded use: load a scene once (an XML name, or "legacy:<name>"), then paint it onto any canvas region
+  const loaded = new Map();
+  let legacyReady = null;
+  function prepare(key) {
+    if (!loaded.has(key)) {
+      loaded.set(key, null);
+      (async () => {
+        if (key.startsWith("legacy:")) {
+          legacyReady = legacyReady || fetch("assets/weather/legacy.json").then((r) => r.json()).then((l) => (legacy = l));
+          await legacyReady;
+          const entry = legacy.find((l) => `legacy:${l.name}` === key);
+          if (!entry) return;
+          loaded.set(key, await legacyScene(entry));
+        } else loaded.set(key, await parse(key));
+        document.dispatchEvent(new Event("weather:ready"));
+      })().catch(() => {});
+    }
+    return loaded.get(key);
+  }
+  let paintLast = 0;
+  function paint(target, key, W, H, cam) {
+    const sc = prepare(key);
+    if (!sc) return false;
+    const now = performance.now(), dt = Math.min((now - (paintLast || now)) / 1000, 0.1);
+    paintLast = now;
+    if (scene !== sc) { scene = sc; clock = 0; }
+    clock += dt * 1000;
+    if (canvas.width !== Math.ceil(W) || canvas.height !== Math.ceil(H)) { canvas.width = Math.ceil(W); canvas.height = Math.ceil(H); }
+    camera.value = cam;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    drawFrame(dt);
+    target.drawImage(canvas, 0, 0, W, H);
+    return true;
+  }
+
+  return { show, paint, prepare, draw: drawFrame, get scene() { return scene; } };
 })();

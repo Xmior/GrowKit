@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="rtfont">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTFONT and Chat · GrowKit Docs</title>
+<meta name="description" content="Growtopia's fonts and chat colour codes: every font file the game has shipped, the colour codes, and what changed between versions.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+<style>
+.rf-sw{display:inline-block;width:14px;height:14px;margin-right:4px;vertical-align:-2px;border:1px solid #000;border-radius:3px}
+</style>
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">RTFONT and Chat</h1>
+<p class="wk-sub">Community</p>
+
+<aside class="infobox">
+<p class="infobox-caption">Growtopia's fonts</p>
+<dl>
+<dt>Format</dt><dd>RTFONT (Proton SDK)</dd>
+<dt>Main font</dt><dd>Century Gothic, 4 sizes</dd>
+<dt>Colour codes</dt><dd>27</dd>
+<dt>Fonts compared</dt><dd>112</dd>
+<dt>Oldest</dt><dd>Buildo v0.01, v0.92</dd>
+</dl>
+</aside>
+
+<p>Every piece of text in Growtopia, chat included, is drawn from an <b>RTFONT</b> file: a table of characters with their place on a texture, the texture itself, and a list of <b>colour codes</b>. You can open any of them in the <a href="../../rtfont.html">RTFONT tool</a>, or see every archived version in the <a href="../../archive/cdn-files.html?file=interface%2Ffont_century_gothic.rtfont">Files Archive</a>.</p>
+<p>This page follows the fonts from the first archived builds to today: colours that changed, characters that were added, removed or redrawn, and fonts that were swapped for a different one. The fonts of Buildo v0.01, the November 2012 prototype, are the same files as v0.92's.</p>
+
+<h2 id="fonts">The font files</h2>
+<table class="wikitable">
+<thead><tr><th>File</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>font_century_gothic.rtfont</code></td><td>Normal text: chat, dialogs, names</td></tr>
+<tr><td><code>font_century_gothicx2.rtfont</code></td><td>The same at twice the resolution, for large screens</td></tr>
+<tr><td><code>font_century_gothic_big.rtfont</code></td><td>Big text: titles, signs, the text over a player's head</td></tr>
+<tr><td><code>font_century_gothic_bigx2.rtfont</code></td><td>Big text at twice the resolution</td></tr>
+<tr><td><code>font_ubisoft_sans.rtfont</code></td><td>Ubisoft's own font, first on the 2019 console versions and in every client since v3.43</td></tr>
+<tr><td><code>font_icon_font.rtfont</code></td><td>Only in the <a href="../localized-beta/">Localized Beta</a>: no letters, only icons</td></tr>
+</tbody>
+</table>
+
+<h2 id="colors">Colour codes</h2>
+<p>A colour code is a backtick and one character: <code>`4</code> turns the text after it red, <code>``</code> turns it back to white. The colours live in each font file, not in the game's code, so they can be changed with the font. The names are copied from the comments in the font's script (see <a href="#script">below</a>). The two last columns show what the colours were before v0.94: the normal and the big fonts had different values then.</p>
+<table class="wikitable">
+<thead><tr><th>Code</th><th>Name in the font script</th><th>Colour now</th><th>Since</th><th>Before v0.94 (normal)</th><th>Before v0.94 (big)</th></tr></thead>
+<tbody>
+<tr><td><code>`0</code></td><td>default</td><td><span class="rf-sw" style="background:#ffffff"></span><code>#ffffff</code></td><td>v0.92</td><td>same</td><td>same</td></tr>
+<tr><td><code>`1</code></td><td>light cyan</td><td><span class="rf-sw" style="background:#adf4ff"></span><code>#adf4ff</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#a4e2fa"></span><code>#a4e2fa</code></td><td><span class="rf-sw" style="background:#3d8cc1"></span><code>#3d8cc1</code></td></tr>
+<tr><td><code>`2</code></td><td>green</td><td><span class="rf-sw" style="background:#49fc00"></span><code>#49fc00</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#61db15"></span><code>#61db15</code></td><td><span class="rf-sw" style="background:#00a000"></span><code>#00a000</code></td></tr>
+<tr><td><code>`3</code></td><td>light blue</td><td><span class="rf-sw" style="background:#bfdaff"></span><code>#bfdaff</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#13d7db"></span><code>#13d7db</code></td><td><span class="rf-sw" style="background:#00a0a0"></span><code>#00a0a0</code></td></tr>
+<tr><td><code>`4</code></td><td>crazy red</td><td><span class="rf-sw" style="background:#ff271d"></span><code>#ff271d</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#db131d"></span><code>#db131d</code></td><td><span class="rf-sw" style="background:#c60505"></span><code>#c60505</code></td></tr>
+<tr><td><code>`5</code></td><td>pinky purple</td><td><span class="rf-sw" style="background:#ebb7ff"></span><code>#ebb7ff</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#c028ef"></span><code>#c028ef</code></td><td><span class="rf-sw" style="background:#a00072"></span><code>#a00072</code></td></tr>
+<tr><td><code>`6</code></td><td>brown</td><td><span class="rf-sw" style="background:#ffca6f"></span><code>#ffca6f</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#dec4b0"></span><code>#dec4b0</code></td><td><span class="rf-sw" style="background:#d2c3ac"></span><code>#d2c3ac</code></td></tr>
+<tr><td><code>`7</code></td><td>light gray</td><td><span class="rf-sw" style="background:#e6e6e6"></span><code>#e6e6e6</code></td><td>v0.92</td><td>same</td><td><span class="rf-sw" style="background:#c8c8c8"></span><code>#c8c8c8</code></td></tr>
+<tr><td><code>`8</code></td><td>crazy orange</td><td><span class="rf-sw" style="background:#ff9445"></span><code>#ff9445</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#ba8762"></span><code>#ba8762</code></td><td><span class="rf-sw" style="background:#846c46"></span><code>#846c46</code></td></tr>
+<tr><td><code>`9</code></td><td>yellow</td><td><span class="rf-sw" style="background:#ffee7d"></span><code>#ffee7d</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#6897f1"></span><code>#6897f1</code></td><td><span class="rf-sw" style="background:#0000ff"></span><code>#0000ff</code></td></tr>
+<tr><td><code>`!</code></td><td>bright cyan</td><td><span class="rf-sw" style="background:#d1fff9"></span><code>#d1fff9</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#beffff"></span><code>#beffff</code></td><td><span class="rf-sw" style="background:#00ffff"></span><code>#00ffff</code></td></tr>
+<tr><td><code>`@</code></td><td>bright red/pink</td><td><span class="rf-sw" style="background:#ffcdc9"></span><code>#ffcdc9</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#f98684"></span><code>#f98684</code></td><td><span class="rf-sw" style="background:#e80000"></span><code>#e80000</code></td></tr>
+<tr><td><code>`#</code></td><td>bright purple</td><td><span class="rf-sw" style="background:#ff8ff3"></span><code>#ff8ff3</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#e384f9"></span><code>#e384f9</code></td><td><span class="rf-sw" style="background:#e800a6"></span><code>#e800a6</code></td></tr>
+<tr><td><code>`$</code></td><td>pale yellow</td><td><span class="rf-sw" style="background:#fffcc5"></span><code>#fffcc5</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#faef79"></span><code>#faef79</code></td><td><span class="rf-sw" style="background:#fcff00"></span><code>#fcff00</code></td></tr>
+<tr><td><code>`^</code></td><td>light green</td><td><span class="rf-sw" style="background:#b5ff97"></span><code>#b5ff97</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#9bf979"></span><code>#9bf979</code></td><td><span class="rf-sw" style="background:#00ff00"></span><code>#00ff00</code></td></tr>
+<tr><td><code>`&amp;</code></td><td>very pale pink</td><td><span class="rf-sw" style="background:#feebff"></span><code>#feebff</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#fbd2fe"></span><code>#fbd2fe</code></td><td><span class="rf-sw" style="background:#8781bd"></span><code>#8781bd</code></td></tr>
+<tr><td><code>`w</code></td><td>white</td><td><span class="rf-sw" style="background:#ffffff"></span><code>#ffffff</code></td><td>v0.92</td><td>same</td><td>same</td></tr>
+<tr><td><code>`o</code></td><td>dreamsicle</td><td><span class="rf-sw" style="background:#fce6ba"></span><code>#fce6ba</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#fdcc04"></span><code>#fdcc04</code></td><td><span class="rf-sw" style="background:#ff9c00"></span><code>#ff9c00</code></td></tr>
+<tr><td><code>`b</code></td><td>black</td><td><span class="rf-sw" style="background:#000000"></span><code>#000000</code></td><td>v0.92</td><td>same</td><td>same</td></tr>
+<tr><td><code>`p</code></td><td>pink</td><td><span class="rf-sw" style="background:#ffdff1"></span><code>#ffdff1</code></td><td>v0.92</td><td><span class="rf-sw" style="background:#f89ede"></span><code>#f89ede</code></td><td><span class="rf-sw" style="background:#f06eaa"></span><code>#f06eaa</code></td></tr>
+<tr><td><code>`q</code></td><td>dark blue</td><td><span class="rf-sw" style="background:#0c60a4"></span><code>#0c60a4</code></td><td>v2.81</td><td></td><td></td></tr>
+<tr><td><code>`e</code></td><td>medium blue</td><td><span class="rf-sw" style="background:#19b9ff"></span><code>#19b9ff</code></td><td>v2.81</td><td></td><td></td></tr>
+<tr><td><code>`r</code></td><td>pale green</td><td><span class="rf-sw" style="background:#6fd357"></span><code>#6fd357</code></td><td>v2.81</td><td></td><td></td></tr>
+<tr><td><code>`t</code></td><td>medium green</td><td><span class="rf-sw" style="background:#2f830d"></span><code>#2f830d</code></td><td>v2.81</td><td></td><td></td></tr>
+<tr><td><code>`a</code></td><td>dark grey</td><td><span class="rf-sw" style="background:#515151"></span><code>#515151</code></td><td>v2.81</td><td></td><td></td></tr>
+<tr><td><code>`s</code></td><td>med grey</td><td><span class="rf-sw" style="background:#9e9e9e"></span><code>#9e9e9e</code></td><td>v2.81</td><td></td><td></td></tr>
+<tr><td><code>`c</code></td><td>vibrant cyan. New color for private message [MSG]</td><td><span class="rf-sw" style="background:#50ffff"></span><code>#50ffff</code></td><td>v2.998</td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h2 id="script">The font script</h2>
+<p>Each font is built from a small text file with the same name, run through Proton SDK's <code>RTPack.exe -make_font</code>. The script names the texture and the <code>.fnt</code> file made by a bitmap font generator, sets the width of a space, and lists the colour codes, one <code>add_format_color|code|r,g,b</code> line each, with a comment naming the colour. These scripts ship next to the fonts in the clients from v2.55 on, so their comments show what was planned:</p>
+<table class="wikitable">
+<thead><tr><th>Clients</th><th>Colour lines</th></tr></thead>
+<tbody>
+<tr><td>v2.55</td><td><code>`0</code>–<code>`9</code>, <code>`!</code> <code>`@</code> <code>`#</code> <code>`$</code> <code>`^</code> <code>`&amp;</code>, <code>`w</code> <code>`o</code> <code>`b</code> <code>`p</code>. Nothing commented out.</td></tr>
+<tr><td>v2.56 – v2.80</td><td>A block headed <i>"new colors for august 2017..."</i> is added, with <code>`q</code> <code>`e</code> <code>`r</code> <code>`t</code> <code>`a</code> <code>`s</code> all commented out: the colours were written down but not built into the font yet.</td></tr>
+<tr><td>v2.81 – v2.997</td><td>The six August 2017 lines are switched on.</td></tr>
+<tr><td>v2.998 – today</td><td><code>`c</code> is added, <i>"vibrant cyan. New color for private message [MSG]"</i>, with a second comment, <i>"new color for Chat UI Update 2019"</i>. Under it is a commented-out bright yellow, <i>"Not usable by players, only for BCs"</i> (broadcasts), whose code is the character typed with alt-141. It has never been built into a font.</td></tr>
+</tbody>
+</table>
+
+<h2 id="localized">Localized Beta</h2>
+<p>The <a href="../localized-beta/">Localized Beta</a> (2020) did not use RTFONT for its text. To show Chinese, Arabic and Turkish it drew text with FreeType from TrueType files in <code>interface/font/</code> (<code>gothicb.ttf</code>, <code>arabic_turkish.ttf</code>, <code>simp_chinese.ttf</code>), building the character texture as it went (<code>FTFont</code> in the game's code). A TrueType font has no colour codes and no Growmojis, so the beta kept both outside the font:</p>
+<ul>
+<li>The colour codes are read by the same code as before (<code>FTFont::GetColorFromString</code>); the colour list is the one in the RTFONT script.</li>
+<li><code>font_icon_font.rtfont</code> is still an RTFONT, made from <code>icon_font_0.png</code> with the same colour lines as the normal font, but holding icons instead of letters.</li>
+<li>The Growmojis moved to four plain textures, one per size: <code>growmoji_x1.rttex</code> (256×192), <code>growmoji_x2.rttex</code> (256×256), <code>growmoji_big_x1.rttex</code> (256×256) and <code>growmoji_big_x2.rttex</code> (512×512). With no font file around them there is no table of where each picture is: the pictures sit on a plain grid, 8 by 8 cells of 32×32 pixels in <code>growmoji_big_x1</code>, so the game finds a picture from its place in the grid.</li>
+<li><code>FTFont::LoadEmojis</code> loads only <code>interface/growmoji_big_x1.rttex</code>: it is the only one of the four whose name appears in the code. The other three ship with the beta but are never opened.</li>
+<li><code>EmoticonUtils::IsAllowedToUseEmoji</code> takes a Growmoji's name and decides whether the player may use it.</li>
+</ul>
+
+<h2 id="history">History</h2>
+<p>Each row is one version of the file, from the first client it shipped in to the last. A version range can overlap the next one when a platform got an update later than the others.</p>
+<h3 id="history-normal">Normal</h3>
+<table class="wikitable"><thead><tr><th>Clients</th><th>What changed</th></tr></thead><tbody>
+<tr><td>v0.92 – v0.93</td><td>First archived font: 216 characters, 20 colour codes, line height 24.</td></tr>
+<tr><td>v1.0 – v1.16</td><td>16 colour codes changed value (see the table above).</td></tr>
+<tr><td>v1.18 – v1.93</td><td>Pixels changed in 216 characters.</td></tr>
+<tr><td>v1.94 – v2.82</td><td><b>The lowercase l got a tail at the bottom.</b><br>Pixels changed: <code>I</code> <code>l</code>.</td></tr>
+<tr><td>v2.35 – v2.56</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v2.81 – v2.83</td><td><b>The font was rebuilt for Growmojis, and the l lost its tail.</b><br>New colour codes: <code>`q</code> <span class="rf-sw" style="background:#0c60a4"></span><code>#0c60a4</code>, <code>`e</code> <span class="rf-sw" style="background:#19b9ff"></span><code>#19b9ff</code>, <code>`r</code> <span class="rf-sw" style="background:#6fd357"></span><code>#6fd357</code>, <code>`t</code> <span class="rf-sw" style="background:#2f830d"></span><code>#2f830d</code>, <code>`a</code> <span class="rf-sw" style="background:#515151"></span><code>#515151</code>, <code>`s</code> <span class="rf-sw" style="background:#9e9e9e"></span><code>#9e9e9e</code>.<br>Line height 24 → 23.<br>Characters added: <code>þ</code> <code>ÿ</code>.<br>Characters removed: <code>€</code> <code>‚</code> <code>ƒ</code> <code>„</code> <code>…</code> <code>†</code> <code>‡</code> <code>ˆ</code> <code>‰</code> <code>Š</code> <code>‹</code> <code>Œ</code> <code>Ž</code> <code>‘</code> <code>’</code> <code>“</code> <code>”</code> <code>•</code> <code>–</code> <code>—</code> <code>˜</code> <code>™</code> <code>š</code> <code>›</code> <code>œ</code> <code>ž</code> <code>Ÿ</code>.<br>31 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 189 characters.</td></tr>
+<tr><td>v2.84</td><td><b>The l got its tail back.</b><br>Pixels changed: <code>l</code>.</td></tr>
+<tr><td>v2.85 – v2.86</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.88 – v2.90</td><td>5 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.90 – v2.94</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.94</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.96 – v2.98</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.982</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.983</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.984</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.985</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.986</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.987</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.988</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.989</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.99 – v2.997</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.998 – v3.20</td><td>New colour codes: <code>`c</code> <span class="rf-sw" style="background:#50ffff"></span><code>#50ffff</code>.</td></tr>
+<tr><td>v3.30 – v3.39</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.40 – v3.42</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v3.43 – v3.67</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.68 – v3.97</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v3.98 – v5.48</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v5.49 – v5.54</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v5.55 – v5.62</td><td><b>The l lost its tail again, and A, W, v, w and y were reshaped.</b><br>8 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed: <code>%</code> <code>A</code> <code>W</code> <code>\</code> <code>l</code> <code>v</code> <code>w</code> <code>y</code> <code>À</code> <code>Á</code> <code>Â</code> <code>Ã</code> <code>Ä</code> <code>Å</code> <code>ý</code> <code>ÿ</code>.</td></tr>
+</tbody></table>
+<h3 id="history-big">Big</h3>
+<table class="wikitable"><thead><tr><th>Clients</th><th>What changed</th></tr></thead><tbody>
+<tr><td>v0.92 – v0.93</td><td>First archived font: 214 characters, 20 colour codes, line height 36.</td></tr>
+<tr><td>v1.0 – v1.16</td><td>17 colour codes changed value (see the table above).</td></tr>
+<tr><td>v1.18 – v1.93</td><td>Pixels changed in 214 characters.</td></tr>
+<tr><td>v1.94 – v2.82</td><td>Pixels changed: <code>I</code> <code>l</code>.</td></tr>
+<tr><td>v2.35 – v2.56</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v2.81 – v2.94</td><td>New colour codes: <code>`q</code> <span class="rf-sw" style="background:#0c60a4"></span><code>#0c60a4</code>, <code>`e</code> <span class="rf-sw" style="background:#19b9ff"></span><code>#19b9ff</code>, <code>`r</code> <span class="rf-sw" style="background:#6fd357"></span><code>#6fd357</code>, <code>`t</code> <span class="rf-sw" style="background:#2f830d"></span><code>#2f830d</code>, <code>`a</code> <span class="rf-sw" style="background:#515151"></span><code>#515151</code>, <code>`s</code> <span class="rf-sw" style="background:#9e9e9e"></span><code>#9e9e9e</code>.<br>Characters added: <code>ý</code> <code>þ</code> <code>ÿ</code>.</td></tr>
+<tr><td>v2.94</td><td>Texture 512×512 → 1024×1024.<br>Characters added: <code>´</code>.<br>Characters removed: <code>€</code> <code>‚</code> <code>ƒ</code> <code>„</code> <code>…</code> <code>†</code> <code>‡</code> <code>ˆ</code> <code>‰</code> <code>Š</code> <code>‹</code> <code>Œ</code> <code>Ž</code> <code>‘</code> <code>’</code> <code>“</code> <code>”</code> <code>•</code> <code>–</code> <code>—</code> <code>˜</code> <code>™</code> <code>š</code> <code>›</code> <code>œ</code> <code>ž</code> <code>Ÿ</code>.<br>42 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 190 characters.</td></tr>
+<tr><td>v2.96 – v2.98</td><td>Characters removed: <code>´</code>.<br>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.982</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.983</td><td>1 <a href="../growmojis/">Growmoji</a> added.<br>Pixels changed: <code>l</code>.</td></tr>
+<tr><td>v2.984</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.985</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.986</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.987</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.988</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.989</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.99 – v2.997</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.998 – v3.20</td><td>New colour codes: <code>`c</code> <span class="rf-sw" style="background:#50ffff"></span><code>#50ffff</code>.</td></tr>
+<tr><td>v3.30 – v3.39</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.40 – v3.42</td><td>2 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 148 characters.</td></tr>
+<tr><td>v3.43 – v3.67</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.68 – v3.97</td><td>2 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 188 characters.</td></tr>
+<tr><td>v3.98 – v5.48</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v5.49 – v5.54</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v5.55 – v5.62</td><td>8 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed: <code>#</code> <code>6</code> <code>9</code> <code>A</code> <code>M</code> <code>N</code> <code>R</code> <code>W</code> <code>Y</code> <code>Z</code> <code>^</code> <code>k</code> <code>v</code> <code>w</code> <code>x</code> <code>y</code> <code>¥</code> <code>«</code> <code>¼</code> <code>½</code> <code>À</code> <code>Á</code> <code>Â</code> <code>Ã</code> <code>Ä</code> <code>Å</code> <code>Æ</code> <code>Ñ</code> <code>Ý</code> <code>ð</code> <code>ý</code> <code>ÿ</code>.</td></tr>
+</tbody></table>
+<details><summary>Normal x2</summary><table class="wikitable"><thead><tr><th>Clients</th><th>What changed</th></tr></thead><tbody>
+<tr><td>v0.92 – v0.93</td><td>First archived font: 216 characters, 20 colour codes, line height 30.</td></tr>
+<tr><td>v1.0 – v1.16</td><td>16 colour codes changed value (see the table above).</td></tr>
+<tr><td>v1.18 – v1.93</td><td>Pixels changed in 216 characters.</td></tr>
+<tr><td>v1.94 – v2.82</td><td>Pixels changed: <code>I</code> <code>l</code>.</td></tr>
+<tr><td>v2.35 – v2.56</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v2.81 – v2.83</td><td>New colour codes: <code>`q</code> <span class="rf-sw" style="background:#0c60a4"></span><code>#0c60a4</code>, <code>`e</code> <span class="rf-sw" style="background:#19b9ff"></span><code>#19b9ff</code>, <code>`r</code> <span class="rf-sw" style="background:#6fd357"></span><code>#6fd357</code>, <code>`t</code> <span class="rf-sw" style="background:#2f830d"></span><code>#2f830d</code>, <code>`a</code> <span class="rf-sw" style="background:#515151"></span><code>#515151</code>, <code>`s</code> <span class="rf-sw" style="background:#9e9e9e"></span><code>#9e9e9e</code>.<br>Characters added: <code>þ</code> <code>ÿ</code>.<br>Characters removed: <code>€</code> <code>‚</code> <code>ƒ</code> <code>„</code> <code>…</code> <code>†</code> <code>‡</code> <code>ˆ</code> <code>‰</code> <code>Š</code> <code>‹</code> <code>Œ</code> <code>Ž</code> <code>‘</code> <code>’</code> <code>“</code> <code>”</code> <code>•</code> <code>–</code> <code>—</code> <code>˜</code> <code>™</code> <code>š</code> <code>›</code> <code>œ</code> <code>ž</code> <code>Ÿ</code>.<br>31 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 189 characters.</td></tr>
+<tr><td>v2.84</td><td>Pixels changed: <code>l</code>.</td></tr>
+<tr><td>v2.85 – v2.86</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.88 – v2.90</td><td>5 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.90 – v2.94</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.94</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.96 – v2.98</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.982</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.983</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.984</td><td>Texture 512×256 → 512×512.<br>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.985</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.986</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.987</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.988</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.989</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.99 – v2.997</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.998 – v3.20</td><td>New colour codes: <code>`c</code> <span class="rf-sw" style="background:#50ffff"></span><code>#50ffff</code>.</td></tr>
+<tr><td>v3.30 – v3.39</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.40 – v3.42</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v3.43 – v3.67</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.68 – v3.97</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v3.98 – v5.48</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v5.49 – v5.54</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v5.55 – v5.62</td><td>8 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 189 characters.</td></tr>
+</tbody></table></details>
+<details><summary>Big x2</summary><table class="wikitable"><thead><tr><th>Clients</th><th>What changed</th></tr></thead><tbody>
+<tr><td>v0.92 – v0.93</td><td>First archived font: 214 characters, 20 colour codes, line height 80.</td></tr>
+<tr><td>v1.0 – v1.16</td><td>17 colour codes changed value (see the table above).</td></tr>
+<tr><td>v1.18 – v1.93</td><td>Pixels changed in 214 characters.</td></tr>
+<tr><td>v1.94 – v2.82</td><td>Pixels changed: <code>I</code> <code>l</code>.</td></tr>
+<tr><td>v2.35 – v2.56</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v2.81 – v2.94</td><td>New colour codes: <code>`q</code> <span class="rf-sw" style="background:#0c60a4"></span><code>#0c60a4</code>, <code>`e</code> <span class="rf-sw" style="background:#19b9ff"></span><code>#19b9ff</code>, <code>`r</code> <span class="rf-sw" style="background:#6fd357"></span><code>#6fd357</code>, <code>`t</code> <span class="rf-sw" style="background:#2f830d"></span><code>#2f830d</code>, <code>`a</code> <span class="rf-sw" style="background:#515151"></span><code>#515151</code>, <code>`s</code> <span class="rf-sw" style="background:#9e9e9e"></span><code>#9e9e9e</code>.<br>Characters added: <code>ý</code> <code>þ</code> <code>ÿ</code>.</td></tr>
+<tr><td>v2.94</td><td>Texture 1024×512 → 1024×1024.<br>Characters removed: <code>€</code> <code>‚</code> <code>ƒ</code> <code>„</code> <code>…</code> <code>†</code> <code>‡</code> <code>ˆ</code> <code>‰</code> <code>Š</code> <code>‹</code> <code>Œ</code> <code>Ž</code> <code>‘</code> <code>’</code> <code>“</code> <code>”</code> <code>•</code> <code>–</code> <code>—</code> <code>˜</code> <code>™</code> <code>š</code> <code>›</code> <code>œ</code> <code>ž</code> <code>Ÿ</code>.<br>42 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 190 characters.</td></tr>
+<tr><td>v2.96 – v2.98</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.982</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.983</td><td>1 <a href="../growmojis/">Growmoji</a> added.<br>Pixels changed: <code>l</code>.</td></tr>
+<tr><td>v2.984</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.985</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.986</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.987</td><td>2 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v2.988</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.989</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.99 – v2.997</td><td>1 <a href="../growmojis/">Growmoji</a> added.</td></tr>
+<tr><td>v2.998 – v3.20</td><td>New colour codes: <code>`c</code> <span class="rf-sw" style="background:#50ffff"></span><code>#50ffff</code>.</td></tr>
+<tr><td>v3.30 – v3.39</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.40 – v3.42</td><td>2 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 150 characters.</td></tr>
+<tr><td>v3.43 – v3.67</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v3.68 – v3.97</td><td>2 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed in 188 characters.</td></tr>
+<tr><td>v3.98 – v5.48</td><td>3 <a href="../growmojis/">Growmojis</a> added.</td></tr>
+<tr><td>v5.49 – v5.54</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v5.55 – v5.62</td><td>8 <a href="../growmojis/">Growmojis</a> added.<br>Pixels changed: <code>#</code> <code>%</code> <code>/</code> <code>6</code> <code>A</code> <code>M</code> <code>N</code> <code>R</code> <code>V</code> <code>W</code> <code>X</code> <code>Z</code> <code>\</code> <code>^</code> <code>k</code> <code>v</code> <code>x</code> <code>y</code> <code>z</code> <code>¥</code> <code>«</code> <code>²</code> <code>»</code> <code>¼</code> <code>½</code> <code>¾</code> <code>À</code> <code>Á</code> <code>Â</code> <code>Ã</code> <code>Ä</code> <code>Å</code> <code>Æ</code> <code>Ñ</code> <code>×</code> <code>Ø</code> <code>ý</code> <code>ÿ</code>.</td></tr>
+</tbody></table></details>
+<h3 id="history-ubisoft">Ubisoft Sans</h3>
+<table class="wikitable"><thead><tr><th>Clients</th><th>What changed</th></tr></thead><tbody>
+<tr><td>v2.997</td><td>First archived font: 205 characters, 4 colour codes, line height 30.</td></tr>
+<tr><td>v3.43 – v5.48</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+<tr><td>v5.49 – v5.62</td><td>Same characters and colours; other bytes of the file differ.</td></tr>
+</tbody></table>
+<h3 id="history-icon">Icon font</h3>
+<table class="wikitable"><thead><tr><th>Clients</th><th>What changed</th></tr></thead><tbody>
+<tr><td>Localized Beta</td><td>First archived font: 10 characters, 26 colour codes, line height 30.</td></tr>
+</tbody></table>
+
+<h3 id="win1252">Windows symbols</h3>
+<p>The first fonts had the symbols Windows puts at 0x80–0x9F: <code>€</code> <code>‚</code> <code>ƒ</code> <code>„</code> <code>…</code> <code>†</code> <code>‡</code> <code>ˆ</code> <code>‰</code> <code>Š</code> <code>‹</code> <code>Œ</code> <code>Ž</code> <code>‘</code> <code>’</code> <code>“</code> <code>”</code> <code>•</code> <code>–</code> <code>—</code> <code>˜</code> <code>™</code> <code>š</code> <code>›</code> <code>œ</code> <code>ž</code> <code>Ÿ</code>. They were taken out when the fonts were rebuilt for Growmojis.</p>
+
+<h3 id="redrawn">Redrawn characters</h3>
+<p>The normal font before and after each redraw, at twice the size.</p>
+<table class="wikitable">
+<thead><tr><th>In</th><th>Before</th><th>After</th></tr></thead>
+<tbody>
+<tr><td>v1.18</td><td><img src="../../assets/docs/rtfont/redraw0a.png" width="272" height="64" alt="" class="px"></td><td><img src="../../assets/docs/rtfont/redraw0b.png" width="272" height="64" alt="" class="px"></td></tr>
+<tr><td>v1.94</td><td><img src="../../assets/docs/rtfont/redraw1a.png" width="36" height="64" alt="" class="px"></td><td><img src="../../assets/docs/rtfont/redraw1b.png" width="36" height="64" alt="" class="px"></td></tr>
+<tr><td>v2.81</td><td><img src="../../assets/docs/rtfont/redraw2a.png" width="272" height="64" alt="" class="px"></td><td><img src="../../assets/docs/rtfont/redraw2b.png" width="276" height="62" alt="" class="px"></td></tr>
+<tr><td>v2.84</td><td><img src="../../assets/docs/rtfont/redraw3a.png" width="26" height="62" alt="" class="px"></td><td><img src="../../assets/docs/rtfont/redraw3b.png" width="30" height="62" alt="" class="px"></td></tr>
+<tr><td>v5.55</td><td><img src="../../assets/docs/rtfont/redraw4a.png" width="234" height="62" alt="" class="px"></td><td><img src="../../assets/docs/rtfont/redraw4b.png" width="230" height="62" alt="" class="px"></td></tr>
+</tbody>
+</table>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>

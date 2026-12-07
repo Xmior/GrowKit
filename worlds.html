@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Viewer · GrowKit</title>
+<meta name="description" content="Open a Growtopia world you saved and look around it, block by block, drawn the way the game draws it.">
+<link rel="icon" type="image/png" href="assets/img/favicon_hd.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main id="main" class="wrap page wv-page">
+<header class="page-head"><h1>World Viewer</h1><p>Open a world you saved and walk around it, drawn the way the game draws it.</p><p><a href="extras.html">Back to Extras</a></p></header>
+<div class="wv-bench">
+<aside class="wv-library" id="wv_library" aria-label="Our worlds and songs">
+<h2>Library</h2>
+<div class="wv-tabs" role="tablist">
+<button type="button" role="tab" id="wv_tab_worlds" aria-selected="true">Worlds <span id="wv_n_worlds"></span></button>
+<button type="button" role="tab" id="wv_tab_songs" aria-selected="false">Songs <span id="wv_n_songs"></span></button>
+</div>
+<input id="wv_q" class="wv-search" type="search" placeholder="Search by name..." aria-label="Search by name" autocomplete="off" spellcheck="false">
+<ul class="wv-results" id="wv_results" aria-label="Search results"></ul>
+<p class="wv-lib-note" id="wv_lib_note">Type to search. A world is only downloaded when you pick it.</p>
+</aside>
+<div class="wv-main">
+<section class="wv-open" id="wv_drop">
+<label class="button">Open files <input id="wv_file" type="file" accept=".map,.gtworld,.gmsf,.GMSF,.json" multiple hidden></label>
+<span>or drop <code>.map</code> worlds (old <code>.gtworld</code> too) or <code>.GMSF</code> songs on the page. Add <code>names.json</code> to see who owns each lock.</span>
+<nav class="wv-worlds" id="wv_worlds" aria-label="Opened worlds"></nav>
+<p class="status" id="wv_status" role="status"></p>
+</section>
+<section class="wv-stage">
+<canvas id="wv_canvas" tabindex="0" aria-label="The world"></canvas>
+<p class="wv-walk-hint" id="wv_walk_hint" hidden>Arrow keys or WASD to walk, Up or Space to jump, F or click to punch (switches blocks), Enter to chat (/ghost goes through blocks), right-click a block to read it, M for playmods, Esc to stop. Stand on a sign to read it.</p>
+<div class="wv-zoom"><button type="button" id="wv_in" aria-label="Zoom in">+</button><button type="button" id="wv_out" aria-label="Zoom out">−</button><button type="button" id="wv_walk" aria-pressed="false">Walk around</button><button type="button" id="wv_locks" aria-pressed="true">Locks</button>
+      <button type="button" id="wv_sound" aria-pressed="true" title="Play the music and sounds of the blocks near you">Sound</button><button type="button" id="wv_scan" title="Every block and dropped item in the world, like the GrowScan 9000">Growscan</button><button type="button" id="wv_fit">Fit</button><button type="button" id="wv_png">Save PNG</button></div>
+</section>
+</div>
+</div>
+<div class="wv-side">
+<section class="box" id="wv_summary"><p>No world open yet.</p></section>
+<section class="box" id="wv_tile"></section>
+</div>
+<section class="box wv-music" id="wv_music" hidden>
+<h2>Music</h2>
+<p id="wv_music_info"></p>
+<div class="tool-row"><button type="button" id="wv_play">Play</button><button type="button" id="wv_midi" class="btn-save">Save MIDI</button><label class="wv-follow"><input type="checkbox" id="wv_follow" checked> Follow the music</label><label class="wv-follow">Volume <input type="range" id="wv_volume" min="0" max="100" value="80"></label></div>
+</section>
+<section class="box wv-about">
+<h2>How to save your worlds</h2>
+<p>Worlds are saved from your own game: run <code>sudo node tools/sniff-world.js</code> on your computer, then enter your worlds in Growtopia one by one. It only listens: each time you enter a world it saves the map the server sends to your game, in the game server's own world format (a <code>.map</code> file) in <code>ClientArchive/research/worlds</code>. Then run <code>node tools/convert-worlds.js</code> to add them to the Library. Nothing is sent to the game server, and opening a file here never uploads it anywhere. The formats are written up in <code>tools/WORLD-FORMATS.md</code>.</p>
+<p>Songs made in Growtopia Music Simulator (<code>.GMSF</code>) open as a world 14 rows tall, with the sheet music and Audio Racks the song uses, and play the same way.</p>
+
+<p>Connected blocks (dirt, glass, platforms, pipes and so on) pick their picture the way the client does: the client's rules for every connection type were copied from its code and checked against it case by case. Trees are drawn fully grown, with the game's trunk and leaf pictures in the seed's colours.</p>
+<h2>How the music works</h2>
+<p>Music blocks play the way the game plays them: the world is read in bands of 14 rows, column by column from left to right, then the next band down. A block's row in its band sets the note (the top row is the highest), and the sharp and flat blocks move it up or down a semitone. Each column is a sixteenth note at the World Lock's BPM (100 when none is set). Repeat Begin and Repeat End play the part between them twice, and an Audio Rack plays its notes together. The sounds are the game's own note samples; Save MIDI writes the same notes as a MIDI file, one track per instrument, for any music program.</p>
+</section>
+</main>
+<script src="assets/js/weathers.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/game-text.js"></script>
+<script src="assets/vendor/pako.min.js"></script>
+<script src="assets/js/rt-format.js"></script>
+<script src="assets/js/game-font.js"></script>
+<script src="assets/js/item-icons.js"></script>
+<script src="assets/js/world-read.js"></script>
+<script src="assets/js/song-read.js"></script>
+<script src="assets/js/world-tiles.js"></script>
+<script src="assets/js/weather.js"></script>
+<script src="assets/js/world-visual.js"></script>
+<script src="assets/js/world-view.js"></script>
+<script src="assets/js/world-walk.js"></script>
+<script src="assets/js/world-music.js"></script>
+<script src="assets/js/world-music-ui.js"></script>
+</body>
+</html>

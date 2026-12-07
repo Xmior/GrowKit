@@ -1,0 +1,1 @@
+{"lib/armeabi-v7a/libgrowtopia.so":{"added":[" the flag!``","AvatarRenderer::RenderFrontArm(float, float, float, int, int, int, bool, int)","captured","dropped","TYPE_GAME_GEN"],"removed":["AvatarRenderer::RenderFrontArm(float, float, float, int, int, int, bool)"],"new":false}}

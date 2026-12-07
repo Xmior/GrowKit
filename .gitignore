@@ -1,1 +1,19 @@
 .DS_Store
+# local data
+local-worlds/*
+!local-worlds/easter/
+local-worlds/easter/*
+!local-worlds/easter/badapple.json
+!local-worlds/easter/badapple-frames.bin
+!local-worlds/easter/egg.json
+!local-worlds/easter/egg/
+local-worlds/easter/egg/*
+!local-worlds/easter/egg/dirt.png
+!local-worlds/easter/egg/tree.png
+!local-worlds/easter/egg/offering.mp3
+!local-worlds/easter/egg/object_collect.wav
+
+# separate repos
+assets/ipa-files/
+assets/data/forums/
+media/

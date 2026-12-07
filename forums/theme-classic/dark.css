@@ -1,0 +1,42 @@
+/* Dark mode for the RTsoft forum look (vBulletin 4, 2012–2018). Written for this archive; not part of the original style.
+   Turned on by the "Dark mode" button next to "Forum style". The light blue header bars become dark blue. */
+:root {
+  --d-page: #0f141b; --d-panel: #17202b; --d-row: #1c2733; --d-alt: #141c25; --d-post: #1a232e; --d-head: #243345; --d-quote: #121a23;
+  --d-border: #2e3d50; --d-text: #d3dce6; --d-muted: #94a3b4; --d-strong: #eef3f8; --d-link: #8dc3ff; --d-link-hover: #c2deff;
+}
+.above_body { filter: brightness(.55); }
+/* ---- shared by both vBulletin 4 looks: page, boxes, rows, posts, profile, archive notes ---- */
+html, body { background: var(--d-page) !important; color: var(--d-text) !important; }
+.body_wrapper, .notices, #pagetitle, .pagetitle, .breadcrumb, #breadcrumb, .threadlist, .threadpagenav, .postdetails, .userinfo,
+.contentright, .member_tabs, .blockbody, .mini_stats, .archive_about, .forumbits, #forums { background: var(--d-panel) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.forumrow, .forumbit_post .forumrow, .forumbit_nopost .forumrow, li.threadbit .rating0, li.threadbit .nonsticky, li.threadbit,
+.threadbit .threadinfo, .threadbit .threadstats, .threadbit .threadlastpost, ul.threadstats, .threadstats.td, .forumrow .td {
+  background: var(--d-row) !important; background-image: none !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.postbody, .postrow, .postcontent, .content, .postbitlegacy .postbody { background: var(--d-post) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.subforumdescription, p.subforumdescription, .forumdescription, .threadmeta, .author, .postdate, .date, .time, .time + *, .smallfont, .shade, .description {
+  background-color: transparent !important; color: var(--d-muted) !important; }
+.blocksubhead, .subsectionhead, h1.blocksubhead, h5.blocksubhead, .prof_blocksubhead { background: var(--d-head) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.block, .mainblock, .subsection, .member_summary, .profile_widgets, #sidebar_container { background: var(--d-alt) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+#footer, .footer { background: var(--d-alt) !important; color: var(--d-muted) !important; border-color: var(--d-border) !important; }
+.body_wrapper a, .notices a, #footer a, .breadcrumb a, .navbit a { color: var(--d-link) !important; }
+.body_wrapper a:hover { color: var(--d-link-hover) !important; }
+h1, h2, h3, h4, .threadtitle a, .forumtitle a, a.title, .username, .username strong { color: var(--d-strong) !important; }
+.bbcode_container .bbcode_quote, .bbcode_quote, .quote_container { background: var(--d-quote) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.bbcode_container .bbcode_code, pre, code { background: #0c1117 !important; color: #cfe3ff !important; border-color: var(--d-border) !important; }
+#archive_notice, .notices li.restore { background: #3b3417 !important; color: #f3e3a3 !important; border-color: #6d5e22 !important; }
+.archive_source, p.archive_source { background: rgb(20 26 34 / .92) !important; color: var(--d-muted) !important; }
+.textbox, input[type="text"], .archive_search_input, select, textarea { background: #0f151c !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+.theme_picker { background: rgb(20 26 34 / .9) !important; color: var(--d-text) !important; }
+.spoiler_button, button { background: var(--d-head) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
+hr { border-color: var(--d-border) !important; background: var(--d-border) !important; }
+.postbody img.inlineimg, .content img { background-color: transparent !important; }
+/* header bars: the light blue gradient pictures become a solid dark blue so their text stays readable */
+.forumhead, div.forumhead, .threadlisthead, .posthead, .blockhead, .tborder .tcat { background: #27435f !important; background-image: none !important; color: #e8f1fa !important; border-color: #355777 !important; }
+.forumhead *, .threadlisthead *, .posthead * { color: #e8f1fa !important; }
+.forumhead .subforumdescription, .forumhead p { color: #b7cbe0 !important; }
+/* plain text inside rows, posts and profile boxes, which the style colours dark grey */
+.forumrow p, .forumrow strong, .forumrow dd, .forumrow li, .threadbit p, .threadbit dd, .threadbit li, .threadbit span:not(.prefix),
+.userinfo dt, .userinfo dd, .postdetails dt, .postdetails dd, .blockbody dt, .blockbody dd, .blockbody li, .blockbody p, .blockbody span,
+#pagetitle p, .pagetitle p, .description, .threadpagenav * { color: var(--d-text) !important; }
+html body .threadbit .threadtitle a.title, html body a.title, html body .forumtitle, html body span.forumtitle, html body .subblocksubhead { color: var(--d-strong) !important; }
+.postpagestats, .body_wrapper figcaption, .body_wrapper figcaption b { color: var(--d-muted) !important; }

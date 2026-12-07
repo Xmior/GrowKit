@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="buildo-v001">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buildo v0.01 (2012) · GrowKit Docs</title>
+<meta name="description" content="The Windows build v0.01 of 11 November 2012, when Growtopia was still Buildo: its items, files and code, and how it differs from v0.92.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+<style>
+.bv-ico { display: inline-block; width: 32px; height: 32px; background-repeat: no-repeat; image-rendering: pixelated; vertical-align: middle; }
+.bv-seed { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: radial-gradient(circle at 40% 40%, var(--fg) 0 35%, var(--bg) 36%); border: 1px solid rgba(0,0,0,.3); vertical-align: middle; }
+</style>
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Buildo v0.01 (2012)</h1>
+<p class="wk-sub">Prototype · <a href="../clients/">Client changes</a></p>
+
+<aside class="infobox">
+<img class="infobox-img" src="../../assets/docs/buildo-v001/interface/large/main_menu.png" alt="The v0.01 main menu background">
+<p class="infobox-caption">Buildo v0.01</p>
+<dl>
+<dt>Platform</dt><dd>Windows</dd>
+<dt>Version</dt><dd>V0.01</dd>
+<dt>Built</dt><dd>10 November 2012, 23:00 UTC</dd>
+<dt>Packed</dt><dd>11 November 2012</dd>
+<dt>Shared</dt><dd>20 August 2026, by Seth A. Robinson</dd>
+<dt>Executable</dt><dd><code>Buildo.exe</code> (Proton SDK)</dd>
+</dl>
+<ul>
+<li>This build has an early item list.</li>
+<li>This build has graphics no later client has.</li>
+<li>This build has developer command line switches.</li>
+<li>This build has leftover text from RTsoft's other games.</li>
+</ul>
+</aside>
+
+<p>A Windows build of Growtopia from 11 November 2012, two months before the game's release, when the project was still called <b>Buildo</b>. The executable is <code>Buildo.exe</code>, built from <code>d:\projects\proton\Buildo\</code>, and the about screen calls it "Growtopia V0.01". Seth A. Robinson, the game's co-creator, shared it publicly in August 2026.<sup class="ref"><a href="#ref1">[1]</a></sup></p>
+<p>It is older than every other client in the archive: the oldest Android build is v0.92 (1 December 2012) and the oldest iOS build is v1.00.</p>
+
+<h2 id="package">The package</h2>
+<p>387 entries: the game, the sound library <code>audiere.dll</code>, <code>zlib1.dll</code>, the <code>game/</code>, <code>interface/</code> and <code>audio/</code> folders and an empty <code>cache/</code> folder.</p>
+<table class="wikitable">
+<tr><th>File</th><th>Date</th><th>What it is</th></tr>
+<tr><td><code>Buildo.exe.original.bak</code></td><td class="num">10 Nov 2012</td><td>The build as it was in 2012.</td></tr>
+<tr><td><code>Buildo.exe</code></td><td class="num">20 Aug 2026</td><td>The same build, patched to run on today's Windows (below).</td></tr>
+<tr><td><code>game/item_definitions.txt</code></td><td class="num">10 Nov 2012</td><td>The item list the item data was made from (<a href="#items">below</a>).</td></tr>
+<tr><td><code>game/tile_definitions.txt</code></td><td class="num">27 Sep 2012</td><td>An older tile list, before items and seeds were numbered together.</td></tr>
+</table>
+<h3 id="patch">The 2026 patch</h3>
+<p>The two executables differ in their header (the Rich header is gone and the link time is cleared) and in two bytes of code. Those two bytes are in the log function, which formats each line with <code>_vsnprintf_s(buffer, 0x2800, count, …)</code>: the patch lowers <code>count</code> from <code>0x2800</code> to <code>0x27FC</code>, so a long log line is cut short instead of stopping the game. Nothing else changed.</p>
+
+<h2 id="connecting">Connecting</h2>
+<ul>
+<li>The game asks <code>rtsoft.com/growtopia/server_data.php</code> on port 80 for the server address ("Getting server address…"), posting <code>platform</code> and <code>version</code>. When a flag in the code is set, the host is <code>hamumu.com</code> instead (Mike Hommel's Hamumu Software, the game's co-developer).</li>
+<li>It then connects over ENet: "Located server, connecting to %s:%d".</li>
+<li>The logon sends <code>requestedName</code>, <code>tankIDName</code>, <code>tankIDPass</code>, <code>game_version</code>, <code>protocol</code>, <code>country</code>, <code>deviceVersion</code>, <code>platformID</code> and <code>hash2</code>, the "tank" logon the game still uses.</li>
+<li>A GrowID was optional; the online menu explains you can get one later from the pause menu.</li>
+<li>Item data already came from the server: "Updating items... (%d/%d)", <code>action|refresh_item_data</code>, <code>items.dat</code>.</li>
+</ul>
+
+<h2 id="general">General differences</h2>
+<ul>
+<li>The currency is called <b>Bux</b> (<code>OnSetBux</code>, <code>BuxEnt</code>, <code>RenderBux</code>), though its sprite, <code>game/tiles_bux.rttex</code>, is already the five gems and the pickup sound is <code>gem_pickup.wav</code>.</li>
+<li>Chat commands are <code>/wave</code> and <code>/dance</code>.</li>
+<li>The options are skin colour, music volume, sound, graphic detail, GUI transparency, fullscreen and external keyboard.</li>
+<li>Dialogs are built by the server with the same commands as today (<code>add_label</code>, <code>add_label_with_icon</code>, <code>add_textbox</code>, <code>add_text_input</code>, <code>add_checkbox</code>, <code>add_button</code>, <code>add_player_picker</code>, <code>end_dialog</code>), and answered with <code>action|dialog_return</code>.</li>
+<li>Many server calls already have their final names: <code>OnConsoleMessage</code>, <code>OnTalkBubble</code>, <code>OnDialogRequest</code>, <code>OnSpawn</code>, <code>OnRemove</code>, <code>OnSetClothing</code>, <code>OnKilled</code>, <code>OnSetPos</code>, <code>OnZoomCamera</code>, <code>OnRequestWorldSelectMenu</code>.</li>
+<li>The Windows build can imitate the screen of the devices the game was made for, to test the layout: iPhone, iPhone 4 and 5, iPad, "iPad HD", PlayBook, Xperia Play, Galaxy Tab, Xoom, Droid, Nexus One, G1, TouchPad and Palm Pre.</li>
+</ul>
+
+<h2 id="items">Items</h2>
+<p><code>game/item_definitions.txt</code> lists 50 items, IDs 0 to 100, each with its seed on the next odd ID. Each line gives the name, the material, where the sprite is in its sheet, the collision, the hits to break and the seconds to heal; clothes give a body part instead. Names that changed are in bold. The icons are cut from this build's own sprite sheets.</p>
+<div id="bv_items"><p class="muted">Loading…</p></div>
+<ul>
+<li>Item 16, "Unused", is dirt drawn see-through (<code>set_color|255|255|255|140| //this makes the dirt tiles translucent</code>). The ID is Grass today.</li>
+<li>Lock (60) is today's Portcullis; its sheet, <code>tiles_lock.rttex</code>, holds four locks in different colours.</li>
+<li>Only two seeds are filled in: Dirt's (3) has its colours, and Lava's (5) is spliced from 15 and 11.</li>
+<li><code>tile_definitions.txt</code> (27 September 2012) is older: tiles 0 to 9, numbered one by one (Empty, Dirt, Lava, Door, Bedrock, Rock, User Door, Black, Dirt BG, Fist).</li>
+</ul>
+
+<h2 id="v092">Compared with v0.92</h2>
+<p>Android v0.92, the oldest app in the archive, has an <code>item_definitions.txt</code> dated 1 December 2012, three weeks later.</p>
+<h3 id="v092-items">Items</h3>
+<table class="wikitable">
+<tr><th>ID</th><th>v0.01</th><th>v0.92</th></tr>
+<tr><td>6</td><td>Door</td><td>Main Door</td></tr>
+<tr><td>12</td><td>User Door</td><td>Door</td></tr>
+<tr><td>14</td><td>Cave Wall</td><td>Cave Background</td></tr>
+<tr><td>16</td><td>Unused</td><td>Grass</td></tr>
+<tr><td>22</td><td>Lefty Sign</td><td>Daisy</td></tr>
+<tr><td>24</td><td>Righty Sign</td><td>Pointy Sign</td></tr>
+<tr><td>40</td><td>Shoes</td><td>Brown Shoes</td></tr>
+<tr><td>52</td><td>Wood Wall</td><td>Wooden Background</td></tr>
+<tr><td>102–110</td><td><i>none</i></td><td>Wooden Platform, Rock Background, Toilet, Painting: Yerfdog, Painting: Dink On Fire</td></tr>
+</table>
+<ul>
+<li>The format changed from <code>add_tile</code> (one material) to <code>add_item</code> (an item type and a material, such as <code>TYPE_LOCK</code> with <code>MATERIAL_WOOD</code>), and gained <code>set_extra_string</code> (the Boombox plays <code>audio/mp3/boombox.mp3</code>), <code>set_description_text</code>, <code>set_lock_power</code> and <code>set_flipable</code>.</li>
+<li>48 of v0.92's 54 seeds have their splice recipes; v0.01 has two.</li>
+<li>The art for the Toilet, the paintings, the Wooden Platform, Rock Background, Grass and Daisy is already in v0.01, before their items exist.</li>
+</ul>
+<h3 id="v092-code">Code</h3>
+<ul>
+<li>New in v0.92: the word "Gems" and a store (<code>action|store</code>, <code>action|buy</code>, <code>OnStoreRequest</code>), though the code still says Bux; trash, spikes, gateways, "(Backpack full)", achievements, a language filter, <code>add_url_button</code>, Tapjoy ads, and Moga and iCade gamepads.</li>
+<li>The credits add "Original soundtrack by Cory Mollenhour" and thank two more people; <code>theme.ogg</code>, <code>naughty_princess.ogg</code> and <code>loopport_dubstep.ogg</code> are new.</li>
+<li>Gone in v0.92: the <code>talktest</code> lines, <code>/wave</code>, "Selected %s. Rarity: %d" and <code>tip_start.wav</code>.</li>
+</ul>
+<h3 id="v092-graphics">Graphics</h3>
+<p>350 files are the same byte for byte. These textures changed:</p>
+<div id="bv_changed"><p class="muted">Loading…</p></div>
+
+<h2 id="switches">Command line switches</h2>
+<table class="wikitable">
+<tr><th>Switch</th><th>What the strings show</th></tr>
+<tr><td><code>server</code></td><td>Another server address.</td></tr>
+<tr><td><code>talktest</code></td><td>The player says one of four canned test lines now and then. See <a href="#talktest">talktest</a> below.</td></tr>
+<tr><td><code>automated</code></td><td>Unknown.</td></tr>
+<tr><td><code>nosound</code></td><td>Starts without sound.</td></tr>
+<tr><td><code>sethash</code></td><td>Sets the number the client's hash is made from.</td></tr>
+<tr><td><code>die</code></td><td>Closes the game after the given number of seconds.<sup class="ref"><a href="#ref1">[1]</a></sup></td></tr>
+<tr><td><code>setpos</code></td><td>Moves the window.</td></tr>
+</table>
+
+<h3 id="talktest">talktest</h3>
+<p>A switch for testing chat with many clients at once. Started as <code>Buildo.exe talktest</code>, the client sets a flag
+(byte <code>0x888</code> of the app object, in the switch parser at <code>0x404400</code>) and from then on talks by itself.
+It was meant for running several copies against the test server, as in Seth's "four instances" picture, so chat bubbles,
+the log and the server's chat relay all get traffic without anyone typing.</p>
+<h4>How it works</h4>
+<p>The game logic's update (<code>0x431e60</code>, run every frame) does this when the flag is on:</p>
+<pre><code>if (rand() % 1000 == 0) {             // about once every 1000 frames
+    line = "Hey man, wassup";
+    switch (rand() % 4) {             // 0 keeps the first line
+        case 1: line = "dude, who made this world, it totally sucks ass"; break;
+        case 2: line = "help me make a giant dungeon so I can torture you in it"; break;
+        case 3: line = "stop being a dickhead for 2 seconds and join my clan.  but bring some good items"; break;
+    }
+    send(NET_MESSAGE_GENERIC_TEXT /* 2 */, "action|input\n|text|" + line);
+}</code></pre>
+<ul>
+<li>The chance is per frame, not per second: at 60 frames a second a line comes about every 17 seconds on average, more
+often on a faster machine. Nothing stops two lines coming close together.</li>
+<li>Each line is equally likely (one in four). <code>rand()</code> is the C runtime's, never seeded differently, so every copy
+started at the same moment says the same lines in the same order.</li>
+<li>The line is sent exactly like typed chat (<code>action|input</code> with a <code>text</code> field, packet type 2), so
+the server can't tell it apart; it comes back as a speech bubble and a log line like any other message.</li>
+<li>It keeps going in every world and on the title screen too, as long as the client is connected.</li>
+</ul>
+<h4>The four lines</h4>
+<table class="wikitable">
+<tr><th>Roll</th><th>Line, as written</th><th>Length</th><th>Notes</th></tr>
+<tr><td>0</td><td>Hey man, wassup</td><td>15</td><td>The default; "wassup" is slang for "what's up".</td></tr>
+<tr><td>1</td><td>dude, who made this world, it totally sucks ass</td><td>47</td><td>"sucks ass" is crude slang for "is really bad": a fake complaint about someone's build.</td></tr>
+<tr><td>2</td><td>help me make a giant dungeon so I can torture you in it</td><td>55</td><td>A joke about building dungeons, the kind of world the concept art expected people to make.</td></tr>
+<tr><td>3</td><td>stop being a dickhead for 2 seconds and join my clan.  but bring some good items</td><td>80</td><td>"dickhead" is a rude insult (an idiot, a jerk). Two spaces after the full stop, as in the binary. "Clan" here is years before guilds existed in the game.</td></tr>
+</table>
+<p>The lines sit next to each other in the data section (<code>0x4cb554</code> is "Hey man, wassup"), right before the
+client's server-message handling strings (<code>logon_fail</code>, <code>OnAddLog</code>...). They also test the things the
+chat must cope with: a short line, a long one that wraps in a bubble, punctuation, and words a language filter would later
+catch. v0.92 removed the switch and the lines; it also added the first profanity filter.</p>
+
+<h2 id="leftovers">Text from RTsoft's other games</h2>
+<p>The about screen's code still handles buttons from Seth A. Robinson's earlier games: RTsoft's site, the "Tanked" forums, the newsletter, Facebook and Twitter, support e-mail, The Dink Network, Dungeon Scroll, Mind Wall, Dink Smallwood HD and Ten One Design's Fling, plus an ad for a 60beat gamepad (<code>interface/large/sixtybeat_ad.rttex</code>). The apps kept these until v2.45 (see <a href="../removed-features/">Removed Features</a>).</p>
+<p>The credits read "Copyright (c) 2012 Robinson Technologies &amp; Hamumu Software" and thank Phil Hassey and Mike Kasprzak. The credits screen shows a photo of each developer (<code>interface/seth.rttex</code>, <code>interface/hommel.rttex</code>); they are personal photos and are not shown here.</p>
+
+<h2 id="sounds">Sounds</h2>
+<ul>
+<li><code>choir</code>, <code>pain</code>, <code>punch</code>, <code>punch_miss</code>, <code>secret</code>, <code>tile_created</code>, <code>piano_nice</code> and <code>wood_break</code> are dated 1997, the year of Seth A. Robinson's Dink Smallwood.</li>
+<li><code>jump</code>, <code>tile_removed</code> and the music <code>suspended.mp3</code> are from 2009.</li>
+<li>The rest were made in September to November 2012. The music is <code>boombox</code>, <code>get_ready</code>, <code>old_timey</code> and <code>suspended</code>, each as MP3 and OGG.</li>
+</ul>
+
+<h2 id="files">Textures</h2>
+<p>Every texture in the package except the 247 country flags.</p>
+<div id="bv_files"><p class="muted">Loading…</p></div>
+
+<h2 id="references">References</h2>
+<ol class="references">
+<li id="ref1">The Cutting Room Floor, <a href="https://tcrf.net/Proto:Growtopia/November_11th,_2012" rel="noopener">Proto:Growtopia/November 11th, 2012</a>, which links Seth A. Robinson's post sharing <code>OldAssBuildoWinFrom2012.zip</code>. Seth uploaded it to his own site, at <code>http://rtsoft.com/temp/OldAssBuildoWinFrom2012.zip</code>.</li>
+</ol>
+<p class="wk-cats"><b>Pages:</b> <a href="../clients/">Client changes</a><a href="../removed-features/">Removed Features</a><a href="../itemsdat/">items.dat</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/docs-buildo.js"></script>
+</body>
+</html>

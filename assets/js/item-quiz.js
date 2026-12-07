@@ -9,14 +9,14 @@ const ELEMENTS = { 0: { id: 6018, name: "Earth" }, 1: { id: 6020, name: "Fire" }
 const BODY_PARTS = ["Hat", "Shirt", "Pants", "Shoes", "Face", "Hand", "Back", "Hair", "Chest"];
 const ARTIFACT_PART = "artifacts";
 // Sprite mode: the side of the visible square, in pixels of the 32px icon, for each wrong guess
-const SPRITE_STEPS = [4, 6, 8, 11, 14, 18, 24, 32];
+const SPRITE_STEPS = [4, 10, 17, 25, 32];
 const START_LIVES = 7;
 const SOLVE_BONUS = 2;
 const WRONG_SOLVE_COST = 2;
 const HINT_COST = 1;
 const FREE_HINTS = 2;
 const MODE_HELP = {
-  hangman: `Pick letters to fill the board. A wrong letter costs a life, a wrong full answer costs ${WRONG_SOLVE_COST}, and every extra hint costs ${HINT_COST}. Two hints are open at the start. Solving an item gives ${SOLVE_BONUS} lives back.`,
+  hangman: `Pick letters to fill the board. Two hints are open at the start, and every wrong letter costs a life but opens the next hint for free. Solving an item gives ${SOLVE_BONUS} lives back.`,
   sprite: `A tiny piece of the item's icon. Every wrong guess costs a life and shows more of it. Solving an item gives ${SOLVE_BONUS} lives back.`,
 };
 
@@ -135,7 +135,8 @@ async function newRound() {
   $("feedback").className = "show-feedback";
   $("guess").value = "";
   document.querySelector(".show-actions").hidden = false;
-  $("buy_hint").hidden = mode !== "hangman";
+  $("buy_hint").hidden = true;
+  $("guess_form").hidden = mode !== "sprite";
   if (!pool.length) {
     $("clue").hidden = false;
     $("clue").textContent = "Change the studio settings so at least one item can come up.";
@@ -212,16 +213,29 @@ function spriteSide() {
 
 function spriteClue() {
   const step = SPRITE_STEPS[Math.min(round.wrong, SPRITE_STEPS.length - 1)];
-  const size = round.over ? 32 : step;
-  const [cx, cy] = round.center;
-  const x = Math.max(0, Math.min(32 - size, cx - Math.floor(size / 2)));
-  const y = Math.max(0, Math.min(32 - size, cy - Math.floor(size / 2)));
+  const target = round.over ? 32 : step;
+  const from = round.shownSize || target;
+  round.shownSize = target;
   const view = document.createElement("canvas");
   view.width = view.height = 256;
   view.className = `sprite-view${lightChecker ? " light" : ""}`;
   const ctx = view.getContext("2d");
   ctx.imageSmoothingEnabled = false;
-  ctx.drawImage(round.icon, x, y, size, size, 0, 0, 256, 256);
+  const [cx, cy] = round.center;
+  const draw = (size) => {
+    const x = Math.max(0, Math.min(32 - size, cx - size / 2));
+    const y = Math.max(0, Math.min(32 - size, cy - size / 2));
+    ctx.clearRect(0, 0, 256, 256);
+    ctx.drawImage(round.icon, x, y, size, size, 0, 0, 256, 256);
+  };
+  if (from === target || matchMedia("(prefers-reduced-motion: reduce)").matches) { draw(target); return view; }
+  const t0 = performance.now(), dur = 550;
+  const tick = (t) => {
+    const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    draw(from + (target - from) * e);
+    if (k < 1) requestAnimationFrame(tick);
+  };
+  draw(from); requestAnimationFrame(tick);
   return view;
 }
 
@@ -327,7 +341,10 @@ function guessLetter(ch) {
   round.guessed.add(ch);
   const name = round.item.name.toLowerCase();
   if (!name.includes(ch)) {
-    if (loseLives(1, `No ${ch.toUpperCase()} on the board.`)) return;
+    if (round.hints < HINTS.length) { round.hints++; round.justOpened = round.hints - 1; }
+    if (loseLives(1, round.justOpened >= 0 && round.hints <= HINTS.length ? `No ${ch.toUpperCase()}. A new hint is open.` : `No ${ch.toUpperCase()} on the board.`)) return;
+    render();
+    return;
   } else {
     $("feedback").textContent = `${ch.toUpperCase()} is on the board!`;
     $("feedback").className = "show-feedback good";
