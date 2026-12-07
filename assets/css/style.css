@@ -1285,6 +1285,21 @@ body.dark-mode.bad-apple-on ::placeholder { color: #9a9a9a; }
 .bad-apple-eye:hover:not(:disabled) { background: url("../img/easter/PhotomodeOff.png") center / contain no-repeat; filter: brightness(1.15); }
 .bad-apple-eye[aria-pressed="true"], .bad-apple-eye[aria-pressed="true"]:hover:not(:disabled) { background-image: url("../img/easter/PhotomodeOn.png"); }
 .bad-apple-eye.is-leaving { animation: ba-out .7s ease both; }
+/* the Bad Apple volume bar, left of the eye: a box like the site's panels, a bar filled up to the level */
+.bad-apple-volume { position: fixed; right: 92px; bottom: 22px; z-index: 60; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px 0 34px; background: var(--box); border: 2px solid var(--box-rim); border-radius: 10px; box-shadow: 0 3px 0 rgb(0 0 0 / .35); animation: ba-in .8s ease both; --fill: 80%; }
+.bad-apple-volume::before { content: ""; position: absolute; left: 10px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); background: #fff; filter: drop-shadow(1px 1px 0 #000a);
+  clip-path: polygon(0 32%, 28% 32%, 60% 4%, 60% 96%, 28% 68%, 0 68%, 0 32%, 72% 30%, 80% 22%, 92% 50%, 80% 78%, 72% 70%, 82% 50%, 72% 30%); }
+.bad-apple-volume.is-leaving { animation: ba-out .7s ease both; }
+.bad-apple-volume input[type=range] { -webkit-appearance: none; appearance: none; width: 120px; height: 10px; margin: 0; cursor: pointer; border-radius: 999px; border: 2px solid #0006;
+  background: linear-gradient(to right, var(--save) 0 var(--fill), var(--well) var(--fill) 100%); }
+.bad-apple-volume input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 2px solid var(--box-rim); box-shadow: 1px 2px 0 #0008; transition: transform .15s; }
+.bad-apple-volume input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 2px solid var(--box-rim); box-shadow: 1px 2px 0 #0008; }
+.bad-apple-volume input[type=range]:hover::-webkit-slider-thumb, .bad-apple-volume input[type=range]:focus-visible::-webkit-slider-thumb { transform: scale(1.15); }
+.bad-apple-volume input[type=range]:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.bad-apple-toss { position: fixed; left: 0; top: 0; z-index: 59; pointer-events: none; image-rendering: pixelated; will-change: transform; filter: drop-shadow(2px 3px 0 rgb(0 0 0 / .35)); }
+body.bad-apple-muted .bad-apple-notes { opacity: 0; visibility: hidden; transition: opacity .4s ease, visibility 0s .4s; }
+.bad-apple-notes { transition: opacity .4s ease; }
+@media (prefers-reduced-motion: reduce) { .bad-apple-volume, .bad-apple-volume.is-leaving { animation: none; } }
 
 /* The Egg (egg-scene.js): the page glitches away, then a small world fills the screen */
 body.egg-glitching main { animation: egg-glitch 1.4s steps(1, end) both; }

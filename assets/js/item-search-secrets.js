@@ -224,6 +224,63 @@ const Secrets = (() => {
     return item ? ItemIcons.render(item) : null;
   }
 
+  // Now and then during Bad Apple, a fruit is thrown up from the bottom edge, turns in the air and falls out of sight
+  // somewhere else: the Apple, the Devilfruit, and Caferius' Green Apple, Yellow Apple and Bad Apple!!!
+  const CAF_FRUITS = [806, 807, 810]; // their places in Caferius' tilesheet
+  let fruitPics = null;
+  async function fruitSprites() {
+    if (fruitPics) return fruitPics;
+    const mine = await Promise.all([APPLE, FRUIT].map(sprite));
+    const tiles = sheet || (await loadImage(CAF + "tilesheet.png"));
+    const theirs = CAF_FRUITS.map((i) => {
+      if (!tiles) return null;
+      const c = document.createElement("canvas"); c.width = c.height = 32;
+      c.getContext("2d").drawImage(tiles, (i % 32) * 32, Math.floor(i / 32) * 32, 32, 32, 0, 0, 32, 32);
+      return c;
+    });
+    fruitPics = [...mine, ...theirs].filter(Boolean);
+    return fruitPics;
+  }
+  function tossFruit(pics) {
+    if (!pics.length || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const pic = pics[Math.floor(Math.random() * pics.length)];
+    const el = document.createElement("canvas");
+    el.className = "bad-apple-toss";
+    el.width = el.height = 32;
+    el.getContext("2d").drawImage(pic, 0, 0, 32, 32, 0, 0, 32, 32);
+    const W = innerWidth, H = innerHeight, size = Math.round(Math.min(96, Math.max(56, W / 14)));
+    el.style.width = el.style.height = size + "px";
+    // thrown from the bottom edge, up to somewhere in the top third, landing a good way off to one side
+    const g = H * 2.2; // px/s^2
+    let x = W * (0.1 + Math.random() * 0.8), y = H + size;
+    const peak = H * (0.12 + Math.random() * 0.25);
+    let vy = -Math.sqrt(2 * g * (y - peak));
+    const flight = (2 * -vy) / g; // up and back down to the edge
+    const side = x < W / 2 ? 1 : -1;
+    const vx = (side * W * (0.25 + Math.random() * 0.35)) / flight;
+    let a = 0; const spin = (Math.random() < 0.5 ? -1 : 1) * (180 + Math.random() * 360);
+    let last = performance.now();
+    el.style.transform = `translate(${x - size / 2}px, ${y - size / 2}px)`; // below the edge until the first frame
+    document.body.append(el);
+    const step = (now) => {
+      const dt = Math.min(0.05, (now - last) / 1000); last = now;
+      vy += g * dt; x += vx * dt; y += vy * dt; a += spin * dt;
+      el.style.transform = `translate(${x - size / 2}px, ${y - size / 2}px) rotate(${a}deg)`;
+      if (y > H + size && vy > 0) { el.remove(); return; }
+      if (!ba) { el.remove(); return; }
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  function fruitTimer() {
+    // rare: one every 25 to 60 seconds
+    ba.toss = setTimeout(async () => {
+      if (!ba || ba.starting) return;
+      tossFruit(await fruitSprites());
+      if (ba) fruitTimer();
+    }, 25000 + Math.random() * 35000);
+  }
+
   async function startApple() {
     if (ba) return;
     ba = { starting: true };
@@ -257,6 +314,21 @@ const Secrets = (() => {
       eye.setAttribute("aria-pressed", String(!hidden));
     });
     document.body.append(eye);
+    // the volume bar, next to the eye; the level is kept for next time
+    const vol = document.createElement("label");
+    vol.className = "bad-apple-volume";
+    vol.title = "Volume";
+    const volIn = document.createElement("input");
+    volIn.type = "range"; volIn.min = "0"; volIn.max = "100"; volIn.step = "1";
+    volIn.setAttribute("aria-label", "Bad Apple volume");
+    const saved = Number(localStorage.getItem("gk-bad-apple-volume"));
+    volIn.value = String(Number.isFinite(saved) && localStorage.getItem("gk-bad-apple-volume") !== null ? saved : 80);
+    const fill = () => vol.style.setProperty("--fill", volIn.value + "%");
+    // below 15% the sheet music and its playhead fade along with the sound (1 at 15% and up, 0 at silence)
+    let fade = 1;
+    fill();
+    vol.append(volIn);
+    document.body.append(vol);
 
     const [FW, FH] = data.frameSize;
     const PER = Math.ceil((FW * FH) / 8);
@@ -325,7 +397,7 @@ const Secrets = (() => {
       const x0 = Math.floor(cam.x / cell) - 1, x1 = Math.ceil((cam.x + W) / cell) + 1;
       const y0 = Math.floor(cam.y / cell) - 1, y1 = Math.ceil((cam.y + H) / cell) + 1;
       // the playhead column
-      ctx.globalAlpha = 0.18;
+      ctx.globalAlpha = 0.18 * fade;
       ctx.fillStyle = "#fff";
       ctx.fillRect(Math.round(px * cell - cam.x), Math.round(band * cell - cam.y), cell, BAND * cell);
       for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
@@ -335,7 +407,7 @@ const Secrets = (() => {
         const glow = hit ? Math.max(0, 1 - (now - hit) / 500) : 0;
         if (hit && glow === 0) lit.delete(x + "," + y);
         const grow = glow * cell * 0.25;
-        ctx.globalAlpha = 0.42 + glow * 0.5;
+        ctx.globalAlpha = (0.42 + glow * 0.5) * fade;
         const sx = Math.round(x * cell - cam.x - grow / 2), sy = Math.round(y * cell - cam.y - grow / 2);
         const img = sprites.get(id);
         if (img) ctx.drawImage(img, 0, 0, 32, 32, sx, sy, cell + grow, cell + grow);
@@ -344,7 +416,12 @@ const Secrets = (() => {
       ctx.globalAlpha = 1;
       if (ba) ba.raf = requestAnimationFrame(loop);
     }
-    ba = { player, layers: [video, notes, eye], resize: size, raf: 0 };
+    ba = { player, layers: [video, notes, eye, vol], resize: size, raf: 0 };
+    fruitTimer();
+    // at 0 the sheet music disappears; the song keeps going silently underneath, so turning it back up joins it where it is now
+    const level = () => { player.setVolume(volIn.value / 100); fade = Math.min(1, volIn.value / 15); document.body.classList.toggle("bad-apple-muted", volIn.value === "0"); };
+    level();
+    volIn.addEventListener("input", () => { fill(); level(); localStorage.setItem("gk-bad-apple-volume", volIn.value); });
     ba.raf = requestAnimationFrame(loop);
     started = performance.now();
     player.play(song);
@@ -354,11 +431,13 @@ const Secrets = (() => {
     if (!ba || ba.starting) return;
     ba.player.stop();
     cancelAnimationFrame(ba.raf);
+    clearTimeout(ba.toss);
+    document.querySelectorAll(".bad-apple-toss").forEach((f) => f.remove());
     removeEventListener("resize", ba.resize);
     const layers = ba.layers;
     for (const l of layers) l.classList.add("is-leaving");
     setTimeout(() => layers.forEach((l) => l.remove()), 700);
-    document.body.classList.remove("bad-apple-on", "bad-apple-hidden");
+    document.body.classList.remove("bad-apple-on", "bad-apple-hidden", "bad-apple-muted");
     ba = null;
     startedHere = false;
   }

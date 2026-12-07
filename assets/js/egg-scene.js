@@ -190,7 +190,9 @@ const EggScene = (() => {
     p.y += p.vy * dt;
     p.ground = false;
     for (const tx of [Math.floor(p.x / TILE), Math.floor((p.x + BOX_W - 1) / TILE)]) {
-      if (p.vy > 0 && solid(w, tx, Math.floor((p.y + BOX_H - 1) / TILE))) { p.y = Math.floor((p.y + BOX_H - 1) / TILE) * TILE - BOX_H; p.vy = 0; p.ground = true; }
+      // the feet test the row the bottom edge touches (not the last pixel row inside the box): standing exactly on a
+      // tile counts as ground every frame, instead of sinking a pixel first and showing the falling clip in between
+      if (p.vy >= 0 && solid(w, tx, Math.floor((p.y + BOX_H) / TILE))) { p.y = Math.floor((p.y + BOX_H) / TILE) * TILE - BOX_H; p.vy = 0; p.ground = true; }
       if (p.vy < 0 && solid(w, tx, Math.floor(p.y / TILE))) { p.y = (Math.floor(p.y / TILE) + 1) * TILE; p.vy = 0; }
     }
     if (p.y > w.height * TILE) spawn();

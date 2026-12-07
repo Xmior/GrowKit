@@ -183,7 +183,12 @@
     async function play(s, from = 0) {
       stop();
       if (!s.steps.length) return;
-      if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = volume; master.connect(ac.destination); }
+      if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = volume;
+        // many notes on one step add up past full scale and clip, which sounds boomy and distorted: a limiter keeps
+        // the sum under 0 dB (it does nothing to a step that already fits)
+        const limit = ac.createDynamicsCompressor();
+        limit.threshold.value = -3; limit.knee.value = 0; limit.ratio.value = 20; limit.attack.value = 0.002; limit.release.value = 0.15;
+        master.connect(limit).connect(ac.destination); }
       await ac.resume();
       cur = s;
       await Promise.all([...new Set(s.steps.flatMap((st) => st.notes.map((n) => `${n.inst}|${n.n}`)))].map((k) => { const [a, b] = k.split("|"); return load(a, +b); }));

@@ -83,6 +83,13 @@
 .notice, .docs-note { display: flow-root; margin: .6em 0 1em; padding: 8px 12px; font-size: 14px; background: var(--info); border: 1px solid var(--info-rule); }
 .notice b:first-child { display: block; }
 .notice-todo { background: var(--todo); border-color: var(--todo-rule); }
+.wk-disclaimer { margin: 0 0 14px; padding: 8px 12px; font-size: 13.5px; color: var(--ink); background: var(--info); border: 1px solid var(--info-rule); border-left-width: 4px; }
+.wk-disclaimer b { margin-right: 4px; }
+.wk-wip { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 10px; padding: 10px 14px; color: #1d1600; border: 2px solid #b88a00;
+  background: repeating-linear-gradient(-45deg, #ffd23f 0 14px, #ffe48a 14px 28px); }
+.wk-wip b { padding: 2px 8px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #ffd23f; background: #1d1600; }
+.wk-wip span { font-weight: 600; font-size: 14px; }
+.wk-wip-tag { display: inline-block; margin-left: 4px; padding: 0 4px; font: 700 10px/1.5 var(--font); letter-spacing: .04em; vertical-align: 1px; color: #1d1600; background: #ffd23f; border-radius: 3px; }
 .notice-todo::before { content: "To do:"; display: block; font-weight: 700; }
 .notice ul { margin-bottom: 0 !important; }
 

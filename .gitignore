@@ -12,6 +12,7 @@ local-worlds/easter/egg/*
 !local-worlds/easter/egg/tree.png
 !local-worlds/easter/egg/offering.mp3
 !local-worlds/easter/egg/object_collect.wav
+!local-worlds/easter/egg/cross.png
 
 # separate repos
 assets/ipa-files/

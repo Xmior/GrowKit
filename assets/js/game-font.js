@@ -100,7 +100,8 @@ const GameFont = {
           if (g && code !== 32 && g.w && g.h) {
             const dx = x + (at + g.ox) * scale;
             const dy = y + g.oy * scale;
-            if (color) ctx.drawImage(tinted(g, code, color), dx, dy, g.w * scale, g.h * scale);
+            // growmojis (U+0100 on) are already coloured in the atlas and never take a colour code
+            if (color && code < 0x100) ctx.drawImage(tinted(g, code, color), dx, dy, g.w * scale, g.h * scale);
             else ctx.drawImage(atlas, g.x, g.y, g.w, g.h, dx, dy, g.w * scale, g.h * scale);
           }
           at += advance(code);
