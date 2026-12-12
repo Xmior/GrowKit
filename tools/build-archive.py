@@ -469,7 +469,7 @@ def build_wiki():
             target = html.unescape(urllib.parse.unquote(match[1])).replace("_", " ")
             page_part, _, anchor = target.partition("#")
             if page_part in known:
-                return f'href="wiki.html?page={known[page_part]}{"#" + slug(anchor) if anchor else ""}"'
+                return f'href="wiki?page={known[page_part]}{"#" + slug(anchor) if anchor else ""}"'
             return f'href="{WIKI}/wiki/{match[1]}" rel="noopener"'
 
         page = re.sub(r'href="/wiki/([^"]+)"', link, page)

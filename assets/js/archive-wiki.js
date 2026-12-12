@@ -11,7 +11,7 @@ function renderList() {
   pagesBox.replaceChildren(...index.filter((p) => p.title.toLowerCase().includes(query)).map((p) => {
     const item = document.createElement("li");
     const link = document.createElement("a");
-    link.href = `wiki.html?page=${p.slug}`;
+    link.href = `wiki?page=${p.slug}`;
     link.textContent = p.title;
     if (p.slug === current) link.setAttribute("aria-current", "page");
     item.append(link);

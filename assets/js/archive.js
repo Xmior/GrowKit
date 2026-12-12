@@ -257,7 +257,7 @@ function fillTable() {
     });
     const open = document.createElement("a");
     open.className = "btn-sm";
-    open.href = `search.html?archive=${encodeURIComponent(entry.file)}`;
+    open.href = `search?archive=${encodeURIComponent(entry.file)}`;
     open.textContent = "Search";
     open.setAttribute("aria-label", `Search the items in ${entry.label}`);
     line.insertCell().append(open, " ", button);

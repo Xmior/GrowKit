@@ -1,12 +1,13 @@
 // Shared page shell, toasts, drop zones and download helpers.
 const GK = {
   tools: [
-    { href: "rttex.html", label: "RTTEX" },
-    { href: "rtfont.html", label: "RTFONT" },
-    { href: "items.html", label: "items.dat" },
-    { href: "search.html", label: "Item Search" },
+    { href: "rttex", label: "RTTEX" },
+    { href: "rtfont", label: "RTFONT" },
+    { href: "items", label: "items.dat" },
+    { href: "search", label: "Item Search" },
+    { href: "timeline", label: "Timeline" },
     { href: "docs/", label: "Docs" },
-    { href: "extras.html", label: "Extras" },
+    { href: "extras", label: "Extras" },
   ],
 
   // Pages in archive/ sit one folder down from the rest of the site; deeper pages set <html data-root>
@@ -46,11 +47,11 @@ const GK = {
     const links = this.tools.map((t) => `<a href="${this.root}${t.href}"${here(t.href) ? ' aria-current="page"' : ""}>${t.label}</a>`).join('<span aria-hidden="true"> - </span>');
     const dark = html.dataset.dark !== "off";
     document.body.insertAdjacentHTML("afterbegin",
-      `<header class="gk-bar"><div class="gk-left"><a class="gk-home" href="${this.root}index.html"><img src="${this.root}assets/img/favicon_hd.png" alt="">GrowKit</a>` +
+      `<header class="gk-bar"><div class="gk-left"><a class="gk-home" href="${this.root || "./"}"><img src="${this.root}assets/img/favicon_hd.png" alt="">GrowKit</a>` +
       (dark ? `<button class="gk-dark" type="button" aria-label="Toggle dark mode"></button>` : "") +
       `</div><nav aria-label="Tools">${links}</nav></header><div class="toasts" id="toasts" role="status" aria-live="polite"></div>`);
     document.body.insertAdjacentHTML("beforeend",
-      `<footer class="gk-foot">Part of <a href="${this.root}index.html">GrowKit</a>, an unofficial community site, not affiliated with Growtopia. Made by <a href="https://github.com/Xmior/" rel="noopener">Xmior aka Caferius</a>.</footer>`);
+      `<footer class="gk-foot">Part of <a href="${this.root || "./"}">GrowKit</a>, an unofficial community site, not affiliated with Growtopia. Made by <a href="https://github.com/Xmior/" rel="noopener">Xmior aka Caferius</a>.</footer>`);
     if (dark) {
       document.body.classList.toggle("dark-mode", this.recall("growkit-dark") === "1");
       document.querySelector(".gk-dark").addEventListener("click", () => {
@@ -62,10 +63,10 @@ const GK = {
 
   renderShell() {
     if (document.documentElement.dataset.shell === "bar") return this.renderBar();
-    const page = location.pathname.split("/").pop() || "index.html";
+    const page = (location.pathname.split("/").pop() || "").replace(/\.html$/, "").replace(/^(index)?$/, "./");
     const inArchive = Boolean(this.root);
     const section = document.documentElement.dataset.section;
-    const current = (t) => (section ? t.href === section : inArchive ? t.href === "extras.html" : t.href === page);
+    const current = (t) => (section ? t.href === section : inArchive ? t.href === "extras" : t.href === page);
     const links = this.tools
       .map((t) => `<a href="${this.root}${t.href}"${current(t) ? ' aria-current="page"' : ""}>${t.label.replace("&", "&amp;")}</a>`)
       .join("<span aria-hidden=\"true\"> - </span>");
@@ -80,7 +81,7 @@ const GK = {
           <label class="topbar-weather"><span>Weather</span><select id="weather_pick"><option value="">Default</option></select></label>
           <label class="check check-left topbar-antilag"><input type="checkbox" id="anti_lag"> <span>Anti-lag</span></label>
         </div>
-        <nav class="info-bar" aria-label="Tools"><a href="${this.root}index.html"${!inArchive && page === "index.html" ? ' aria-current="page"' : ""}>GrowKit</a><span aria-hidden="true"> - </span>${links}</nav>
+        <nav class="info-bar" aria-label="Tools"><a href="${this.root || "./"}"${!inArchive && page === "./" ? ' aria-current="page"' : ""}>GrowKit</a><span aria-hidden="true"> - </span>${links}</nav>
       </header>`
     );
     document.body.insertAdjacentHTML(

@@ -18,8 +18,8 @@
   // vBulletin 4 (to 2020) and vBulletin 5 (2020 to 2026) looked different; each thread is shown in its own era's look
   // The forum's looks over the years. "auto" shows each page in the look it had on the day it was saved.
   // RTsoft's look stayed the same after the move to growtopiagame.com in 2016, so pages saved there ("classic") use it too.
-  // Every look also has a dark mode (the "Dark mode" button). vBulletin 5's is Nenkai's dark theme (2020, CC BY-NC); the two
-  // vBulletin 4 looks have their own (theme-classic/dark.css, theme/dark.css).
+  // Every look also has a dark mode (the "Dark mode" button), made for this archive. vBulletin 5's and Ubisoft's are "Night"
+  // (theme5/dark/night.css, theme/dark.css), on Growtopia's Night weather; RTsoft's is theme-classic/dark.css.
   const THEMES = {
     rtsoft: { icon: "favicon/rtsoft.ico", name: "RTsoft Forums (2012–2018)", css: "classic", dir: "theme-classic/images/", status: "statusicon/", logo: "theme-classic/images/misc/vbulletin4_logo_rtsoft.png", title: "Growtopia Forums" },
     grow: { icon: "favicon/grow.ico", name: "Ubisoft (2018–2020)", css: "grow", dir: "theme/images/", status: "grow/statusicon/", logo: "theme/images/grow/bg/grow_logo.png", title: "Growtopia Forums" },
@@ -47,7 +47,7 @@
     const choice = THEMES[picked()] ? picked() : "auto";
     const key = choice !== "auto" ? choice : THEMES[saved] ? saved : V5 ? "vb5" : (theme.css !== "vb5" ? Object.keys(THEMES).find((k) => THEMES[k] === theme) : "grow");
     if ((THEMES[key].css === "vb5") !== V5) {
-      location.replace((V5 ? "index.html" : "v5.html") + location.hash);
+      location.replace((V5 ? "./" : "v5") + location.hash);
       return false;
     }
     theme = THEMES[key];
@@ -501,9 +501,7 @@
         says which of its pages are here.</p>
       <p>The forum's look changed over the years: RTsoft's forum (2012–2018, kept after the move to growtopiagame.com in 2016),
         Ubisoft's Growtopia theme (2018–2020) and vBulletin 5 (2020–2026). Each page opens in the look it had when saved; "Forum style"
-        shows any page in any of them, and "Dark mode" turns any of them dark. vBulletin 5's dark mode is
-        <a href="https://gist.github.com/Nenkai/580720dfe619fc918de331a7997b5b02" target="_blank" rel="noopener">Nenkai's
-        dark theme</a> (2020, CC BY-NC); the two older looks have dark modes made for this archive.</p>
+        shows any page in any of them, and "Dark mode" turns any of them dark. The dark modes were made for this archive; the two newer looks use Growtopia's Night weather.</p>
       <p>Search looks through thread titles, every archived post and the names of who posted, and finds close spellings too.</p>
       <p>${num(index.threads.length)} threads so far. The archive is still being filled in.</p></div>${V5 ? "</div>" : ""}`;
   }
@@ -658,7 +656,7 @@
   async function route() {
     if (!index) index = await (await fetch(DATA + "index.json")).json();
     const h = decodeURIComponent(location.hash.slice(1));
-    document.title = "Growtopia Forums Archive";
+    document.title = "Growtopia Forums Archive!";
     let m;
     if (!/^(vb|rts|u\/)/.test(h) && !setStyle(null)) return;
     if ((m = /^((?:vb[45]|rts)-\d+)(?:\/(\d+))?$/.exec(h))) await thread(m[1], m[2]);

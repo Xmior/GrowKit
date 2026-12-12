@@ -112,7 +112,7 @@ async function openItem(item) {
   refreshCompareButton();
   const recipe = field("about_recipe");
   recipe.hidden = !recipeOf(item);
-  recipe.href = `recipe.html#${item.action_type === ACTION.seed ? item.item_id - 1 : item.item_id}`;
+  recipe.href = `recipe#${item.action_type === ACTION.seed ? item.item_id - 1 : item.item_id}`;
   // growtopiawiki.com keeps one page per item, seeds included, at /w/Item_Name
   document.getElementById("about_wiki").href = `https://growtopiawiki.com/w/${encodeURIComponent(item.name.replaceAll(" ", "_"))}`;
   modal.showModal();

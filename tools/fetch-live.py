@@ -13,6 +13,8 @@ ok = 0
 for page in ("auction", "leaderboard"):
     try:
         body = get(f"https://www.growtopiagame.com/{page}")
+        # a saved copy of someone else's page: keep it out of search engines (the site's own page shows it)
+        body = body.replace(b"<head>", b'<head><meta name="robots" content="noindex">', 1)
         with open(f"{OUT}/{page}.html", "wb") as f:
             f.write(body)
         ok += 1

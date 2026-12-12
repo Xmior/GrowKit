@@ -179,7 +179,7 @@ function detailRow(f) {
   }));
 
   const links = el("p", { class: "cdn-detail-links" },
-    el("a", { href: `cdn-files.html?file=${encodeURIComponent(CDN.baseOf(f.name))}&cache=${encodeURIComponent(from.id)}`, text: "Open in Files Archive" }),
+    el("a", { href: `cdn-files?file=${encodeURIComponent(CDN.baseOf(f.name))}&cache=${encodeURIComponent(from.id)}`, text: "Open in Files Archive" }),
     el("a", { href: CDN.url(from.id, state.folder, f.name), rel: "noopener", text: "Download" }));
 
   return el("tr", { class: "cdn-detail" }, el("td", { colspan: 5 },

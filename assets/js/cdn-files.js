@@ -254,8 +254,8 @@ function renderCard() {
   const sources = [];
   if (cdnIdx.length) {
     const a = CDN.caches[Math.min(...cdnIdx)], b = CDN.caches[Math.max(...cdnIdx)];
-    sources.push(fact("CDN", `${CDN.day(a.uploaded)} (`, el("a", { href: `cdn.html#${a.id}/${dir}`, text: a.id }), `) to ${CDN.day(b.uploaded)} (`,
-      el("a", { href: `cdn.html#${b.id}/${dir}`, text: b.id }), `), in ${new Set(cdnIdx).size} of ${CDN.caches.length} caches`));
+    sources.push(fact("CDN", `${CDN.day(a.uploaded)} (`, el("a", { href: `cdn#${a.id}/${dir}`, text: a.id }), `) to ${CDN.day(b.uploaded)} (`,
+      el("a", { href: `cdn#${b.id}/${dir}`, text: b.id }), `), in ${new Set(cdnIdx).size} of ${CDN.caches.length} caches`));
   }
   for (const app of APPS) {
     const idx = vs.flatMap((v) => v.apps.filter((i) => i.app === app.key).flatMap((i) => i.idx));

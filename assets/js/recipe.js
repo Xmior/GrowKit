@@ -144,7 +144,7 @@ function nodeElement(node) {
   if (node.parts.length && !node.open) {
     const more = document.createElement("a");
     more.className = "recipe-more";
-    more.href = `recipe.html#${node.id}`;
+    more.href = `recipe#${node.id}`;
     more.target = "_blank";
     more.rel = "noopener";
     more.textContent = "+ Show recipe";

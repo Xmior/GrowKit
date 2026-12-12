@@ -1,0 +1,57 @@
+/* Dark mode for the vBulletin 5 look (2020–2026): "Night", written for this archive. The page sits on Growtopia's Night
+   weather (assets/weather/night.jpg) and the boxes take its colours: deep navy, a little see-through, with the
+   blue-to-purple glow of its horizon on the headers. Turned on by the "Dark mode" button. */
+#htmlTag {
+  --n-sky: #00031c; --n-panel: rgb(8 12 44 / .9); --n-row: rgb(12 18 60 / .88); --n-alt: rgb(16 24 76 / .88); --n-post: rgb(10 15 52 / .92);
+  --n-head: linear-gradient(90deg, #0b1f8a, #3a1890 60%, #6a1596); --n-border: #26307a; --n-text: #dde3f7; --n-muted: #98a2cc;
+  --n-strong: #ffffff; --n-link: #8fb4ff; --n-link-hover: #c9b4ff; --n-input: #060a2a;
+}
+html#htmlTag, #htmlTag body, #vb-page-body {
+  background: var(--n-sky) url("../../../assets/weather/night.jpg") center top / cover fixed no-repeat !important; color: var(--n-text) !important;
+}
+#htmlTag #outer-wrapper, #htmlTag #wrapper { background: transparent !important; }
+#htmlTag #content, #htmlTag .canvas-widget, #htmlTag .b-module, #htmlTag .widget-content, #htmlTag .block, #htmlTag .blockbody,
+#htmlTag .profile-container, #htmlTag .profileSidebar, #htmlTag .profile-sidebar-widget, #htmlTag .profile_sidebar_content,
+#htmlTag .conversation-content, #htmlTag .notices, #htmlTag .archive_about, #htmlTag .archive_note {
+  background: var(--n-panel) !important; color: var(--n-text) !important; border-color: var(--n-border) !important; box-shadow: none !important; }
+#htmlTag #header, #htmlTag .b-top-menu__background, #htmlTag #channel-tabbar, #htmlTag #channel-subtabbar, #htmlTag #breadcrumbs,
+#htmlTag #footer, #htmlTag #footer-tabbar, #htmlTag .main-navbar-bottom-line {
+  background: rgb(3 6 30 / .92) !important; color: var(--n-text) !important; border-color: var(--n-border) !important; box-shadow: none !important; }
+#htmlTag .forum-item, #htmlTag .topic-item, #htmlTag .forum-list-container td, #htmlTag .topic-list-container td,
+#htmlTag .cell-forum, #htmlTag .cell-topic, #htmlTag .cell-lastpost, #htmlTag .cell-count, #htmlTag .cell-icons, #htmlTag .cell-topic-image {
+  background: var(--n-row) !important; color: var(--n-text) !important; border-color: var(--n-border) !important; }
+#htmlTag .topic-item:nth-child(even), #htmlTag .forum-item:nth-child(even) { background: var(--n-alt) !important; }
+#htmlTag .topic-item:hover, #htmlTag .forum-item:hover { background: rgb(28 36 110 / .9) !important; }
+#htmlTag .category-header, #htmlTag .forum-list-header th, #htmlTag .topic-list-header th, #htmlTag .topic-list-container .topic-list-header th,
+#htmlTag .widget-header, #htmlTag .blockhead, #htmlTag .header-cell, #htmlTag .widget-tabs-nav, #htmlTag .profile-tabs-nav {
+  background: var(--n-head) !important; color: #fff !important; border-color: var(--n-border) !important; }
+#htmlTag .widget-tabs-nav li, #htmlTag .widget-tabs .widget-tabs-nav li a { background: transparent !important; color: #e6e0ff !important; border-color: var(--n-border) !important; }
+#htmlTag .widget-tabs-nav li.ui-tabs-active, #htmlTag .widget-tabs-nav li.ui-tabs-active a { background: rgb(255 255 255 / .12) !important; color: #fff !important; }
+#htmlTag .b-post, #htmlTag .b-post__body, #htmlTag .b-post__content, #htmlTag .js-post__content-text, #htmlTag .conversation-list .list-item {
+  background: var(--n-post) !important; color: var(--n-text) !important; border-color: var(--n-border) !important; }
+#htmlTag .b-userinfo, #htmlTag .l-col--userinfo, #htmlTag .b-post__footer, #htmlTag .b-post__arrow { background: var(--n-alt) !important; color: var(--n-text) !important; border-color: var(--n-border) !important; }
+#htmlTag .b-divider, #htmlTag .b-divider--section, #htmlTag .b-divider--post-controls { background: var(--n-border) !important; border-color: var(--n-border) !important; }
+#htmlTag .forum-desc, #htmlTag .channel-desc, #htmlTag .lastpost, #htmlTag .lastpost-by, #htmlTag .post-date, #htmlTag .b-post__timestamp, #htmlTag .date,
+#htmlTag .posts-count, #htmlTag .topics-count, #htmlTag .views-count, #htmlTag .usertitle, #htmlTag .post-signature, #htmlTag .b-post__count,
+#htmlTag .archive_source, #htmlTag .archive_snippet, #htmlTag .pagetotal { color: var(--n-muted) !important; background-color: transparent !important; }
+#htmlTag .post-signature { border-color: var(--n-border) !important; }
+#htmlTag a, #htmlTag .topic-title, #htmlTag .forum-title { color: var(--n-link) !important; }
+#htmlTag a:hover { color: var(--n-link-hover) !important; }
+#htmlTag h1, #htmlTag h2, #htmlTag h3, #htmlTag .main-title, #htmlTag .module-title, #htmlTag .b-post__title, #htmlTag .username, #htmlTag .author { color: var(--n-strong) !important; }
+#htmlTag blockquote, #htmlTag .bbcode_quote, #htmlTag .bbcode_container .bbcode_quote { background: rgb(4 7 32 / .85) !important; color: var(--n-text) !important; border-color: #3b2a8a !important; }
+#htmlTag pre, #htmlTag code, #htmlTag .bbcode_code { background: #050826 !important; color: #cfe0ff !important; border-color: var(--n-border) !important; }
+#htmlTag .b-button, #htmlTag .pagenav a, #htmlTag .pagenav .pagenum, #htmlTag .js-pagenav-button {
+  background: #121a5c !important; color: #e6ebff !important; border-color: #33409a !important; box-shadow: none !important; }
+#htmlTag .b-button:hover, #htmlTag .pagenav a:hover { background: #2a1f86 !important; }
+#htmlTag input, #htmlTag select, #htmlTag textarea, #htmlTag .search-container .search-box .search-term {
+  background: var(--n-input) !important; color: var(--n-text) !important; border-color: #33409a !important; box-shadow: none !important; }
+#htmlTag .notices .restore, #htmlTag .notice.restore { background: rgb(40 22 90 / .92) !important; color: #efe6ff !important; border-color: #5b3aa8 !important; }
+#htmlTag img.b-avatar, #htmlTag .b-avatar img { filter: none; }
+/* the tabs over the forum (Forums / Archived Threads / GrowKit) and the logo strip */
+#htmlTag #header .header-cell, #htmlTag .site-logo { background: transparent !important; }
+#htmlTag #channel-tabbar li, #htmlTag #channel-tabbar li a, #htmlTag #channel-tabbar .section-item, #htmlTag #channel-tabbar .section-item a,
+#htmlTag #channel-subtabbar li, #htmlTag #channel-subtabbar a {
+  background: transparent !important; color: var(--n-text) !important; border-color: var(--n-border) !important; box-shadow: none !important; }
+#htmlTag #channel-tabbar li.current, #htmlTag #channel-tabbar li.selected, #htmlTag #channel-tabbar li.current a, #htmlTag #channel-tabbar li.selected a {
+  background: var(--n-head) !important; color: #fff !important; }
+#htmlTag #channel-tabbar li a:hover, #htmlTag #channel-subtabbar a:hover { background: rgb(255 255 255 / .1) !important; color: #fff !important; }

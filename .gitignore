@@ -18,3 +18,7 @@ local-worlds/easter/egg/*
 assets/ipa-files/
 assets/data/forums/
 media/
+
+# local only
+forums/progress.html
+forums/progress.json

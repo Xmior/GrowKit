@@ -42,6 +42,9 @@ const DOC_TOPICS = [{ slug: "", title: "Main page" }, ...DOC_GROUPS.flatMap((g) 
   const base = root + "docs/";
   const here = html.dataset.doc || "";
   document.body.classList.add("wk-body");
+  // the docs are kept out of search engines (tools/seo.py also writes this into each page; pages rebuilt by a docs
+  // script get it here)
+  if (!document.querySelector('meta[name="robots"]')) document.head.insertAdjacentHTML("beforeend", '<meta name="robots" content="noindex">');
 
   const nav = document.getElementById("docs_nav");
   if (nav) {
@@ -51,7 +54,7 @@ const DOC_TOPICS = [{ slug: "", title: "Main page" }, ...DOC_GROUPS.flatMap((g) 
       `<a class="wk-logo" href="${base}"><b>GrowKit Docs</b><span>Growtopia's files and clients</span></a>` +
       `<nav aria-label="Docs"><div><ul>${link("", "Main page")}</ul></div>` +
       DOC_GROUPS.map((g) => `<div><h3>${g.title}</h3><ul>${g.pages.map((p) => link(p.slug, p.title, p.wip)).join("")}</ul></div>`).join("") +
-      `<div><h3>Elsewhere</h3><ul><li><a href="${root}forums/">Forums Archive</a></li><li><a href="${root}extras.html">More tools</a></li></ul></div></nav>`;
+      `<div><h3>Elsewhere</h3><ul><li><a href="${root}forums/">Forums Archive</a></li><li><a href="${root}extras">More tools</a></li></ul></div></nav>`;
   }
 
   // Every page: a warning that the docs are unfinished and unchecked. Pages still being worked on (wip in DOC_GROUPS,

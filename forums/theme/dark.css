@@ -1,14 +1,16 @@
-/* Dark mode for Ubisoft's Growtopia forum look (vBulletin 4, 2018–2020). Written for this archive; not part of the original
-   style. Turned on by the "Dark mode" button next to "Forum style". The green bars stay green, a little deeper. */
+/* Dark mode for Ubisoft's Growtopia forum look (vBulletin 4, 2018–2020): "Night", written for this archive; not part of the
+   original style. The page sits on Growtopia's Night weather (assets/weather/night.jpg) and the boxes take its colours:
+   deep navy, a little see-through, with the blue-to-purple glow of its horizon on the bars. Turned on by "Dark mode". */
 :root {
-  --d-page: #10150f; --d-panel: #181f17; --d-row: #1d251c; --d-alt: #151b14; --d-post: #1a2219; --d-head: #26321f; --d-quote: #131912;
-  --d-border: #33422c; --d-text: #d6e0d2; --d-muted: #9aab93; --d-strong: #f0f6ec; --d-link: #9fdc6a; --d-link-hover: #c8f0a3;
+  --d-page: #00031c; --d-panel: rgb(8 12 44 / .9); --d-row: rgb(12 18 60 / .9); --d-alt: rgb(16 24 76 / .9); --d-post: rgb(10 15 52 / .92);
+  --d-head: rgb(22 30 96 / .95); --d-quote: rgb(4 7 32 / .85); --d-border: #26307a; --d-text: #dde3f7; --d-muted: #98a2cc;
+  --d-strong: #ffffff; --d-link: #8fb4ff; --d-link-hover: #c9b4ff; --d-bar: linear-gradient(90deg, #0b1f8a, #3a1890 60%, #6a1596);
 }
 .navtabs, ul.floatcontainer { background: var(--d-panel) !important; }
-a.navtab, .navtabs li a.navtab, .forumhead, div.forumhead, .threadlisthead, .posthead, .navtabs .selected a.navtab { background-color: #4f8a2a !important; color: #fff !important; }
-.below_body { filter: brightness(.6); }
-/* ---- shared by both vBulletin 4 looks: page, boxes, rows, posts, profile, archive notes ---- */
-html, body { background: var(--d-page) !important; color: var(--d-text) !important; }
+a.navtab, .navtabs li a.navtab, .forumhead, div.forumhead, .threadlisthead, .posthead, .navtabs .selected a.navtab { background: var(--d-bar) !important; color: #fff !important; }
+.below_body { filter: brightness(.45) hue-rotate(200deg); }
+/* ---- page, boxes, rows, posts, profile, archive notes ---- */
+html, body { background: var(--d-page) url("../../assets/weather/night.jpg") center top / cover fixed no-repeat !important; color: var(--d-text) !important; }
 .body_wrapper, .notices, #pagetitle, .pagetitle, .breadcrumb, #breadcrumb, .threadlist, .threadpagenav, .postdetails, .userinfo,
 .contentright, .member_tabs, .blockbody, .mini_stats, .archive_about, .forumbits, #forums { background: var(--d-panel) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
 .forumrow, .forumbit_post .forumrow, .forumbit_nopost .forumrow, li.threadbit .rating0, li.threadbit .nonsticky, li.threadbit,
@@ -23,12 +25,12 @@ html, body { background: var(--d-page) !important; color: var(--d-text) !importa
 .body_wrapper a, .notices a, #footer a, .breadcrumb a, .navbit a { color: var(--d-link) !important; }
 .body_wrapper a:hover { color: var(--d-link-hover) !important; }
 h1, h2, h3, h4, .threadtitle a, .forumtitle a, a.title, .username, .username strong { color: var(--d-strong) !important; }
-.bbcode_container .bbcode_quote, .bbcode_quote, .quote_container { background: var(--d-quote) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
-.bbcode_container .bbcode_code, pre, code { background: #0c1117 !important; color: #cfe3ff !important; border-color: var(--d-border) !important; }
-#archive_notice, .notices li.restore { background: #3b3417 !important; color: #f3e3a3 !important; border-color: #6d5e22 !important; }
-.archive_source, p.archive_source { background: rgb(20 26 34 / .92) !important; color: var(--d-muted) !important; }
-.textbox, input[type="text"], .archive_search_input, select, textarea { background: #0f151c !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
-.theme_picker { background: rgb(20 26 34 / .9) !important; color: var(--d-text) !important; }
+.bbcode_container .bbcode_quote, .bbcode_quote, .quote_container { background: var(--d-quote) !important; color: var(--d-text) !important; border-color: #3b2a8a !important; }
+.bbcode_container .bbcode_code, pre, code { background: #050826 !important; color: #cfe0ff !important; border-color: var(--d-border) !important; }
+#archive_notice, .notices li.restore { background: rgb(40 22 90 / .92) !important; color: #efe6ff !important; border-color: #5b3aa8 !important; }
+.archive_source, p.archive_source { background: rgb(6 9 36 / .92) !important; color: var(--d-muted) !important; }
+.textbox, input[type="text"], .archive_search_input, select, textarea { background: #060a2a !important; color: var(--d-text) !important; border-color: #33409a !important; }
+.theme_picker { background: rgb(6 9 36 / .92) !important; color: var(--d-text) !important; }
 .spoiler_button, button { background: var(--d-head) !important; color: var(--d-text) !important; border-color: var(--d-border) !important; }
 hr { border-color: var(--d-border) !important; background: var(--d-border) !important; }
 .postbody img.inlineimg, .content img { background-color: transparent !important; }
