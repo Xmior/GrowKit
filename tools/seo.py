@@ -26,7 +26,7 @@ FOUND = {
     "timeline.html": (None, None),
     "quiz.html": (None, None),
 }
-SKIP = ("assets/", "data/live/")  # page fragments and saved copies, not pages
+SKIP = ("assets/", "data/live/", "google")  # page fragments, saved copies and the Search Console file, not pages
 
 
 def address(page):
