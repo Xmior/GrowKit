@@ -1,0 +1,67 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/wtr_lvl11_xualqu.rttex|bannerlayout||
+add_spacer|small|
+add_textbox|`wDecember 19th: `5WinterFest + Diamond Builders Bonanza Return!``|left|
+add_spacer|small|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|OPENSTORE|main/rt_grope_battlepass_bundle01|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|OPENSTORE|main/diamond_provider|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|OPENSTORE|main/gems_bundle06|
+add_spacer|small|
+add_textbox|Attention Winterfest Club Members! It's time to shine with the exclusive `2Diamond Builder's Bonanza``, packed with all the crystal-clear essentials to take your style from frosty to fabulous! Make sure to grab it while it lasts, as it is only available every Saturday of December for 24 hours in limited quantities!|left|
+add_spacer|small|
+add_textbox|But wait... who's that lurking in the snow? That's right, `2GROWCH`` is back! Our favorite grumpy holiday visitor is still as cold-hearted as ever. It's up to us to bring back his holiday spirit, so grab your gifts and spread some cheer!|left|
+add_spacer|small|
+add_textbox|Get ready to shout BINGO because `2WinterFest Bingo`` is back! Complete your `8Bingo Card`` by gathering items from different `2WinterFest`` activities and unlock festive rewards as you go! Not quite happy with what's on your card? You can always reset it for a fresh set of rewards! After all, everyone deserves a little holiday magic their way!|left|
+add_spacer|small|
+add_textbox|And what's `2WinterFest`` without brand-new goodies? This year, we're welcoming two brand-new Sponsorship Item: `8iCZE's Cryvern`` and `8turlos' Roseloop``! Curious about how to get your hands on them? You'll have to explore and find out! Keep an eye on the in-game systems and Store for more details.|left|
+add_spacer|small|
+add_textbox|To top it all off, we're bringing some extra cheer to the store with the `8WinterFest Starter Pack`` and `8WinterFest Value Pack``, available for the first 3 days of the event to stock up on festive goodies!|left|
+add_spacer|small|
+add_textbox|Take flight and transform into a majestic creature with the December Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Majestic Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Majestic Wings``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Lavish Whale Block`` chosen by clumsypawsie!|left|24|
+add_spacer|small|
+add_textbox|The holiday hype train is leaving the station as the countdown to `2Winterfest`` has officially started with the arrival of the `8Winterfest Calendar``! It's finally back to warm up your world with frosty new surprises, festive treats, and daily gifts designed to keep the holiday vibe going strong! Be sure to snag yours from the store before they all melt away as the stock is limited!|left|
+add_spacer|small|
+add_textbox|Freebie alert! Complete offers and earn for free!|left|
+add_url_button|open_store|`wEarn Free Gems with Xsolla``|noflags|OPENSTORE|main/xsollawall|0|0|
+add_url_button|open_store|`wEarn Free Gems with MyChips``|noflags|OPENSTORE|main/mafwall|0|0|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_url_button|survey|`wGive us your opinion!``|noflags|OPENSURVEY||
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_community_btn01.rttex|3imageslayout|OPENCOMMUNITY|community_growtorials/TUTORIAL_DOORS|
+add_image_button|gazette_DiscordServer|interface/large/gazette/gazette_3columns_community_btn04.rttex|3imageslayout|https://discord.gg/growtopia|Would you like to join our Discord Server?|
+add_image_button|gazette_Youtube|interface/large/gazette/gazette_3columns_community_btn03.rttex|3imageslayout|https://tiktok.com/@growtopia|Would you like to open this in TikTok?|
+add_spacer|small|
+add_textbox|Visit our Social Media pages for more Content!|left|
+add_spacer|small|
+add_image_button|gazette_DiscordServer|interface/large/gazette/gazette_5columns_social_btn01.rttex|7imageslayout20|https://discord.gg/growtopia|Would you like to join our Discord Server?|
+add_image_button|gazette_Instagram|interface/large/gazette/gazette_5columns_social_btn02.rttex|7imageslayout20|https://www.instagram.com/growtopia|Would you like to open this in Instagram?|
+add_image_button|gazette_TikTok|interface/large/gazette/gazette_5columns_social_btn03.rttex|7imageslayout20|https://tiktok.com/@growtopia|Would you like to open this in TikTok?|
+add_image_button|gazette_Twitch|interface/large/gazette/gazette_5columns_social_btn04.rttex|7imageslayout20|https://www.twitch.tv/growtopiagameofficial|Would you like to open this in Twitch?|
+add_image_button|gazette_Twitter|interface/large/gazette/gazette_5columns_social_btn06.rttex|7imageslayout20|https://twitter.com/growtopiagame|Would you like to open this in X?|
+add_image_button|gazette_Youtube|interface/large/gazette/gazette_5columns_btn04.rttex|7imageslayout20|https://www.youtube.com/growtopia_official|Would you like to open this in Youtube?|
+add_image_button|gazette_Facebook|interface/large/gazette/gazette_5columns_btn05.rttex|7imageslayout20|https://www.facebook.com/growtopia|Would you like to open this in Facebook?|
+add_spacer|small|
+add_image_button|gazette_PrivacyPolicy|interface/large/gazette/gazette_3columns_policy_btn02.rttex|3imageslayout|https://legal.ubi.com/privacypolicy/en-INTL|Do you want to read the Privacy Policy?|
+add_image_button|gazette_GrowtopianCode|interface/large/gazette/gazette_3columns_policy_btn01.rttex|3imageslayout|https://ubisoft-mobile.helpshift.com/hc/en/26-growtopia/section/337-the-growtopian-code/|Do you want to read the Growtopian Code?|
+add_image_button|gazette_TermsofUse|interface/large/gazette/gazette_3columns_policy_btn03.rttex|3imageslayout|https://legal.ubi.com/termsofuse/en-INTL|Do you want to read the Terms of Use?|
+add_spacer|small|
+add_spacer|small|
+
+add_quick_exit|add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_spacer|small|
+add_url_button||`wWOTD: `1SKULLDOM`` by `#LucaZo````|NOFLAGS|OPENWORLD|SKULLDOM|0|0|
+add_spacer|small|
+add_url_button||`wVOTW: `1Growtopia Scamline With Content Creators!``|NOFLAGS|https://www.youtube.com/watch?v=9x2wZrZUwxI|Watch 'Growtopia Scamline With Content Creators!' by Haspal on YouTube?|0|0|
+set_survey_enabled|1
+end_dialog|gazette||OK|

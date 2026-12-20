@@ -270,7 +270,7 @@ function downloadBar(row, x) {
   for (const { platform } of DOWNLOADS) {
     const build = row.builds[platform];
     const files = build?.files?.length ? build.files : platform === "Android" && row.details?.androidLink ? [{ url: row.details.androidLink, name: "APK" }] : [];
-    files.forEach((f, i) => button(f.url, platform === "Android" ? "Android APK" : platform, files.length > 1 ? `${i + 1} of ${files.length}` : "archive.org", platform.toLowerCase(), f.name));
+    files.forEach((f, i) => button(f.url, platform === "Android" ? "Android APK" : platform, files.length > 1 ? `${i + 1} of ${files.length}` : /akamaihd\.net|growtopiagame\.com/.test(f.url) ? "Official CDN" : "archive.org", platform.toLowerCase(), f.name));
   }
   for (const [name, url] of x.apks || []) button(url, "Android APK", /64-bit/.test(name) ? "64-bit" : /32-bit/.test(name) ? "32-bit" : "archive.org", "android", name);
   for (const [name, url, size, mac] of x.official || []) button(url, mac ? "Official Mac installer" : "Official Windows installer", `${name} · ${mb(size)}`, "official", `${name} from Ubisoft's own servers`);

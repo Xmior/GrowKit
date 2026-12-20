@@ -41,6 +41,8 @@ const PARTS = {
 
 const source = document.getElementById("dialog_source");
 const partSelect = document.getElementById("dialog_part");
+// The Gazette Archive (gazette-archive.html) uses only the preview: it has no editor controls
+const EDITOR = !!partSelect;
 const hint = document.getElementById("part_hint");
 const finder = document.getElementById("item_find");
 const items = new Map();
@@ -49,7 +51,7 @@ let fileName = "untitled.txt";
 let pending = false;
 let lineEnding = "\n";
 
-for (const [group, parts] of Object.entries(PARTS)) {
+if (EDITOR) for (const [group, parts] of Object.entries(PARTS)) {
   const el = document.createElement("optgroup");
   el.label = group;
   el.append(...Object.keys(parts).map((name) => new Option(name, name)));
@@ -59,6 +61,7 @@ const partOf = (name) => Object.values(PARTS).find((group) => group[name])[name]
 function showHint() {
   hint.textContent = partOf(partSelect.value)[1];
 }
+if (EDITOR) {
 partSelect.addEventListener("change", showHint);
 showHint();
 
@@ -79,6 +82,7 @@ document.getElementById("item_use").addEventListener("click", () => {
   source.focus();
   refresh();
 });
+}
 
 /* Preview: a canvas layout using the game's own font and gui_box. Sizes are matched by eye to the game. */
 const canvas = document.getElementById("dialog_canvas");
@@ -234,6 +238,40 @@ function iconTile(p, state) {
   return fresh || null;
 }
 
+// add_image_button draws its rttex when the page can fetch it (window.DialogImage(path) -> canvas), else its name.
+// Images with the same layout (3imageslayout and the like) share a row, as the client lays them out.
+function imageBlock(p, state) {
+  const path = p[2] || "";
+  const perRow = Number((/^(\d)images/.exec(p[3] || "") || [])[1]) || 1;
+  const fallback = () => buttonBlock(`\`7${path || "image"}\`\``, "rgb(60 75 100)");
+  if (!window.DialogImage || !path) return fallback();
+  const cell = { image: null };
+  cell.ready = Promise.resolve(window.DialogImage(path)).then((c) => { cell.image = c; }, () => {});
+  if (perRow > 1 && state.imageRow && state.imageRow.layout === p[3] && state.imageRow.cells.length < perRow) {
+    state.imageRow.cells.push(cell);
+    return null;
+  }
+  const row = { layout: p[3], perRow, cells: [cell], height: 0 };
+  state.imageRow = perRow > 1 ? row : null;
+  const gap = 8, w = (INNER - gap * (perRow - 1)) / perRow;
+  const block = {
+    get ready() { return Promise.all(row.cells.map((c) => c.ready)).then(() => {
+      const hs = row.cells.map((c) => c.image ? (c.image.height / c.image.width) * w : 0);
+      block.height = Math.max(24, ...hs);
+    }); },
+    height: 24,
+    paint: (ctx, y) => {
+      ctx.imageSmoothingEnabled = true;
+      row.cells.forEach((c, i) => {
+        const x = MARGIN + i * (w + gap);
+        if (c.image) ctx.drawImage(c.image, x, y, w, (c.image.height / c.image.width) * w);
+        else { ctx.fillStyle = "rgb(60 75 100)"; ctx.fillRect(x, y, w, 24); }
+      });
+    },
+  };
+  return block;
+}
+
 function blockFor(line, state) {
   const p = line.split("|");
   const cmd = p[0].trim();
@@ -255,7 +293,7 @@ function blockFor(line, state) {
     case "add_button": case "add_url_button": case "add_item_picker": case "add_player_picker": return buttonBlock(p[2] || "");
     case "add_small_font_button": return buttonBlock(p[2] || "", BUTTON_COLOR, SIZE.small);
     case "add_button_with_icon": return iconTile(p, state);
-    case "add_image_button": return buttonBlock(`\`7${p[2] || "image"}\`\``, "rgb(60 75 100)");
+    case "add_image_button": return imageBlock(p, state);
     case "add_checkbox": return checkBlock(p[2] || "", p[3] === "1", color);
     case "add_checkicon": return iconBlock(p[4], "small", p[2] || "", color);
     case "add_text_input": return inputBlock(p[2] || "", p[3] || "", color);
@@ -266,16 +304,17 @@ function blockFor(line, state) {
   return textBlockOf(`\`6${line}\`\``, SIZE.small, INNER, MARGIN);
 }
 
-async function draw() {
+async function draw(text = source.value, target = canvas) {
   pending = false;
   const token = ++drawToken;
   if (!font) return;
   const state = { color: null, bg: null, border: null, exit: false, end: null };
   const blocks = [];
-  for (const raw of source.value.split(/\r?\n/)) {
+  for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim();
     if (!line || line.startsWith("#") || line.startsWith("//")) continue;
     if (!line.startsWith("add_button_with_icon")) state.row = null;
+    if (!line.startsWith("add_image_button")) state.imageRow = null;
     const block = blockFor(line, state);
     if (block) blocks.push(block);
   }
@@ -287,9 +326,9 @@ async function draw() {
   await Promise.all(blocks.map((b) => b.ready));
   if (token !== drawToken) return;
   const height = Math.max(200, blocks.reduce((sum, b) => sum + b.height + 4, MARGIN * 2));
-  canvas.width = WIDTH;
-  canvas.height = height;
-  const ctx = canvas.getContext("2d");
+  target.width = WIDTH;
+  target.height = height;
+  const ctx = target.getContext("2d");
   nineSlice(ctx, boxes.panel, 0, 0, WIDTH, height);
   let y = MARGIN;
   for (const block of blocks) {
@@ -299,10 +338,16 @@ async function draw() {
 }
 
 function refresh() {
+  if (!EDITOR) return;
   if (pending) return;
   pending = true;
-  setTimeout(draw, 30);
+  setTimeout(() => draw(), 30);
 }
+let fontReady;
+const fontLoaded = new Promise((r) => { fontReady = r; });
+// For pages that only show dialogs: DialogPreview.draw(text, canvas)
+window.DialogPreview = { draw: async (text, target) => { await fontLoaded; return draw(text, target); } };
+if (EDITOR) {
 source.addEventListener("input", refresh);
 
 // Files are single-byte text: read and write them byte for byte
@@ -328,9 +373,10 @@ document.getElementById("dialog_save").addEventListener("click", () => {
   GK.download(bytes, fileName);
   document.getElementById("dialog_hash").textContent = `${fileName} · hash ${GK.protonHash(bytes)}`;
 });
+}
 
 async function loadItems() {
-  const response = await fetch("assets/data/items.json");
+  const response = await fetch((GK.root || "") + "assets/data/items.json");
   if (!response.ok) return;
   const list = document.createDocumentFragment();
   for (const row of (await response.json()).items) {
@@ -340,20 +386,22 @@ async function loadItems() {
     items.set(item_id, item);
     if (action_type === 19) continue;
     byName.set(name.toLowerCase(), item);
+    if (!EDITOR) continue;
     const option = document.createElement("option");
     option.value = name;
     list.appendChild(option);
   }
-  document.getElementById("item_names").appendChild(list);
+  if (EDITOR) document.getElementById("item_names").appendChild(list);
   ItemIcons.setLookup((id) => items.get(id));
   refresh();
 }
 (async () => {
-  const [panel, button, check, achieve] = await Promise.all(["gui_box", "gui_box_upwhite", "checkbox_game", "tiles_achieve"].map((n) => loadPicture(`assets/img/${n}.png`)));
+  const [panel, button, check, achieve] = await Promise.all(["gui_box", "gui_box_upwhite", "checkbox_game", "tiles_achieve"].map((n) => loadPicture(`${GK.root || ""}assets/img/${n}.png`)));
   boxes = { panel, button, check, achieve };
   await loadItems();
   try {
-    font = await GameFont.load("assets/interface/font_century_gothic_bigx2.rtfont");
+    font = await GameFont.load(`${GK.root || ""}assets/interface/font_century_gothic_bigx2.rtfont`);
+    fontReady();
     refresh();
   } catch (error) {
     GK.toast(`The preview font could not be loaded: ${error.message}`, "error");

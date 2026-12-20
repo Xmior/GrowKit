@@ -1351,3 +1351,20 @@ body.bad-apple-on [data-id="100806"] canvas, body.bad-apple-on [data-id="100807"
 body.dark-mode .not-that-pop { background: #1e1e1e; border-color: #9a9a9a; color: #eee; }
 @keyframes not-that-pop { 0% { opacity: 0; transform: translate(-50%, 6px); } 8%, 85% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, -4px); } }
 @media (prefers-reduced-motion: reduce) { .not-that { animation: none; max-width: none; } body.bad-apple-on [data-id="100806"] canvas, body.bad-apple-on [data-id="100807"] canvas, body.bad-apple-on [data-id="100810"] canvas { animation: none; filter: grayscale(1); } }
+
+/* CDN sprite changes */
+.sprite-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; margin-top: 10px; }
+.sprite-card { padding: 8px 10px; border-radius: 8px; background: rgb(0 0 0 / .18); border-left: 4px solid #4caf50; min-width: 0; }
+.sprite-card.is-changed { border-left-color: #ffb300; }
+.sprite-title { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.sprite-where { margin: 2px 0 6px; font-size: .78rem; overflow-wrap: anywhere; }
+.sprite-views { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.sprite-views figure { margin: 0; text-align: center; font-size: .75rem; min-width: 0; max-width: 100%; }
+.sprite-box { display: inline-block; padding: 3px; border-radius: 4px; max-width: 100%; }
+.sprite-crop { display: block; image-rendering: pixelated; max-width: 100%; height: auto; }
+/* Gazette Archive */
+.gazette-main { display: grid; gap: 14px; }
+.gazette-view { margin-top: 12px; }
+.gazette-view canvas { max-width: 100%; height: auto; }
+.gazette-source { max-height: 420px; overflow: auto; white-space: pre-wrap; word-break: break-word; font-size: .8rem; }
+.gazette-layout .wiki-nav small { display: block; font-size: .78rem; }

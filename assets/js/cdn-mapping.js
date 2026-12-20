@@ -249,6 +249,7 @@ function renderLocked(id) {
     fact("Address", el("a", { href: `${CDN.map.cdn}${id}/`, rel: "noopener", text: `ubistatic-a.akamaihd.net/0098/${id}/` })),
     el("p", { class: "version-fact", text: "Every path in this folder, the folder itself, /cache/ and the installers, is answered with 403 Forbidden by the origin (static.ubi.com). IDs that do not exist answer 404, so the folder is there but closed. The 403 answer carries no upload date." }));
   $("explorer").hidden = true;
+  $("sprite_changes").hidden = true;
 }
 
 // Files on other hosts (CDNMapping/mapper/hosts.js): [url, size, uploaded ms, modified ms, file's own date ms (S3)].
@@ -290,6 +291,7 @@ function renderHost(host) {
         el("th", { scope: "col", text: "Uploaded" }), el("th", { scope: "col", text: "File date", title: "Stored by the S3 upload tool" }))),
       el("tbody", {}, rows))));
   $("explorer").hidden = true;
+  $("sprite_changes").hidden = true;
 }
 
 // Every .exe and .dmg seen anywhere: the caches' /0098/<id>/ installers and the other hosts.
@@ -354,12 +356,14 @@ function renderInstallers() {
         el("th", { scope: "col", text: "Uploaded" }), el("th", { scope: "col", text: "First seen in" }), el("th", { scope: "col", class: "cell-end", text: "Also in" }))),
       el("tbody", {}, rows))));
   $("explorer").hidden = true;
+  $("sprite_changes").hidden = true;
 }
 
 function render() {
   $("explorer").hidden = false;
   renderNav();
   renderCard();
+  CDNSprites.render($("sprite_changes"), state.cache, state.folder);
   renderExplorer();
 }
 

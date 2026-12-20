@@ -1,0 +1,41 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+#add_spacer|small|
+#add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wApril 22nd:`` `5Daily Quest Survey!``|left| 
+add_spacer|small|
+
+
+
+add_textbox|`2Hello Growtopians!``|left|
+add_textbox|`2We created a short survey regarding our daily quests system! You can check it out here:``|left|
+add_url_button|comment|`wDaily Quests Poll``|noflags|https://www.surveymonkey.com/r/MTSMJXX|The survey will be opened in your browser.|0|0|
+
+
+add_spacer|small|
+add_textbox|The Leaderboards event is over, but it will come back with some improvements! Stay tuned to know more details!|left|
+add_spacer|small|
+add_textbox|In the meantime enjoy the Guild with your friends! Work together to advance your Guild. The keys to these kingdoms are yours for the taking, noble Lords and Ladies of Growtopia.|left|
+add_spacer|small|
+add_textbox|Don't forget to improve your account security by enabling Advanced Account Protection in the pause menu. |left|
+add_textbox|Also feel free to visit the forum for more information regarding AAP|left|
+add_url_button|comment|`wAdvanced Account Protection``|noflags|https://www.growtopiagame.com/forums/showthread.php?492366|Open the forum for more information regarding AAP?|0|0|
+
+add_spacer|small|
+add_textbox|`$- The Growtopia Team``|left|
+add_spacer|small|
+add_spacer|small|
+
+
+add_url_button|comment|`wOfficial YouTube Channel``|noflags|https://www.youtube.com/c/GrowtopiaOfficial|Open the Growtopia YouTube channel for videos and tutorials?|0|0|
+add_url_button|comment|`wApril's Item of the Month: `9Epoch Machine!````|noflags|https://www.growtopiagame.com/forums/showthread.php?450065-Item-of-the-Month&p=3392991&viewfull=1#post3392991|Open the Growtopia website to see item of the month info?|0|0|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games/trust tests`` and betting games (like `5Casinos``) are not allowed and will result in a ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bots`` (even with an alt) will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` `5NEVER enter your GT password on a website (fake moderator apps, free gemz, etc) - it doesn't work and you'll lose all your stuff!|left|24|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|\n
+add_quick_exit|

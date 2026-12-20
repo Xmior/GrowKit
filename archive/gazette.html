@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gazette Archive · GrowKit</title>
+<meta name="description" content="Every Growtopia Gazette we could find, drawn the way the game shows it, with its news.txt.">
+<!-- seo -->
+<meta name="robots" content="noindex">
+<!-- /seo -->
+<link rel="icon" type="image/png" href="../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main id="main" class="wrap wrap-wide page archive-page">
+<header class="page-head"><h1>Gazette Archive <span class="wip-badge">Work in Progress</span></h1><p id="gazette_info">Loading...</p></header>
+<div class="wiki-layout gazette-layout">
+<nav class="box wiki-nav" aria-label="Gazettes" id="gazette_nav"></nav>
+<div class="gazette-main">
+<article class="version-card" id="gazette_card"></article>
+<article class="version-card">
+<h2>Add a Gazette</h2>
+<p>Most old Gazettes only survive as screenshots and videos. To add one:</p>
+<ol>
+<li>Find it: screenshots on the forums, Reddit, Discord and the wiki, or a frame of a YouTube video from that day (YouTube's search tools can limit results to a date range).</li>
+<li>Turn the screenshots into a draft news.txt: <code>node tools/gazette-ocr.js shot1.png shot2.png --out draft.txt</code>. It reads the text and its colours with macOS's own text recognition. Several screenshots scrolled down one Gazette are joined in order.</li>
+<li>Check the draft in the <a href="../gazette">Rules &amp; Gazette Editor</a> against the screenshot. Add banners, icons and buttons by hand: the <a href="cdn">CDN Mapping</a> page has the banner of every cache.</li>
+<li>Save it as <code>site/assets/data/gazette/YYYY-MM-DD.txt</code>, with a <code>.json</code> beside it naming the source and who found it, and run <code>python3 -I tools/build-gazette.py</code>.</li>
+</ol>
+</article>
+</div>
+</div>
+</main>
+<script src="../assets/js/weathers.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/clouds.js"></script>
+<script src="../assets/vendor/pako.min.js"></script>
+<script src="../assets/js/rt-format.js"></script>
+<script src="../assets/js/game-font.js"></script>
+<script src="../assets/js/item-icons.js"></script>
+<script src="../assets/js/cdn-common.js"></script>
+<script src="../assets/js/dialog-editor.js"></script>
+<script src="../assets/js/gazette-archive.js"></script>
+</body>
+</html>
