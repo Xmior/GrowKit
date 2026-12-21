@@ -7,6 +7,7 @@ const DOC_GROUPS = [
     { slug: "savedat", title: "save.dat" },
     { slug: "player-tributedat", title: "player_tribute.dat" },
     { slug: "packets", title: "Game packets" },
+    { slug: "enums", title: "Client enums" },
   ] },
   { title: "Clients", pages: [
     { slug: "clients", title: "Client changes", wip: true },

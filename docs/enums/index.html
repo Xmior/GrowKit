@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="enums">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Enums · GrowKit Docs</title>
+<meta name="description" content="The platform IDs, reward types, playmod effect types and tracked events named in the Growtopia v5.63 client, with their values.">
+<!-- seo -->
+<meta name="robots" content="noindex">
+<!-- /seo -->
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Client Enums</h1>
+<p class="wk-sub">Game files</p>
+<p>Version 5.63 is the first client with these four name tables; v5.61 has none of the names. The client builds each table when it starts, as pairs of a number and its name, so the names can be printed and read back as text. The values below were read from the code that builds them, in the macOS 5.63 (409) arm64 executable.</p>
+<h2 id="platform_id">Platform IDs <small>(17)</small></h2>
+<p>Which client a player is on. The client sends its own as <code>platformID</code> in its login text (macOS sends <code>platformID|2</code>). The list is Proton SDK's, so it still has the platforms Growtopia never shipped on (BlackBerry, webOS, Flash).</p>
+<table class="sortable">
+<tr><th>Value</th><th>Name</th></tr>
+<tr><td>-1</td><td><code>PLATFORM_ID_UNKNOWN</code></td></tr>
+<tr><td>0</td><td><code>PLATFORM_ID_WINDOWS</code></td></tr>
+<tr><td>1</td><td><code>PLATFORM_ID_IOS</code></td></tr>
+<tr><td>2</td><td><code>PLATFORM_ID_OSX</code></td></tr>
+<tr><td>3</td><td><code>PLATFORM_ID_LINUX</code></td></tr>
+<tr><td>4</td><td><code>PLATFORM_ID_ANDROID</code></td></tr>
+<tr><td>5</td><td><code>PLATFORM_ID_WINDOWS_MOBILE</code></td></tr>
+<tr><td>6</td><td><code>PLATFORM_ID_WEBOS</code></td></tr>
+<tr><td>7</td><td><code>PLATFORM_ID_BBX</code></td></tr>
+<tr><td>8</td><td><code>PLATFORM_ID_FLASH</code></td></tr>
+<tr><td>9</td><td><code>PLATFORM_ID_HTML5</code></td></tr>
+<tr><td>10</td><td><code>PLATFORM_ID_NX</code></td></tr>
+<tr><td>11</td><td><code>PLATFORM_ID_PS4</code></td></tr>
+<tr><td>12</td><td><code>PLATFORM_ID_XONE</code></td></tr>
+<tr><td>13</td><td><code>PLATFORM_ID_WINDOWS_UBICONNECT</code></td></tr>
+<tr><td>14</td><td><code>PLATFORM_ID_WINDOWS_EPIC</code></td></tr>
+<tr><td>15</td><td><code>PLATFORM_ID_WINDOWS_STEAM</code></td></tr>
+</table>
+<h2 id="type">Reward types <small>(34)</small></h2>
+<p>How a reward entry picks what it gives: one fixed item (<code>TYPE_ITEM</code>), or a random pick from a pool (random seed, random clothes, random IOTM, Phoenix shards...). <code>TYPE_DUNGEON_SCROLS</code> is spelled that way in the client.</p>
+<table class="sortable">
+<tr><th>Value</th><th>Name</th></tr>
+<tr><td>0</td><td><code>TYPE_ITEM</code></td></tr>
+<tr><td>1</td><td><code>TYPE_RANDOM_SEED</code></td></tr>
+<tr><td>2</td><td><code>TYPE_RANDOM_CLOTHES</code></td></tr>
+<tr><td>3</td><td><code>TYPE_VALENTINE</code></td></tr>
+<tr><td>4</td><td><code>TYPE_GROWGANOTH</code></td></tr>
+<tr><td>5</td><td><code>TYPE_NONRANDGROW</code></td></tr>
+<tr><td>6</td><td><code>TYPE_RANDGROW</code></td></tr>
+<tr><td>7</td><td><code>TYPE_RANDGROWSAMESLOT</code></td></tr>
+<tr><td>8</td><td><code>TYPE_RANDOM_SUPERCARD</code></td></tr>
+<tr><td>9</td><td><code>TYPE_RANDOM_FASHION</code></td></tr>
+<tr><td>10</td><td><code>TYPE_RANDOM_SPORTSBALL</code></td></tr>
+<tr><td>11</td><td><code>TYPE_RANDOM_EYES</code></td></tr>
+<tr><td>12</td><td><code>TYPE_RANDOM_COMMAND</code></td></tr>
+<tr><td>13</td><td><code>TYPE_RANDOM_ROBOT</code></td></tr>
+<tr><td>14</td><td><code>TYPE_RANDOM_OUIJA_BOARD</code></td></tr>
+<tr><td>15</td><td><code>TYPE_RANDOM_LENS</code></td></tr>
+<tr><td>16</td><td><code>TYPE_RANDOM_IOTM</code></td></tr>
+<tr><td>17</td><td><code>TYPE_RANDOM_EASTER_EGG</code></td></tr>
+<tr><td>18</td><td><code>TYPE_RANDOM_PINEAPPLE</code></td></tr>
+<tr><td>19</td><td><code>TYPE_RANDOM_SCHOOL_UNIFORM</code></td></tr>
+<tr><td>20</td><td><code>TYPE_RANDOM_GROSS_RECIPE</code></td></tr>
+<tr><td>21</td><td><code>TYPE_BLACK_FRIDAY_FEATURED</code></td></tr>
+<tr><td>22</td><td><code>TYPE_RANDOM_ENLIGHT</code></td></tr>
+<tr><td>23</td><td><code>TYPE_RANDOM_LAVA_PINATA</code></td></tr>
+<tr><td>24</td><td><code>TYPE_RANDOM_PHOENIX_SHARD</code></td></tr>
+<tr><td>25</td><td><code>TYPE_RANDOM_PARTYBOX</code></td></tr>
+<tr><td>26</td><td><code>TYPE_RANDOM_SCIENCE_PACK</code></td></tr>
+<tr><td>27</td><td><code>TYPE_RANDOM_RAINCOAT</code></td></tr>
+<tr><td>28</td><td><code>TYPE_RANDOM_STRAW_HAT</code></td></tr>
+<tr><td>29</td><td><code>TYPE_DUNGEON_SCROLS</code></td></tr>
+<tr><td>30</td><td><code>TYPE_PET_BATTLE_BANDAGES</code></td></tr>
+<tr><td>31</td><td><code>TYPE_RANDOM_BATTLE_PETS</code></td></tr>
+<tr><td>32</td><td><code>TYPE_DROPLIST</code></td></tr>
+<tr><td>33</td><td><code>TYPE_WARDROBE_SLOT</code></td></tr>
+</table>
+<h2 id="mod_type">Playmod effect types <small>(40)</small></h2>
+<p>What a playmod (a temporary or item effect) changes: punch, build range, speed, gravity, XP and gem chances, and the newer event bonuses (Startopia, surgery, cooking, fishing, ghost capture, zombie infection, Cookie Hunter). Value 7 has no name in the table.</p>
+<table class="sortable">
+<tr><th>Value</th><th>Name</th></tr>
+<tr><td>0</td><td><code>MOD_TYPE_COLOR</code></td></tr>
+<tr><td>1</td><td><code>MOD_TYPE_CHAR_FLAG</code></td></tr>
+<tr><td>2</td><td><code>MOD_TYPE_PUNCH_POWER</code></td></tr>
+<tr><td>3</td><td><code>MOD_TYPE_PUNCH_TYPE</code></td></tr>
+<tr><td>4</td><td><code>MOD_TYPE_PUNCH_DAMAGE</code></td></tr>
+<tr><td>5</td><td><code>MOD_TYPE_PUNCH_RANGE</code></td></tr>
+<tr><td>6</td><td><code>MOD_TYPE_BUILD_RANGE</code></td></tr>
+<tr><td>8</td><td><code>MOD_TYPE_GRAVITY</code></td></tr>
+<tr><td>9</td><td><code>MOD_TYPE_SPEED</code></td></tr>
+<tr><td>10</td><td><code>MOD_TYPE_SPEED_WATER</code></td></tr>
+<tr><td>11</td><td><code>MOD_TYPE_FIRE_DAMAGE_MULT</code></td></tr>
+<tr><td>12</td><td><code>MOD_TYPE_GROW_RATE</code></td></tr>
+<tr><td>13</td><td><code>MOD_TYPE_GROW_RATE_CHANCE</code></td></tr>
+<tr><td>14</td><td><code>MOD_TYPE_XP</code></td></tr>
+<tr><td>15</td><td><code>MOD_TYPE_XP_CHANCE</code></td></tr>
+<tr><td>16</td><td><code>MOD_TYPE_GEM</code></td></tr>
+<tr><td>17</td><td><code>MOD_TYPE_GEM_CHANCE</code></td></tr>
+<tr><td>18</td><td><code>MOD_TYPE_SEED</code></td></tr>
+<tr><td>19</td><td><code>MOD_TYPE_SEED_CHANCE</code></td></tr>
+<tr><td>20</td><td><code>MOD_TYPE_BLOCK</code></td></tr>
+<tr><td>21</td><td><code>MOD_TYPE_BLOCK_CHANCE</code></td></tr>
+<tr><td>22</td><td><code>MOD_TYPE_TREES_BLOCK</code></td></tr>
+<tr><td>23</td><td><code>MOD_TYPE_TREES_BLOCK_CHANCE</code></td></tr>
+<tr><td>24</td><td><code>MOD_TYPE_FOSSIL</code></td></tr>
+<tr><td>25</td><td><code>MOD_TYPE_FOSSIL_CHANCE</code></td></tr>
+<tr><td>26</td><td><code>MOD_TYPE_PROVIDERS_REDUCE_TIME</code></td></tr>
+<tr><td>27</td><td><code>MOD_TYPE_SUPPLIER_POINT_PERCENT</code></td></tr>
+<tr><td>28</td><td><code>MOD_TYPE_CRAFTER_POINT_PERCENT</code></td></tr>
+<tr><td>29</td><td><code>MOD_TYPE_DISGUISE</code></td></tr>
+<tr><td>30</td><td><code>MOD_TYPE_CARDBATTLE_PLAYER_HEALTH_MODIFIER</code></td></tr>
+<tr><td>31</td><td><code>MOD_TYPE_CARDBATTLE_ENEMY_HEALTH_MODIFIER</code></td></tr>
+<tr><td>32</td><td><code>MOD_TYPE_GEM_MULTIPLIER</code></td></tr>
+<tr><td>33</td><td><code>MOD_TYPE_SURGERY_FAIL_MULTIPLIER</code></td></tr>
+<tr><td>34</td><td><code>MOD_TYPE_STARTOPIA_SUCCESS_MULTIPLIER</code></td></tr>
+<tr><td>35</td><td><code>MOD_TYPE_WOLF_WHISTLE_DURATION_MULTIPLIER</code></td></tr>
+<tr><td>36</td><td><code>MOD_TYPE_COOKING_QUALITY_MOD</code></td></tr>
+<tr><td>37</td><td><code>MOD_TYPE_GHOST_CAPTURE_LOSE_CHANCE</code></td></tr>
+<tr><td>38</td><td><code>MOD_TYPE_FISHING_LOSE_CHANCE</code></td></tr>
+<tr><td>39</td><td><code>MOD_TYPE_ZOMBIE_INFECTION_MISS_CHANCE</code></td></tr>
+<tr><td>40</td><td><code>MOD_TYPE_COOKIE_HUNTER</code></td></tr>
+</table>
+<h2 id="evt">Tracked events <small>(174)</small></h2>
+<p>Events the client and server report for analytics. <code>EVT_GCE_</code> ones are game events (breaking blocks, entering worlds, finishing quests, opening the store...); the rest are account and shop events. <code>EVT_LIFE_GOAL_ABANDONDED</code> is spelled that way in the client. Values 162 and 163 have no name in the table.</p>
+<table class="sortable">
+<tr><th>Value</th><th>Name</th></tr>
+<tr><td>0</td><td><code>EVT_LIFE_GOAL_CREATED</code></td></tr>
+<tr><td>1</td><td><code>EVT_LIFE_GOAL_ABANDONDED</code></td></tr>
+<tr><td>2</td><td><code>EVT_LIFE_GOAL_COMPLETED</code></td></tr>
+<tr><td>3</td><td><code>EVT_LOCK_ADDED_TO_WORLD</code></td></tr>
+<tr><td>4</td><td><code>EVT_GROW_TOKEN_ADDED</code></td></tr>
+<tr><td>5</td><td><code>EVT_PRIMARY_SHOP_PURCHASE</code></td></tr>
+<tr><td>6</td><td><code>EVT_SECONDARY_SHOP_PURCHASE</code></td></tr>
+<tr><td>7</td><td><code>EVT_AUTHENTICATION_COMPLETE</code></td></tr>
+<tr><td>8</td><td><code>EVT_LOGON_COMPLETE</code></td></tr>
+<tr><td>9</td><td><code>EVT_WORLD_LIKE</code></td></tr>
+<tr><td>10</td><td><code>EVT_WORLD_CATEGORY_ASSIGN</code></td></tr>
+<tr><td>11</td><td><code>EVT_GCE_PLAYER_DROP_ITEM</code></td></tr>
+<tr><td>12</td><td><code>EVT_GCE_PLAYER_EQUIP_CLOTHES</code></td></tr>
+<tr><td>13</td><td><code>EVT_GCE_PLAYER_SPLICE_TREE</code></td></tr>
+<tr><td>14</td><td><code>EVT_GCE_PLAYER_PLANT_TREE</code></td></tr>
+<tr><td>15</td><td><code>EVT_GCE_PLAYER_SMASH_BLOCK</code></td></tr>
+<tr><td>16</td><td><code>EVT_GCE_PLAYER_BUILD_BLOCK</code></td></tr>
+<tr><td>17</td><td><code>EVT_GCE_PLAYER_WRENCH_BLOCK</code></td></tr>
+<tr><td>18</td><td><code>EVT_GCE_PLAYER_WRENCH_SELF</code></td></tr>
+<tr><td>19</td><td><code>EVT_GCE_PLAYER_HARVEST_TREE</code></td></tr>
+<tr><td>20</td><td><code>EVT_GCE_PLAYER_USED_CONSUMABLE</code></td></tr>
+<tr><td>21</td><td><code>EVT_GCE_PLAYER_CARNIVAL_ENDED</code></td></tr>
+<tr><td>22</td><td><code>EVT_GCE_PLAYER_SUPERHERO_FIGHT_ENDED</code></td></tr>
+<tr><td>23</td><td><code>EVT_GCE_PLAYER_COMPLETED_CRYSTAL</code></td></tr>
+<tr><td>24</td><td><code>EVT_GCE_PLAYER_FISHGOTCHI_COLLECTED</code></td></tr>
+<tr><td>25</td><td><code>EVT_GCE_PLAYER_FISHGOTCHI_FED</code></td></tr>
+<tr><td>26</td><td><code>EVT_GCE_PLAYER_COMPLETED_GEIGER</code></td></tr>
+<tr><td>27</td><td><code>EVT_GCE_PLAYER_PET_BATTLE_COMPLETE</code></td></tr>
+<tr><td>28</td><td><code>EVT_GCE_PLAYER_USED_SURGERY_ITEM</code></td></tr>
+<tr><td>29</td><td><code>EVT_GCE_PLAYER_COMPLETED_SURGERY</code></td></tr>
+<tr><td>30</td><td><code>EVT_GCE_PLAYER_VALHOWLA_PRIZE_CLAIMED</code></td></tr>
+<tr><td>31</td><td><code>EVT_GCE_PLAYER_EGG_USED</code></td></tr>
+<tr><td>32</td><td><code>EVT_GCE_PLAYER_SEND_CHAT</code></td></tr>
+<tr><td>33</td><td><code>EVT_GCE_PLAYER_ENTER_WORLD</code></td></tr>
+<tr><td>34</td><td><code>EVT_GCE_PLAYER_EXIT_WORLD</code></td></tr>
+<tr><td>35</td><td><code>EVT_GCE_PLAYER_LOGGED_IN</code></td></tr>
+<tr><td>36</td><td><code>EVT_GCE_PLAYER_POST_LOGGED_IN</code></td></tr>
+<tr><td>37</td><td><code>EVT_GCE_PLAYER_LOGGED_OUT</code></td></tr>
+<tr><td>38</td><td><code>EVT_GCE_PLAYER_LEVELED_UP</code></td></tr>
+<tr><td>39</td><td><code>EVT_GCE_PLAYER_SUPPORTER_INCREASED</code></td></tr>
+<tr><td>40</td><td><code>EVT_GCE_PLAYER_PLAYMOD_ENDED</code></td></tr>
+<tr><td>41</td><td><code>EVT_GCE_PLAYER_FACTION_WAR_HIT_ENEMY</code></td></tr>
+<tr><td>42</td><td><code>EVT_GCE_PLAYER_FACTION_WARS_GOT_HIT</code></td></tr>
+<tr><td>43</td><td><code>EVT_GCE_RING_MASTER_GOAL_COMPLETED</code></td></tr>
+<tr><td>44</td><td><code>EVT_GCE_RING_RECEIVED</code></td></tr>
+<tr><td>45</td><td><code>EVT_GCE_GOT_PUNCHED</code></td></tr>
+<tr><td>46</td><td><code>EVT_GCE_STORE_OPENED</code></td></tr>
+<tr><td>47</td><td><code>EVT_GCE_STORE_CLOSED</code></td></tr>
+<tr><td>48</td><td><code>EVT_GCE_BAN_PLAYER</code></td></tr>
+<tr><td>49</td><td><code>EVT_TRADE_COMPLETED</code></td></tr>
+<tr><td>50</td><td><code>EVT_VEND_ITEM_PURCHASED</code></td></tr>
+<tr><td>51</td><td><code>EVT_FISH_CAUGHT</code></td></tr>
+<tr><td>52</td><td><code>EVT_HOUSTON_VALIDATION_DONE</code></td></tr>
+<tr><td>53</td><td><code>EVT_GCE_GUILD_POTION_USED</code></td></tr>
+<tr><td>54</td><td><code>EVT_GCE_PLAYER_BREAK_BLOCK</code></td></tr>
+<tr><td>55</td><td><code>EVT_GCE_PLAYER_PICKUP_ITEM</code></td></tr>
+<tr><td>56</td><td><code>EVT_GCE_GUILD_LEVELED_UP</code></td></tr>
+<tr><td>57</td><td><code>EVT_GCE_PLAYER_GEMS_ATM</code></td></tr>
+<tr><td>58</td><td><code>EVT_GCE_PLAYER_DONATION_BOX</code></td></tr>
+<tr><td>59</td><td><code>EVT_GCE_PLAYER_WRENCH_TUT</code></td></tr>
+<tr><td>60</td><td><code>EVT_GCE_PLAYER_COMPLETED_STARTOPIA_MISSION</code></td></tr>
+<tr><td>61</td><td><code>EVT_GCE_PLAYER_COOKED_RECIPE</code></td></tr>
+<tr><td>62</td><td><code>EVT_GCE_PLAYER_EARN_XP</code></td></tr>
+<tr><td>63</td><td><code>EVT_GCE_PLAYER_USED_STAR_TOOL</code></td></tr>
+<tr><td>64</td><td><code>EVT_GCE_PLAYER_PAID_SUB</code></td></tr>
+<tr><td>65</td><td><code>EVT_GCE_PLAYER_PAID_SUB_REWARD</code></td></tr>
+<tr><td>66</td><td><code>EVT_GCE_PLAYER_FTUE</code></td></tr>
+<tr><td>67</td><td><code>EVT_GCE_PLAYER_EPIC_QUEST</code></td></tr>
+<tr><td>68</td><td><code>EVT_GCE_PLAYER_DAILY_QUEST</code></td></tr>
+<tr><td>69</td><td><code>EVT_GCE_PLAYER_SOUL_QUEST</code></td></tr>
+<tr><td>70</td><td><code>EVT_GCE_PLAYER_ROLES_QUEST</code></td></tr>
+<tr><td>71</td><td><code>EVT_GCE_PLAYER_GROWPEDIA_TIP</code></td></tr>
+<tr><td>72</td><td><code>EVT_GCE_CUSTOM_COMMUNITYHUB</code></td></tr>
+<tr><td>73</td><td><code>EVT_GCE_CUSTOM_COMMUNITYHUB_MENU</code></td></tr>
+<tr><td>74</td><td><code>EVT_GCE_CUSTOM_SURGERY</code></td></tr>
+<tr><td>75</td><td><code>EVT_GCE_CUSTOM_VILEVIAL</code></td></tr>
+<tr><td>76</td><td><code>EVT_GCE_CUSTOM_LEGENDARYQUEST</code></td></tr>
+<tr><td>77</td><td><code>EVT_GCE_PLAYER_INFECT</code></td></tr>
+<tr><td>78</td><td><code>EVT_GCE_PLAYER_PANDEMIC_ZOMBIE</code></td></tr>
+<tr><td>79</td><td><code>EVT_GCE_PLAYER_PANDEMIC_HUMAN</code></td></tr>
+<tr><td>80</td><td><code>EVT_GCE_CUSTOM_ROOT_HARVEST</code></td></tr>
+<tr><td>81</td><td><code>EVT_GCE_CUSTOM_FERTILE_HARVEST</code></td></tr>
+<tr><td>82</td><td><code>EVT_GCE_CUSTOM_LABORATORY</code></td></tr>
+<tr><td>83</td><td><code>EVT_GCE_PLAYER_PICKUP_AGGREGATED</code></td></tr>
+<tr><td>84</td><td><code>EVT_GCE_CUSTOM_GROSSOUT_CONSUME</code></td></tr>
+<tr><td>85</td><td><code>EVT_GCE_CUSTOM_GROSSOUT_EXPLODE</code></td></tr>
+<tr><td>86</td><td><code>EVT_PLAYER_PLAYTIME</code></td></tr>
+<tr><td>87</td><td><code>EVT_GCE_ON_LOGON_STATS</code></td></tr>
+<tr><td>88</td><td><code>EVT_GCE_PLAYER_LEVELED_UP2</code></td></tr>
+<tr><td>89</td><td><code>EVT_NX_TRACK_PURCHASE</code></td></tr>
+<tr><td>90</td><td><code>EVT_GCE_APPRENTICE_ADD</code></td></tr>
+<tr><td>91</td><td><code>EVT_GCE_APPRENTICE_LEAVE</code></td></tr>
+<tr><td>92</td><td><code>EVT_GCE_NPC_TRADE</code></td></tr>
+<tr><td>93</td><td><code>EVT_GCE_TRANSMUTATION_PERMANENT</code></td></tr>
+<tr><td>94</td><td><code>EVT_GCE_TRANSMUTATION_TEMPORAL</code></td></tr>
+<tr><td>95</td><td><code>EVT_GCE_TRANSMUTATION_REMOVE</code></td></tr>
+<tr><td>96</td><td><code>EVT_GCE_TRANSMUTATION_WRENCH_DEVICE</code></td></tr>
+<tr><td>97</td><td><code>EVT_GCE_TRANSMUTATION_MODES</code></td></tr>
+<tr><td>98</td><td><code>EVT_GCE_TRANSMUTATION_SELECTITEM</code></td></tr>
+<tr><td>99</td><td><code>EVT_GCE_TRANSMUTATION_CONFIRM_DIALOG</code></td></tr>
+<tr><td>100</td><td><code>EVT_GCE_ROYAL_WINTER_EVENT</code></td></tr>
+<tr><td>101</td><td><code>EVT_GCE_ROYAL_WINTER_POINTS</code></td></tr>
+<tr><td>102</td><td><code>EVT_GCE_ROYAL_WINTER_CLAIM</code></td></tr>
+<tr><td>103</td><td><code>EVT_GCE_CONSUME</code></td></tr>
+<tr><td>104</td><td><code>EVT_GCE_TRANSMUTATION_FAIL</code></td></tr>
+<tr><td>105</td><td><code>EVT_GCE_COMPLETE_STARTOPIA</code></td></tr>
+<tr><td>106</td><td><code>EVT_GCE_SURVEY_ANSWER</code></td></tr>
+<tr><td>107</td><td><code>EVT_GCE_BREAK_AGGREGATED</code></td></tr>
+<tr><td>108</td><td><code>EVT_GCE_PLACE_AGGREGATED</code></td></tr>
+<tr><td>109</td><td><code>EVT_GCE_GEMS_CURRENCY</code></td></tr>
+<tr><td>110</td><td><code>EVT_GCE_CUSTOM_UIPREFERENCES</code></td></tr>
+<tr><td>111</td><td><code>EVT_GCE_GTGLORYREWARD</code></td></tr>
+<tr><td>112</td><td><code>EVT_GCE_CUSTOM_BILLBOARDSTART</code></td></tr>
+<tr><td>113</td><td><code>EVT_GCE_CUSTOM_BILLBOARDSTOP</code></td></tr>
+<tr><td>114</td><td><code>EVT_GCE_CUSTOM_DIGIVENDUPGRADE</code></td></tr>
+<tr><td>115</td><td><code>EVT_GCE_SENDGETSOCIALEVENT</code></td></tr>
+<tr><td>116</td><td><code>EVT_GCE_CREATE_GROW_ID</code></td></tr>
+<tr><td>117</td><td><code>EVT_GCE_PLAYER_CARD_BATTLE_COMPLETE</code></td></tr>
+<tr><td>118</td><td><code>EVT_GCE_PLAYER_CARD_BATTLE_LEVEL_UP</code></td></tr>
+<tr><td>119</td><td><code>EVT_GCE_PLAYER_PVE_NPC_KILL</code></td></tr>
+<tr><td>120</td><td><code>EVT_GCE_PLAYER_PVE_NPC_DAMAGE</code></td></tr>
+<tr><td>121</td><td><code>EVT_GCE_PLAYER_PVE_EARN_XP</code></td></tr>
+<tr><td>122</td><td><code>EVT_GCE_PLAYER_PVE_LEVEL_UP</code></td></tr>
+<tr><td>123</td><td><code>EVT_GCE_PLAYER_PVE_SPEND_SKILL_PT</code></td></tr>
+<tr><td>124</td><td><code>EVT_GCE_PLAYER_PVE_RESPAWN</code></td></tr>
+<tr><td>125</td><td><code>EVT_GCE_PLAYER_PVE_VICTORY</code></td></tr>
+<tr><td>126</td><td><code>EVT_GCE_PLAYER_PVE_CHEST</code></td></tr>
+<tr><td>127</td><td><code>EVT_GCE_PLAYER_DONATE_GROWCH</code></td></tr>
+<tr><td>128</td><td><code>EVT_GCE_PLAYER_DONATE_STUFF4TOYS</code></td></tr>
+<tr><td>129</td><td><code>EVT_GCE_PLAYER_CLAIM_GIVING_TREE</code></td></tr>
+<tr><td>130</td><td><code>EVT_GCE_WL_SHOP_PURCHASE</code></td></tr>
+<tr><td>131</td><td><code>EVT_GCE_PLAYER_PUNCH_PROVIDER_WITH_FRUIT</code></td></tr>
+<tr><td>132</td><td><code>EVT_GCE_VOUCHER_CURRENCY</code></td></tr>
+<tr><td>133</td><td><code>EVT_GCE_ADINTERACTION</code></td></tr>
+<tr><td>134</td><td><code>EVT_GCE_RATING_POPUP_SHOWN</code></td></tr>
+<tr><td>135</td><td><code>EVT_GCE_RATING_POPUP_SUBMIT</code></td></tr>
+<tr><td>136</td><td><code>EVT_GCE_ACCOUNT_CREATED</code></td></tr>
+<tr><td>137</td><td><code>EVT_GCE_HARVEST_AGGREGATED</code></td></tr>
+<tr><td>138</td><td><code>EVT_GCE_BATTLE_PASS_POINTS</code></td></tr>
+<tr><td>139</td><td><code>EVT_GCE_BATTLE_PASS_REWARD_COLLECT</code></td></tr>
+<tr><td>140</td><td><code>EVT_GCE_GIVE_ITEM_TO_QUEST</code></td></tr>
+<tr><td>141</td><td><code>EVT_GCE_PUT_OUT_FIRE</code></td></tr>
+<tr><td>142</td><td><code>EVT_GCE_COMPLETE_PARKOUR</code></td></tr>
+<tr><td>143</td><td><code>EVT_GCE_SACRIFICE_DARK_KINGS_OFFERING</code></td></tr>
+<tr><td>144</td><td><code>EVT_GCE_COMPLETE_CRAZY_JIM_QUEST</code></td></tr>
+<tr><td>145</td><td><code>EVT_GCE_FEED_THE_MAW</code></td></tr>
+<tr><td>146</td><td><code>EVT_GCE_PLAYER_CLICKED_GAZETTE_BUTTON</code></td></tr>
+<tr><td>147</td><td><code>EVT_GCE_SPLICE_ANY_PINEAPPLE_TREE</code></td></tr>
+<tr><td>148</td><td><code>EVT_GCE_FEED_GUZZLER</code></td></tr>
+<tr><td>149</td><td><code>EVT_GCE_CONSUME_PINEAPPLE_ON_SELF</code></td></tr>
+<tr><td>150</td><td><code>EVT_GCE_SYSTEM_REWARD_OBTAINED</code></td></tr>
+<tr><td>151</td><td><code>EVT_GCE_BLARNEY_KISSED</code></td></tr>
+<tr><td>152</td><td><code>EVT_GCE_BOOMBOX_EDIT</code></td></tr>
+<tr><td>153</td><td><code>EVT_GCE_WORLD_CREATE</code></td></tr>
+<tr><td>154</td><td><code>EVT_GCE_WRENCH_MENU_DIALOG_CLICK</code></td></tr>
+<tr><td>155</td><td><code>EVT_GCE_PLAYER_SEND_GROWMOJI</code></td></tr>
+<tr><td>156</td><td><code>EVT_GCE_PLAYER_SET_HOMEWORLD</code></td></tr>
+<tr><td>157</td><td><code>EVT_GCE_PLAYER_GEMS_COLLECTED</code></td></tr>
+<tr><td>158</td><td><code>EVT_GCE_PLAYER_OPEN_ROLES_POPUP</code></td></tr>
+<tr><td>159</td><td><code>EVT_GCE_PLAYER_OPEN_CRAZY_JIM_GOALS_POPUP</code></td></tr>
+<tr><td>160</td><td><code>EVT_GCE_PLAYER_KILLED_DUNGEON_NPC</code></td></tr>
+<tr><td>161</td><td><code>EVT_GCE_DUNGEON_SCROLL_BUTTON</code></td></tr>
+<tr><td>164</td><td><code>EVT_GCE_PLAYER_COMPLETED_DUNGEON</code></td></tr>
+<tr><td>165</td><td><code>EVT_GCE_PLAYER_FTUE_FINISH</code></td></tr>
+<tr><td>166</td><td><code>EVT_GCE_PLAYER_COMPLETE_SEED_DIARY_TUTORIAL</code></td></tr>
+<tr><td>167</td><td><code>EVT_GCE_PLAYER_SAVE_WARDROBE_OUTFIT</code></td></tr>
+<tr><td>168</td><td><code>EVT_GCE_PLAYER_TRY_TO_EXIT_DURING_TUTORIAL</code></td></tr>
+<tr><td>169</td><td><code>EVT_GCE_PLAYER_ON_GET_MAIL</code></td></tr>
+<tr><td>170</td><td><code>EVT_GCE_PLAYER_ON_EVENTBUTTON_UPDATE</code></td></tr>
+<tr><td>171</td><td><code>EVT_GCE_PLAYER_SEED_DIARY_DISCOVERY</code></td></tr>
+<tr><td>172</td><td><code>EVT_GCE_PLAYER_SEED_DIARY_SPLICE</code></td></tr>
+<tr><td>173</td><td><code>EVT_GCE_PLAYER_END_OF_FIRST_SESSION</code></td></tr>
+<tr><td>174</td><td><code>EVT_GCE_DUNGEON_ON_PURCHASED_BUFF</code></td></tr>
+<tr><td>175</td><td><code>EVT_GCE_PLAYER_DUNGEON_RESULT</code></td></tr>
+</table>
+<p class="wk-cats"><b>Pages:</b> <a href="../packets/">Game packets</a><a href="../item-types/">Item types</a><a href="../clients/">Client changes</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+</body>
+</html>
