@@ -776,6 +776,7 @@ a.thanks-name:hover { text-decoration: underline; }
 .is-gone.cdn-chip { background: #c94a3a; }
 .is-beta.cdn-chip, .cdn-nav-marks .is-beta { background: #7a4fc0; }
 .is-here.cdn-chip { background: #1b3f86; }
+.cdn-nav-marks .is-live { background: #d32f2f; }
 .cdn-nav-marks .is-download { background: #3366cc; }
 .cdn-nav-marks .is-locked { background: #c94a3a; }
 .version-chip.cdn-chip:not([class*=" is-"]) { background: #24488f; }
@@ -1356,6 +1357,9 @@ body.dark-mode .not-that-pop { background: #1e1e1e; border-color: #9a9a9a; color
 .sprite-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; margin-top: 10px; }
 .sprite-card { padding: 8px 10px; border-radius: 8px; background: rgb(0 0 0 / .18); border-left: 4px solid #4caf50; min-width: 0; }
 .sprite-card.is-changed { border-left-color: #ffb300; }
+.sprite-card.is-unused { border-left-color: #ce93d8; }
+#data_changes details { overflow: hidden; }
+#data_changes summary { overflow-wrap: anywhere; }
 .sprite-title { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
 .sprite-where { margin: 2px 0 6px; font-size: .78rem; overflow-wrap: anywhere; }
 .sprite-views { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }

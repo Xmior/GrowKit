@@ -349,45 +349,8 @@ async function renderViewer() {
     el("p", { class: "status", text: s.kind === "cdn" ? "Loading from the CDN..." : "Loading..." }));
   const stages = await Promise.all(state.compare && prev ? [stage(file, prev, "Before"), stage(file, v, "After")] : [stage(file, v, v.beta ? "Beta" : "Version")]);
   if (token !== renderViewer.token) return; // a newer pick replaced this one
-  const diff = stages.length === 2 ? (stages[0]._text != null && stages[1]._text != null ? textDiff(stages[0]._text, stages[1]._text) : differences(stages[0]._canvas, stages[1]._canvas)) : null;
+  const diff = stages.length === 2 ? (stages[0]._text != null && stages[1]._text != null ? CDN.textDiff(stages[0]._text, stages[1]._text) : differences(stages[0]._canvas, stages[1]._canvas)) : null;
   viewer.lastChild.replaceWith(...[el("div", { class: `cdn-stages${stages.length > 1 ? " is-split" : ""}` }, stages), diff].filter(Boolean));
-}
-
-// Text files: the lines that changed between the two versions, removed in red and added in green, with a few
-// unchanged lines around each change for context.
-function textDiff(a, b) {
-  const A = a.split(/\r?\n/), B = b.split(/\r?\n/);
-  let s = 0; while (s < A.length && s < B.length && A[s] === B[s]) s++;
-  let ea = A.length, eb = B.length; while (ea > s && eb > s && A[ea - 1] === B[eb - 1]) { ea--; eb--; }
-  const x = A.slice(s, ea), y = B.slice(s, eb);
-  const ops = [];
-  if (x.length * y.length <= 4e6) {
-    const n = x.length, m = y.length, L = Array.from({ length: n + 1 }, () => new Uint32Array(m + 1));
-    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
-    let i = 0, j = 0;
-    while (i < n || j < m) {
-      if (i < n && j < m && x[i] === y[j]) { ops.push([" ", x[i]]); i++; j++; }
-      else if (i < n && (j >= m || L[i + 1][j] >= L[i][j + 1])) ops.push(["-", x[i++]]);
-      else ops.push(["+", y[j++]]);
-    }
-  } else { x.forEach((l) => ops.push(["-", l])); y.forEach((l) => ops.push(["+", l])); }
-  const all = [...A.slice(0, s).map((l) => [" ", l]), ...ops, ...A.slice(ea).map((l) => [" ", l])];
-  const keep = new Set();
-  all.forEach((o, k) => { if (o[0] !== " ") for (let d = -3; d <= 3; d++) keep.add(k + d); });
-  const added = ops.filter((o) => o[0] === "+").length, removed = ops.filter((o) => o[0] === "-").length;
-  const pre = el("pre", { class: "cdn-text cdn-diff" });
-  let last = -1, line = 0, lineB = 0;
-  all.forEach((o, k) => {
-    if (o[0] !== "+") line++;
-    if (o[0] !== "-") lineB++;
-    if (!keep.has(k)) return;
-    if (last >= 0 && k !== last + 1) pre.append(el("span", { class: "d-gap", text: "⋯\n" }));
-    last = k;
-    pre.append(el("span", { class: o[0] === "+" ? "d-add" : o[0] === "-" ? "d-del" : "d-same", text: `${o[0] === "-" ? String(line).padStart(5) : String(lineB).padStart(5)} ${o[0]} ${o[1]}\n` }));
-  });
-  const text = !added && !removed ? "Differences · the text is identical" : `Differences · ${added} line${added === 1 ? "" : "s"} added, ${removed} removed`;
-  return el("div", { class: "cdn-stage" }, el("span", { class: "cdn-stage-label", text }),
-    el("div", { class: "cdn-stage-view" }, added || removed ? pre : el("p", { text: "No changes." })));
 }
 
 // Changed pixels in red over a faded copy of the newer texture, read from the raw file pixels.

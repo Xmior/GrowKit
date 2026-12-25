@@ -3,12 +3,20 @@
 //   item sheets (from items.dat)    32 px cells, one card per item box (assets/data/cdn/item-cells.json)
 //   store_buttons*.rttex            256 x 160 store buttons, 5 columns by 8 rows
 //   anything else                   the changed areas found in the pixels, or the whole texture
-// A piece that was empty before is "new"; one that held pixels is "changed".
+// A piece that was empty before is "new"; one that held pixels is "changed". New item cells that no item in the
+// site's items.dat uses are listed on their own, and gathered into probable items with their icon, renderer XML
+// and sounds (the idea comes from GTDumper, github.com/inspectsoftware/GTDumper).
 const CDNSprites = (() => {
   const { el } = CDN;
   const CELL = 32;
   const STORE = { w: 256, h: 160 };
   const MAX_CARDS = 400;
+  // Sheets cut into 32 px item cells even when no item is on them yet (a brand new tiles_page19)
+  const ITEM_SHEET = /^game\/(tiles_page|player_)\w*\.rttex$/i;
+  // A cell of these sheets is two squares: shoes are two rows high, long hand items two columns wide.
+  // Their _icon sheets keep the shoes' layout, but have one square per long hand item.
+  const unitOf = (name) => (/\/player_feet/i.test(name) ? { w: 1, h: 2 } : /\/player_longhanditem\d*\.rttex$/i.test(name) ? { w: 2, h: 1 } : { w: 1, h: 1 });
+  const iconBase = (name) => name.toLowerCase().replace(/_icon\.rttex$/, ".rttex");
   let cells = null;
 
   const loadCells = () => (cells ||= fetch(`${GK.root}assets/data/cdn/item-cells.json`).then((r) => r.json()).catch(() => ({})));
@@ -51,10 +59,11 @@ const CDNSprites = (() => {
       return out;
     }
     // An _icon sheet holds the inventory icons of its base texture, in the same cells
-    const items = itemCells[name.toLowerCase()] || itemCells[name.toLowerCase().replace(/_icon\.rttex$/, ".rttex")];
-    if (items) {
-      const out = [], taken = new Set();
-      for (const [cx, cy, cw, ch, id, itemName, frames = []] of items) {
+    let items = itemCells[name.toLowerCase()] || itemCells[name.toLowerCase().replace(/_icon\.rttex$/, ".rttex")];
+    if (items && /player_longhanditem\d*_icon/i.test(name)) items = items.map(([x, y, w, h, id, n, fr = []]) => [x / 2, y, 1, h, id, n, fr.map(([a, b]) => [a / 2, b])]);
+    if (items || ITEM_SHEET.test(name)) {
+      const out = [], taken = new Set(), unit = unitOf(name);
+      for (const [cx, cy, cw, ch, id, itemName, frames = []] of items || []) {
         const key = `${cx},${cy}`;
         if (taken.has(key)) continue; // several items share a cell: the first names it, the rest are listed with it
         taken.add(key);
@@ -62,14 +71,16 @@ const CDNSprites = (() => {
         // The item's other frames (animation, renderer XML) are drawn beside its first cell
         const boxes = [[cx, cy], ...frames].map(([fx, fy]) => ({ x: fx * CELL, y: fy * CELL, w: cw * CELL, h: ch * CELL }));
         for (const [fx, fy] of frames) taken.add(`${fx},${fy}`);
-        out.push({ ...boxes[0], boxes, label: sharing.join(", ") + (frames.length ? ` · ${boxes.length} frames` : ""), item: id, kind: "item" });
+        out.push({ ...boxes[0], boxes, label: sharing.join(", ") + (frames.length ? ` · ${boxes.length} frames` : ""), item: id, itemName, kind: "item" });
       }
       // Cells no item points at are still part of the sheet
       const covered = new Uint8Array(Math.ceil(t.w / CELL) * Math.ceil(t.h / CELL));
       const cols = Math.ceil(t.w / CELL);
-      for (const p of out) for (const b of p.boxes) for (let y = b.y / CELL; y < (b.y + b.h) / CELL; y++) for (let x = b.x / CELL; x < (b.x + b.w) / CELL; x++) covered[y * cols + x] = 1;
-      for (let y = 0; y * CELL < t.h; y++) for (let x = 0; x < cols; x++) {
-        if (!covered[y * cols + x]) out.push({ x: x * CELL, y: y * CELL, w: CELL, h: CELL, label: `Cell ${x}, ${y} (no item in the site's items.dat uses it yet)`, kind: "cell" });
+      for (const p of out) for (const b of p.boxes) for (let y = Math.floor(b.y / CELL); y < (b.y + b.h) / CELL; y++) for (let x = Math.floor(b.x / CELL); x < (b.x + b.w) / CELL && x < cols; x++) covered[y * cols + x] = 1;
+      for (let y = 0; y * CELL < t.h; y += unit.h) for (let x = 0; x < cols; x += unit.w) {
+        let hit = false; // any square of a two-square cell that is in use takes the whole cell
+        for (let dy = 0; dy < unit.h; dy++) for (let dx = 0; dx < unit.w; dx++) hit ||= covered[(y + dy) * cols + x + dx];
+        if (!hit) out.push({ x: x * CELL, y: y * CELL, w: unit.w * CELL, h: unit.h * CELL, label: `Cell ${x / unit.w}, ${y}`, kind: "cell" });
       }
       return out;
     }
@@ -151,10 +162,22 @@ const CDNSprites = (() => {
     const sized = before && before.w === after.w && before.h === after.h;
     const parts = pieces(name, after, itemCells);
     if (parts) {
+      // A sheet that only grew keeps its old cells: compare those, the added area is new
+      const isNew = (p) => anyFilled(after, p) && !(before && anyFilled(before, p));
+      const fresh = new Map(parts.filter((p) => p.kind === "item" && isNew(p)).flatMap((p) => boxesOf(p).map((b) => [`${b.x + b.w - CELL},${b.y}`, p.itemName])));
       for (const p of parts) {
         if (!anyFilled(after, p)) continue;
         const wasThere = sized && anyFilled(before, p);
-        if (!sized || !wasThere) { out.push({ kind: "new", node: card(name, p, null, after, "new") }); continue; }
+        if (sized ? !wasThere : isNew(p)) {
+          let unused = p.kind === "cell";
+          // Tiles keep their other frames in the cells to the right: one that arrived beside a new item's cell is its own
+          const beside = unused && /\/tiles_page/i.test(name) && fresh.get(`${p.x - CELL},${p.y}`);
+          if (beside) { unused = false; fresh.set(`${p.x},${p.y}`, beside); p.label += ` · beside ${beside}, probably another frame of it`; }
+          if (unused) p.label += " · no item uses it yet";
+          out.push({ kind: "new", unused, name, p, after, node: card(name, p, null, after, "new") });
+          continue;
+        }
+        if (!sized) continue;
         if (anyDiff(before, after, p)) out.push({ kind: "changed", node: card(name, p, before, after, "changed") });
       }
       return out;
@@ -165,6 +188,72 @@ const CDNSprites = (() => {
     }
     return out;
   }
+
+  // Words of a file name that can tie a sound to a renderer: "ImmortalRazorWings.xml" -> immortal, razor
+  const COMMON = new Set(["item", "wings", "block", "renderer", "immortal", "with", "loop", "sound"]);
+  const words = (n) => new Set((n.split("/").pop().replace(/\.\w+$/, "").replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().match(/[a-z]{4,}/g) || []).filter((w) => !COMMON.has(w)));
+  // Renderer XML: <Sprite name fileName frame="x,y"/> and <SpriteAnimation sprite><Frame>x,y</Frame>
+  function rendererCells(xml) {
+    const sprites = {}, out = new Set();
+    const add = (file, xy) => { if (file && /^\s*\d+\s*,\s*\d+/.test(xy)) out.add(`${(file.includes("/") ? file : `game/${file}`).toLowerCase()}|${xy.replace(/\s/g, "")}`); };
+    const doc = new DOMParser().parseFromString(xml, "text/xml");
+    for (const e of doc.querySelectorAll("Sprite[fileName]")) { sprites[e.getAttribute("name")] = e.getAttribute("fileName"); add(e.getAttribute("fileName"), e.getAttribute("frame") || ""); }
+    for (const e of doc.querySelectorAll("SpriteAnimation")) for (const f of e.querySelectorAll("Frame")) add(sprites[e.getAttribute("sprite")], f.textContent);
+    return out;
+  }
+
+  // Unused new cells gathered into the items they most likely belong to: the cells one new renderer XML names,
+  // else a cell and its inventory icon. Every reason is listed; nothing here is confirmed by the game.
+  async function probableItems(c, folder, unused, itemCells) {
+    const added = CDN.files(folder, c.i).filter((f) => f.change === "new");
+    const sounds = added.filter((f) => CDN.kind(f.name) === "audio");
+    const used = itemCells["#renderers"] || {};
+    const byCell = new Map();
+    for (const u of unused) {
+      const key = `${iconBase(u.name)}|${u.p.x / CELL / unitOf(u.name).w},${u.p.y / CELL}`;
+      if (!byCell.has(key)) byCell.set(key, []);
+      byCell.get(key).push(u);
+    }
+    const groups = [];
+    for (const f of added.filter((x) => /Renderers\/[^/]+\.xml$/i.test(x.name))) {
+      const file = f.name.split("/").pop();
+      if (used[file.toLowerCase()]) continue;
+      let cells = new Set();
+      try { cells = rendererCells(new TextDecoder().decode(await CDN.fetchBytes(c.id, folder, f.name))); } catch { /* listed without its cells */ }
+      const parts = [];
+      for (const k of cells) if (byCell.has(k)) { parts.push(...byCell.get(k)); byCell.delete(k); }
+      const w = words(file);
+      groups.push({ name: file.replace(/\.xml$/i, "").replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/_/g, " "), renderer: f.name, parts,
+        sounds: sounds.filter((x) => [...words(x.name)].some((y) => w.has(y))).map((x) => x.name.split("/").pop()) });
+    }
+    for (const parts of byCell.values()) {
+      const main = parts.find((u) => !/_icon\.rttex$/i.test(u.name)) || parts[0];
+      // Effects, and art without an inventory icon on a sheet that has an icon sheet, are frames of something else
+      if (!ITEM_SHEET.test(main.name)) continue;
+      const iconSheet = iconBase(main.name).replace(/\.rttex$/, "_icon.rttex");
+      if (CDN.version(folder, iconSheet, c.i) && !parts.some((u) => u.name.toLowerCase() === iconSheet)) continue;
+      groups.push({ name: `${slot(main.name)}, cell ${main.p.x / CELL / unitOf(main.name).w}, ${main.p.y / CELL}`, parts, sounds: [] });
+    }
+    const score = (g) => (g.renderer ? 4 : 0) + (g.sounds.length ? 2 : 0) + (g.parts.some((u) => /_icon\.rttex$/i.test(u.name)) ? 1 : 0);
+    return groups.sort((a, b) => score(b) - score(a) || a.name.localeCompare(b.name, "en", { numeric: true }));
+  }
+  const SLOTS = [["player_feet", "Shoes"], ["player_hat", "Hat"], ["player_hair", "Hair"], ["player_longhanditem", "Long hand item"], ["player_handitem", "Hand item"],
+    ["player_faceitem", "Face item"], ["player_chestitem", "Chest item"], ["player_shirt", "Shirt"], ["player_pants", "Pants"], ["player_back", "Back item"],
+    ["player_wing", "Wings"], ["player_cosmetics", "Wearable"], ["tiles_page", "Block or consumable"]];
+  const slot = (name) => (SLOTS.find(([p]) => name.toLowerCase().includes(p)) || [0, "Sprite"])[1];
+
+  function groupCard(g) {
+    const icon = g.parts.some((u) => /_icon\.rttex$/i.test(u.name));
+    return el("div", { class: "sprite-card is-unused" },
+      el("p", { class: "sprite-title", text: g.name }),
+      el("p", { class: "cdn-muted sprite-where", text: [...new Set(g.parts.map((u) => u.name))].join(" · ") || g.renderer }),
+      el("div", { class: "version-status" }, g.parts.length ? CDN.chip(`${g.parts.length} sprite${g.parts.length > 1 ? "s" : ""}`, "new") : CDN.chip("no new sprite"),
+        icon ? CDN.chip("inventory icon", "new") : null, g.renderer ? CDN.chip("renderer XML", "new", g.renderer) : null,
+        g.sounds.length ? CDN.chip(`sound: ${g.sounds.join(", ")}`, "new", "A new sound whose name shares a word with the renderer") : null),
+      el("div", { class: "sprite-views" }, g.parts.slice(0, 24).map((u) => el("div", { class: "checker sprite-box", title: `${u.name}: ${u.p.x}, ${u.p.y}` }, crop(u.after, u.p)))));
+  }
+
+  const TABS = { probable: "Probable items", unused: "Not used by any item", new: "New sprites", changed: "Changed sprites" };
 
   // The panel for cache c in folder; the work starts when the button is pressed.
   function render(box, c, folder) {
@@ -177,17 +266,21 @@ const CDNSprites = (() => {
     const status = el("p", { class: "cdn-muted", text: `${files.length} textures are new or changed since cache ${prev.id}. Their pieces are compared with the previous cache: items by their items.dat cells, store buttons by their 256×160 slots, other textures by the areas that changed.` });
     const start = el("button", { type: "button", class: "btn-save", text: "Show sprite changes" });
     const tabs = el("div", { class: "version-tabs", role: "group", "aria-label": "Show", hidden: true });
+    const note = el("p", { class: "cdn-muted" });
     const grid = el("div", { class: "sprite-grid" });
-    box.replaceChildren(head, status, start, tabs, grid);
+    box.replaceChildren(head, status, start, tabs, note, grid);
     start.addEventListener("click", async () => {
       start.remove();
       const itemCells = await loadCells();
-      const found = { new: [], changed: [] };
-      let show = "new", done = 0, failed = 0;
+      const found = { probable: [], unused: [], new: [], changed: [] };
+      const unused = [];
+      let show = "new", done = 0, failed = 0, finished = false;
       const redraw = () => {
         tabs.hidden = false;
-        tabs.replaceChildren(...["new", "changed"].map((k) => el("button", { type: "button", class: "btn-sm", "aria-pressed": String(show === k),
-          text: `${k === "new" ? "New sprites" : "Changed sprites"} (${found[k].length})`, onclick: () => { show = k; redraw(); } })));
+        tabs.replaceChildren(...Object.keys(TABS).filter((k) => finished || k !== "probable").map((k) => el("button", { type: "button", class: "btn-sm", "aria-pressed": String(show === k),
+          text: `${TABS[k]} (${found[k].length})`, onclick: () => { show = k; redraw(); } })));
+        note.textContent = show === "probable" ? "A guess: unused sprites put together with their icon, a new renderer XML no item uses, and sounds with a matching name. Effects and extra animation frames stay in the unused list. Not every one becomes an item."
+          : show === "unused" ? "New cells no item points at in the site's latest items.dat. Some are extra animation frames of released items. In an older cache that means still unused today." : "";
         const list = found[show];
         const more = list.length > MAX_CARDS ? [el("p", { class: "cdn-muted", text: `and ${list.length - MAX_CARDS} more` })] : [];
         const empty = !list.length && done === files.length
@@ -201,8 +294,12 @@ const CDNSprites = (() => {
         while (k < order.length) {
           const f = order[k++];
           try {
-            const [before, after] = await Promise.all([f.before ? texture(prev.id, folder, f.name) : null, texture(c.id, folder, f.name)]);
-            if (after) for (const r of analyse(f.name, before, after, itemCells)) found[r.kind].push(r.node);
+            const [before, after] = await Promise.all([f.before ? texture(prev.id, folder, f.name)
+              // A _beta copy that just appeared is compared with its own base texture: most hold the same art
+              : CDN.isBeta(f.name) && CDN.version(folder, CDN.baseOf(f.name), c.i) ? texture(c.id, folder, CDN.baseOf(f.name)) : null, texture(c.id, folder, f.name)]);
+            if (after) for (const r of analyse(f.name, before, after, itemCells)) {
+              if (r.unused) { unused.push(r); found.unused.push(r.node); } else found[r.kind].push(r.node);
+            }
           } catch { failed++; }
           done++;
           status.textContent = `${done} of ${files.length} textures checked${failed ? `, ${failed} could not be read` : ""}.`;
@@ -210,7 +307,9 @@ const CDNSprites = (() => {
         }
       };
       await Promise.all([worker(), worker(), worker(), worker()]);
-      if (!found.new.length && found.changed.length) show = "changed";
+      found.probable = (await probableItems(c, folder, unused, itemCells)).map(groupCard);
+      finished = true;
+      if (show === "new") show = found.probable.length ? "probable" : found.new.length || !found.changed.length ? "new" : "changed";
       redraw();
     });
   }

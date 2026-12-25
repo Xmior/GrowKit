@@ -5,6 +5,56 @@ const $ = (id) => document.getElementById(id);
 const IMAGES = "../assets/img/archive/";
 const state = { cache: null, folder: "cache", path: [], view: "all", filter: "", sort: { key: "name", dir: 1 }, open: null };
 
+// ---------------------------------------------------------------- the live download (data/live/cdn.json)
+const isLive = (c) => Boolean(CDN.live) && [CDN.live.win, CDN.live.mac].includes(c.id);
+function liveChip(c) {
+  if (!CDN.live) return null;
+  if (isLive(c)) {
+    const both = CDN.live.win === CDN.live.mac;
+    return CDN.chip(both ? "live download" : `live download (${CDN.live.win === c.id ? "Windows" : "macOS"})`, "new", "growtopiagame.com's download links point at this cache");
+  }
+  const live = CDN.caches.find(isLive);
+  return live && c.uploaded > live.uploaded ? CDN.chip("newer than the live download", "changed", `The official links still point at ${live.id}`) : null;
+}
+
+// ---------------------------------------------------------------- game data: text files that changed, diffed on demand
+const NOTED = [[/Configs\/FeatureEnableFlags/i, "feature flags"], [/Configs\//i, "config"], [/Renderers\//i, "renderer"], [/Localization/i, "game text"], [/BattlePets/i, "battle pets"],
+  [/SpecialAbilitiesAndBuffs/i, "buffs"], [/iapFallbacks|currencies/i, "store packs"], [/GameData\/UI\//i, "UI window"]];
+const noteOf = (name) => (NOTED.find(([re]) => re.test(name)) || [])[1];
+function renderData() {
+  const c = state.cache, prev = CDN.caches[c.i - 1], box = $("data_changes");
+  const files = prev ? [...CDN.files(state.folder, c.i).filter((f) => f.change), ...CDN.gone(state.folder, c.i)].filter((f) => CDN.kind(f.name) === "text") : [];
+  box.hidden = !files.length;
+  if (!files.length) return;
+  const rank = (f) => { const k = NOTED.findIndex(([re]) => re.test(f.name)); return k < 0 ? 99 : k; };
+  files.sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+  const read = async (cache, name) => new TextDecoder().decode(await CDN.fetchBytes(cache.id, state.folder, name));
+  const rows = files.map((f) => {
+    const body = el("div");
+    const d = el("details", { class: "ipa-history", ontoggle: async () => {
+      if (!d.open || body.childNodes.length) return;
+      body.replaceChildren(el("p", { class: "status", text: "Loading..." }));
+      try {
+        const [a, b] = await Promise.all([f.before ? read(prev, f.name) : "", f.v ? read(c, f.name) : ""]);
+        body.replaceChildren(CDN.textDiff(a, b));
+      } catch (e) { body.replaceChildren(el("p", { class: "status", text: `Could not load it: ${e.message}` })); }
+    } }, el("summary", {}, changeCell(f), ` ${f.name} `, noteOf(f.name) ? CDN.chip(noteOf(f.name)) : null), body);
+    return d;
+  });
+  box.replaceChildren(el("header", { class: "version-head" }, el("h2", { text: "Game data changes" })),
+    el("p", { class: "cdn-muted", text: `${files.length} text files differ from cache ${prev.id}. Open one to see its changed lines. A file whose size stayed the same is not noticed.` }),
+    ...rows);
+}
+
+// A short Markdown recap of the cache, for sharing
+function recap() {
+  const c = state.cache, prev = CDN.caches[c.i - 1], all = CDN.files(state.folder, c.i).filter((f) => f.change);
+  const list = (title, files) => (files.length ? [`**${title} (${files.length})**`, ...files.slice(0, 25).map((f) => `- \`${f.name}\``), ...(files.length > 25 ? [`- and ${files.length - 25} more`] : []), ""] : []);
+  return [`## Growtopia cache ${c.id}`, `Uploaded ${CDN.time(c.uploaded)}${isLive(c) ? ", the live download" : ""}. Compared with ${prev.id}.`, "",
+    ...list("New files", all.filter((f) => f.change === "new")), ...list("Changed files", all.filter((f) => f.change === "changed")), ...list("Removed files", CDN.gone(state.folder, c.i)),
+    `https://xmior.github.io/GrowKit/archive/cdn#${c.id}`].join("\n");
+}
+
 // ---------------------------------------------------------------- left: caches by year
 function renderNav() {
   const years = new Map();
@@ -25,6 +75,7 @@ function renderNav() {
       el("ul", {}, list.map((c) => {
         const s = c.stats.cache;
         const marks = el("span", { class: "cdn-nav-marks" },
+          isLive(c) ? el("span", { class: "is-live", text: "live", title: "The official download links point here" }) : null,
           s.new ? el("span", { class: "is-new", text: `+${s.new}`, title: `${s.new} new files` }) : null,
           s.changed ? el("span", { class: "is-changed", text: `~${s.changed}`, title: `${s.changed} changed files` }) : null,
           Object.keys(c.installers).length ? el("span", { class: "is-download", text: "⬇", title: Object.keys(c.installers).join(", ") }) : null,
@@ -61,6 +112,7 @@ function renderCard() {
     el("a", { class: "btn-sm cdn-step-btn", href: next ? `#${next.id}` : null, "aria-disabled": next ? null : "true", text: "Newer ›" }));
 
   const chips = el("div", { class: "version-status" },
+    liveChip(c),
     CDN.chip(`${s.files.toLocaleString("en")} files`), CDN.chip(CDN.size(s.bytes)),
     prev ? [
       CDN.chip(`${s.new} new`, s.new ? "new" : "", "Files that were not in the previous cache"),
@@ -94,6 +146,8 @@ function renderCard() {
     prev ? fact("Previous cache", el("a", { href: `#${prev.id}`, text: prev.id }), ` (${CDN.ago(prev.uploaded, c.uploaded)} earlier)`) : null,
     fact("Address", el("a", { href: `${CDN.map.cdn}${c.id}/${state.folder}/game/tiles_page1.rttex`, rel: "noopener", text: `ubistatic-a.akamaihd.net/0098/${c.id}/${state.folder}/` })),
     folderSwitch, chips,
+    prev ? el("button", { type: "button", class: "btn-sm", text: "Copy summary", title: "New, changed and removed files as Markdown",
+      onclick: async () => { try { await navigator.clipboard.writeText(recap()); GK.toast("Summary copied."); } catch { GK.toast("Could not copy it."); } } }) : null,
     el("div", { class: "version-platforms" }, tops),
     downloads.length ? el("div", { class: "cdn-downloads" }, downloads) : null].flat().filter(Boolean));
 }
@@ -250,6 +304,7 @@ function renderLocked(id) {
     el("p", { class: "version-fact", text: "Every path in this folder, the folder itself, /cache/ and the installers, is answered with 403 Forbidden by the origin (static.ubi.com). IDs that do not exist answer 404, so the folder is there but closed. The 403 answer carries no upload date." }));
   $("explorer").hidden = true;
   $("sprite_changes").hidden = true;
+  $("data_changes").hidden = true;
 }
 
 // Files on other hosts (CDNMapping/mapper/hosts.js): [url, size, uploaded ms, modified ms, file's own date ms (S3)].
@@ -292,6 +347,7 @@ function renderHost(host) {
       el("tbody", {}, rows))));
   $("explorer").hidden = true;
   $("sprite_changes").hidden = true;
+  $("data_changes").hidden = true;
 }
 
 // Every .exe and .dmg seen anywhere: the caches' /0098/<id>/ installers and the other hosts.
@@ -357,6 +413,7 @@ function renderInstallers() {
       el("tbody", {}, rows))));
   $("explorer").hidden = true;
   $("sprite_changes").hidden = true;
+  $("data_changes").hidden = true;
 }
 
 function render() {
@@ -364,6 +421,7 @@ function render() {
   renderNav();
   renderCard();
   CDNSprites.render($("sprite_changes"), state.cache, state.folder);
+  renderData();
   renderExplorer();
 }
 
@@ -411,6 +469,7 @@ function route() {
   }
   const cs = CDN.caches;
   $("cdn_info").textContent = `${cs.length} caches, ${CDN.day(cs[0].uploaded)} to ${CDN.day(cs.at(-1).uploaded)}. File versions are told apart by size.`;
+  if (CDN.live && !cs.some(isLive)) $("cdn_info").append(` The official download now points at cache ${CDN.live.win}, which is not mapped yet.`);
   window.addEventListener("hashchange", route);
   route();
 })();
