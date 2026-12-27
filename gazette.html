@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<main id="main" class="wrap page">
+<main id="main" class="wrap wrap-wide page">
 <header class="page-head"><h1>Rules &amp; Gazette Editor</h1><p>Open news.txt or rules.txt, edit the dialog and see it the way the game lays it out.</p></header>
 <section class="box dialog-editor">
 <div class="box-bar"><h2>Dialog <small id="dialog_name">untitled.txt</small></h2><div class="actions"><button type="button" id="dialog_save" class="btn-save">Download .txt</button></div></div>
@@ -22,7 +22,7 @@
 <p class="part-hint" id="part_hint"></p>
 <div class="split dialog-split">
 <label class="field"><span>Source</span><textarea id="dialog_source" rows="28" spellcheck="false"></textarea></label>
-<div class="field"><span>Preview</span><div class="game-dialog" id="dialog_preview"><canvas id="dialog_canvas" width="640" height="200"></canvas></div></div>
+<div class="field"><div class="dialog-screen"><span>Preview</span><select id="dialog_screen" aria-label="Game screen size"><option value="1280x960">1280 x 960 (4:3)</option><option value="1280x720">1280 x 720 (16:9)</option><option value="1024x768">1024 x 768 (iPad)</option></select></div><div class="game-dialog" id="dialog_preview"><canvas id="dialog_canvas" width="1280" height="960" aria-label="Dialog as the game draws it"></canvas></div><p class="dialog-notes" id="dialog_notes" role="status"></p></div>
 </div>
 <p class="status" id="dialog_hash" role="status"></p>
 </section>
@@ -32,8 +32,9 @@
 <script src="assets/js/clouds.js"></script>
 <script src="assets/vendor/pako.min.js"></script>
 <script src="assets/js/rt-format.js"></script>
-<script src="assets/js/game-font.js"></script>
 <script src="assets/js/item-icons.js"></script>
+<script src="assets/js/cdn-common.js"></script>
+<script src="assets/js/dialog-render.js"></script>
 <script src="assets/js/dialog-editor.js"></script>
 </body>
 </html>

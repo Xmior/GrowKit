@@ -334,7 +334,7 @@ input.color-bar { width: 100%; height: 42px; min-height: 42px; padding: 3px; cur
 .dialog-editor #item_find { flex: 1 1 200px; width: auto; }
 .part-hint { font-size: .82rem; }
 .dialog-split { align-items: stretch; }
-.dialog-split textarea { height: 620px; font-size: .8rem; white-space: pre; overflow: auto; }
+.dialog-split textarea { height: 100%; min-height: 620px; font-size: .8rem; white-space: pre; overflow: auto; }
 .game-dialog { height: 620px; overflow-y: auto; padding: 14px; color: #fff; background: rgb(20 40 75 / .92); border: 3px solid #d8e4ee; border-radius: 8px; font-size: .92rem; line-height: 1.35; text-align: left; }
 .game-dialog > * { margin-bottom: 4px; }
 .dialog-text { white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -352,12 +352,19 @@ input.color-bar { width: 100%; height: 42px; min-height: 42px; padding: 3px; cur
 .dialog-foot { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
 .game-dialog input:disabled { min-height: 32px; }
 @media (max-width: 860px) {
-  .dialog-split textarea, .game-dialog { height: 420px; }
+  .dialog-split textarea { min-height: 420px; }
 }
 
 /* Canvas dialog preview */
-.game-dialog { padding: 0; background: transparent !important; border: 0; }
-#dialog_canvas { display: block; width: 100%; height: auto; }
+.game-dialog { height: auto; overflow: visible; padding: 0; background: transparent !important; border: 0; border-radius: 0; }
+#dialog_canvas, .gazette-view canvas { display: block; width: 100%; height: auto; }
+.gazette-view canvas { max-width: calc((100vh - 120px) * 4 / 3); margin-inline: auto; }
+.dialog-split > label.field { grid-template-rows: auto minmax(0, 1fr); }
+.dialog-split > div.field { align-content: start; }
+.dialog-screen { font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.dialog-screen select { width: auto; min-height: 0; padding: 2px 8px; font-size: .8rem; }
+.dialog-notes { font-size: .8rem; white-space: pre-line; }
+.dialog-notes:empty { display: none; }
 
 /* Achievement-style promo */
 .promo-toast {
@@ -1369,6 +1376,5 @@ body.dark-mode .not-that-pop { background: #1e1e1e; border-color: #9a9a9a; color
 /* Gazette Archive */
 .gazette-main { display: grid; gap: 14px; }
 .gazette-view { margin-top: 12px; }
-.gazette-view canvas { max-width: 100%; height: auto; }
 .gazette-source { max-height: 420px; overflow: auto; white-space: pre-wrap; word-break: break-word; font-size: .8rem; }
 .gazette-layout .wiki-nav small { display: block; font-size: .78rem; }

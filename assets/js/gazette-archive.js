@@ -59,7 +59,7 @@
       ${g.title ? `<p>${esc(g.title)}</p>` : ""}<ul class="version-facts">${facts}</ul>
       <div class="actions"><button type="button" class="btn-save" id="gz_download">Download news.txt</button>
       <button type="button" class="btn-sm" id="gz_source">Show source</button></div>
-      <div class="game-dialog gazette-view"><canvas id="gz_canvas" width="640" height="200"></canvas></div>
+      <div class="game-dialog gazette-view"><canvas id="gz_canvas" width="1280" height="960"></canvas></div>
       <pre class="gazette-source" id="gz_text" hidden></pre>`;
     $("gz_text").textContent = text;
     $("gz_source").addEventListener("click", () => {
