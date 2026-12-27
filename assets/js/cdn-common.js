@@ -147,6 +147,7 @@ const CDN = {
     canvas.height = t.height;
     canvas.getContext("2d").putImageData(new ImageData(this.hiddenPixels(t.rgba, hidden), t.width, t.height), 0, 0);
     canvas._rgba = t.rgba;
+    canvas._original = [t.originalWidth, t.originalHeight]; // the picture inside its power of two padding
     return canvas;
   },
   // Same rules as the RTTEX tool's defaults (Increase alpha 0 only, Remove white, Remove black):

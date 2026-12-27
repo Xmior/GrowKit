@@ -84,270 +84,193 @@ document.getElementById("item_use").addEventListener("click", () => {
 });
 }
 
-/* Preview: a canvas layout using the game's own font and gui_box. Sizes are matched by eye to the game. */
+/* Preview: dialog-render.js paints a whole game screen; this part scrolls it and handles the mouse and keyboard */
 const canvas = document.getElementById("dialog_canvas");
-const WIDTH = 640;
-const MARGIN = 26;
-const INNER = WIDTH - MARGIN * 2;
-const SIZE = { big: 0.5, normal: 0.3, small: 0.24 };
-const LINE_GAP = 1.12;
-const BUTTON_COLOR = "rgb(135 184 204)"; // 0xCCB887FF in the client
-const BUTTON_PADDING = 18;
-const ICON = { big: 64, small: 32 };
-let drawToken = 0;
-let font = null;
-let boxes = null;
+const screenSelect = document.getElementById("dialog_screen");
+const notes = document.getElementById("dialog_notes");
+const views = new WeakMap();
+const icons = new Map();
+const pictures = new Map();
+const NO_MEDIA = { icons, images: new Map() };
 
-const loadPicture = (path) => new Promise((resolve) => {
-  const image = new Image();
-  image.onload = () => resolve(image);
-  image.onerror = () => resolve(null);
-  image.src = path;
-});
-
-// gui_box's stretchable centre is columns and rows 9 to 21
-function nineSlice(ctx, image, x, y, w, h) {
-  const START = 9;
-  const END = 22;
-  const tail = image.width - END;
-  const slices = (at, size) => [[0, START, at, START], [START, END - START, at + START, Math.max(0, size - START - tail)], [END, tail, at + size - tail, tail]];
-  ctx.imageSmoothingEnabled = false; // the font turns smoothing on, which bleeds the border into the stretched centre
-  for (const [sy, sh, dy, dh] of slices(y, h)) {
-    for (const [sx, sw, dx, dw] of slices(x, w)) ctx.drawImage(image, sx, sy, sw, sh, dx, dy, dw, dh);
+// add_image_button and other pictures come from window.DialogImage(path) -> canvas
+function pictureOf(path) {
+  if (!pictures.has(path)) {
+    pictures.set(path, Promise.resolve().then(() => window.DialogImage(path)).then(DialogRender.fromCanvas).catch(() => {
+      pictures.delete(path); // asked for again on the next change
+      return null;
+    }));
   }
+  return pictures.get(path);
 }
 
-// Each block has a height and a paint(ctx, y) step, so the canvas can be sized before drawing
-function textBlockOf(text, scale, width = INNER, x = MARGIN, color = null) {
-  const lines = font.layout(text, scale, width, color);
-  const line = font.lineHeight * scale * LINE_GAP;
-  return { height: lines.length * line, paint: (ctx, y) => lines.forEach((l, i) => font.drawLine(ctx, l, x, y + i * line, scale)) };
+async function iconOf(id) {
+  if (icons.has(id)) return;
+  const item = items.get(id);
+  if (!item) return;
+  icons.set(id, { image: DialogRender.fromCanvas(await ItemIcons.render(item)), seed: Number(item.action_type) === DialogRender.SEED && id !== 611 && id !== 4455 });
 }
 
-function iconBlock(id, size, text, defaultColor) {
-  const px = ICON[size === "big" ? "big" : "small"];
-  const scale = size === "big" ? SIZE.big : SIZE.normal;
-  const block = textBlockOf(text, scale, INNER - px - 10, MARGIN + px + 10, defaultColor);
-  const icon = document.createElement("canvas");
-  const item = items.get(Number(id));
-  const ready = ItemIcons.draw(icon, item || { texture: "", action_type: 0 });
-  const height = Math.max(px + 4, block.height) + 4;
-  return { ready, height, paint: (ctx, y) => {
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(icon, MARGIN, y + (height - px) / 2, (icon.width / 32) * px, (icon.height / 32) * px);
-    block.paint(ctx, y + (height - block.height) / 2);
-  } };
+function viewOf(target) {
+  if (views.has(target)) return views.get(target);
+  const view = { target, text: null, dialog: null, frame: null, images: new Map(), token: 0, queued: false,
+    state: { scroll: 0, checks: new Map(), inputs: new Map(), hover: "", focus: "" } };
+  views.set(target, view);
+  target.tabIndex = 0;
+  bindView(view);
+  return view;
 }
 
-// gui_box_upwhite is a solid white box, so the client's colour tints all of it
-const buttonTints = new Map();
-function tintedButton(color) {
-  if (!buttonTints.has(color)) {
-    const layer = document.createElement("canvas");
-    layer.width = boxes.button.width;
-    layer.height = boxes.button.height;
-    const g = layer.getContext("2d");
-    g.drawImage(boxes.button, 0, 0);
-    g.globalCompositeOperation = "multiply";
-    g.fillStyle = color;
-    g.fillRect(0, 0, layer.width, layer.height);
-    g.globalCompositeOperation = "destination-in";
-    g.drawImage(boxes.button, 0, 0);
-    buttonTints.set(color, layer);
+function paint(view) {
+  const [w, h] = (screenSelect?.value || "1280x960").split("x").map(Number);
+  const { target, state } = view;
+  if (target.width !== w || target.height !== h) {
+    target.width = w;
+    target.height = h;
   }
-  return buttonTints.get(color);
+  view.frame = DialogRender.render(view.dialog, w, h, state, { ...NO_MEDIA, images: view.images });
+  state.scroll = Math.min(state.scroll, view.frame.maxScroll);
+  target.getContext("2d").putImageData(view.frame.image, 0, 0);
+  target.style.touchAction = view.frame.maxScroll > 1 ? "none" : "";
 }
 
-// Client buttons: filled with their colour, bordered with gui_box_upwhite, sized to the text and on the left
-function buttonBlock(text, fill = BUTTON_COLOR, scale = SIZE.normal) {
-  const lines = font.layout(text, scale, INNER - BUTTON_PADDING * 2);
-  const line = font.lineHeight * scale * LINE_GAP;
-  const width = Math.min(INNER, Math.max(...lines.map((l) => l.width)) + BUTTON_PADDING * 2);
-  const height = Math.max(48, lines.length * line + 22);
-  const box = tintedButton(fill);
-  return { height: height + 6, paint: (ctx, y) => {
-    nineSlice(ctx, box, MARGIN, y, width, height);
-    lines.forEach((l, i) => font.drawLine(ctx, l, MARGIN + BUTTON_PADDING, y + (height - lines.length * line) / 2 + i * line, scale));
-  } };
+function repaint(view) {
+  if (view.queued) return;
+  view.queued = true;
+  requestAnimationFrame(() => {
+    view.queued = false;
+    if (view.dialog) paint(view);
+  });
 }
 
-function checkBlock(text, checked, color) {
-  const px = 32;
-  const block = textBlockOf(text, SIZE.normal, INNER - px - 10, MARGIN + px + 10, color);
-  const height = Math.max(px, block.height) + 4;
-  return { height, paint: (ctx, y) => {
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(boxes.check, checked ? 32 : 0, 0, 32, 32, MARGIN, y + (height - px) / 2, px, px);
-    block.paint(ctx, y + (height - block.height) / 2);
-  } };
-}
-
-function inputBlock(label, value, color) {
-  const title = label ? textBlockOf(label, SIZE.normal, INNER, MARGIN, color) : { height: 0, paint() {} };
-  const lines = font.layout(`\`b${value}`, SIZE.normal, INNER - 24);
-  const box = tintedButton("rgb(255 255 255)");
-  const height = 44;
-  return { height: title.height + height + 6, paint: (ctx, y) => {
-    title.paint(ctx, y);
-    nineSlice(ctx, box, MARGIN, y + title.height, INNER, height);
-    if (lines[0]) font.drawLine(ctx, lines[0], MARGIN + 12, y + title.height + 9, SIZE.normal);
-  } };
-}
-
-// Achievements draw a gold tile from tiles_achieve, then their name and description
-function achieveBlock(name, text, id, color) {
-  const px = 48;
-  const title = textBlockOf(`\`w${name}\`\``, SIZE.normal, INNER - px - 10, MARGIN + px + 10);
-  const body = textBlockOf(text, SIZE.small, INNER - px - 10, MARGIN + px + 10, color);
-  const index = Math.max(0, Number(id) || 0);
-  const height = Math.max(px, title.height + body.height) + 6;
-  return { height, paint: (ctx, y) => {
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(boxes.achieve, (index % 8) * 32, (Math.floor(index / 8) % 8) * 32, 32, 32, MARGIN, y + 3, px, px);
-    title.paint(ctx, y + 3);
-    body.paint(ctx, y + 3 + title.height);
-  } };
-}
-
-// add_button_with_icon tiles flow in a row until END_ROW, END_LIST or another part
-const FRAME_TINTS = { staticBlueFrame: BUTTON_COLOR, staticGreyFrame: "rgb(150 150 150)", staticPurpleFrame: "rgb(165 115 205)" };
-const TILE = 76;
-function iconTile(p, state) {
-  if (p[2] === "END_ROW" || p[2] === "END_LIST" || p[1] === "END_ROW" || p[1] === "END_LIST") {
-    state.row = null;
-    return null;
-  }
-  if (!state.row || state.row.tiles.length >= Math.floor(INNER / (TILE + 6))) {
-    state.row = { tiles: [] };
-    const row = state.row;
-    state.pendingRow = { height: TILE + 6, get ready() { return Promise.all(row.tiles.map((t) => t.ready)); }, paint: (ctx, y) => {
-      row.tiles.forEach((t, i) => t.paint(ctx, MARGIN + i * (TILE + 6), y));
-    } };
-  }
-  const icon = document.createElement("canvas");
-  const item = items.get(Number(p[4]));
-  const ready = ItemIcons.draw(icon, item || { texture: "", action_type: 0 });
-  const box = tintedButton(FRAME_TINTS[p[3]] || BUTTON_COLOR);
-  state.row.tiles.push({ ready, paint: (ctx, x, y) => {
-    nineSlice(ctx, box, x, y, TILE, TILE);
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(icon, x + (TILE - 64) / 2 - 2, y + (TILE - 64) / 2 - 2, (icon.width / 32) * 64, (icon.height / 32) * 64);
-  } });
-  const fresh = state.pendingRow;
-  state.pendingRow = null;
-  return fresh || null;
-}
-
-// add_image_button draws its rttex when the page can fetch it (window.DialogImage(path) -> canvas), else its name.
-// Images with the same layout (3imageslayout and the like) share a row, as the client lays them out.
-function imageBlock(p, state) {
-  const path = p[2] || "";
-  const perRow = Number((/^(\d)images/.exec(p[3] || "") || [])[1]) || 1;
-  const fallback = () => buttonBlock(`\`7${path || "image"}\`\``, "rgb(60 75 100)");
-  if (!window.DialogImage || !path) return fallback();
-  const cell = { image: null };
-  cell.ready = Promise.resolve(window.DialogImage(path)).then((c) => { cell.image = c; }, () => {});
-  if (perRow > 1 && state.imageRow && state.imageRow.layout === p[3] && state.imageRow.cells.length < perRow) {
-    state.imageRow.cells.push(cell);
-    return null;
-  }
-  const row = { layout: p[3], perRow, cells: [cell], height: 0 };
-  state.imageRow = perRow > 1 ? row : null;
-  const gap = 8, w = (INNER - gap * (perRow - 1)) / perRow;
-  const block = {
-    get ready() { return Promise.all(row.cells.map((c) => c.ready)).then(() => {
-      const hs = row.cells.map((c) => c.image ? (c.image.height / c.image.width) * w : 0);
-      block.height = Math.max(24, ...hs);
-    }); },
-    height: 24,
-    paint: (ctx, y) => {
-      ctx.imageSmoothingEnabled = true;
-      row.cells.forEach((c, i) => {
-        const x = MARGIN + i * (w + gap);
-        if (c.image) ctx.drawImage(c.image, x, y, w, (c.image.height / c.image.width) * w);
-        else { ctx.fillStyle = "rgb(60 75 100)"; ctx.fillRect(x, y, w, 24); }
-      });
-    },
+function bindView(view) {
+  const { target, state } = view;
+  let drag = null;
+  const point = (event) => {
+    const box = target.getBoundingClientRect();
+    return { x: ((event.clientX - box.left) * target.width) / box.width, y: ((event.clientY - box.top) * target.height) / box.height };
   };
-  return block;
-}
+  const hitAt = ({ x, y }) => view.frame?.hits.findLast((h) => x >= h.x && x < h.x + h.w && y >= h.y && y < h.y + h.h);
+  // Returns false at either end, so the page itself can scroll on
+  const scrollBy = (amount) => {
+    const next = Math.min(view.frame?.maxScroll || 0, Math.max(0, Math.round(state.scroll + amount)));
+    if (Math.abs(next - state.scroll) < 0.5) return false;
+    state.scroll = next;
+    repaint(view);
+    return true;
+  };
 
-function blockFor(line, state) {
-  const p = line.split("|");
-  const cmd = p[0].trim();
-  const color = state.color;
-  switch (cmd) {
-    case "set_default_color": state.color = (p[1] || "").replace("`", ""); return null;
-    case "set_bg_color": state.bg = p[1]; return null;
-    case "set_border_color": state.border = p[1]; return null;
-    case "add_quick_exit": state.exit = true; return null;
-    case "end_dialog": state.end = p; return null;
-    case "disable_resize": case "embed_data": return null;
-    case "add_spacer": return { height: p[1] === "big" ? 32 : 14, paint() {} };
-    case "add_textbox": case "add_custom_textbox": return textBlockOf(p[1] || "", SIZE.normal, INNER, MARGIN, color);
-    case "add_smalltext": case "add_smalltext_forced": return textBlockOf(p[1] || "", SIZE.small, INNER, MARGIN, color);
-    case "add_label": return textBlockOf(p[2] || "", p[1] === "big" ? SIZE.big : SIZE.normal, INNER, MARGIN, color);
-    case "add_label_with_icon": return iconBlock(p[4], p[1], p[2] || "", color);
-    case "add_label_with_icon_button": case "add_label_with_ele_icon": return iconBlock(p[4], p[1], p[2] || "", color);
-    case "add_achieve": case "add_achieve_button": return achieveBlock(p[1] || "", p[2] || "", p[4], color);
-    case "add_button": case "add_url_button": case "add_item_picker": case "add_player_picker": return buttonBlock(p[2] || "");
-    case "add_small_font_button": return buttonBlock(p[2] || "", BUTTON_COLOR, SIZE.small);
-    case "add_button_with_icon": return iconTile(p, state);
-    case "add_image_button": return imageBlock(p, state);
-    case "add_checkbox": return checkBlock(p[2] || "", p[3] === "1", color);
-    case "add_checkicon": return iconBlock(p[4], "small", p[2] || "", color);
-    case "add_text_input": return inputBlock(p[2] || "", p[3] || "", color);
-    case "add_player_info": return textBlockOf(`\`w${p[1] || ""}\`\` (Level ${p[2] || "?"}, ${p[3] || 0}/${p[4] || 0})`, SIZE.normal, INNER, MARGIN, color);
-    case "text_scaling_string": return null;
-  }
-  // Anything else stays in the file and is marked here
-  return textBlockOf(`\`6${line}\`\``, SIZE.small, INNER, MARGIN);
+  target.addEventListener("wheel", (event) => {
+    const lines = event.deltaMode === 1 ? 32 : 1;
+    if (!event.ctrlKey && scrollBy(event.deltaY * lines)) event.preventDefault();
+  }, { passive: false });
+  target.addEventListener("pointerdown", (event) => {
+    if (event.button) return;
+    drag = { ...point(event), scroll: state.scroll, moved: false };
+    target.setPointerCapture(event.pointerId);
+  });
+  target.addEventListener("pointermove", (event) => {
+    const at = point(event);
+    if (drag) {
+      if (Math.abs(at.y - drag.y) > 8) drag.moved = true;
+      if (drag.moved) scrollBy(drag.scroll + drag.y - at.y - state.scroll);
+      return;
+    }
+    const hit = hitAt(at);
+    target.style.cursor = hit ? (hit.type === "input" ? "text" : "pointer") : "";
+    if (state.hover === (hit?.name || "")) return;
+    state.hover = hit?.name || "";
+    repaint(view);
+  });
+  target.addEventListener("pointerup", (event) => {
+    const click = drag && !drag.moved;
+    drag = null;
+    if (!click) return;
+    const hit = hitAt(point(event));
+    state.focus = hit?.type === "input" ? hit.name : "";
+    if (hit?.type === "check") state.checks.set(hit.name, !(state.checks.get(hit.name) ?? view.dialog.elements.find((el) => el.name === hit.name)?.checked));
+    repaint(view);
+  });
+  target.addEventListener("pointercancel", () => { drag = null; });
+  target.addEventListener("pointerleave", () => {
+    if (!state.hover) return;
+    state.hover = "";
+    repaint(view);
+  });
+  target.addEventListener("blur", () => {
+    if (!state.focus) return;
+    state.focus = "";
+    repaint(view);
+  });
+  target.addEventListener("keydown", (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const input = state.focus && view.dialog.elements.find((el) => el.kind === "input" && el.name === state.focus);
+    if (input) {
+      const value = state.inputs.get(input.name) ?? input.value;
+      if (event.key === "Backspace") state.inputs.set(input.name, value.slice(0, -1));
+      else if (event.key.length === 1 && value.length < input.max) state.inputs.set(input.name, value + event.key);
+      else if (event.key === "Enter" || event.key === "Escape") state.focus = "";
+      else return;
+      event.preventDefault();
+      repaint(view);
+      return;
+    }
+    const page = target.height * 0.8;
+    const amount = { ArrowDown: 60, ArrowUp: -60, PageDown: page, PageUp: -page, Home: -1e6, End: 1e6 }[event.key];
+    if (amount && scrollBy(amount)) event.preventDefault();
+  });
 }
 
 async function draw(text = source.value, target = canvas) {
   pending = false;
-  const token = ++drawToken;
-  if (!font) return;
-  const state = { color: null, bg: null, border: null, exit: false, end: null };
-  const blocks = [];
-  for (const raw of text.split(/\r?\n/)) {
-    const line = raw.trim();
-    if (!line || line.startsWith("#") || line.startsWith("//")) continue;
-    if (!line.startsWith("add_button_with_icon")) state.row = null;
-    if (!line.startsWith("add_image_button")) state.imageRow = null;
-    const block = blockFor(line, state);
-    if (block) blocks.push(block);
+  const view = viewOf(target);
+  const token = ++view.token;
+  if (text !== view.text) {
+    view.text = text;
+    view.state.checks.clear();
+    view.state.inputs.clear();
   }
-  if (state.end || state.exit) {
-    const labels = state.end ? [state.end[2], state.end[3]].filter(Boolean) : ["Close"];
-    blocks.push({ height: 12, paint() {} });
-    for (const label of labels) blocks.push(buttonBlock(label));
-  }
-  await Promise.all(blocks.map((b) => b.ready));
-  if (token !== drawToken) return;
-  const height = Math.max(200, blocks.reduce((sum, b) => sum + b.height + 4, MARGIN * 2));
-  target.width = WIDTH;
-  target.height = height;
-  const ctx = target.getContext("2d");
-  nineSlice(ctx, boxes.panel, 0, 0, WIDTH, height);
-  let y = MARGIN;
-  for (const block of blocks) {
-    block.paint(ctx, y);
-    y += block.height + 4;
-  }
+  const dialog = DialogRender.parse(text);
+  await Promise.all([...new Set(dialog.elements.map((el) => el.item).filter(Boolean))].map(iconOf));
+  if (token !== view.token) return;
+  view.dialog = dialog;
+  paint(view);
+  if (notes) notes.textContent = dialog.problems.join("\n");
+  // Pictures come over the network, so the text shows first
+  const paths = [...new Set(dialog.elements.map((el) => el.image).filter(Boolean))];
+  if (!window.DialogImage) return;
+  await Promise.all(paths.map(async (path) => {
+    const image = await pictureOf(path);
+    if (!image || token !== view.token || view.images.get(path) === image) return;
+    view.images.set(path, image);
+    repaint(view);
+  }));
 }
 
 function refresh() {
   if (!EDITOR) return;
   if (pending) return;
   pending = true;
-  setTimeout(() => draw(), 30);
+  setTimeout(() => ready.then(() => draw(), () => {}), 30); // the message about a failed load is shown below
 }
-let fontReady;
-const fontLoaded = new Promise((r) => { fontReady = r; });
+const ready = (async () => {
+  await Promise.all([DialogRender.load(), loadItems()]);
+})();
 // For pages that only show dialogs: DialogPreview.draw(text, canvas)
-window.DialogPreview = { draw: async (text, target) => { await fontLoaded; return draw(text, target); } };
+window.DialogPreview = { draw: async (text, target) => { await ready; pictures.clear(); return draw(text, target); } };
 if (EDITOR) {
+// The newest cache that has the picture. The list of caches is only loaded for a dialog with pictures in it.
+let cdn = null;
+window.DialogImage = async (path) => {
+  await (cdn ||= CDN.load());
+  const name = path.replace(/^\/+/, "");
+  const cache = CDN.caches.findLast((c) => CDN.version("cache", name, c.i));
+  if (!cache) throw new Error("not on the CDN");
+  const image = CDN.toCanvas(await CDN.fetchBytes(cache.id, "cache", name));
+  if (!image) throw new Error("not a texture");
+  return image;
+};
+screenSelect.addEventListener("change", refresh);
 source.addEventListener("input", refresh);
 
 // Files are single-byte text: read and write them byte for byte
@@ -393,17 +316,11 @@ async function loadItems() {
   }
   if (EDITOR) document.getElementById("item_names").appendChild(list);
   ItemIcons.setLookup((id) => items.get(id));
-  refresh();
 }
-(async () => {
-  const [panel, button, check, achieve] = await Promise.all(["gui_box", "gui_box_upwhite", "checkbox_game", "tiles_achieve"].map((n) => loadPicture(`${GK.root || ""}assets/img/${n}.png`)));
-  boxes = { panel, button, check, achieve };
-  await loadItems();
-  try {
-    font = await GameFont.load(`${GK.root || ""}assets/interface/font_century_gothic_bigx2.rtfont`);
-    fontReady();
-    refresh();
-  } catch (error) {
-    GK.toast(`The preview font could not be loaded: ${error.message}`, "error");
-  }
-})();
+ready.then(refresh, (error) => {
+  const reason = location.protocol === "file:"
+    ? "The preview needs a web server: browsers block the game's fonts on pages opened as a file. Run \"python -m http.server\" in the site's folder and open http://localhost:8000/gazette.html"
+    : `The preview could not be loaded: ${error.message}`;
+  if (notes) notes.textContent = reason;
+  GK.toast(reason, "error");
+});
