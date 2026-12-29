@@ -39,6 +39,12 @@
   let theme = THEMES.grow;
   const img = (path) => theme.dir + path;          // a theme image, e.g. img("misc/navbit-home.png")
   const statusImg = (name) => theme.dir + theme.status + name;
+  // Ubisoft's look (2018-2020) gave each board its own icon: its home page swapped them in by board number.
+  // Boards missing here have no saved icon yet and keep the plain one.
+  const BOARD_ICONS = { 45: "guidebook", 46: "buy_selling", 49: "collab", 35: "world_case", 50: "bugs", 51: "banned",
+    33: "everything_else", 42: "beta_server", 41: "korea", 4: "tavern" };
+  const boardIcon = (id, hasThreads) => statusImg(theme.css !== "grow" ? `forum_${hasThreads ? "new" : "old"}-48.png` :
+    BOARD_ICONS[id] ? `${BOARD_ICONS[id]}.png` : "forum_old-48.png");
   // which look a saved page had: the archive records it per page (t.theme); older data falls back to its vBulletin version
   // saved: the look the page had (null for pages the archive made, like the home page). Returns false when the other
   // shell has to show it; the page then moves there.
@@ -140,7 +146,7 @@
     const board = (b) => {
       const n = have[b[1]] || 0;
       return `<li class="forumbit_post ${n ? "new" : "old"} L2"><div class="forumrow table">
-        <div class="foruminfo td"><img src="${statusImg(`forum_${n && theme.css !== "grow" ? "new" : "old"}-48.png`)}" class="forumicon" alt="" />
+        <div class="foruminfo td"><img src="${boardIcon(b[0], n)}" class="forumicon" alt="" />
           <div class="forumdata"><div class="datacontainer"><div class="titleline">
             <h2 class="forumtitle"><a href="${boardLink(b[1])}">${esc(b[1])}</a></h2></div>
             <p class="forumdescription">${b[2] || ""}</p></div></div></div>

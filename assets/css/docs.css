@@ -348,3 +348,5 @@ a.sd-src { color: var(--link); }
 /* long file lists in columns (ADMIN & DEBUG page) */
 .wk-content ul.cols { columns: 3 230px; column-gap: 24px; font-size: 13px; }
 .wk-content ul.cols li { break-inside: avoid; }
+
+.ev-holiday { width: 20px; height: 20px; object-fit: contain; vertical-align: -4px; margin-right: 5px; }

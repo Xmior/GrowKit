@@ -36,7 +36,10 @@
 .tl-head { gap: 2px; background: linear-gradient(120deg, color-mix(in srgb, var(--s) 55%, transparent), transparent 70%), var(--box); }
 .tl-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0; }
 .tl-head p { margin: 0; }
+.tl-head.is-search { background: var(--box); }
 .tl-kicker { font-size: .9rem; opacity: .9; }
+.tl-holiday { width: 22px; height: 22px; object-fit: contain; vertical-align: -5px; margin-right: 6px; }
+.tl-head .tl-festive { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; }
 
 /* source chips */
 .tl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -83,3 +86,14 @@
   .tl-item { grid-template-columns: 52px 30px minmax(0, 1fr); }
   .tl-item::before { left: 66px; }
 }
+
+/* search */
+.tl-search { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; padding: 10px 14px; }
+.tl-search label, .tl-search fieldset { display: grid; gap: 3px; margin: 0; padding: 0; border: 0; font-size: .85rem; }
+.tl-search fieldset { grid-template-columns: auto auto; }
+.tl-search legend { padding: 0; margin-bottom: 3px; }
+.tl-search .tl-q { flex: 1 1 260px; }
+.tl-search input, .tl-search select { width: 100%; box-sizing: border-box; }
+.tl-page [hidden] { display: none !important; }
+.tl-card mark { background: #ffe45c; color: #1b2a3a; text-shadow: none; border-radius: 2px; padding: 0 1px; }
+.src-calendar { --c: #4dd0c4; }

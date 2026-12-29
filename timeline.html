@@ -23,6 +23,13 @@
 <main id="main" class="wrap page tl-page">
 <header class="page-head"><h1>Growtopia Timeline</h1><p>Everything that happened in Growtopia, season by season.</p></header>
 
+<form class="tl-search box" id="tl_search" role="search">
+<label class="tl-q">Search <input type="search" id="tl_q" placeholder="A name, an item, a world…" autocomplete="off" spellcheck="false"></label>
+<fieldset><legend>From</legend><select id="tl_fm" aria-label="From month"></select><select id="tl_fy" aria-label="From year"></select></fieldset>
+<fieldset><legend>To</legend><select id="tl_tm" aria-label="To month"></select><select id="tl_ty" aria-label="To year"></select></fieldset>
+<label>Order <select id="tl_order"><option value="new">Newest first</option><option value="old">Oldest first</option></select></label>
+<button type="button" id="tl_clear" hidden>Clear</button>
+</form>
 <nav class="tl-yearbar box" id="tl_years" aria-label="Year"></nav>
 <nav class="tl-seasons" id="tl_seasons" aria-label="Season"></nav>
 
@@ -38,6 +45,7 @@
 <li><b>Forum announcements</b>: the Announcements boards of the Growtopia forums, from the <a href="forums/">Forums Archive</a>.</li>
 <li><b>Changelog and Fixes</b>: every dated day in the monthly "Changelog and Fixes" posts, on the forums (2020–2024) and in the official Discord's #changelogs-fixes channel (2024 on).</li>
 <li><b>Wiki: Update History</b>: the dates of each update and event as listed on the <a href="https://growtopiawiki.com/w/Growtopia/Update_History" target="_blank" rel="noopener">Growtopia Wiki's Update History</a> (2013 on), linked to the wiki's page for each.</li>
+<li><b>Calendar of Activities</b>: which day was Surgery Day, Geiger Day, Locke's visit and so on, from the monthly calendars Growtopia posts (March 2024 on; their dates could still change afterwards). Before that only the two events with a fixed day are shown: Night of the Comet, on the 28th of every month since November 2014, and The Grand Tournament, 5 days from the 7th since December 2016.</li>
 <li><b>items.dat</b>: the first archived client that reads each new version of the file.</li>
 <li><b>Video of the Week</b>: the day each video won, from the <a href="https://growtopiawiki.com/w/Video_Of_The_Week_Winners" target="_blank" rel="noopener">Growtopia Wiki</a> or the weekly Growie posts (see <a href="votw">Video of the Week</a>). The official posts announcing a winner are shown on its card, not on their own.</li>
 <li><b>World of the Day</b>: every dated winner (see <a href="wotd">World of the Day</a>), with the official Instagram, Facebook, X and Discord posts about it on the same card.</li>
