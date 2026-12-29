@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Growtopia items.dat decoder</title>
-<meta name="description" content="Decode Growtopia&#x27;s items.dat in your browser (versions up to 27): search and edit items, export to JSON or TXT and encode it back.">
+<meta name="description" content="Decode Growtopia&#x27;s items.dat in your browser (versions up to 27): search, edit and add items, import item_definitions.txt, export to JSON or TXT and encode it back.">
 <!-- seo -->
 <link rel="canonical" href="https://xmior.github.io/GrowKit/items">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GrowKit">
 <meta property="og:title" content="Growtopia items.dat decoder">
-<meta property="og:description" content="Decode Growtopia&#x27;s items.dat in your browser (versions up to 27): search and edit items, export to JSON or TXT and encode it back.">
+<meta property="og:description" content="Decode Growtopia&#x27;s items.dat in your browser (versions up to 27): search, edit and add items, import item_definitions.txt, export to JSON or TXT and encode it back.">
 <meta property="og:url" content="https://xmior.github.io/GrowKit/items">
 <meta property="og:image" content="https://xmior.github.io/GrowKit/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
 </head>
 <body>
 <main id="main" class="wrap page">
-<header class="page-head"><h1>items.dat Editor</h1><p>Search and edit items, or export the file to JSON or TXT. Works with versions up to 27.</p></header>
+<header class="page-head"><h1>items.dat Editor</h1><p>Search and edit items, add your own, or write a new items.dat from scratch. Works with versions up to 27. New here? <a href="docs/items-editor/">Read the guide</a>.</p></header>
 <div class="split thirds">
 <section class="box"><h2>Open in editor</h2><label class="drop" id="edit_drop" tabindex="0"><input type="file" accept=".dat" tabindex="-1">
 <strong>Drop items.dat</strong><small>The item list opens below</small></label></section>
@@ -29,9 +29,24 @@
 <section class="box"><h2>Encode</h2><label class="drop" id="encode_drop" tabindex="0"><input type="file" accept=".json,.txt" tabindex="-1">
 <strong>Drop JSON or TXT</strong><small>Downloads items.dat</small></label><p class="status" id="items_dat_hash_1" role="status"></p></section>
 </div>
+<section class="box"><h2>Start a new items.dat</h2>
+<div class="new-dat">
+<label>Version <select id="new_version"></select></label>
+<label>Start with <select id="new_start"><option value="blank">Only item 0, Blank</option><option value="basics">The first 50 items (Dirt, Fist, Wrench…)</option></select></label>
+<button class="btn-save" id="new_file" type="button">Start</button>
+</div>
+<label class="drop" id="defs_drop" tabindex="0"><input type="file" accept=".txt" tabindex="-1">
+<strong>Or drop item_definitions.txt</strong><small>Turned into items of the version picked above, the way the original server did it</small></label>
+<div id="defs_report" role="status"></div>
+</section>
 <label class="check"><input type="checkbox" id="using_txt_mode"> <span>Use TXT instead of JSON</span></label>
 <section class="box" id="editor_panel" hidden>
-<div class="box-bar"><h2>Items <small id="items_summary"></small></h2><button class="btn-save" id="save_items">Download items.dat</button></div>
+<div class="box-bar"><h2>Items <small id="items_summary"></small></h2><div class="new-dat"><button id="add_item" type="button">Add an item</button><label>Save as version <select id="save_version"></select></label><button class="btn-save" id="save_items">Download items.dat</button></div></div>
+<details class="own-tex" id="own_tex"><summary>My textures <small id="own_count"></small></summary>
+<label class="drop" id="tex_drop" tabindex="0"><input type="file" accept=".rttex,image/*" multiple tabindex="-1">
+<strong>Drop RTTEX or PNG files</strong><small>Icons and the sprite picker use them; nothing is uploaded</small></label>
+<div class="new-dat own-new"><button type="button" class="btn-sm" id="new_sheet">Make a sheet from my own tiles</button></div>
+<div class="own-list" id="own_list"></div></details>
 <p class="status" id="items_dat_hash_2" role="status"></p>
 <input class="search" id="item_search" type="search" placeholder="Search by name or ID..." aria-label="Search items">
 <label class="check check-left"><input type="checkbox" id="show_seeds" checked> <span>Showing seeds</span></label>
@@ -41,17 +56,46 @@
 <dialog id="modal-editItems" class="modal"><form id="edit_form">
 <div class="modal-head"><div class="edit-title"><canvas class="edit-icon" id="edit_icon"></canvas><div><h2 id="edit_name">Edit item</h2><small id="edit_meta"></small></div></div><button type="button" id="close_edit">Close</button></div>
 <div class="modal-body edit-sections" id="edit_fields"></div>
-<div class="modal-foot"><button type="button" class="btn-save" id="editItemsButton">Apply changes</button></div>
+<div class="modal-foot"><button type="button" id="remove_item">Remove item</button><label class="check" id="seed_sync_wrap"><input type="checkbox" id="seed_sync"> <span>Update its seed too</span></label><button type="button" class="btn-save" id="editItemsButton">Apply changes</button></div>
+</form></dialog>
+<dialog id="pick_dialog" class="modal"><form method="dialog">
+<div class="modal-head"><h2 id="pick_title">Pick a sprite</h2><button>Close</button></div>
+<div class="modal-body pick-body">
+<div class="new-dat"><label>Texture <select id="pick_texture"></select></label><label>Zoom <input type="range" id="pick_zoom" min="1" max="4" step="1" value="2"></label></div>
+<div class="new-dat" id="pick_edit">
+<label class="drop drop-row" id="tile_drop" tabindex="0"><input type="file" accept="image/*" multiple tabindex="-1"><strong>Add my tiles</strong><small>PNG, 32×32 each; bigger pictures take several cells</small></label>
+<button type="button" class="btn-sm" id="pick_new">New sheet</button>
+<button type="button" class="btn-sm" id="pick_copy">Edit this sheet</button>
+<span class="new-dat" id="pick_tools"><button type="button" class="btn-sm" id="pick_move">Move</button><button type="button" class="btn-sm" id="pick_erase">Erase</button><button type="button" class="btn-sm" id="pick_undo">Undo</button><button type="button" class="btn-sm" id="pick_save">Download RTTEX</button></span>
+</div>
+<div class="frame-bar" id="frame_bar" hidden>
+<canvas class="checker" id="frame_preview" width="32" height="32" aria-label="Preview"></canvas>
+<div class="frame-list" id="frame_list"></div>
+<div class="new-dat"><button type="button" class="btn-sm" id="frame_left" aria-label="Move earlier">◀</button><button type="button" class="btn-sm" id="frame_right" aria-label="Move later">▶</button><button type="button" class="btn-sm" id="frame_remove">Remove</button><button type="button" class="btn-sm" id="frame_clear">Clear all</button></div>
+</div>
+<p class="status" id="pick_status" role="status"></p>
+<div class="pick-states" id="pick_previews" hidden><figure><canvas class="checker" id="pick_icon" width="34" height="34"></canvas><figcaption>Icon</figcaption></figure><div class="pick-states" id="pick_states"></div></div>
+<div class="pick-stage checker"><canvas id="pick_sheet"></canvas></div>
+</div>
+<div class="modal-foot"><button type="button" class="btn-save" id="pick_use" disabled>Use this sprite</button></div>
 </form></dialog>
 </main>
 <script src="assets/js/weathers.js"></script>
 <script src="assets/js/common.js"></script>
 <script src="assets/js/clouds.js"></script>
 <script src="assets/js/items-codec.js"></script>
+<script src="assets/js/world-visual.js"></script>
 <script src="assets/js/item-icons.js"></script>
 <script src="assets/js/action-types.js"></script>
 <script src="assets/js/item-enums.js"></script>
+<script src="assets/js/item-defs.js"></script>
+<script src="assets/vendor/pako.min.js"></script>
+<script src="assets/js/rt-format.js"></script>
+<script src="assets/js/world-tiles.js"></script>
+<script src="assets/js/chair-view.js"></script>
 <script src="assets/js/item-form.js"></script>
+<script src="assets/js/item-frames.js"></script>
+<script src="assets/js/item-maker.js"></script>
 <script src="assets/js/items.js"></script>
 </body>
 </html>

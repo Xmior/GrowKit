@@ -208,6 +208,7 @@
         for (let i = 0; i < n; i++) w.objects.push({ item: r.u16(), x: r.f32(), y: r.f32(), count: r.u8(), flags: r.u8(), id: r.u32() });
         if (w.version >= 3) w.weather = { base: r.u16(), a: r.u16(), current: r.u16(), b: r.u16(), c: r.u32() };
         if (w.version >= 0x1b && r.left() >= 4) w.tail = r.u32();
+        if (w.version >= 0x1c && r.left() >= 6) w.tail28 = Array.from(r.bytes(6));  // seen in one world, meaning not known
         w.left = r.left();
       } catch (e) { w.problems.push(`after the tiles: ${e.message}`); }
     }
@@ -267,6 +268,7 @@
     const wt = w.weather || { base: 0, a: 0, current: 0, b: 0, c: 0 };
     o.u16(wt.base); o.u16(wt.a); o.u16(wt.current); o.u16(wt.b); o.u32(wt.c);
     if ((w.version ?? 27) >= 0x1b) o.u32(w.tail | 0);
+    if ((w.version ?? 27) >= 0x1c) o.bytes(w.tail28 || [0, 0, 0, 0, 0, 0]);
     return o.out();
   }
 

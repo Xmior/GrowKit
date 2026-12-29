@@ -819,7 +819,7 @@ function item_decoder(file, using_editor) {
                 mem_pos += len
             }
 
-            // Layout below taken from the game client's item reader. Field purposes other than ingredients are unknown.
+            // Layout below taken from the game client's item reader. 24: slippery type, 25: hit effect file and time, 26: can climb, 27: name color code.
             if (version >= 23) {
                 var ingredient1 = read_buffer_number(arrayBuffer, mem_pos, 2)
                 mem_pos += 2;

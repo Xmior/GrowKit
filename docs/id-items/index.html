@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="id-items">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Items Tied to Their ID · GrowKit Docs</title>
+<meta name="description" content="Every item ID the Growtopia client treats specially, for making a custom items.dat.">
+<!-- seo -->
+<meta name="robots" content="noindex">
+<!-- /seo -->
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">Items Tied to Their ID</h1>
+<p class="wk-sub">For a custom items.dat</p>
+
+<p>Some items are more than their entry in items.dat: the client has their <b>ID</b> written in its code. If you put your own item on such an ID, it gets the old item's behavior. If you move or copy the original to another ID, it loses it.</p>
+
+<h2 id="rules">What to do</h2>
+<ul>
+<li><b>Add new items at the end</b> of items.dat. No ID on this list is past the end of the current file.</li>
+<li><b>Don't delete an entry or shift the ones after it.</b> Every later item would get another item's ID.</li>
+<li><b>Before replacing an old item</b>, look its ID up below. If it isn't listed, nothing special was found for it.</li>
+<li><b>Changing only the name, texture or description</b> of a listed item is mostly fine, but items with their own drawing code may ignore a new picture.</li>
+</ul>
+
+<h2 id="kinds">What can go wrong</h2>
+<table class="wikitable"><thead><tr><th>Kind</th><th>What the client does with the ID</th><th>IDs</th></tr></thead>
+<tbody id="id_kinds"></tbody></table>
+
+<h2 id="list">The list</h2>
+<div class="id-tools">
+<label>Find <input type="search" id="id_find" placeholder="Name, ID or IDs: 898, 2000-2100"></label>
+<label>Kind <select id="id_kind"><option value="">All kinds</option></select></label>
+<button type="button" id="id_copy">Copy these IDs</button>
+</div>
+<p id="id_status" role="status">Loading...</p>
+<div class="id-scroll"><table class="wikitable" id="id_table"><thead><tr><th>ID</th><th>Item</th><th>Kinds</th></tr></thead><tbody></tbody></table></div>
+<p><button type="button" id="id_more" hidden>Show more</button></p>
+
+<h2 id="limits">What this list doesn't cover</h2>
+<ul>
+<li>It comes from the code of client <b>v5.43</b>. Newer clients may have added IDs, and older ones have fewer.</li>
+<li>It is about the client. Your server has its own item IDs in its code, such as locks, consumables and recipes.</li>
+<li>It was collected by a script that looks for IDs in the code. An ID that is worked out in some other way can be missing.</li>
+<li>Seeds aren't listed. A seed is always the item's ID + 1, so keep each pair together.</li>
+</ul>
+<p class="wk-cats"><b>Pages:</b> <a href="../items-editor/">items.dat Editor Guide</a><a href="../itemsdat/">items.dat</a><a href="../null-items/">Null Items</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/world-visual.js"></script>
+<script src="../../assets/js/item-icons.js"></script>
+<script src="../../assets/js/docs-id-items.js"></script>
+</body>
+</html>

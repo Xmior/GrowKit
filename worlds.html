@@ -27,8 +27,8 @@
 </aside>
 <div class="wv-main">
 <section class="wv-open" id="wv_drop">
-<label class="button">Open files <input id="wv_file" type="file" accept=".map,.gtworld,.gmsf,.GMSF,.json" multiple hidden></label>
-<span>or drop <code>.map</code> worlds (old <code>.gtworld</code> too) or <code>.GMSF</code> songs on the page. Add <code>names.json</code> to see who owns each lock.</span>
+<label class="button">Open files <input id="wv_file" type="file" accept=".map,.bin,.gtworld,.gmsf,.GMSF,.json" multiple hidden></label>
+<span>or drop <code>.map</code> worlds (<code>.bin</code> and old <code>.gtworld</code> too) or <code>.GMSF</code> songs on the page. Add <code>names.json</code> to see who owns each lock.</span>
 <nav class="wv-worlds" id="wv_worlds" aria-label="Opened worlds"></nav>
 <p class="status" id="wv_status" role="status"></p>
 </section>
@@ -38,6 +38,12 @@
 <div class="wv-zoom"><button type="button" id="wv_in" aria-label="Zoom in">+</button><button type="button" id="wv_out" aria-label="Zoom out">−</button><button type="button" id="wv_walk" aria-pressed="false">Walk around</button><button type="button" id="wv_locks" aria-pressed="true">Locks</button>
       <button type="button" id="wv_sound" aria-pressed="true" title="Play the music and sounds of the blocks near you">Sound</button><button type="button" id="wv_scan" title="Every block and dropped item in the world, like the GrowScan 9000">Growscan</button><button type="button" id="wv_fit">Fit</button><button type="button" id="wv_png">Save PNG</button></div>
 </section>
+<div class="wv-settings" role="group" aria-label="What to show">
+<label class="wv-follow" title="Water isn't drawn, and it doesn't slow you down while walking"><input type="checkbox" id="wv_hide_water"> Ignore Water</label>
+<label class="wv-follow" title="Fire isn't drawn, and it doesn't hurt you while walking"><input type="checkbox" id="wv_hide_fire"> Ignore Fire</label>
+<label class="wv-follow" title="Items lying on the ground aren't drawn"><input type="checkbox" id="wv_hide_drops"> Ignore Dropped Items</label>
+<label class="wv-follow" title="Hides everything except music notes, repeats and Audio Racks"><input type="checkbox" id="wv_hide_music"> Only show sheet music</label>
+</div>
 </div>
 </div>
 <div class="wv-side">

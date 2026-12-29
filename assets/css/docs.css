@@ -24,7 +24,7 @@
 .wk-logo { display: block; margin: 0 0 18px; color: var(--ink) !important; text-decoration: none; }
 .wk-logo b { display: block; font: 700 22px/1.1 var(--font); }
 .wk-logo span { color: var(--muted); font-size: 12px; }
-.wk-side h3 { margin: 16px 0 4px; padding-bottom: 2px; color: var(--muted); font: 600 12px/1.4 inherit; border-bottom: 1px solid var(--rule-soft); }
+.wk-side h3 { margin: 16px 0 4px; padding-bottom: 2px; color: var(--muted); font: 700 12px/1.4 var(--font); border-bottom: 1px solid var(--rule-soft); }
 .wk-side ul { margin: 0; padding: 0; list-style: none; }
 .wk-side li { margin: 0; padding: 2px 0; }
 .wk-side a { color: var(--link); text-decoration: none; }
@@ -58,7 +58,7 @@
 /* Contents box, built by docs.js from the h2/h3 headings */
 .wk-toc { display: inline-block; margin: .6em 0 1em; padding: 7px 12px 9px; font-size: 13.5px; background: var(--cell); border: 1px solid var(--rule); }
 .wk-toc-title { margin: 0 0 4px; text-align: center; font-weight: 700; }
-.wk-toc-title button { margin-left: 4px; padding: 0; color: var(--link); font: 400 12px inherit; background: none; border: 0; cursor: pointer; }
+.wk-toc-title button { margin-left: 4px; padding: 0; color: var(--link); font: 400 12px var(--font); background: none; border: 0; cursor: pointer; }
 .wk-toc ol { margin: 0 !important; padding: 0 !important; list-style: none; }
 .wk-toc ol ol { margin-left: 1.6em !important; }
 .wk-toc li { margin: 1px 0 !important; }
@@ -350,3 +350,67 @@ a.sd-src { color: var(--link); }
 .wk-content ul.cols li { break-inside: avoid; }
 
 .ev-holiday { width: 20px; height: 20px; object-fit: contain; vertical-align: -4px; margin-right: 5px; }
+
+/* items.dat Editor Guide */
+.wk-content [hidden] { display: none !important; }
+.ig-pick { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: .8em 0 1em; padding: 8px 12px; font-size: 14px; background: var(--info); border: 1px solid var(--info-rule); }
+.ig-pick label { font-weight: 700; }
+.ig-pick select { margin-left: 4px; padding: 2px 6px; color: var(--ink); font: inherit; background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; }
+.wk-content .ig-if { margin: -.1em 0 .6em; color: var(--muted); font-size: 13px; font-style: italic; }
+.ig-items { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; margin: .6em 0 1em; }
+.ig-item { box-sizing: border-box; min-width: 210px; max-width: 100%; padding: 8px 12px 10px; font-size: 13.5px; background: var(--cell); border: 1px solid var(--rule); }
+.wk-content .ig-item p { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; }
+.ig-item canvas { width: 34px; height: 34px; image-rendering: pixelated; }
+.ig-item p span { color: var(--muted); font-size: 12px; }
+.ig-item dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1px 12px; margin: 0; }
+.ig-item dt { color: var(--muted); }
+.ig-item dd { margin: 0; overflow-wrap: anywhere; }
+[data-doc="items-editor"] .wk-content :is(h2, h3) { scroll-margin-top: 70px; }
+@media (max-width: 700px) { [data-doc="items-editor"] .wk-content :is(h2, h3) { scroll-margin-top: 96px; } }
+
+/* Items Tied to Their ID */
+.id-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: .6em 0; }
+.id-tools input { width: 260px; max-width: 100%; box-sizing: border-box; }
+.id-scroll { overflow-x: auto; }
+#id_table td:first-child { white-space: nowrap; }
+#id_table canvas { width: 24px; height: 24px; margin-right: 8px; vertical-align: middle; image-rendering: pixelated; }
+
+/* items.dat Editor Guide: simulators */
+.sim { margin: 1em 0 1.4em; padding: 10px 14px 12px; background: var(--cell); border: 1px solid var(--rule); }
+.wk-content .sim p { margin: .3em 0; }
+.wk-content .sim .sim-title { margin: 0 0 8px; font-weight: 700; }
+.sim-main { display: grid; grid-template-columns: minmax(200px, 250px) minmax(0, 1fr); gap: 14px 20px; }
+.sim-form { display: flex; flex-direction: column; align-items: stretch; gap: 8px; font-size: 13.5px; }
+.sim-form > label:not(.sim-check) span { display: block; margin-bottom: 2px; color: var(--muted); }
+.sim-form :is(input[type="text"], input[type="number"], input[type="file"], select, textarea), .sim-tools input { box-sizing: border-box; width: 100%; padding: 4px 6px; color: var(--ink); font: inherit; background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; }
+.sim-form textarea { resize: vertical; font-family: ui-monospace, monospace; font-size: 12px; }
+.sim-form button { align-self: flex-start; }
+.sim-check { display: flex; align-items: center; gap: 6px; }
+.sim-flags { display: grid; gap: 3px; max-height: 230px; overflow: auto; }
+.sim-out { min-width: 0; font-size: 14px; }
+.sim-canvas { display: block; max-width: 100%; height: auto; margin-bottom: 8px; image-rendering: pixelated; background: var(--paper); border: 1px solid var(--rule); }
+.wk-content .sim .sim-bytes { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.sim-bytes code { overflow-wrap: anywhere; }
+.wk-content .sim .sim-big { font-size: 18px; font-weight: 700; }
+.wk-content .sim .sim-name { padding: 8px 12px; font-size: 18px; font-weight: 700; color: #fff; background: #1d3a4a; }
+.wk-content .sim :is(.sim-steps, .sim-slots) { margin: 0; padding-left: 1.4em; overflow-wrap: anywhere; }
+.sim-slots .own { font-weight: 700; }
+.sim-slots li:not(.own, .taken) { color: var(--muted); }
+.sim-window { max-width: 360px; padding: 8px 12px; color: #fff; background: #1d3a4a; border-radius: 4px; overflow-wrap: anywhere; }
+.sim-window p:first-child { display: flex; align-items: center; gap: 8px; }
+.sim-bar { height: 14px; margin-bottom: 8px; background: var(--paper); border: 1px solid var(--rule); }
+.sim-bar span { display: block; width: 0; height: 100%; background: #2f9e44; }
+.sim details { margin-top: 10px; }
+.sim summary { cursor: pointer; font-weight: 700; font-size: 14px; }
+.wk-content .sim .sim-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 6px 0; font-size: 13px; }
+.sim-tools input { width: 220px; }
+.sim-table { max-height: 320px; overflow: auto; contain: inline-size; }
+.wk-content .sim-table table { width: 100%; margin: 0; font-size: 13px; }
+.sim-table thead th { position: sticky; top: 0; z-index: 1; }
+.sim-pick { padding: 0; color: var(--link, #0645ad); font: inherit; text-align: left; white-space: normal; background: none; border: 0; cursor: pointer; }
+.sim-pick:hover { text-decoration: underline; }
+.sim-uses { display: inline-flex; align-items: center; gap: 5px; }
+.sim-icon { width: 24px; height: 24px; flex: none; image-rendering: pixelated; }
+.sim-swatch { display: inline-block; width: 16px; height: 16px; border: 1px solid var(--rule); }
+.wk-content .sim .sim-foot { margin-top: 8px; color: var(--muted); font-size: 13px; }
+@media (max-width: 700px) { .sim-main { grid-template-columns: minmax(0, 1fr); } .sim { padding: 10px; } }

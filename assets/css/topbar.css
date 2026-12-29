@@ -1,5 +1,9 @@
 /* The GrowKit top bar on pages that keep their own look (docs, forums archive). Self-contained: it does not need
    style.css and holds its own against the page's styles. */
+@font-face { font-family: "GK Gothic"; font-weight: 400; font-style: normal; font-display: swap; src: local("Century Gothic"), local("CenturyGothic"), url("../fonts/urw-gothic-book.woff") format("woff"); }
+@font-face { font-family: "GK Gothic"; font-weight: 400; font-style: italic; font-display: swap; src: local("Century Gothic Italic"), local("CenturyGothic-Italic"), url("../fonts/urw-gothic-book-oblique.woff") format("woff"); }
+@font-face { font-family: "GK Gothic"; font-weight: 700; font-style: normal; font-display: swap; src: local("Century Gothic Bold"), local("CenturyGothic-Bold"), url("../fonts/urw-gothic-demi.woff") format("woff"); }
+@font-face { font-family: "GK Gothic"; font-weight: 700; font-style: italic; font-display: swap; src: local("Century Gothic Bold Italic"), local("CenturyGothic-BoldItalic"), url("../fonts/urw-gothic-demi-oblique.woff") format("woff"); }
 .gk-bar, .gk-bar * { box-sizing: border-box; margin: 0; text-shadow: none; }
 .gk-bar {
   position: relative; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 10px;

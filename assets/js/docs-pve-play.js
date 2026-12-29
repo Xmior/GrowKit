@@ -104,7 +104,7 @@
       g.strokeStyle = "rgba(90, 20, 100, 0.9)";
       g.strokeRect(0.5, 0.5, t.cw - 1, t.ch - 1);
       g.fillStyle = "#fff";
-      g.font = "bold 8px sans-serif";
+      g.font = 'bold 8px "GK Gothic", "Century Gothic", CenturyGothic, Verdana, sans-serif';
       g.textAlign = "center";
       g.textBaseline = "middle";
       const rel = fx >= rec.base[0] && fy >= rec.base[1];

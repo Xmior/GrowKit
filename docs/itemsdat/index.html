@@ -31,12 +31,12 @@
 </dl>
 <ul>
 <li><a href="../../items">Decode or encode one</a></li>
+<li><a href="../items-editor/">How to use the editor</a></li>
 <li><a href="../../items-archive">Old copies in the archive</a></li>
 </ul>
 </aside>
 <p><code>items.dat</code> holds the definition of every item in the game: its name, texture, type, collision, seed colours, flags and more. The game downloads it from the server and keeps it in its <code>cache</code> folder.</p>
 <p>The earliest clients (the 2012 <a href="../buildo-v001/">Buildo v0.01</a> and the first Android builds) ship the item list as text instead, in <code>game/item_definitions.txt</code>.</p>
-<div class="notice notice-todo"><ul><li>Find what the "Unnamed" fields of versions 17 and 24 to 27 are for.</li></ul></div>
 
 <h2 id="layout">File layout</h2>
 <p>All numbers are little-endian. Strings are a <code>u16</code> length followed by that many bytes, with no terminator.</p>
@@ -98,7 +98,8 @@
 <h2 id="versions">What each version added</h2>
 <p>Fields from each version are appended to the record in order, after the fields above (version 4 and 5 fields sit before the seed fields).</p>
 <table><thead><tr><th>Version</th><th>Added</th><th>Client name</th></tr></thead><tbody>
-<tr><td>1–2</td><td>The record above, names in plain text.</td><td></td></tr>
+<tr><td>1</td><td>The record above, names in plain text.</td><td></td></tr>
+<tr><td>2</td><td>No new fields.</td><td></td></tr>
 <tr><td>3</td><td>Names are encrypted.</td><td></td></tr>
 <tr><td>4</td><td><code>str</code> pet_name, <code>str</code> pet_prefix, <code>str</code> pet_suffix</td><td>Battle pet text</td></tr>
 <tr><td>5</td><td><code>str</code> pet_ability</td><td>Battle pet text</td></tr>
@@ -113,17 +114,17 @@
 <tr><td>14</td><td><code>u32</code></td><td>Probably <code>m_originalVersionItemID</code>: Royal items point at their base item.</td></tr>
 <tr><td>15</td><td>25 bytes, then <code>str</code></td><td><code>ChairInfo</code></td></tr>
 <tr><td>16</td><td><code>str</code></td><td><code>configName</code></td></tr>
-<tr><td>17</td><td><code>u32</code></td><td>Unnamed</td></tr>
+<tr><td>17</td><td><code>u32</code></td><td><code>otherPlayerHitParticle</code>: the particle effect shown on a player who is hit with this item, 0 for none. Only Buster Brush sets it (1815, <code>PE_NEW_BUSTER_BRUSH_PLAYER_HIT_STAMP</code>).</td></tr>
 <tr><td>18</td><td><code>u32</code></td><td><code>configFileChecksum</code></td></tr>
 <tr><td>19</td><td>9 bytes</td><td><code>RandomSpriteReplacement</code></td></tr>
 <tr><td>20</td><td><code>u8</code></td><td>Avatar parts to hide</td></tr>
 <tr><td>21</td><td>The version 20 byte becomes a <code>u16</code></td><td><code>m_hideAvatarPartsFlag</code> (low byte), <code>IsTransform</code> (high byte)</td></tr>
 <tr><td>22</td><td><code>str</code></td><td><code>m_description</code></td></tr>
 <tr><td>23</td><td><code>u16</code> ingredient1, <code>u16</code> ingredient2</td><td>Splice ingredients</td></tr>
-<tr><td>24</td><td><code>u8</code></td><td>Unnamed</td></tr>
-<tr><td>25</td><td><code>str</code>, then <code>u32</code></td><td>Unnamed</td></tr>
-<tr><td>26</td><td><code>u8</code></td><td>Unnamed</td></tr>
-<tr><td>27</td><td><code>str</code></td><td>Unnamed</td></tr>
+<tr><td>24</td><td><code>u8</code></td><td><code>mSlipType</code>: 0 none, 1 makes the wearer slip, 2 prevents slipping</td></tr>
+<tr><td>25</td><td><code>str</code>, then <code>u32</code></td><td>Effect on a player hit with the item: the name of an XML in <code>GameData/WorldRenderers/</code>, and its time in milliseconds. If either is empty, the version 17 effect is used.</td></tr>
+<tr><td>26</td><td><code>u8</code></td><td>1 if the wearer can climb blocks of the type <code>CLIMB</code></td></tr>
+<tr><td>27</td><td><code>str</code></td><td>Color code of the item's name: the client writes the name as <code>`&lt;code&gt;&lt;name&gt;``</code></td></tr>
 </tbody></table>
 
 <h2 id="timeline">Versions in the archive</h2>

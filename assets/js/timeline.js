@@ -38,6 +38,8 @@
     { icon: "cinco-de-mayo", name: "Cinco de Mayo", re: /\bcinco\b/i },
     { icon: "pineapple-party", name: "Super Pineapple Party", re: /\bpineapple party\b/i },
     { icon: "beach-party", name: "Beach Party", re: /\bbeach ?party(?!game)/i },
+    { icon: "harvest-festival", name: "Harvest Festival", re: /\bharvest ?fest/i },
+    { icon: "player-appreciation-week", name: "Player Appreciation Week", re: /\bplayer appreciation\b|\bPAW\b|\bP\.A\.W\b/i },
   ];
   const holidaysOf = (e) => ["wotd", "votw"].includes(e.kind) ? [] : HOLIDAYS.filter((h) => h.re.test(e.title || ""));
   const holidayIcon = (h) => `<img class="tl-holiday" src="assets/img/events/${h.icon}.png" alt="" title="${esc(h.name)}">`;

@@ -217,5 +217,5 @@
     return { play, stop, setVolume, playing: () => !!cur, set onStep(f) { onStep = f; } };
   }
 
-  return { SCALE, INSTRUMENTS, NOTES, song, toMidi, player, rackNotes, sample };
+  return { SCALE, INSTRUMENTS, NOTES, song, toMidi, player, rackNotes, sample, isMusic };
 });

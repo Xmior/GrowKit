@@ -3,6 +3,8 @@
 const DOC_GROUPS = [
   { title: "File formats", pages: [
     { slug: "itemsdat", title: "items.dat", wip: true },
+    { slug: "items-editor", title: "items.dat Editor Guide" },
+    { slug: "id-items", title: "Items Tied to Their ID" },
     { slug: "item-types", title: "Item types" },
     { slug: "savedat", title: "save.dat" },
     { slug: "player-tributedat", title: "player_tribute.dat" },
@@ -86,7 +88,7 @@ const DOC_TOPICS = [{ slug: "", title: "Main page" }, ...DOC_GROUPS.flatMap((g) 
     const page = document.getElementById("docs_page");
     if (!page) return;
     page.querySelector(".wk-toc")?.remove();
-    const heads = [...page.querySelectorAll("h2, h3")].filter((h) => !h.closest(".infobox, .wk-toc, .notice, .wk-wip, .wk-disclaimer"));
+    const heads = [...page.querySelectorAll("h2, h3")].filter((h) => !h.closest("[hidden], .infobox, .wk-toc, .notice, .wk-wip, .wk-disclaimer"));
     if (heads.filter((h) => h.tagName === "H2").length < 3) return;
     let i = 0, j = 0, open = false, out = "";
     for (const h of heads) {

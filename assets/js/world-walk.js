@@ -193,7 +193,7 @@
     const here = touching();
     // NetAvatar::ProcessTileWeAreOverLocalOrNot: under water only while the tile at the box's centre is wet
     const wc = tileAt(Math.floor((p.x + BOX_W / 2) / TILE), Math.floor((p.y + BOX_H / 2) / TILE));
-    const wet = !!(wc && wc.flags & WET);
+    const wet = !!(wc && wc.flags & WET) && !WorldView.hide.water;
     p.wet = wet;
     // NetAvatar::ProcessSpecialTilesWereTouching: wearing climbing gear (Climbing Boots, Spiked Gloves, ...), a falling
     // avatar over a climbing wall (the tile at its centre) hangs on it: no speed, and it can jump off again
@@ -317,7 +317,7 @@
         if (respawnAt) WorldView.setOn(respawnAt.x, respawnAt.y, false);
         respawnAt = { x: tx, y: ty }; WorldView.setOn(tx, ty, true);
       }
-      if (t.flags & BURNING && !mods.ghost) { hurtBy(); break; }
+      if (t.flags & BURNING && !WorldView.hide.fire && !mods.ghost) { hurtBy(); break; }
     }
     hazard(now.map((x) => x.t));
     // the gate the avatar's centre is in opens for 200 ms, again each frame (ProcessTileWeAreDirectlyOverForTileEffects)
@@ -356,7 +356,7 @@
   function hazard(tiles, side = 0) {
     if (mods.ghost) return; // ghosts are not hurt by anything
     for (const t of tiles) {
-      if (t.flags & BURNING) return hurtBy(side); // a burning block hurts from any side, standing on it too
+      if (t.flags & BURNING && !WorldView.hide.fire) return hurtBy(side); // a burning block hurts from any side, standing on it too
       const a = action(t); if (a < 0) continue;
       const on = !!(t.flags & ON);
       if (a === A.DEADLY || (a === A.DEADLY_IF_ON && on)) return die();
@@ -448,7 +448,7 @@
   // is flipped, wearing the clothes the tile holds, skin 0xE6E6E6 (the Shiny Mannequin 0xFFFFFF)
   let dummies = null, dummyWorld = null, LIMBS = null;
   WorldView.addOverlay((ctx) => {
-    const w = WorldView.current(); if (!w) return;
+    const w = WorldView.current(); if (!w || WorldView.hide.music) return;
     if (!rec) { loadBody().then(() => WorldView.redraw()); return; }
     if (!LIMBS) LIMBS = new Set(["player_arm", "player_sleeve", "player_puncharm", "player_extraleg", "player_feet"].map((nm) => rec.tex.findIndex((t) => t.name === nm)));
     if (dummyWorld !== w) {

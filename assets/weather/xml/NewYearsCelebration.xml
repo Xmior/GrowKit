@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ItemRenderer name="NEW_YEAR_CELEBRATION">
+  <Data>
+    <Sprite name="s_bg" fileName="game/bg_nye_celebration_sky.rttex"/>
+    <Sprite name="s_city" fileName="game/bg_nye_celebration_layer1.rttex"/>
+    <Sprite name="s_firework_white" fileName="game/particles_large19.rttex" textureSize="64" frame="0,9"/>
+    <Sprite name="s_firework_orange" fileName="game/particles_large19.rttex" textureSize="64" frame="0,11"/>
+    <Sprite name="s_firework_yellow" fileName="game/particles_large19.rttex" textureSize="64" frame="0,10"/>
+    <Sprite name="s_firework_whiteExplosion" fileName="game/particles_large19.rttex" textureSize="64" frame="3,9"/>
+    <Sprite name="s_firework_orangeExplosion" fileName="game/particles_large19.rttex" textureSize="64" frame="3,11"/>
+    <Sprite name="s_firework_yellowExplosion" fileName="game/particles_large19.rttex" textureSize="64" frame="3,10"/>
+    <Animations>
+			<SpriteAnimation sprite="s_firework_white" name="a_firework_white">
+				<Frame>0,9</Frame>
+				<Frame>1,9</Frame>
+			</SpriteAnimation>
+			<SpriteAnimation sprite="s_firework_yellow" name="a_firework_yellow">
+				<Frame>0,10</Frame>
+				<Frame>1,10</Frame>
+			</SpriteAnimation>
+			<SpriteAnimation sprite="s_firework_orange" name="a_firework_orange">
+				<Frame>0,11</Frame>
+				<Frame>1,11</Frame>
+			</SpriteAnimation>
+			<SpriteAnimation sprite="s_firework_whiteExplosion" name="a_firework_whiteExplosion" animTime="200" isLoop="true">
+				<Frame>3,9</Frame>
+				<Frame>4,9</Frame>
+			</SpriteAnimation>
+			<SpriteAnimation sprite="s_firework_yellowExplosion" name="a_firework_yellowExplosion" animTime="200" isLoop="true">
+				<Frame>3,10</Frame>
+				<Frame>4,10</Frame>
+			</SpriteAnimation>
+			<SpriteAnimation sprite="s_firework_orangeExplosion" name="a_firework_orangeExplosion" animTime="200" isLoop="true">
+				<Frame>3,11</Frame>
+				<Frame>4,11</Frame>
+			</SpriteAnimation>
+		</Animations>
+    <ParticleSystems>
+			<ParticleSystem name="ps_firework">
+				<Emitter>
+					<Set name="particlesPerEmission">1</Set>
+          <Random name="emissionInterval" min="1" max="4"/>
+					<Set name="infParticles">true</Set>
+					<Set name="infLifeTime">true</Set>
+				</Emitter>
+				<Particle randomSpriteFrame="true">
+					<Random name="variantId" min="0" max="3"/>
+					<Select name="sprite" input="variantId">
+						<Item>"s_firework_white"</Item>
+						<Item>"s_firework_orange"</Item>
+						<Item>"s_firework_yellow"</Item>
+					</Select>
+					<Set name="lifeTime">1</Set>
+					<RandomRadial name="initialVelocity" angleRange="-125,-55" radiusRange="0.3,0.4"/>
+					<Set name="inSpecificOrder">true</Set>
+					<Set name="initialScale">0.5,0.5</Set>
+					<Set name="inScreenSpace">true</Set>
+					<Set name="blendingMode">PREMULTIPLIED_ALPHA</Set>
+					<OnFinish>
+						<ParticleSystemName>ps_explosion</ParticleSystemName>
+					</OnFinish>
+					<Random name="offset" min="0,0.5" max="1,1"/>
+				</Particle>
+			</ParticleSystem>
+			<ParticleSystem name="ps_explosion">
+				<Emitter>
+					<Set name="lifeTime">1</Set>
+					<Random name="particlesPerEmission" min="20" max="40"/>
+				</Emitter>
+				<Particle UseParentVariantId="true">
+					<Select name="sprite" input="variantId">
+						<Item>"s_firework_whiteExplosion"</Item>
+						<Item>"s_firework_orangeExplosion"</Item>
+						<Item>"s_firework_yellowExplosion"</Item>
+					</Select>
+					<Set name="lifeTime">2</Set>
+					<RandomRadial name="initialVelocity" angleRange="0,360" radiusRange="0.1,0.3"/>
+					<Set name="inSpecificOrder">true</Set>
+					<Set name="inScreenSpace">true</Set>
+					<Set name="blendingMode">PREMULTIPLIED_ALPHA</Set>
+					<Set name="useGravity">true</Set>
+					<Set name="gravityVector">0,0.4</Set>
+					<Curve name="initialAlpha">
+						<KeyFrame>0,1</KeyFrame>
+						<KeyFrame>0.75,1</KeyFrame>
+						<KeyFrame>1,0</KeyFrame>
+					</Curve>
+					<Curve name="initialScale">
+						<KeyFrame>0,0.5,0.5</KeyFrame>
+						<KeyFrame>1,0.1,0.1</KeyFrame>
+					</Curve>
+					<Random name="initialRotationRate" min="-360" max="360"/>
+				</Particle>
+			</ParticleSystem>
+		</ParticleSystems>    
+  </Data>
+  <RenderRules>
+    <RenderBackground>
+      <ParticleSystemUpdate name="ps_firework"/>
+      <ContextUpdate type="ScaleScreenHeight">
+        <Set name="sprite">s_bg</Set>
+      </ContextUpdate>
+
+      <ContextUpdate type="PositionParallax">
+        <Set name="scale">0</Set>
+      </ContextUpdate>
+
+      <SpriteRender name="s_bg" offset="0, 1" blend="PREMULTIPLIED_ALPHA" alignment="DOWN_LEFT" />
+
+      <!-- Make the screen-space wrap tile exactly one screen wide so fireworks aren't repeated -->
+      <ContextUpdate type="ScaleScreenSize">
+        <Set name="sprite">s_bg</Set>
+      </ContextUpdate>
+      <ParticleSystemRender name="ps_firework"/>
+      <ParticleSystemRender name="ps_explosion"/>
+
+      <ContextUpdate type="ScaleScreenHeight">
+        <Set name="sprite">s_city</Set>
+        <Set name="padding">0</Set>
+      </ContextUpdate>
+      <ContextUpdate type="PositionParallax">
+        <Set name="scale">0.3</Set>
+      </ContextUpdate>
+      <SpriteRender name="s_city" offset="0, 1" blend="PREMULTIPLIED_ALPHA" alignment="DOWN_LEFT" />
+    </RenderBackground>
+  </RenderRules>
+</ItemRenderer>

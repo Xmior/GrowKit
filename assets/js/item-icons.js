@@ -18,6 +18,13 @@ const ItemIcons = (() => {
     return sheets.get(path);
   }
 
+  // Textures the reader brought (canvas or image); they stand in for the site's own of the same name
+  const own = new Set();
+  function setSheet(texture, sheet) {
+    own.add(sheetPath(texture));
+    sheets.set(sheetPath(texture), Promise.resolve(sheet));
+  }
+
   const root = document.documentElement.dataset.root ?? "";
   const sheetPath = (texture) => `${root}assets/game/${String(texture).replace(/\.rttex$/i, ".png")}`;
 
@@ -175,8 +182,8 @@ const ItemIcons = (() => {
     ctx.drawImage(big, left, bottom - size, size, size, 0, 0, size * scale, size * scale);
   }
 
-  async function drawItem(ctx, item) {
-    const empty = await loadSheet(root + "assets/img/empty.png");
+  async function drawItem(ctx, item, orEmpty = true) {
+    const empty = orEmpty && await loadSheet(root + "assets/img/empty.png");
     const id = Number(item.item_id);
     if (isDino(item)) {
       const sheet = await loadSheet(root + "assets/game/petleo.png");
@@ -207,7 +214,8 @@ const ItemIcons = (() => {
     // (tiles_page sheets never do), so nothing else is requested.
     const texture = String(item.texture);
     const base = texture.replace(/\.rttex$/i, "");
-    const sheet = (ICON_SHEETS.has(base) && (await loadSheet(sheetPath(`${base}_icon.rttex`)))) || (await loadSheet(sheetPath(texture)));
+    const icons = !own.has(sheetPath(texture)) || own.has(sheetPath(`${base}_icon.rttex`));
+    const sheet = (icons && ICON_SHEETS.has(base) && (await loadSheet(sheetPath(`${base}_icon.rttex`)))) || (await loadSheet(sheetPath(texture)));
     let [x, y] = ICON_CELLS[id] || iconCell(item);
     if (sheet && sheet.width === TILE && sheet.height === TILE) x = y = 0; // single-icon sheet
     if (!sheet || (x + 1) * TILE > sheet.width || (y + 1) * TILE > sheet.height) return drawEmpty(ctx, empty);
@@ -260,35 +268,83 @@ const ItemIcons = (() => {
     g.globalCompositeOperation = "source-over";
     ctx.drawImage(t, x, y, w, h);
   }
-  const live = new Set();
+  const live = new Map(); // canvas -> what keeps changing on it
   function tick(now) {
-    for (const a of live) {
-      if (!a.canvas.isConnected) { if (a.seen) live.delete(a); continue; }
+    for (const [canvas, a] of live) {
+      if (!canvas.isConnected) { if (a.seen) live.delete(canvas); continue; }
       a.seen = true;
-      const ctx = a.canvas.getContext("2d");
-      ctx.clearRect(0, 0, a.canvas.width, a.canvas.height);
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (a.paint) {
+        const layer = a.paint(now);
+        addShadow(ctx, layer);
+        ctx.drawImage(layer, 0, 0);
+        continue;
+      }
       if (a.shadow) addShadow(ctx, a.layer);
       multiply(ctx, a.layer, rainbow(now));
     }
     if (live.size) requestAnimationFrame(tick); else tick.on = false;
   }
 
-  async function draw(canvas, item) {
+  // effects: also move the way the placed block does in a world (needs world-visual.js); the game's own icons stay still
+  const turns = new WeakMap(); // canvas -> number of its latest draw, so a slower earlier one can't come out on top
+  async function draw(canvas, item, { effects = false } = {}) {
+    const turn = (turns.get(canvas) || 0) + 1;
+    turns.set(canvas, turn);
     const layer = document.createElement("canvas");
     layer.width = layer.height = TILE;
     const layerCtx = layer.getContext("2d");
     layerCtx.imageSmoothingEnabled = false;
     await drawItem(layerCtx, item);
+    const paint = effects ? await blockEffect(item, layer) : null;
+    if (turns.get(canvas) !== turn) return;
     canvas.width = canvas.height = TILE + SHADOW_OFFSET;
     const ctx = canvas.getContext("2d");
     addShadow(ctx, layer);
     ctx.drawImage(layer, 0, 0);
     animate(canvas, layer, item, true);
+    if (paint) keep(canvas, { paint });
+  }
+
+  const ANIMATED = new Set([4, 10]), PULSING = new Set([19, 45]);
+  async function blockEffect(item, layer) {
+    const action = Number(item.action_type), kind = Number(item.item_kind), storage = Number(item.spread_type);
+    if (action === 19 || action === 20 || kind === RAINBOW_KIND) return null; // seeds and clothes aren't drawn as blocks
+    const time = Number(item.audio_volume) || 1;
+    const row = []; // the columns of items.json that WorldVisual reads
+    Object.assign(row, { 0: Number(item.item_id), 5: storage, 6: action, 12: kind, 18: time, 19: Number(item.val2) || 0 });
+    // types 11 and 39 only play their second picture when punched or switched on
+    const animated = ANIMATED.has(kind) && action !== 11 && action !== 39;
+    const tilted = kind === 40 || kind === 41;
+    if (!animated && !tilted && !WorldVisual.moves(row)) return null;
+    let next = null;
+    if (animated || PULSING.has(kind)) {
+      // where the second picture is: a row below for the edge and cling storages (two for the outer edge when animated), else the next cell
+      const below = animated ? [3, 4, 7, 8, 9, 10].includes(storage) ? 1 : storage === 5 ? 2 : 0 : [3, 7, 8].includes(storage) ? 1 : 0;
+      next = document.createElement("canvas");
+      next.width = next.height = TILE;
+      const moved = { ...item, texture_x: Number(item.texture_x) + (below ? 0 : 1), texture_y: Number(item.texture_y) + below };
+      await drawItem(next.getContext("2d"), moved, false);
+    }
+    const out = document.createElement("canvas");
+    out.width = out.height = TILE;
+    const g = out.getContext("2d", { willReadFrequently: true });
+    g.imageSmoothingEnabled = false;
+    return (now) => {
+      g.clearRect(0, 0, TILE, TILE);
+      const base = animated && Math.floor(now / time) % 2 ? next : layer;
+      WorldVisual.draw(g, null, 0, 0, 0, 0, false, row, 0, now, (x, y) => [x || y ? next : base, 0, 0]);
+      return out;
+    };
   }
   // keeps a rainbow item's canvas changing colour while it is on the page
   function animate(canvas, layer, item, shadow = false) {
-    if (Number(item.item_kind) !== RAINBOW_KIND) return;
-    live.add({ canvas, layer, shadow });
+    live.delete(canvas);
+    if (Number(item.item_kind) === RAINBOW_KIND) keep(canvas, { layer, shadow });
+  }
+  function keep(canvas, what) {
+    live.set(canvas, what);
     if (!tick.on) { tick.on = true; requestAnimationFrame(tick); }
   }
 
@@ -319,5 +375,5 @@ const ItemIcons = (() => {
   }
 
   // lookup(id) gives the item with that ID; many icons take their colours from the next item, the seed
-  return { draw, render, animate, rainbow, multiply, RAINBOW_KIND, loadSheet, sheetPath, iconOverride: (id) => ICON_CELLS[id], isDino, dinoCells, loadBoxFrames, boxClass, setLookup: (lookup) => { findItem = lookup; } };
+  return { draw, render, iconCell, setSheet, animate, rainbow, multiply, RAINBOW_KIND, loadSheet, sheetPath, iconOverride: (id) => ICON_CELLS[id], isDino, dinoCells, loadBoxFrames, boxClass, setLookup: (lookup) => { findItem = lookup; } };
 })();

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" data-shell="bar" data-root="../../" data-section="docs/" data-doc="items-editor">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>items.dat Editor Guide · GrowKit Docs</title>
+<meta name="description" content="How to make items with the items.dat editor, from a plain version 1 block to what each later version added, with real items as examples.">
+<!-- seo -->
+<meta name="robots" content="noindex">
+<!-- /seo -->
+<link rel="icon" type="image/png" href="../../assets/img/favicon_hd.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/docs.css">
+</head>
+<body>
+<main id="main" class="wk">
+<div class="wk-side" id="docs_nav"></div>
+<article class="wk-content" id="docs_page">
+<h1 class="wk-title">items.dat Editor Guide</h1>
+<p class="wk-sub">How to use the <a href="../../items">items.dat Editor</a></p>
+
+<p>Every version has a <b>simulator</b>: change a value and see what the game does with it. Under it is a table of the values; click one to try it.</p>
+<p>This guide starts with one plain block, which is all version 1 needs, then goes up one version at a time. The item cards show the real values of real items, read from the version 27 <code>items.dat</code>.</p>
+
+<div class="ig-pick">
+<label>My file is version <select id="ig_version"></select></label>
+<span id="ig_note" role="status"></span>
+</div>
+
+<h2 id="start">Before you start</h2>
+<ol>
+<li>Open the <a href="../../items">items.dat Editor</a>. Everything happens in your browser; no file is uploaded.</li>
+<li><b>If you have an items.dat</b>, drop it on <b>Open in editor</b>. Its version is shown next to the item count.</li>
+<li><b>If you start from nothing</b>, pick a version under <b>Start a new items.dat</b> and press <b>Start</b>. "The first 50 items" gives you Dirt, Fist and Wrench to build on.</li>
+<li><b>If you have an item_definitions.txt</b>, drop it there instead. It becomes items of the version you picked.</li>
+<li>When you are done, press <b>Download items.dat</b>.</li>
+</ol>
+<div class="notice"><b>Which version?</b> The one your client reads. A client can't read a file newer than itself; see <a href="../itemsdat/#clients">which client reads which version</a>.</div>
+
+<h2 id="v1">Version 1: the basics</h2>
+<p>Every version has the fields in this section, so it is the only part you need for most items.</p>
+
+<h3 id="first-block">Your first block</h3>
+<p>Press <b>Add an item</b>. A block needs only a few fields. Here is Rock:</p>
+<div class="ig-items"><div data-item="10" data-fields="action_type rarity max_amount texture texture_x texture_y spread_type hit_sound_type collision_type break_hits drop_chance"></div></div>
+<table><thead><tr><th>Field</th><th>What to put in it</th></tr></thead><tbody>
+<tr><td>Name</td><td>Latin letters only. The file has one byte per letter, so ş or ğ can't be saved.</td></tr>
+<tr><td>Item Type</td><td>What the item does. <b>Normal</b> is a plain block. See <a href="../item-types/">Item types</a> for the rest.</td></tr>
+<tr><td>Rarity</td><td>1 to 999. 999 is used for items that have no recipe.</td></tr>
+<tr><td>Max Stack</td><td>How many fit in one inventory slot, usually 200.</td></tr>
+<tr><td>Texture, X, Y</td><td>The picture and its 32×32 cell. <b>Pick from the texture</b> fills in all three.</td></tr>
+<tr><td>Material</td><td>The sound of a punch: wood, glass, rock or metal.</td></tr>
+<tr><td>Collision</td><td><b>Solid</b> to stand on it, <b>None</b> to walk through it.</td></tr>
+<tr><td>HP</td><td>Punches needed with a bare fist. The file stores it times 6; the editor does that for you.</td></tr>
+<tr><td>Healing Time</td><td>Seconds until a damaged block is whole again.</td></tr>
+</tbody></table>
+
+<h3 id="ids">IDs and seeds</h3>
+<p>Items come in pairs: the item has an even ID and its seed has the next odd one. <b>Add an item</b> makes both.</p>
+<div class="ig-items"><div data-item="10" data-fields="item_id action_type"></div><div data-item="11" data-fields="item_id action_type seed_base seed_overlay seed_color seed_overlay_color grow_time"></div></div>
+<ul>
+<li><b>If you changed the item's name or picture</b>, keep "Update its seed too" ticked.</li>
+<li><b>If the seed's colors don't fit</b>, open the seed with <b>Edit</b> and press "Recolor the seed to match its item's texture".</li>
+<li><b>If you remove an item from the middle</b>, it turns into a <a href="../null-items/">null item</a>, so the IDs after it stay the same.</li>
+</ul>
+
+<h3 id="kinds">If it isn't a plain block</h3>
+<h4>If it goes behind other blocks</h4>
+<p>Set Item Type to <b>Background</b> and Collision to <b>None</b>.</p>
+<div class="ig-items"><div data-item="14" data-fields="action_type collision_type spread_type"></div></div>
+
+<h4>If it joins its neighbors</h4>
+<p>Change <b>Tile Storage</b>. The block then uses several cells: in the sprite picker, red is the cell you chose, blue is the icon and yellow is every other cell it needs. An empty yellow cell is invisible in the game.</p>
+<div class="ig-items"><div data-item="2" data-fields="texture spread_type"></div><div data-item="16" data-fields="texture spread_type"></div><div data-item="4" data-fields="texture spread_type"></div></div>
+<table><thead><tr><th>Tile Storage</th><th>Cells</th></tr></thead><tbody>
+<tr><td>Single Frame</td><td class="num">1</td></tr>
+<tr><td>Smart Edge</td><td>47, in 8 columns and 6 rows</td></tr>
+<tr><td>Smart Edge Outer</td><td>16, in 8 columns and 2 rows</td></tr>
+<tr><td>Smart Edge Horizontal, Vertical, Diagonal</td><td>4 in a row</td></tr>
+<tr><td>Smart Edge Horizontal Cave</td><td>4 in a row, and the one 9 to the right of the first</td></tr>
+<tr><td>Smart Cling</td><td>5 in a row</td></tr>
+<tr><td>Smart Cling 2, Random</td><td>4 in a row</td></tr>
+</tbody></table>
+
+<h4>If its type changes the picture</h4>
+<p>Some types and visual effects draw more cells than the one you choose, even with Single Frame. A Boombox loops the next two cells while it is switched on, a lock has a picture for each kind of player, and a Chest shows its next cell when open.</p>
+<div class="ig-items"><div data-item="842" data-fields="action_type spread_type audio_volume"></div><div data-item="242" data-fields="action_type spread_type"></div><div data-item="130" data-fields="action_type item_kind"></div></div>
+<p>Set <b>Item Type</b> and <b>Visual Effect</b> first, then open the sprite picker: those cells are green, and small previews show when each one plays. Leave room for them when you draw your own. A few of the game's items have other pictures tied to their ID, which the picker doesn't show. <a href="../id-items/">Items Tied to Their ID</a> lists them.</p>
+
+<h4>If it is a vehicle or a mount</h4>
+<p>Shoes use a double cell: the upper half is the back foot, the lower half the front foot. Dear John Tractor and many other vehicles and mounts also show the double cell to the right while you walk. The game does that by <b>item ID</b>, so a copy with a new ID stays on one picture.</p>
+<div class="ig-items"><div data-item="898" data-fields="clothing_type texture_x texture_y item_kind"></div><div data-item="1030" data-fields="clothing_type item_kind"></div></div>
+<ul>
+<li><b>If two pictures are enough</b>, set Visual Effect to <b>Animated</b>. It then swaps all the time, also when standing still.</li>
+<li><b>If you only want a new look</b>, edit the original item instead of a copy, and keep its ID.</li>
+<li data-min="16"><b>If it should animate only while walking</b>, it needs a <a href="#v16">Config File</a>: that XML can play frames per action, such as WALK.</li>
+</ul>
+
+<h4>If players use the Wrench on it</h4>
+<p>Tick the <b>Editable</b> flag. Locks also have <b>Seedless</b>, <b>Permanent</b> and <b>Auto Pickup</b>. A new item gets these by itself when you pick its type.</p>
+<div class="ig-items"><div data-item="20" data-fields="action_type editable_type"></div><div data-item="242" data-fields="action_type editable_type item_category"></div></div>
+
+<h4>If it is worn</h4>
+<p>Set Item Type to <b>Clothes</b> and choose a <b>Body Part</b>. HP and collision don't matter for clothes.</p>
+<div class="ig-items"><div data-item="48" data-fields="action_type clothing_type texture editable_type"></div></div>
+
+<h4>If it is an ingredient for cooking</h4>
+<p>Set <b>Cook Time</b>. Items that can't be cooked have −1. The field shows for consumables; for other types it is under <b>Advanced</b>.</p>
+<div class="ig-items"><div data-item="676" data-fields="action_type val1"></div><div data-item="956" data-fields="action_type val1"></div></div>
+
+<h4>If it makes a sound</h4>
+<p>Pick a type that plays one and write the sound's path in <b>Extra File</b>.</p>
+<div class="ig-items"><div data-item="226" data-fields="action_type extra_file audio_volume"></div><div data-item="872" data-fields="action_type extra_file audio_volume"></div></div>
+
+<h4>If it moves or changes color</h4>
+<p>Choose a <b>Visual Effect</b>. On blocks, <b>Animation (ms)</b> sets the speed of Animated, Spin and Pulse, and the editor's icon shows the effect right away. On clothes, Animated always runs at 200 ms, except for hand items.</p>
+<div class="ig-items"><div data-item="444" data-fields="item_kind audio_volume"></div><div data-item="3158" data-fields="item_kind audio_volume"></div><div data-item="2590" data-fields="item_kind"></div></div>
+<ul>
+<li><b>Animated</b> swaps between two cells: the second is to the right of the first, or below it for most blocks that join.</li>
+<li><b>Rainbow Shift</b> multiplies the picture by the color, so draw it in white and gray.</li>
+</ul>
+
+<h4>If you draw your own picture</h4>
+<ol>
+<li>In the item, press <b>Pick from the texture</b>, then drop your PNGs on <b>Add my tiles</b>.</li>
+<li>Drag them where you want them and press <b>Use this sprite</b>.</li>
+<li>Press <b>Download RTTEX</b> and put that file in the client's <code>game</code> folder.</li>
+</ol>
+<p>The <b>Texture Hash</b> is filled in for you. If you change the RTTEX later with another program, drop it on <b>My textures</b> again so the hash matches.</p>
+
+<h3 id="basic-values">Try the basic fields</h3>
+<div data-sim="1"></div>
+
+<section data-min="2">
+<h2 id="v2">Version 2: nothing new</h2>
+<p>It has the same fields as version 1.</p>
+</section>
+
+<section data-min="3">
+<h2 id="v3">Version 3: encrypted names</h2>
+<p>Names are scrambled in the file. <b>You don't have to do anything</b>: the editor shows and saves them correctly. A name you see in a hex editor won't be readable.</p>
+<div data-sim="3"></div>
+</section>
+
+<section data-min="4">
+<h2 id="v4">Version 4: battle pets</h2>
+<p><b>If your item is a battle pet</b>, fill in <b>Pet Name</b>, <b>Pet Prefix</b> and <b>Pet Suffix</b>. Leave them empty for everything else.</p>
+<div class="ig-items"><div data-item="4254" data-fields="pet_name pet_prefix pet_suffix"></div><div data-item="4252" data-fields="pet_name pet_prefix pet_suffix"></div></div>
+<p>The fields are under <b>Advanced</b> until the item has a pet name or ability.</p>
+<div data-sim="4"></div>
+</section>
+
+<section data-min="5">
+<h2 id="v5">Version 5: pet abilities</h2>
+<p><b>If your item is a battle pet</b>, write what it can do in <b>Pet Ability</b>.</p>
+<div class="ig-items"><div data-item="4254" data-fields="pet_ability"></div><div data-item="4252" data-fields="pet_ability"></div></div>
+<div data-sim="5"></div>
+</section>
+
+<section data-min="6">
+<h2 id="v6">Version 6: nothing new</h2>
+<p>It has the same fields as version 5.</p>
+</section>
+
+<section data-min="7">
+<h2 id="v7">Version 7: render flags and longer animations</h2>
+<p>It added <b>Render Flags</b> and <b>Animation Frames</b>.</p>
+<h3>If the animation has more than two pictures</h3>
+<p>Press <b>Pick the frames</b> under <b>Animation Frames</b> and click the cells in the order they should play, or drag along a row to add several. A cell can be used more than once. The preview plays them at the item's <b>Animation (ms)</b> speed. <b>Multi Anim</b> is ticked for you; <b>Ping Pong Anim</b> plays the frames forward, then backward.</p>
+<p>In the file the list looks like <code>X,Y|</code> for each frame, with a <code>|</code> after the last one too. On clothes the frames always play; on a block they play while it is switched on, and <b>Animation Frames 2</b> while it is off.</p>
+<div class="ig-items"><div data-item="5224" data-fields="val2 extra_options"></div></div>
+<h3>If it should glow</h3>
+<p>Tick <b>Glow</b>.</p>
+<div class="ig-items"><div data-item="5276" data-fields="val2"></div></div>
+<h3>If it is worn and floats or falls slowly</h3>
+<p>These are in the second group of render flags.</p>
+<div class="ig-items"><div data-item="5482" data-fields="is_rayman"></div><div data-item="7670" data-fields="is_rayman"></div></div>
+<div data-sim="7"></div>
+</section>
+
+<section data-min="8">
+<h2 id="v8">Version 8: second texture and second layer</h2>
+<h3>If it draws something from another texture</h3>
+<p>Write that file in <b>Secondary Texture</b>. Neon Gum's icon is on one texture, and the lines it puts on the player are on another.</p>
+<div class="ig-items"><div data-item="5262" data-fields="texture texture2 val2 extra_options"></div></div>
+<h3>If only part of it changes</h3>
+<p>Tick <b>Dual Layer</b>. The second layer has its own cell (<b>Layer 2</b>, the first 8 bytes of the raw block) and its own frames in <b>Animation Frames 2</b>. In Neon Nerves only that layer goes through the rainbow.</p>
+<div class="ig-items"><div data-item="5264" data-fields="val2 layer2 extra_options2"></div></div>
+<div data-sim="8"></div>
+</section>
+
+<section data-min="9">
+<h2 id="v9">Version 9: special flags</h2>
+<p>A second set of flags appears under the first two, as <b>Special Flags</b>. Tick the ones that fit:</p>
+<ul>
+<li><b>If a hand item is longer than one cell</b>: Long Hand Item.</li>
+<li><b>If its looks can be moved to other clothes</b>: Clothes Transmutable.</li>
+<li><b>If it only hurts while switched on</b>: Deadly If On.</li>
+<li><b>If breaking it should give no gems</b>: Gemless.</li>
+</ul>
+<div class="ig-items"><div data-item="7424" data-fields="special clothing_type"></div><div data-item="34" data-fields="special clothing_type"></div><div data-item="6772" data-fields="special"></div><div data-item="8622" data-fields="special"></div></div>
+<p>The rest of this version's bytes are for artifacts and robot commands. They stay in the raw block under <b>Advanced</b>; the easiest way to get them right is to <b>Copy</b> an item that already has them.</p>
+<div data-sim="9"></div>
+</section>
+
+<section data-min="10">
+<h2 id="v10">Version 10: tile range and pile size</h2>
+<p>The last 8 bytes of the raw block, as two little-endian numbers.</p>
+<ul>
+<li><b>If it affects the tiles around it</b>, the first number is how many tiles it reaches.</li>
+<li><b>If it stores items</b>, the second number is how many slots it has.</li>
+</ul>
+<div class="ig-items"><div data-item="6300" data-fields="tile_range"></div><div data-item="6286" data-fields="pile_size"></div><div data-item="6288" data-fields="pile_size"></div><div data-item="6290" data-fields="pile_size"></div></div>
+<div data-sim="10"></div>
+</section>
+
+<section data-min="11">
+<h2 id="v11">Version 11: custom punches</h2>
+<p><b>If punching with it does something special</b>, write the steps in <b>Custom Punch Info</b>, separated by <code>;</code>. Copy a line that is close to what you want and change the numbers.</p>
+<div class="ig-items"><div data-item="7736" data-fields="punch_options"></div><div data-item="9116" data-fields="punch_options"></div></div>
+<div data-sim="11"></div>
+</section>
+
+<section data-min="12">
+<h2 id="v12">Version 12: extra clothing slots</h2>
+<p><b>If one item covers more than one body part</b>, use <b>Extra Slots</b>: how many extra slots (4 bytes), then nine bytes with the body parts. <code>09</code> means unused. Only one item uses it: this one also takes the face (<code>04</code>) and hair (<code>07</code>) slots.</p>
+<div class="ig-items"><div data-item="10166" data-fields="clothing_type data_version_12"></div></div>
+<div data-sim="12"></div>
+</section>
+
+<section data-min="13">
+<h2 id="v13">Version 13: light range</h2>
+<p><b>If it gives light in dark worlds</b>, <b>Light Range</b> is how far. Most light sources leave it 0.</p>
+<div class="ig-items"><div data-item="10810" data-fields="int_version_13"></div><div data-item="13716" data-fields="int_version_13"></div></div>
+<div data-sim="13"></div>
+</section>
+
+<section data-min="14">
+<h2 id="v14">Version 14: original item</h2>
+<p><b>If it is a special version of another item</b>, <b>Original Item ID</b> points at that item. With the render flag <b>Variant Version</b>, the game then draws it with the original item's drawing code.</p>
+<div class="ig-items"><div data-item="11308" data-fields="int_version_14"></div><div data-item="11442" data-fields="int_version_14"></div></div>
+<div data-sim="14"></div>
+</section>
+
+<section data-min="15">
+<h2 id="v15">Version 15: chairs</h2>
+<p><b>If players can sit on it</b>, tick <b>Players can sit on it</b> under <b>Chair</b> in the editor, then drag the player to the right place in the picture. In the file this is <b>Chair Info</b>: <code>01</code>, then six 4-byte numbers: how far to move the player (X, Y), the cell of the armrest (X, Y), and how far to move the armrest (X, Y). <b>If it has an armrest</b> drawn over the player, its texture goes in <b>Chair Arm Sprite</b>.</p>
+<div class="ig-items"><div data-item="15604" data-fields="chair"></div><div data-item="13346" data-fields="chair str_version_15"></div></div>
+<div data-sim="15"></div>
+</section>
+
+<section data-min="16">
+<h2 id="v16">Version 16: config files</h2>
+<p><b>If it is drawn by an XML file</b> from the client, <b>Config File</b> is that file's name. The client must already have the file, so use a name from an existing item.</p>
+<div class="ig-items"><div data-item="14084" data-fields="str_version_16"></div><div data-item="14152" data-fields="str_version_16"></div></div>
+<div data-sim="16"></div>
+</section>
+
+<section data-min="17">
+<h2 id="v17">Version 17: player hit effect</h2>
+<p><b>If a player hit with it should show an effect</b>, put the number of a particle effect in <b>Player Hit Effect</b>. 0 is none. Older items have their hit effect in the client's code, tied to their ID; Buster Brush was the first, and is still the only one, to set it here.</p>
+<div class="ig-items"><div data-item="14418" data-fields="int_version_17"></div></div>
+<div data-sim="17"></div>
+</section>
+
+<section data-min="18">
+<h2 id="v18">Version 18: config file hash</h2>
+<p><b>If the item has a Config File</b>, <b>Config File Hash</b> is that file's hash. Copy it together with the name from the item you took the file from.</p>
+<div class="ig-items"><div data-item="14084" data-fields="str_version_16 int_version_18"></div><div data-item="14152" data-fields="str_version_16 int_version_18"></div></div>
+<div data-sim="18"></div>
+</section>
+
+<section data-min="19">
+<h2 id="v19">Version 19: random sprites</h2>
+<p><b>If some of the placed blocks should look different</b>, use <b>Random Sprite</b>: <code>01</code>, how many cells further the other picture is (4 bytes), and the chance as a float (4 bytes). Colorful Cake is a Smart Edge Outer block, so its second set of 16 cells is 16 further.</p>
+<div class="ig-items"><div data-item="14898" data-fields="spread_type random"></div><div data-item="16244" data-fields="spread_type random"></div></div>
+<div data-sim="19"></div>
+</section>
+
+<section data-min="20">
+<h2 id="v20">Version 20: hiding the player</h2>
+<p><b>If it hides parts of the player</b>, set the bits of <b>Hide Parts</b>.<span data-max="20"> In this version it is one byte, so it can't be more than 255.</span><span data-min="21"> From version 21 on, this is the low byte of <b>Hide Parts / Transform</b>.</span></p>
+<div data-sim="20"></div>
+</section>
+
+<section data-min="21">
+<h2 id="v21">Version 21: transforming</h2>
+<p><b>If it turns the player into something else</b>, set <b>Hide Parts / Transform</b> to 256. The low byte hides parts of the player; the high byte is the transform switch.</p>
+<div class="ig-items"><div data-item="15288" data-fields="int_version_21 str_version_16"></div><div data-item="15694" data-fields="int_version_21 str_version_16"></div></div>
+<div data-sim="21"></div>
+</section>
+
+<section data-min="22">
+<h2 id="v22">Version 22: descriptions</h2>
+<p>The text in the item's info window. <b>If you have nothing to say</b>, leave "No info.", like seeds do.</p>
+<div class="ig-items"><div data-item="2" data-fields="str_version_22"></div><div data-item="3" data-fields="str_version_22"></div></div>
+<div data-sim="22"></div>
+</section>
+<section data-max="21">
+<h2 id="no-descriptions">Descriptions</h2>
+<p>Your version has no descriptions. They came into items.dat in version 22.</p>
+</section>
+
+<section data-min="23">
+<h2 id="v23">Version 23: recipes</h2>
+<p><b>If it can be spliced</b>, open its <b>seed</b> and fill in <b>Ingredient 1</b> and <b>Ingredient 2</b>. They are the IDs of the two seeds, so both are odd.</p>
+<div class="ig-items"><div data-item="17" data-fields="ingredient1 ingredient2 grow_time"></div><div data-item="13" data-fields="ingredient1 ingredient2 grow_time"></div></div>
+<p>This only shows the recipe to the player. The server decides what really grows.</p>
+<div data-sim="23"></div>
+</section>
+
+<section data-min="24">
+<h2 id="v24">Version 24: slipping</h2>
+<p><b>If wearing it should change slipping</b>, set <b>Slippery</b>: it can make the player slip, or stop them from slipping on ice.</p>
+<div class="ig-items"><div data-item="15852" data-fields="int_version_24"></div></div>
+<div data-sim="24"></div>
+</section>
+
+<section data-min="25">
+<h2 id="v25">Version 25: hit effect files</h2>
+<p><b>If a player hit with it should show an effect from an XML file</b>, put the name of a file from <code>GameData/WorldRenderers/</code> in <b>Player Hit Effect File</b>, without <code>.xml</code>, and how long it lasts in <b>Player Hit Effect Time</b>. Both are needed; otherwise the game uses the number from <a href="#v17">version 17</a>.</p>
+<div class="ig-items"><div data-item="16088" data-fields="str_version_25 int_version_25"></div></div>
+<div data-sim="25"></div>
+</section>
+
+<section data-min="26">
+<h2 id="v26">Version 26: climbing</h2>
+<p><b>If its wearer should be able to climb</b>, set <b>Can Climb</b> to Yes. It works on blocks with the Item Type Climb.</p>
+<div class="ig-items"><div data-item="16090" data-fields="int_version_26"></div></div>
+<div data-sim="26"></div>
+</section>
+
+<section data-min="27">
+<h2 id="v27">Version 27: name color</h2>
+<p><b>If its name should have a color</b>, put a <a href="../rtfont/">color code</a> in <b>Name Color</b> without the <code>`</code>. The "Immortal" items use <code>6</code>.</p>
+<div class="ig-items"><div data-item="14366" data-fields="str_version_27"></div></div>
+<div data-sim="27"></div>
+</section>
+
+<h2 id="convert">Changing a file's version</h2>
+<p>Choose another version next to <b>Save as version</b> before downloading.</p>
+<ul>
+<li><b>If you go up</b>, the new fields are added empty. Nothing is lost.</li>
+<li><b>If you go down</b>, fields the older version doesn't have are left out. Keep a copy of the newer file.</li>
+<li><b>If the older client doesn't know a type, flag or effect</b>, the number is still saved, but the client may not do anything with it.</li>
+</ul>
+
+<h2 id="problems">If something is wrong</h2>
+<table><thead><tr><th>If…</th><th>Then…</th></tr></thead><tbody>
+<tr><td>The item is invisible</td><td>Check the texture's name and cell, that the client has the file, and that no yellow cell in the sprite picker is empty.</td></tr>
+<tr><td>The old picture still shows</td><td>The hash doesn't match. Add the texture under <b>My textures</b> and press "Update the hash".</td></tr>
+<tr><td>The icon looks right but the placed block doesn't</td><td>Tile Storage is wrong for that picture. A single picture needs <b>Single Frame</b>.</td></tr>
+<tr><td>The client can't load the file</td><td>The version is newer than the client. Save it as an older one.</td></tr>
+<tr><td>The item does nothing</td><td>items.dat only describes items. What a consumable, lock or machine does is also up to the server.</td></tr>
+</tbody></table>
+<p class="wk-cats"><b>Pages:</b> <a href="../itemsdat/">items.dat</a><a href="../item-types/">Item types</a><a href="../null-items/">Null Items</a></p>
+</article>
+</main>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/world-visual.js"></script>
+<script src="../../assets/js/item-icons.js"></script>
+<script src="../../assets/js/world-tiles.js"></script>
+<script src="../../assets/js/action-types.js"></script>
+<script src="../../assets/js/item-enums.js"></script>
+<script src="../../assets/js/game-text.js"></script>
+<script src="../../assets/js/chair-view.js"></script>
+<script src="../../assets/js/docs-items-editor.js"></script>
+<script src="../../assets/js/docs-items-sim.js"></script>
+</body>
+</html>

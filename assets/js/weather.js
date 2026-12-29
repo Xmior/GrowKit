@@ -52,12 +52,19 @@ const Weather = (() => {
   function readValue(el) {
     if (el.tagName === "Random") return { min: nums(el.getAttribute("min")), max: nums(el.getAttribute("max")) };
     if (el.tagName === "Curve") return { curve: curveOf(el) };
+    if (el.tagName === "RandomRadial") return { angle: nums(el.getAttribute("angleRange")), radius: nums(el.getAttribute("radiusRange")) };
+    if (el.tagName === "Select") return { input: el.getAttribute("input"), items: [...el.children].map((c) => c.textContent.trim().replace(/^"|"$/g, "")) };
     return { fixed: el.textContent.trim() };
   }
 
   function roll(spec, fallback) {
     if (!spec) return fallback;
     if (spec.fixed !== undefined) return nums(spec.fixed);
+    if (spec.curve) return [1];
+    if (spec.radius) { // degrees, 0 to the right and -90 up
+      const angle = (randomIn(...spec.angle) * Math.PI) / 180, radius = randomIn(...spec.radius);
+      return [Math.cos(angle) * radius, Math.sin(angle) * radius];
+    }
     return spec.min.map((min, i) => randomIn(min, spec.max[i] ?? min));
   }
 
@@ -98,33 +105,51 @@ const Weather = (() => {
       systems[el.getAttribute("name")] = {
         emitter: read(emitter), particle: read(particle), horizontal: particle.getAttribute("moveConstraint") === "Horizontal",
         toTarget: particle.getAttribute("autoLifeTimeToTarget") === "true", live: [], wait: 0,
+        next: particle.querySelector("OnFinish > ParticleSystemName")?.textContent.trim(), randomFrame: particle.getAttribute("randomSpriteFrame") === "true",
       };
+    }
+    // a system another one starts when its particle ends (a firework's explosion) doesn't start by itself
+    for (const system of Object.values(systems)) {
+      system.next = systems[system.next];
+      if (system.next) system.next.started = true;
     }
     const variables = {};
     for (const el of doc.querySelectorAll("VariableMap > Set")) variables[el.getAttribute("name")] = el.textContent.trim();
     const rules = [];
     for (const stage of doc.querySelectorAll("RenderRules > *")) rules.push(...stage.children);
-    Object.values(systems).forEach((system) => { for (let i = 0; i < 600; i++) stepSystem(system, sprites, 0.5); });
+    for (let i = 0; i < 600; i++) Object.values(systems).forEach((system) => stepSystem(system, sprites, 0.5));
     return { sprites, animations, systems, variables, rules };
   }
 
-  function spawn(system) {
+  function spawn(system, parent) {
     const p = system.particle;
-    const [x, y] = roll(p.offset, [0, 0]);
+    let [x, y] = roll(p.offset, [0, 0]);
+    if (parent) { x += parent.x; y += parent.y; }
+    const variant = parent ? parent.variant : Math.floor(roll(p.variantId, [0])[0]);
     const velocity = roll(p.initialVelocity, [0, 0]);
     const target = p.targetPos ? nums(p.targetPos.fixed) : null;
     let life = (roll(p.lifeTime, [10]))[0];
     if (system.toTarget && target && velocity[0]) life = Math.max(0.1, (target[0] - x) / velocity[0]);
-    system.live.push({ x, y, vx: velocity[0], vy: system.horizontal ? 0 : velocity[1] ?? 0, age: 0, life, scale: roll(p.initialScale, [1])[0], angle: roll(p.initialAngle, [0])[0] });
+    system.live.push({ x, y, vx: velocity[0], vy: system.horizontal ? 0 : velocity[1] ?? 0, age: 0, life, scale: roll(p.initialScale, [1])[0], angle: roll(p.initialAngle, [0])[0],
+      spin: roll(p.initialRotationRate, [0])[0], variant, pick: Math.random(), sprite: p.sprite && (p.sprite.items ? p.sprite.items[variant] : p.sprite.fixed) });
   }
 
   function stepSystem(system, sprites, dt) {
+    const gravity = system.particle.useGravity?.fixed === "true" ? roll(system.particle.gravityVector, [0, 0]) : null;
     system.live = system.live.filter((p) => {
       p.age += dt;
+      p.angle += p.spin * dt;
+      if (gravity) { p.vx += gravity[0] * dt; p.vy += gravity[1] * dt; }
       p.x += p.vx * dt;
       p.y += p.vy * dt;
-      return p.age < p.life;
+      if (p.age < p.life) return true;
+      if (system.next) {
+        const count = Math.round(roll(system.next.emitter.particlesPerEmission, [1])[0]);
+        for (let i = 0; i < count && system.next.live.length < 400; i++) spawn(system.next, p);
+      }
+      return false;
     });
+    if (system.started) return;
     system.wait -= dt;
     if (system.wait <= 0) {
       const limit = system.emitter.maxParticleInstanceAtOnce ? parseFloat(system.emitter.maxParticleInstanceAtOnce.fixed) : Infinity;
@@ -229,15 +254,17 @@ const Weather = (() => {
 
   function renderParticles(system, W, H) {
     const p = system.particle;
-    const sprite = scene.sprites[p.sprite && p.sprite.fixed];
-    if (!sprite) return;
     const [ax, ay] = ANCHORS[p.renderAlignment && p.renderAlignment.fixed] || [0.5, 0.5];
     const k = H / REF_HEIGHT;
     for (const item of system.live) {
       const alpha = p.initialAlpha ? evalCurve(p.initialAlpha.curve, item.age / item.life) : 1;
-      const s = item.scale * k;
+      const sprite = scene.sprites[item.sprite];
+      if (!sprite) continue;
+      const s = item.scale * k * (p.initialScale?.curve ? evalCurve(p.initialScale.curve, item.age / item.life) : 1);
+      const frames = (scene.animations[item.sprite] || []).find((a) => a.type === "frames");
+      const at = !frames ? 0 : system.randomFrame ? item.pick : ((item.age * 1000) % frames.time) / frames.time;
       ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
-      drawSprite(sprite, null, item.x * W - ax * sprite.fw * s, item.y * H - ay * sprite.fh * s, s, s, { rotation: item.angle });
+      drawSprite(sprite, frames ? frames.frames[Math.floor(at * frames.frames.length)] : null, item.x * W - ax * sprite.fw * s, item.y * H - ay * sprite.fh * s, s, s, { rotation: item.angle });
     }
     ctx.globalAlpha = 1;
   }

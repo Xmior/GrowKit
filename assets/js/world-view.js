@@ -90,7 +90,17 @@
   }
   const hangsOn = (t) => { const r = item(t.fg); return !!(r && t.fg && r[F.collision] === 1); };
 
+  // the settings under the world: water and fire left out (drawing and walking), dropped items left out, and only the sheet music drawn
+  const hide = { water: false, fire: false, drops: false, music: false };
+  try { Object.assign(hide, JSON.parse(localStorage.getItem("growkit-world-hide"))); } catch {}
+  const isSheet = (t) => (item(t.bg) && item(t.bg)[F.action] === 99) || WorldMusic.isMusic(t, () => -1); // 99: Audio Rack, also a muted one
+  function sheetOnly(w) {
+    const tiles = w.tiles.map((t) => (isSheet(t) ? { ...t, fg: 0, flags: t.flags & ~(WET | BURNING) } : { fg: 0, bg: 0, parent: 0, flags: 0 }));
+    return { ...w, tiles, objects: [] };
+  }
+
   async function render(w) {
+    if (hide.music) w = sheetOnly(w);
     const used = new Set(["tree_trunks.rttex", "tree_greens.rttex", "tiles_page5.rttex", "tiles_page9.rttex"]); // + Steam Tubes, Winterfest floor
     for (const t of w.tiles) for (const id of [t.bg, t.fg]) if (id && item(id)) used.add(item(id)[F.texture]);
     for (const o of w.objects || []) if (item(o.item)) used.add(item(o.item)[F.texture]);
@@ -99,7 +109,7 @@
     const out = document.createElement("canvas");
     out.width = w.width * TILE; out.height = w.height * TILE;
     const g = out.getContext("2d"); g.imageSmoothingEnabled = false;
-    out.live = []; out.front = []; const vend = [], dance = out.dance = [], teamIcons = out.teamIcons = []; out.danceImg = sheets["tiles_page9.rttex"];
+    out.world = w; out.live = []; out.front = []; const vend = [], dance = out.dance = [], teamIcons = out.teamIcons = []; out.danceImg = sheets["tiles_page9.rttex"];
     for (const layer of [1, 0]) {
       for (let y = 0; y < w.height; y++) for (let x = 0; x < w.width; x++) {
         const t = w.tiles[y * w.width + x];
@@ -327,7 +337,8 @@
   // Scenes the Weather Viewer's player (weather.js) can play, by weather number (gtexe WeatherTypes.yaml):
   // the XML ones exactly, the rest from its approximate layouts
   const WEATHER_XML = { 74: "EnchantedLock", 75: "RoyalEnchantedLock", 76: "NeptunesAtlantis", 77: "PinuskisPetalPurrfectHaven",
-    78: "CandyLandBlast", 79: "DraconicDragonsKeep", 80: "EmeraldCity", 81: "RealmOfTheAncestors", 83: "SouthPoleWinterFest" };
+    78: "CandyLandBlast", 79: "DraconicDragonsKeep", 80: "EmeraldCity", 81: "RealmOfTheAncestors", 83: "SouthPoleWinterFest", 84: "LatiumAndAlbion",
+    85: "ConcertLights", 86: "FruitKingdomBlast", 87: "BedawangNala", 88: "ParadiseCity", 89: "NewYearsCelebration" };
   const WEATHER_LEGACY = ["Default", "Sunset", "Night", "Desert", "Sunny", "Rainy City", "Harvest", "Mars", "Spooky", "Maw", null, "Snowy",
     "Growch", "Growch Happy", "Undersea", "Warp", "Comet", "Comet", "Party", null, "Snowy Night", "Spring", "Wolf", null, null, null, null,
     null, null, null, "Pagoda", "Apocalypse", "Jungle", "Balloon Warz", null, "Autumn", "Heart", "St Patricks", "Ice Age", "Volcano",
@@ -359,6 +370,7 @@
   // 1000 + (id*10 % 600) ms and phase id*10; the item moves down by 3 * (sin + 1) / 2 pixels
   function drawDrops(now) {
     for (const d of image.drops || []) {
+      if (hide.drops && !d.still) continue; // still: what a vending machine sells
       const P = 1000 + ((d.item * 10) % 600), t = Math.floor(now) + d.item * 10; // seeded by the item ID
       const s = (Math.sin((2 * Math.PI * (t % P)) / P) + 1) / 2, dy = d.still ? 0 : 3 * s; // a vending machine's item does not bob
       if (d.c && d.rainbow) ItemIcons.multiply(ctx, d.c, ItemIcons.rainbow(now), d.x, d.y + dy, TILE / 2, TILE / 2);
@@ -366,7 +378,7 @@
       if (d.frame >= 0) ctx.drawImage(d.box, d.frame * 20, 0, 20, 20, d.x - 2, d.y - 2 + dy, 20, 20);
       // how many, right-aligned at the item's centre + 7 px, small font at 0.3 scale, with a dark copy 1 px lower right
       if (d.count > 1) {
-        ctx.save(); ctx.font = '700 7px "Century Gothic", CenturyGothic, Verdana, sans-serif'; ctx.textAlign = "right"; ctx.textBaseline = "top";
+        ctx.save(); ctx.font = '700 7px "GK Gothic", "Century Gothic", CenturyGothic, Verdana, sans-serif'; ctx.textAlign = "right"; ctx.textBaseline = "top";
         const tx = d.x + 8 + 7, ty = d.y + 8 + dy;
         ctx.fillStyle = "rgb(0 0 0 / .59)"; ctx.fillText(String(d.count), tx + 1, ty + 1);
         ctx.fillStyle = "#fff"; ctx.fillText(String(d.count), tx, ty);
@@ -395,7 +407,7 @@
   function drawLive(now) {
     for (const b of image.live || []) {
       let { cx, cy } = b;
-      if (b.base) { const v = WorldVisual.pick(world, b.x, b.y, b.layer, b.r, b.base[1] * b.FX + b.base[0], b.FX, now).v; cx = v % b.FX; cy = Math.floor(v / b.FX); }
+      if (b.base) { const v = WorldVisual.pick(image.world, b.x, b.y, b.layer, b.r, b.base[1] * b.FX + b.base[0], b.FX, now).v; cx = v % b.FX; cy = Math.floor(v / b.FX); }
       const tint = b.rainbow ? ItemIcons.rainbow(now, 5 * b.x + 8 * b.y) : b.tint;
       WorldVisual.draw(ctx, b.img, cx, cy, b.x, b.y, b.flip, b.r, b.y * world.width + b.x, now, cellOf(b.img, tint));
     }
@@ -418,7 +430,7 @@
     }
     // fire: additive, alpha 180, scale 1.1 around the wobbling centre (WorldRenderer, TILE_FLAG_ON_FIRE)
     const fi = image.fireImg;
-    if (fi && image.fire.length) {
+    if (fi && !hide.fire && image.fire.length) {
       const sp = (ms) => (ms > 0 ? Math.sin(((Math.floor(now) % ms) / ms) * Math.PI * 2) : 0), S = TILE * 1.1;
       ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.globalAlpha = 180 / 255;
       for (const f of image.fire) {
@@ -544,7 +556,7 @@
     drawDrops(performance.now());
     if (picked) { ctx.strokeStyle = "#ff0"; ctx.lineWidth = 2 / cam.z; ctx.strokeRect(picked.x * TILE, picked.y * TILE, TILE, TILE); }
     for (const f of overlays) f(ctx, TILE, cam);
-    if (image.top) ctx.drawImage(image.top, 0, 0);
+    if (image.top && !hide.water) ctx.drawImage(image.top, 0, 0);
     // outside the world's edges: darkened, so the border shows
     { const big = 1e6, Wp = world.width * TILE, Hp = world.height * TILE;
       ctx.fillStyle = "rgba(0, 0, 0, 0.55)"; ctx.beginPath(); ctx.rect(-big, -big, 2 * big, 2 * big); ctx.rect(0, 0, Wp, Hp); ctx.fill("evenodd"); }
@@ -566,7 +578,7 @@
   Object.assign(MOJI_FONT, { troll: 0x120, terror: 0x121, evil: 0x122, peace: 0x123, pine: 0x124, football: 0x125, fireworks: 0x126,
     alien: 0x127, party: 0x128, pizza: 0x129, clap: 0x12a, song: 0x12b, ghost: 0x12c, nuke: 0x12d, halo: 0x12e, turkey: 0x12f, gift: 0x130,
     cake: 0x131, heartarrow: 0x132, shamrock: 0x134, grin: 0x135, ill: 0x136, eyes: 0x137, weary: 0x138, moyai: 0x13c, plead: 0x13d,
-    fire: 0x13e, flirty: 0x13f, lightbulb: 0x140, moneymouth: 0x141, nerd: 0x142, skull: 0x143, trophy: 0x144, wilted: 0x145 });
+    fire: 0x13e, flirty: 0x13f, lightbulb: 0x140, moneymouth: 0x141, nerd: 0x142, skull: 0x143, trophy: 0x144, wilted: 0x145, freezing: 0x146 });
   const MOJI_RE = new RegExp("\\((" + Object.keys(MOJI_FONT).map((k) => k.replace(/-/g, "\\-")).join("|") + ")\\)", "g");
   const mojiImg = {}; let mojiFont = null;
   function moji(name) {
@@ -593,7 +605,7 @@
   }
   const partWidth = ([c, t], size) => (c === null ? size * 1.15 : ctx.measureText(t).width);
   function textLine(parts, x, y, size) { // centred, outlined like the game's text
-    ctx.font = `700 ${size}px "Century Gothic", CenturyGothic, Verdana, sans-serif`;
+    ctx.font = `700 ${size}px "GK Gothic", "Century Gothic", CenturyGothic, Verdana, sans-serif`;
     const width = parts.reduce((a, p) => a + partWidth(p, size), 0);
     let cx = x - width / 2;
     ctx.lineWidth = Math.max(2, size / 5); ctx.lineJoin = "round"; ctx.strokeStyle = "#000";
@@ -608,7 +620,7 @@
   const rectRGB = (v) => `rgb(${(v >>> 8) & 255} ${(v >>> 16) & 255} ${v >>> 24})`;
   function bubble(text, wx, wy, inside = 0x9f7d27ff, border = 0xfbe3a5ff) {
     const size = 14, maxW = 260, lines = [];
-    ctx.font = `700 ${size}px "Century Gothic", CenturyGothic, Verdana, sans-serif`;
+    ctx.font = `700 ${size}px "GK Gothic", "Century Gothic", CenturyGothic, Verdana, sans-serif`;
     for (const para of String(text).replaceAll("<CR>", "\n").split("\n")) {
       let line = "";
       for (const word of para.split(" ")) {
@@ -630,7 +642,7 @@
     if (!world) return;
     ctx.textBaseline = "alphabetic";
     // a door's name only shows while the pointer or the avatar is on the door (like the game's)
-    const at = [WorldView.near, hover].filter(Boolean);
+    const at = hide.music ? [] : [WorldView.near, hover].filter(Boolean);
     for (const d of doorLabels) {
       if (!at.some((h) => h.x === d.x && h.y === d.y)) continue;
       const [sx, sy] = toScreen(d.x * TILE + TILE / 2, d.y * TILE);
@@ -751,7 +763,7 @@
     startAnim();
     findLabels(world);
     summary(world); $("wv_tile").innerHTML = "<p>Click a tile to see what is on it.</p>";
-    status(""); fit();
+    sheetNote(); fit();
     document.dispatchEvent(new CustomEvent("worldview:open", { detail: { world, items } }));
   }
 
@@ -956,7 +968,7 @@
   loadOverlay("lock_outline").then((i) => { lockImg = i; draw(); });
   const lockEdges = new Map();
   overlays.push((c, T) => {
-    if (!showLocks || !world || !lockImg) return;
+    if (!showLocks || hide.music || !world || !lockImg) return;
     const W = world.width, H = world.height;
     const owner = (i) => { const t = world.tiles[i]; return t.lockIndex || (t.extra && t.extra.kind === "lock" ? i : 0); };
     // a world lock covers the whole world without marking tiles: a lock no tile points to is one
@@ -977,10 +989,30 @@
     }
   });
   $("wv_locks").onclick = () => { showLocks = !showLocks; $("wv_locks").setAttribute("aria-pressed", String(showLocks)); draw(); };
+  for (const key of Object.keys(hide)) {
+    const input = $(`wv_hide_${key}`);
+    input.checked = hide[key];
+    input.onchange = async () => {
+      hide[key] = input.checked;
+      try { localStorage.setItem("growkit-world-hide", JSON.stringify(hide)); } catch {}
+      if (key === "music") {
+        for (const o of opened) o.image = null; // each world is drawn again when it is shown
+        const entry = shown, on = hide.music;
+        if (entry) {
+          const drawn = await render(entry.world);
+          if (shown !== entry || hide.music !== on) return; // another world or setting was picked meanwhile
+          image = entry.image = drawn;
+          sheetNote();
+        }
+      }
+      startAnim(); draw();
+    };
+  }
+  function sheetNote() { status(hide.music && world && !world.tiles.some(isSheet) ? "This world has no sheet music." : ""); }
   window.addEventListener("resize", draw);
   draw();
 
-  window.WorldView = { current: () => world, items: () => items, name, item, addOverlay: (f) => { overlays.push(f); draw(); }, redraw: draw, near: null, who,
+  window.WorldView = { current: () => world, items: () => items, name, item, addOverlay: (f) => { overlays.push(f); draw(); }, redraw: draw, near: null, who, hide,
     camera: () => cam, canvas, info, TILE,
     // a punch on a block that switches (solid-if-off / solid-if-on, or one whose look depends on TILE_FLAG_IS_ON):
     // flips its IS_ON flag and redraws the world; returns true when it switched

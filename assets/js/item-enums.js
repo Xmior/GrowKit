@@ -8,6 +8,8 @@ const ENUMS = {
   spread_type: namesByValue(["Single Frame (Alone)", "Single Frame", "Smart Edge", "Smart Edge Horizontal", "Smart Cling", "Smart Edge Outer", "Random", "Smart Edge Vertical", "Smart Edge Horizontal Cave", "Smart Cling 2", "Smart Edge Diagonal"].map((label, value) => [value, label])),
   collision_type: namesByValue(["None", "Solid", "Jump Through", "Gateway", "If Off", "One Way", "VIP", "Jump Down", "Adventure", "If On", "Faction", "Guild", "Cloud", "Friends Entrance"].map((label, value) => [value, label])),
   clothing_type: namesByValue([[0, "Hat"], [1, "Shirt"], [2, "Pants"], [3, "Shoes"], [4, "Face"], [5, "Hand"], [6, "Back"], [7, "Hair"], [8, "Chest"]]),
+  int_version_24: namesByValue(["No effect", "Makes you slip", "Prevents slipping"].map((label, value) => [value, label])),
+  int_version_26: namesByValue([[0, "No"], [1, "Yes"]]),
 };
 const FLAGS = {
   editable_type: ["Flippable", "Editable", "Seedless", "Permanent", "Dropless", "No Self", "No Shadow", "World Locked"],

@@ -136,7 +136,7 @@ const EggScene = (() => {
   // the label the game shows over a tree you stand at (Red Glass Block Tree / (Punch to harvest)), in screen pixels
   function drawLabel(ctx, x, y, lines, k) {
     ctx.save();
-    ctx.font = `bold ${Math.round(15 * k)}px "Century Gothic", CenturyGothic, AppleGothic, sans-serif`;
+    ctx.font = `bold ${Math.round(15 * k)}px "GK Gothic", "Century Gothic", CenturyGothic, AppleGothic, sans-serif`;
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
     const lh = 19 * k, padX = 10 * k, padY = 6 * k;
     const w = Math.max(...lines.map((l) => ctx.measureText(l).width)) + padX * 2, h = lines.length * lh + padY * 2;

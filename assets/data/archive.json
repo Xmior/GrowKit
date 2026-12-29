@@ -882,5 +882,13 @@
     "size": 5812736,
     "credit": "Uploaded by dearminder to StileDevs/itemsdat-archive",
     "link": "https://github.com/StileDevs/itemsdat-archive"
+  },
+  {
+    "label": "items.dat (29 Dec 2026)",
+    "name": "items.dat",
+    "file": "8fea9c403fdc.dat.gz",
+    "version": 27,
+    "items": 16622,
+    "size": 5812736
   }
 ]
