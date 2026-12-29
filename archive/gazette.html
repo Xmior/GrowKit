@@ -16,10 +16,10 @@
 <header class="page-head"><h1>Gazette Archive <span class="wip-badge">Work in Progress</span></h1><p id="gazette_info">Loading...</p></header>
 <div class="wiki-layout gazette-layout">
 <nav class="box wiki-nav" aria-label="Gazettes" id="gazette_nav"></nav>
-<div class="gazette-main">
-<article class="version-card" id="gazette_card"></article>
-<article class="version-card">
-<h2>Add a Gazette</h2>
+<section class="gazette-window" id="gazette_card" aria-live="polite"></section>
+</div>
+<details class="gazette-add">
+<summary>Add a Gazette</summary>
 <p>Most old Gazettes only survive as screenshots and videos. To add one:</p>
 <ol>
 <li>Find it: screenshots on the forums, Reddit, Discord and the wiki, or a frame of a YouTube video from that day (YouTube's search tools can limit results to a date range).</li>
@@ -27,9 +27,7 @@
 <li>Check the draft in the <a href="../gazette">Rules &amp; Gazette Editor</a> against the screenshot. Add banners, icons and buttons by hand: the <a href="cdn">CDN Mapping</a> page has the banner of every cache.</li>
 <li>Save it as <code>site/assets/data/gazette/YYYY-MM-DD.txt</code>, with a <code>.json</code> beside it naming the source and who found it, and run <code>python3 -I tools/build-gazette.py</code>.</li>
 </ol>
-</article>
-</div>
-</div>
+</details>
 </main>
 <script src="../assets/js/weathers.js"></script>
 <script src="../assets/js/common.js"></script>

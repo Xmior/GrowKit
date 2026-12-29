@@ -11,39 +11,11 @@ const state = { name: null, k: 0, compare: false, zoom: "fit", hidden: "off", fr
 let names = [];
 
 // ---------------------------------------------------------------- the apps (ClientArchive/build_ipa_files.py)
-const APPS = [
-  { key: "ios", label: "iOS", file: "ipa-files.json", versions: [], files: {} },
-  { key: "mac", label: "macOS", file: "macos-files.json", versions: [], files: {} },
-  { key: "android", label: "Android", file: "android-files.json", versions: [], files: {} },
-  { key: "switch", label: "Switch", file: "switch-files.json", versions: [], files: {} },
-  { key: "ps4", label: "PS4", file: "ps4-files.json", versions: [], files: {} },
-  { key: "xbox", label: "Xbox One", file: "xbox-files.json", versions: [], files: {} },
-  { key: "steam", label: "Steam", file: "steam-files.json", versions: [], files: {} },
-  { key: "ubisoft", label: "Ubisoft Connect", file: "ubisoft-files.json", versions: [], files: {} },
-  { key: "buildo", label: "Buildo", file: "buildo-files.json", versions: [], files: {} },
-  { key: "localized", label: "Localized Beta", file: "localized-files.json", versions: [], files: {} },
-];
+const APPS = CDN.apps;
 const APP = Object.fromEntries(APPS.map((a) => [a.key, a]));
-async function loadApps() {
-  await Promise.all(APPS.map(async (app) => {
-    try {
-      const d = await (await fetch(`${GK.root}assets/data/cdn/${app.file}`)).json();
-      let lastDate = 0;
-      app.versions = d.versions.map(([v, packages, date]) => {
-        lastDate = (date && Date.parse(date)) || lastDate;
-        return { v, packages, date: lastDate };
-      });
-      for (const [name, rows] of Object.entries(d.files)) {
-        app.files[name] = rows.map(([size, sha, r, hosted]) => ({ size, sha, idx: CDN.unrange(r), hosted: !!hosted }));
-      }
-    } catch { /* the archive still works without this app */ }
-  }));
-}
+const loadApps = () => CDN.loadApps();
 const appVer = (app, i) => APP[app].versions[i].v;
-function ipaUrl(name, sha) {
-  const ext = name.includes(".") ? "." + name.split(".").pop().toLowerCase() : "";
-  return GK.url(`assets/ipa-files/${sha.slice(0, 2)}/${sha}${ext}`);
-}
+const ipaUrl = CDN.appUrl;
 
 // Indexes -> runs of consecutive ones: [[first, last], ...]
 function runs(idx) {

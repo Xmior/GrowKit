@@ -231,12 +231,12 @@ const ItemIcons = (() => {
     if (isBlank(ctx)) drawEmpty(ctx, empty);
   }
 
-  // Hard pixel shadow: every visible pixel casts one solid pixel, with no blur
+  // Hard pixel shadow: every pixel casts one pixel as see-through as itself, with no blur
   function addShadow(ctx, layer) {
     try {
       const source = layer.getContext("2d").getImageData(0, 0, TILE, TILE).data;
       const shadow = ctx.createImageData(TILE, TILE);
-      for (let i = 3; i < source.length; i += 4) shadow.data[i] = source[i] ? SHADOW_ALPHA : 0;
+      for (let i = 3; i < source.length; i += 4) shadow.data[i] = Math.round((source[i] * SHADOW_ALPHA) / 255);
       ctx.putImageData(shadow, SHADOW_OFFSET, SHADOW_OFFSET);
     } catch {
       // pixels can't be read when the page is opened from file://

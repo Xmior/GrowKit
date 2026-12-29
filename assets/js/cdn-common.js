@@ -28,6 +28,72 @@ const CDN = {
     return this;
   },
 
+  // Files of the recorded apps (ClientArchive/build_ipa_files.py). hosted: the site has its own copy.
+  apps: [
+    { key: "ios", label: "iOS", file: "ipa-files.json", versions: [], files: {} },
+    { key: "mac", label: "macOS", file: "macos-files.json", versions: [], files: {} },
+    { key: "android", label: "Android", file: "android-files.json", versions: [], files: {} },
+    { key: "switch", label: "Switch", file: "switch-files.json", versions: [], files: {} },
+    { key: "ps4", label: "PS4", file: "ps4-files.json", versions: [], files: {} },
+    { key: "xbox", label: "Xbox One", file: "xbox-files.json", versions: [], files: {} },
+    { key: "steam", label: "Steam", file: "steam-files.json", versions: [], files: {} },
+    { key: "ubisoft", label: "Ubisoft Connect", file: "ubisoft-files.json", versions: [], files: {} },
+    { key: "buildo", label: "Buildo", file: "buildo-files.json", versions: [], files: {} },
+    { key: "localized", label: "Localized Beta", file: "localized-files.json", versions: [], files: {} },
+  ],
+  appsReady: null,
+  loadApps() {
+    return (this.appsReady ||= Promise.all(this.apps.map(async (app) => {
+      try {
+        const d = await (await fetch(`${GK.root}assets/data/cdn/${app.file}`)).json();
+        let lastDate = 0;
+        app.versions = d.versions.map(([v, packages, date]) => {
+          lastDate = (date && Date.parse(date)) || lastDate;
+          return { v, packages, date: lastDate };
+        });
+        for (const [name, rows] of Object.entries(d.files)) {
+          app.files[name] = rows.map(([size, sha, r, hosted]) => ({ size, sha, idx: this.unrange(r), hosted: !!hosted }));
+        }
+      } catch { /* the archive still works without this app */ }
+    })));
+  },
+  appUrl(name, sha) {
+    const ext = name.includes(".") ? "." + name.split(".").pop().toLowerCase() : "";
+    return GK.url(`assets/ipa-files/${sha.slice(0, 2)}/${sha}${ext}`);
+  },
+  // The copy of a file seen closest to a date, in any cache or app; the older one when two are equally close.
+  // -> { days, label, cache (its ID) or null, bytes() } or null. Needs load() and loadApps().
+  nearest(name, time) {
+    const seen = [];
+    const bySize = new Map();
+    for (const v of this.map.cache[name] || []) {
+      for (const i of v.idx) {
+        const c = this.caches[i];
+        const at = { date: c.uploaded, label: `cache ${c.id}`, cache: c.id, bytes: () => this.fetchBytes(c.id, "cache", name) };
+        if (c.uploaded) seen.push(at);
+        bySize.set(v.size, at);
+      }
+    }
+    for (const app of this.apps) {
+      for (const v of app.files[name] || []) {
+        // Without a copy of its own, a version is read from a cache that has the same one
+        const bytes = v.hosted ? async () => {
+          const res = await fetch(this.appUrl(name, v.sha));
+          if (!res.ok) throw new Error(`the site answered ${res.status}`);
+          return new Uint8Array(await res.arrayBuffer());
+        } : bySize.get(v.size)?.bytes;
+        if (!bytes) continue;
+        for (const i of v.idx) if (app.versions[i].date) seen.push({ date: app.versions[i].date, label: `${app.label} ${app.versions[i].v}`, cache: null, bytes });
+      }
+    }
+    let best = null;
+    for (const s of seen) {
+      const away = Math.abs(s.date - time);
+      if (!best || away < best.away || (away === best.away && s.date < best.date)) best = { ...s, away };
+    }
+    return best && { ...best, days: Math.round((best.date - time) / 864e5) };
+  },
+
   unrange(s) {
     return s.split(",").flatMap((p) => {
       const [a, b] = p.split("-").map(Number);

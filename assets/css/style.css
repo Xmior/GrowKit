@@ -136,12 +136,12 @@ body.dark-mode .checker { background-image: repeating-conic-gradient(#333 0 25%,
 .tex-list { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 14px; }
 .tex-list:empty { display: none; }
 .tex-card {
-  display: grid; gap: 4px; max-width: 100%; padding: 12px; cursor: pointer; background: #222; border-radius: 15px;
-  box-shadow: 0 0 0 2px #a5e6ff; transition: box-shadow .15s;
+  display: grid; gap: 4px; max-width: 100%; padding: 12px; cursor: pointer; background: #222; border: 2px solid #165586; border-radius: 4px;
+  box-shadow: 0 0 0 3px var(--box-rim); transition: box-shadow .15s;
 }
-.tex-card:hover, .tex-card:focus-visible { box-shadow: 0 0 0 3px var(--link); outline: 0; }
-.tex-card h3 { margin-top: 6px; font-size: 9px; text-shadow: 1px 1px #000000ad; overflow-wrap: anywhere; }
-.tex-card p { font-size: 2px; text-shadow: 1px 1px #000000ad;; }
+.tex-card:hover, .tex-card:focus-visible { box-shadow: 0 0 0 4px var(--link); outline: 0; }
+.tex-card h3 { margin-top: 6px; font-size: 1rem; line-height: 1.25; text-shadow: 1px 1px #000000ad; overflow-wrap: anywhere; }
+.tex-card p { font-size: .88rem; text-shadow: 1px 1px #000000ad; }
 .tex-stage { max-width: 100%; overflow-x: auto; }
 .tex-stage canvas { display: block; image-rendering: pixelated; }
 .canvas-box { max-height: 460px; overflow: auto; }
@@ -357,8 +357,7 @@ input.color-bar { width: 100%; height: 42px; min-height: 42px; padding: 3px; cur
 
 /* Canvas dialog preview */
 .game-dialog { height: auto; overflow: visible; padding: 0; background: transparent !important; border: 0; border-radius: 0; }
-#dialog_canvas, .gazette-view canvas { display: block; width: 100%; height: auto; }
-.gazette-view canvas { max-width: calc((100vh - 120px) * 4 / 3); margin-inline: auto; }
+#dialog_canvas { display: block; width: 100%; height: auto; }
 .dialog-split > label.field { grid-template-rows: auto minmax(0, 1fr); }
 .dialog-split > div.field { align-content: start; }
 .dialog-screen { font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -549,6 +548,12 @@ summary.diff-head { cursor: pointer; }
 .diff-table { width: 100%; margin: 0 0 6px; border-collapse: collapse; }
 .diff-table th, .diff-table td { padding: 4px 12px; text-align: left; overflow-wrap: anywhere; border-top: 1px solid rgb(255 255 255 / .15); }
 .diff-table td:first-of-type { text-decoration: line-through; }
+.diff-table td.diff-words { text-decoration: none; }
+.diff-table th { overflow-wrap: normal; }
+.diff-table td.diff-words { width: 50%; }
+.diff-words del, .diff-words ins { padding: 0 2px; border-radius: 3px; color: #fff; }
+.diff-words del { background: #b3262e; }
+.diff-words ins { background: #1f7a35; text-decoration: none; }
 .archive-table { width: 100%; border-collapse: collapse; }
 .archive-table th, .archive-table td { padding: 6px 10px; text-align: left; border-bottom: 1px solid rgb(255 255 255 / .15); }
 #diff_panel[hidden] { display: none; }
@@ -1374,7 +1379,11 @@ body.dark-mode .not-that-pop { background: #1e1e1e; border-color: #9a9a9a; color
 .sprite-box { display: inline-block; padding: 3px; border-radius: 4px; max-width: 100%; }
 .sprite-crop { display: block; image-rendering: pixelated; max-width: 100%; height: auto; }
 /* Gazette Archive */
-.gazette-main { display: grid; gap: 14px; }
-.gazette-view { margin-top: 12px; }
+.gazette-window { min-width: 0; }
+.gazette-window canvas { display: block; max-width: 100%; max-height: calc(100vh - 70px); }
+.gazette-facts { margin: 0 0 6px; font-size: .8rem; }
+.gazette-facts button { min-height: 0; padding: 0; border: 0; background: none; box-shadow: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.gazette-add { margin-top: 18px; font-size: .85rem; }
+.gazette-add summary { cursor: pointer; font-weight: 700; }
 .gazette-source { max-height: 420px; overflow: auto; white-space: pre-wrap; word-break: break-word; font-size: .8rem; }
-.gazette-layout .wiki-nav small { display: block; font-size: .78rem; }
+.gazette-layout .wiki-nav small { display: block; font-size: .78rem; color: inherit; opacity: .8; }

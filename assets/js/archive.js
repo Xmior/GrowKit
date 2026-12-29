@@ -130,6 +130,29 @@ function buildDiff(oldData, newData) {
   return result;
 }
 
+// Two texts word by word: [parts of the old one, parts of the new one], each part [text, differs]
+function wordDiff(before, after) {
+  const a = String(before ?? "").match(/\s+|[\p{L}\p{N}_'’]+|./gsu) || [];
+  const b = String(after ?? "").match(/\s+|[\p{L}\p{N}_'’]+|./gsu) || [];
+  // Longest common run of words, counted from the end
+  const common = Array.from({ length: a.length + 1 }, () => new Uint16Array(b.length + 1));
+  for (let i = a.length - 1; i >= 0; i--) {
+    for (let j = b.length - 1; j >= 0; j--) common[i][j] = a[i] === b[j] ? common[i + 1][j + 1] + 1 : Math.max(common[i + 1][j], common[i][j + 1]);
+  }
+  const old = [], now = [];
+  const push = (parts, text, differs) => {
+    const last = parts.at(-1);
+    if (last && last[1] === differs) last[0] += text; else parts.push([text, differs]);
+  };
+  let i = 0, j = 0;
+  while (i < a.length || j < b.length) {
+    if (i < a.length && j < b.length && a[i] === b[j]) { push(old, a[i++], false); push(now, b[j++], false); }
+    else if (j >= b.length || (i < a.length && common[i + 1][j] >= common[i][j + 1])) push(old, a[i++], true);
+    else push(now, b[j++], true);
+  }
+  return [old, now];
+}
+
 function row({ item, changes, seed, sprite }) {
   const wrap = document.createElement(changes ? "details" : "div");
   wrap.className = `diff-row diff-${kind}`;
@@ -155,6 +178,19 @@ function row({ item, changes, seed, sprite }) {
       label.scope = "row";
       label.textContent = change.label;
       line.append(label);
+      if (change.label === "Description") {
+        wordDiff(change.before, change.after).forEach((parts, side) => {
+          const cell = line.insertCell();
+          cell.className = "diff-words";
+          cell.append(...parts.map(([text, differs]) => {
+            if (!differs) return text;
+            const mark = document.createElement(side ? "ins" : "del");
+            mark.textContent = text;
+            return mark;
+          }));
+        });
+        continue;
+      }
       for (const value of [change.before, change.after]) {
         const cell = line.insertCell();
         if (/^#[0-9A-F]{6}$/.test(value)) {
@@ -240,7 +276,14 @@ function fillTable() {
     if (entry.credit) {
       const credit = document.createElement("small");
       credit.className = "archive-credit";
-      credit.textContent = entry.credit;
+      if (entry.link) {
+        const link = document.createElement("a");
+        link.href = entry.link;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = entry.credit;
+        credit.append(link);
+      } else credit.textContent = entry.credit;
       line.cells[0].append(credit);
     }
     const button = document.createElement("button");

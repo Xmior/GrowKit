@@ -124,11 +124,12 @@ function viewOf(target) {
 function paint(view) {
   const [w, h] = (screenSelect?.value || "1280x960").split("x").map(Number);
   const { target, state } = view;
-  if (target.width !== w || target.height !== h) {
-    target.width = w;
-    target.height = h;
-  }
   view.frame = DialogRender.render(view.dialog, w, h, state, { ...NO_MEDIA, images: view.images });
+  const { width, height } = view.frame.image;
+  if (target.width !== width || target.height !== height) {
+    target.width = width;
+    target.height = height;
+  }
   state.scroll = Math.min(state.scroll, view.frame.maxScroll);
   target.getContext("2d").putImageData(view.frame.image, 0, 0);
   target.style.touchAction = view.frame.maxScroll > 1 ? "none" : "";
@@ -256,8 +257,13 @@ function refresh() {
 const ready = (async () => {
   await Promise.all([DialogRender.load(), loadItems()]);
 })();
-// For pages that only show dialogs: DialogPreview.draw(text, canvas)
-window.DialogPreview = { draw: async (text, target) => { await ready; pictures.clear(); return draw(text, target); } };
+// For pages that only show dialogs: DialogPreview.draw(text, canvas) paints just the window, without a world behind it
+window.DialogPreview = { draw: async (text, target) => {
+  await ready;
+  pictures.clear();
+  viewOf(target).state.bare = true;
+  return draw(text, target);
+} };
 if (EDITOR) {
 // The newest cache that has the picture. The list of caches is only loaded for a dialog with pictures in it.
 let cdn = null;

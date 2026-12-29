@@ -981,16 +981,17 @@ const DialogRender = (() => {
   let backdrop = null;
   let planned = null;
   // state: { scroll, checks, inputs, hover, focus }. media: { icons, images }, both maps from load.
+  // state.bare leaves out the world, and the returned image is only the window and its close button.
   function render(dialog, screenW, screenH, state, media) {
     // Scrolling alone does not move anything inside the dialog
     const situation = JSON.stringify([screenW, screenH, state.hover, state.focus, [...state.checks], [...state.inputs], media.icons.size, [...media.images.keys()]]);
     if (planned?.dialog !== dialog || planned.situation !== situation) planned = { dialog, situation, plan: layout(dialog, screenW, screenH, state, media) };
     const { plan } = planned;
     // The world and the empty dialog only change with its size, not while it scrolls
-    const key = [screenW, screenH, plan.w, plan.h, dialog.background, dialog.border].join();
+    const key = [screenW, screenH, plan.w, plan.h, dialog.background, dialog.border, !!state.bare].join();
     if (backdrop?.key !== key) {
       backdrop = { key, image: surface(screenW, screenH) };
-      scenery(backdrop.image);
+      if (!state.bare) scenery(backdrop.image);
       drawBox(backdrop.image, plan.x, plan.y, plan.w, plan.h, dialog.background, dialog.border, false);
     }
     const out = surface(screenW, screenH, backdrop.image.px.slice());
@@ -1024,7 +1025,15 @@ const DialogRender = (() => {
       blit(out, assets.cross, 0, 0, assets.cross.w, assets.cross.h, box.x, box.y, box.w, box.h, state.hover === "__quick_exit__" ? [255, 220, 220, 255] : WHITE);
       hits.push({ type: "button", name: "__quick_exit__", ...box });
     }
-    return { image: new ImageData(out.px, screenW, screenH), hits, maxScroll: plan.maxScroll };
+    if (!state.bare) return { image: new ImageData(out.px, screenW, screenH), hits, maxScroll: plan.maxScroll };
+    const cross = hits.find((h) => h.name === "__quick_exit__");
+    const left = Math.max(0, Math.floor(plan.x));
+    const top = Math.max(0, Math.floor(Math.min(plan.y, cross?.y ?? plan.y)));
+    const right = Math.min(screenW, Math.ceil(Math.max(plan.x + plan.w, cross ? cross.x + cross.w : 0)));
+    const bottom = Math.min(screenH, Math.ceil(plan.y + plan.h));
+    const crop = surface(right - left, bottom - top);
+    copy(out, left, top, crop, 0, 0, crop.width, crop.height);
+    return { image: new ImageData(crop.px, crop.width, crop.height), hits: hits.map((h) => ({ ...h, x: h.x - left, y: h.y - top })), maxScroll: plan.maxScroll };
   }
 
   return { load, parse, render, fromCanvas, SEED };
