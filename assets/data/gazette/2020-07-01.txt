@@ -5,14 +5,26 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wJuly 1st: `5Rollback VI and Item of the Month!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Pegasus Wings, Road to Glory Pack, Beach Blast Bingo
-add_textbox|The heat is on and what better way to beat it than a party in the beach! Get your `8Beach Blast Bingo`` and start splashing! And of course there's another limited `8Phoenix`` item floating around as a rare drop from the `8Super Fireworks``! Only 500 of these will ever exist, so hit the beach and start the hunt!|left|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Pegasus Wings, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
 add_spacer|small|
-add_textbox|But wait, there's more! This year's `2Summerfest``, a new item set series has arrived. First of the new `8Neptune's item`` is a watery weapon that holds the power of waves! Only 500 are available in the game! Find more details in our joint announcement with ThePsyborg's Dev Diary here:|left|
+add_textbox|As you might know, we have performed a rollback in order to make the game available again. Unfortunately, it was the only option the team had.|left|
+add_spacer|small|
+add_textbox|We have restored your accounts to the `230th of June (approximately 15.00 Growtopia Time)``, which implies that, sadly, all the progress done after this time has been lost. However, your IAP won't be lost and those gems will be re-added to your account - in fact, they will be doubled as compensation!|left|
+add_spacer|small|
+add_textbox|We have also started an `2Apology Day`` to help you catch up on the progress lost:|left|
+add_spacer|small|
+add_label_with_icon|small|IAPs will give `225% more gems`` for 24 hours;|left|24|
+add_label_with_icon|small|Increased chances of `2getting double the gems`` while smashing blocks for 48 hours;|left|24|
+add_label_with_icon|small|The `8Rollback Plaque VI`` will be available in the game for a limited time.|left|24|
+add_spacer|small|
+add_textbox|We're sorry for the inconvenience caused and we appreciate your understanding on this matter.|left|
 add_spacer|small|
 add_textbox|Don't forget that the new `8Item of the Month`` and the `8Subscriber Item`` designed by CowCrash are also out now! Go check them out!|left|
 add_spacer|small|
-add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?584310-SummerFest-2020|Would you like to open this in the forums?|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?584144-July-1st-Server-Issues-and-Maintenance-Compensation&p=4284683#post4284683|Would you like to open this in the forums?|
 add_layout_spacer|3imageslayout|
 add_layout_spacer|3imageslayout|
 # Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w

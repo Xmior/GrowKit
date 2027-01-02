@@ -2,9 +2,12 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "Rollback VI and Item of the Month!",
  "wiki": {
-  "rev": 179818,
+  "rev": 179675,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
  "year": "From the day it was added to the wiki, 2 July 2020",
@@ -12,6 +15,14 @@
   "interface/large/news_banner.rttex": {
    "cache": "CDNContent72",
    "from": "cache CDNContent72 (same day)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/f41354a305.webp",
+   "from": "the Growtopia Wiki (1 Jul 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/33dfa2057e.webp",
+   "from": "the Growtopia Wiki (1 Jul 2020)"
   }
  }
 }

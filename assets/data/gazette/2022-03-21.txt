@@ -3,7 +3,11 @@ add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
 add_textbox|`wMarch 21st: `5Spring Clash!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz, Royal Grow Pass, Gems#Gem_Abundance
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz, Royal Grow Pass, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|The new season of `2Spring Clash`` starts today! All branches are available along with the new Legendary item, `8Banner Bandolier``! So, prepare your scanners and race to the top!|left|
 add_spacer|small|
 add_textbox|For more details, make sure to read our forum post below!|left|

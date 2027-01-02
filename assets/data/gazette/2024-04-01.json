@@ -2,10 +2,19 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "April Update - Grow Pass",
  "wiki": {
-  "rev": 241796,
+  "rev": 241682,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 7 April 2024"
+ "year": "From the day it was added to the wiki, 7 April 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/3d90b045f7.webp",
+   "from": "the Growtopia Wiki (7 Apr 2024)"
+  }
+ }
 }

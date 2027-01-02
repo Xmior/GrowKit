@@ -2,8 +2,11 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "Player Appreciation Week Day 4 - MA LADIES AND GENTLEMEN, IT'S SURGERY TIME!",
  "wiki": {
-  "rev": 205116,
+  "rev": 204855,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
    "Vijuki"
   ]
  },
@@ -12,6 +15,18 @@
   "interface/large/news_banner.rttex": {
    "cache": "31334",
    "from": "cache 31334 (same day)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/7ef02f809e.webp",
+   "from": "the Growtopia Wiki (26 Aug 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/f7ac319877.webp",
+   "from": "the Growtopia Wiki (26 Aug 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/e45e7d2673.webp",
+   "from": "the Growtopia Wiki (26 Aug 2021)"
   }
  }
 }

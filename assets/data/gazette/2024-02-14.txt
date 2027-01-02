@@ -1,7 +1,8 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the wiki had it as "Image 2024-02-14 065040042.png"
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wFeburary 14th: `5Valentine's Week``|left|
 add_spacer|small|
 # Picture buttons come here. The wiki's led to its pages on: Valentine's Starter Pack, Valentine's Value Pack, Store Packs#Gem Abundance

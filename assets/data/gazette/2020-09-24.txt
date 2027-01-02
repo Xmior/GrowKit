@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wSeptember 24th: `5Harvest Fest!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Mechanical Butler, Mooncake Magnificence, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Mechanical Butler, Mooncake Magnificence, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Autumn is here which means `2Harvest Festival`` has returned! A bountiful fe(a)st of fantastic items awaits, but only available during this event! Also `2Harvest Heroes`` has started! Sharpen your scythes, let's start cropping!|left|
 add_spacer|small|
 add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary``|left|

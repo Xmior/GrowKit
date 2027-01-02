@@ -6,7 +6,16 @@
   "by": [
    "Vijuki",
    "NekoPillow"
+  ],
+  "pics": [
+   "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 1 May 2019"
+ "year": "From the day it was added to the wiki, 1 May 2019",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/e9e5c0d4c5.webp",
+   "from": "the Growtopia Wiki (1 May 2019)"
+  }
+ }
 }

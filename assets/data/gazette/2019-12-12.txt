@@ -1,7 +1,8 @@
 set_default_color|`o
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the wiki had it as "News_banner121319.png"
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wDecember 12th: `5Winterfest!``|left|
 add_spacer|small|
 add_textbox|Hello Growtopians,|left|

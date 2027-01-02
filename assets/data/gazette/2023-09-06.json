@@ -5,8 +5,17 @@
   "rev": 238522,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Vijuki"
   ]
  },
  "year": "From the day it was added to the wiki, 6 September 2023",
- "day": "The wiki still had the date of the Gazette before it, September 4th; this is the day it was added there"
+ "day": "The wiki still had the date of the Gazette before it, September 4th; this is the day it was added there",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/84291ebaaa.webp",
+   "from": "the Growtopia Wiki (6 Sep 2023)"
+  }
+ }
 }

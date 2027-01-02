@@ -2,10 +2,31 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "UbiWeek 2022 - Assassin's Creed!",
  "wiki": {
-  "rev": 214610,
+  "rev": 214557,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 26 January 2022"
+ "year": "From the day it was added to the wiki, 26 January 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/75417dda77.webp",
+   "from": "the Growtopia Wiki (26 Jan 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/7c159c3b96.webp",
+   "from": "the Growtopia Wiki (26 Jan 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/723ff60af6.webp",
+   "from": "the Growtopia Wiki (26 Jan 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/8a54b24f14.webp",
+   "from": "the Growtopia Wiki (26 Jan 2022)"
+  }
+ }
 }

@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wJune 4th: `5PVP Card Battle Feature Temporarily Disabled!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Super Pineapple Party Crate
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Super Pineapple Party Crate
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|The server maintenance has been successful, we thank everyone for your patience! As a compensation for the long wait, enjoy the chance of up to `2DOUBLE gem drop for 24 hours!``|left|
 add_spacer|small|
 add_textbox|Don't forget to check out `8June's Item of the Month`` and `8Subscriber's Item`` designed by Armourfnafs!|left|

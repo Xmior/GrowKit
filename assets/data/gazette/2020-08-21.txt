@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wAugust 21st: `5Player Appreciation Week Day 5 - It's called GROWunity!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Infinity Weather Machine, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Golem's Gift, Infinity Weather Machine, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Today we're adding a cool new `2Weather Machine``! Also, a new `8Ghost Block`` and `8Creepy Baby Gate`` has been added to the game! Oh and Block check out the new `8Mannequins`` as well!|left|
 add_spacer|small|
 add_textbox|Make sure to check out the full announcement and ThePsyborg's daily Dev Diary for more details!|left|

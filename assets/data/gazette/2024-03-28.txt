@@ -1,7 +1,8 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the wiki had it as "Ubi2024Day2png.png"
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 28th: `5UbiWeek 2024 - Day 1``|left|
 add_spacer|small|
 # Picture buttons come here. The wiki's led to its pages on: Voucher Dayz/2024, Sargon's Bandolier, UbiCrate

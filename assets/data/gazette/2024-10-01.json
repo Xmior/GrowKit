@@ -6,7 +6,16 @@
   "by": [
    "Nesqwik",
    "Atheroma"
+  ],
+  "pics": [
+   "Nesqwik"
   ]
  },
- "year": "From the day it was added to the wiki, 2 October 2024"
+ "year": "From the day it was added to the wiki, 2 October 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/93b5207c8b.webp",
+   "from": "the Growtopia Wiki (2 Oct 2024)"
+  }
+ }
 }

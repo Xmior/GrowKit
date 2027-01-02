@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wDecember 11th: `5December Update - Rift Wings & Diamond Builders Bonanza``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Rift Wings, Diamond Builders Bonanza, Winterfest Calendar - 2021
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Rift Wings, Diamond Builders Bonanza, Winterfest Calendar - 2021
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|We bring you a magical gift, one that surely uplifts, introducing the `2Rift Wings`` available from the 11th to 12th of December! YOU will have the power to customize your look; pick out materials, match the colors, select trail effects, and spread your wings, or maybe not! Take flight but be careful not to fall.|left|
 add_spacer|small|
 add_textbox|In case you're gonna miss the `2Rift Wings`` this time around, don't worry, as they will be returning again in the store from 25th to 26th of December!|left|

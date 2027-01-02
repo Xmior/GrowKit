@@ -5,6 +5,9 @@
   "rev": 187881,
   "by": [
    "ShStoke"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
  "year": "From the day it was added to the wiki, 23 September 2020",
@@ -12,6 +15,18 @@
   "interface/large/news_banner.rttex": {
    "cache": "74595",
    "from": "cache 74595 (1 day later)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/02914d9214.webp",
+   "from": "the Growtopia Wiki (22 Sep 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/f903b2034a.webp",
+   "from": "the Growtopia Wiki (22 Sep 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/33dfa2057e.webp",
+   "from": "the Growtopia Wiki (22 Sep 2020)"
   }
  }
 }

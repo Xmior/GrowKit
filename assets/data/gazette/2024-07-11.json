@@ -6,7 +6,16 @@
   "by": [
    "Nesqwik",
    "Vijuki"
+  ],
+  "pics": [
+   "Nesqwik"
   ]
  },
- "year": "From the day it was added to the wiki, 11 July 2024"
+ "year": "From the day it was added to the wiki, 11 July 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/c51909a9cc.webp",
+   "from": "the Growtopia Wiki (11 Jul 2024)"
+  }
+ }
 }

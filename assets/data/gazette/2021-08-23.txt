@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wAugust 23rd: `5Player Appreciation Week Day 1 - I CAN SEE EEEEEVERYTHING!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Crystal Crown, Store Packs#Gem Bounty, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Crystal Crown, Store Packs#Gem Bounty, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|It's finally time for `5Player Appreciation Week 2021!`` We will be releasing new features, quality of life changes, balancing changes, items and much more during the next 7 days based on your awesome feedback and ideas!|left|
 add_spacer|small|
 add_textbox|For today, We are kicking things off with the new `2Guild and Trade Logs``, and something `2Marvelous`` too!|left|

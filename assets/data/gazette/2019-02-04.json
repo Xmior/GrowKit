@@ -5,7 +5,16 @@
   "rev": 134031,
   "by": [
    "NekoPillow"
+  ],
+  "pics": [
+   "NekoPillow"
   ]
  },
- "year": "From the day it was added to the wiki, 4 February 2019"
+ "year": "From the day it was added to the wiki, 4 February 2019",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/bb7f4ea86f.webp",
+   "from": "the Growtopia Wiki (4 Feb 2019)"
+  }
+ }
 }

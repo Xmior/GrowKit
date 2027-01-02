@@ -5,7 +5,16 @@
   "rev": 227599,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 16 August 2022"
+ "year": "From the day it was added to the wiki, 16 August 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/eac7d8f5bb.webp",
+   "from": "the Growtopia Wiki (16 Aug 2022)"
+  }
+ }
 }

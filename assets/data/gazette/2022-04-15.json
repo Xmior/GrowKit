@@ -2,10 +2,32 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "April Update - Grow Pass!",
  "wiki": {
-  "rev": 220047,
+  "rev": 219429,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot",
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 15 April 2022"
+ "year": "From the day it was added to the wiki, 15 April 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/b5b9299cf6.webp",
+   "from": "the Growtopia Wiki (15 Apr 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/6e50ba8a37.webp",
+   "from": "the Growtopia Wiki (31 Mar 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/551866c266.webp",
+   "from": "the Growtopia Wiki (15 Apr 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/17fd3d68e6.webp",
+   "from": "the Growtopia Wiki (15 Apr 2022)"
+  }
+ }
 }

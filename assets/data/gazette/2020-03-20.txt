@@ -1,16 +1,21 @@
 set_default_color|`o
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 20th: `5Spring Clash!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Galaxy Aura, Backpack Upgrade, Road to Glory Pack
-add_textbox|It may be April Fool's Day, but these updates are no joke! We've released a bunch of really cool quality-of-life updates for you this month! But first, let's start off with the Items of the Month `8Boastful Brawler Hair`` and `8Powerful Ponytail Hair``, plus the Subscriber's Item `8Chilled Smile Mask`` designed by XMenkel!|left|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Galaxy Aura, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
 add_spacer|small|
-add_textbox|We've also added `2support for notched Mobile Devices``, you can activate the option in the game settings!|left|
+add_textbox|The new season of `2Spring Clash`` starts today! All branches are available together with the new Legendary item, the `8Radiant Doom Staff!`` Ready your Anomalizing Bone Saw as we're starting the Spring Clash off with `2Surgery Stars! ``|left|
 add_spacer|small|
-add_textbox|And didn't we just say we have a bunch more surprises? Well, check out `5ThePsyborg's Dev Diary`` about these quality-of-life updates!|left|
+add_textbox|Also, we have announced the schedule for the whole Spring Clash season! Check it out:|left|
 add_spacer|small|
-add_textbox|hhttps://www.growtopiagame.com/forums/showthread.php?572573-April-Update-2020-Dev-Diary&p=4207981#post4207981|left|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?571453-Spring-Clash-Weekend-Event-Schedule&p=4201164#post4201164|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
 # Community buttons come here: Community Hub, https://www.youtube.com/watch?v=lSi9FJzCZ6A&t=2s
 add_quick_exit|

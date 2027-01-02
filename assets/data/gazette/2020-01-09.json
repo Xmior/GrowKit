@@ -5,7 +5,16 @@
   "rev": 167996,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "ThatCanadianNoob"
   ]
  },
- "year": "From the day it was added to the wiki, 9 January 2020"
+ "year": "From the day it was added to the wiki, 9 January 2020",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/1e52a70ba9.webp",
+   "from": "the Growtopia Wiki (9 Jan 2020)"
+  }
+ }
 }

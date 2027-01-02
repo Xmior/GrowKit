@@ -6,7 +6,16 @@
   "by": [
    "Vijuki",
    "Sorenesss"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 24 June 2022"
+ "year": "From the day it was added to the wiki, 24 June 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/d4e306368a.webp",
+   "from": "the Growtopia Wiki (24 Jun 2022)"
+  }
+ }
 }

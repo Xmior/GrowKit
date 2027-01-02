@@ -309,6 +309,7 @@
       g.credit && [g.ocr ? "Screenshots by" : "Found by", esc(g.credit)],
       g.ocr && ["Text", "Typed from pictures and checked by hand, so small differences are possible."],
       g.wiki && ["Thanks to", `${g.wiki.by.map((u) => `<a href="https://growtopia.fandom.com/wiki/Special:Contributions/${encodeURIComponent(u.replaceAll(" ", "_"))}" rel="noopener">${esc(u)}</a>`).join(", ")} for writing it down on the <a href="https://growtopia.fandom.com/wiki/Template:WPNews?oldid=${g.wiki.rev}" rel="noopener">Growtopia Wiki</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA</a>)`],
+      g.wiki?.pics && ["Pictures by", `${g.wiki.pics.map(esc).join(", ")}, who uploaded them to the Growtopia Wiki`],
       g.wiki && ["Wiki text", "Typed by the wiki's editors, so small differences from the game are possible."],
       g.day && ["Date", esc(g.day)],
       g.year && ["Year", esc(g.year)],

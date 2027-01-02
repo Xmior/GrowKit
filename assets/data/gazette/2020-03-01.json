@@ -7,6 +7,9 @@
    "Awesome187",
    "Vijuki",
    "NekoPillow"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
  "year": "From the day it was added to the wiki, 8 March 2020",
@@ -14,6 +17,14 @@
   "interface/large/news_banner.rttex": {
    "cache": "CDNContent50",
    "from": "cache CDNContent50 (1 day earlier)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/879d3ad166.webp",
+   "from": "the Growtopia Wiki (8 Mar 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/33dfa2057e.webp",
+   "from": "the Growtopia Wiki (8 Mar 2020)"
   }
  }
 }

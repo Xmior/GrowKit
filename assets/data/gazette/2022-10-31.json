@@ -5,7 +5,16 @@
   "rev": 231586,
   "by": [
    "Sorenesss"
+  ],
+  "pics": [
+   "Sorenesss"
   ]
  },
- "year": "From the day it was added to the wiki, 31 October 2022"
+ "year": "From the day it was added to the wiki, 31 October 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/d774de887a.webp",
+   "from": "the Growtopia Wiki (28 Oct 2022)"
+  }
+ }
 }

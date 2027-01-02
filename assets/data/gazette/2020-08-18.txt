@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wAugust 18th: `5Player Appreciation Week Day 2 - Let's patch it up!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Golem's Gift, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
 add_textbox|Today we're adding a cool new `2Personal Notepad`` where you can take notes anytime and anywhere for your important activities!|left|
 add_spacer|small|
 add_textbox|The `2Train-E`` does not give points during Clash events and we've made some balancing adjustments to the `2Pandemic``! Check out everything new!|left|

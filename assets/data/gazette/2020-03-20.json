@@ -2,10 +2,27 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "Spring Clash!",
  "wiki": {
-  "rev": 172028,
+  "rev": 171558,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 20 March 2020"
+ "year": "From the day it was added to the wiki, 20 March 2020",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/fa61ca95a5.webp",
+   "from": "the Growtopia Wiki (20 Mar 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/879d3ad166.webp",
+   "from": "the Growtopia Wiki (20 Mar 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/33dfa2057e.webp",
+   "from": "the Growtopia Wiki (20 Mar 2020)"
+  }
+ }
 }

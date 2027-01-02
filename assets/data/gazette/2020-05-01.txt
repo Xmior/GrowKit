@@ -1,15 +1,24 @@
 set_default_color|`o
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMay 1st: `5May Update!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Galactic Goodies
-add_textbox|The new `8Item of the Month`` and the `8Subscriber Item`` designed by Armourfnafs are also out now! Go check them out!|left|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Doomsday Warhammer, Pinata Value Pack, GrowShow TV
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
 add_spacer|small|
-add_textbox|Also, we released a new and exciting update for Startopia! Check out the details in our joint announcement with ThePsyborg's Dev Diary here:|left|
+add_textbox|It's `2Cinco De Mayo`` again! Enjoy a bunch of cool new items, chow down on fresh tacos, and try catching the ever-so-fast `8Ultra Pinata`` to get a `8Block De Mayo`` and receive more rewards!|left|
 add_spacer|small|
-add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?580502-June-Update-Dev-Diary-Startopia-2-0&goto=newpost|Would you like to open this in the forums?|
+add_textbox|The new `8Item of the Month`` and the `8Subscriber Item`` designed by Bojoing are also out now! Go check them out!|left|
+add_spacer|small|
+add_textbox|Also, a new feature has come your way! You can now watch ads and get rewards by purchasing a `8GrowShow Ads TV``! Note that this item can only be obtained and accessed using your mobile device. Get it now!}|left|
+add_spacer|small|
+add_textbox|Another quality-of-life update - new player's experience and Start Worlds have been revamped! Check out the details in our joint announcement with `5ThePsyborg's Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?576417-May-Update-2020-Dev-Diary|Would you like to open this in the forums?|
 add_layout_spacer|3imageslayout|
 add_layout_spacer|3imageslayout|
 # Community buttons come here: Community Hub, https://www.youtube.com/watch?v=uT0-5eEJjnc&list=UUNFTBaDHB4_Y8eFa8YssSMQ

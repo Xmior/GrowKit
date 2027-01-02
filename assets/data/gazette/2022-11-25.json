@@ -5,7 +5,16 @@
   "rev": 232412,
   "by": [
    "Sorenesss"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 25 November 2022"
+ "year": "From the day it was added to the wiki, 25 November 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/172bb5a223.webp",
+   "from": "the Growtopia Wiki (25 Nov 2022)"
+  }
+ }
 }

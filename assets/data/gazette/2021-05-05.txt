@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMay 5th: `5Cinco De Mayo Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Plasma Heart, Pinata Value Pack, Store Packs#Gem Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Plasma Heart, Pinata Value Pack, Store Packs#Gem Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|`2Cinco de Mayo`` means more pinatas to smash, colorful costumes to flaunt, and vibrant mariachi music to dance to! Join the fun fiesta and get your hands on the brand-new `8Lava Pinata`` where you could find the rare `8Volcanic Cape``. Enjoy the event, amigos!|left|
 add_spacer|small|
 add_textbox|Find more details in our joint announcement with Morse's Dev Diary here:|left|

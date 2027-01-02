@@ -182,7 +182,9 @@ const DialogRender = (() => {
     for (let i = 0; i < text.length;) {
       const c = text.charCodeAt(i);
       const extra = c > 0xff ? 0 : (c & 0xe0) === 0xc0 ? 1 : (c & 0xf0) === 0xe0 ? 2 : (c & 0xf8) === 0xf0 ? 3 : 0;
-      if (extra && i + extra < text.length) {
+      let joined = extra && i + extra < text.length;
+      for (let k = 1; joined && k <= extra; k++) joined = (text.charCodeAt(i + k) & 0xffc0) === 0x80; // not for a lone ö
+      if (joined) {
         let code = c & (0x3f >> extra);
         for (let k = 1; k <= extra; k++) code = (code << 6) | (text.charCodeAt(i + k) & 0x3f);
         out.push(code);

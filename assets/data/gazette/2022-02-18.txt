@@ -3,7 +3,11 @@ add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
 add_textbox|`wFebruary 18th: `5Valentine's Week Ends!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Royal Grow Pass, Gems#Gem_Abundance, Gems#Gem_Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems#Gem_Abundance, Gems#Gem_Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|All good things must come to an end, we hope you all had a lovely time during this year's `2Valentine's Week``! But don't worry, we have some more fun stuff in store for you around the corner, so stay tuned!|left|
 add_spacer|small|
 add_textbox|Glide and smash the glass ceiling with this February's Grow Pass Item of the Season, `2Shattered Wings`` and its royal version, `2Royal Shattered Wings``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Baby Seal Hat``, chosen by MagiMeee!|left|

@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wAugust 17th: `5Player Appreciation Week Day 1 - AWWpdate!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Golem's Gift, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
 add_textbox|Ah, PAW! A week of festivities, items, and features suggested by you, our awesome players. Every day will bring something new to the game, so keep coming back for more fun!|left|
 add_spacer|small|
 add_textbox|For today, we've started the celebration with a new `2Axolotl item set`` and re-balancing for the `2Ring Master Quest``, plus we've `2tweaked the Growtopia theme`` and lowered the volume down a bit! Also, you can now easily keep track of your locked worlds with the new `2My Worlds`` feature! Woohoo!|left|

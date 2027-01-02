@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wFebruary 4th: `5Lunar New Year Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Packs, Oriental Spice Spray
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Packs, Oriental Spice Spray
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Let's welcome the `2Year of the Ox`` with a lot of new items! This year, we have the all new `8Zodiac Animals`` that will feature 8 animals based on the Zodiacs for the last 8 years that Growtopia has been with us! And don't forget to purchase `8Oriental Spice Spray`` to increase the count to unlock `8Zodiac Animals!`` Be sure to check them out from the store!|left|
 add_spacer|small|
 add_textbox|And don't forget this year's limited Dragon item, the `8Draconic Soul Aura!`` It's now here to give you a menacing, fiery look!|left|

@@ -5,7 +5,16 @@
   "rev": 167847,
   "by": [
    "Librarian Bird"
+  ],
+  "pics": [
+   "Librarian Bird"
   ]
  },
- "year": "From the day it was added to the wiki, 3 January 2020"
+ "year": "From the day it was added to the wiki, 3 January 2020",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/c71f4fd024.webp",
+   "from": "the Growtopia Wiki (2 Jan 2020)"
+  }
+ }
 }

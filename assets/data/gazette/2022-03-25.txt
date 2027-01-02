@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 25th: `5Equinox Weekend!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Equinox Scarf, Equinox Box, Gems#Gem_Abundance
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Equinox Scarf, Equinox Box, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Feel the power of all four seasons muffled together in the new `2Equinox Scarf``! Also, switch up the colors and mix it up with some new seasonal clothing items straight from the `2Equinox Box``. Head to the store and check them out right now, as they will only be available from the `225th to 27th of March``!|left|
 add_spacer|small|
 add_textbox|Note that to avoid refund fraud, the Equinox Scarf has been made untradeable until the 28th of July, 2022.|left|

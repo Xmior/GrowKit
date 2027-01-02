@@ -6,7 +6,16 @@
   "by": [
    "Sorenesss",
    "Vijuki"
+  ],
+  "pics": [
+   "Sorenesss"
   ]
  },
- "year": "From the day it was added to the wiki, 21 October 2022"
+ "year": "From the day it was added to the wiki, 21 October 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/21d620abc0.webp",
+   "from": "the Growtopia Wiki (21 Oct 2022)"
+  }
+ }
 }

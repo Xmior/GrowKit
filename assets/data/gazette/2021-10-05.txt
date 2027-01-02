@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wOctober 5th: `5October Update - Grow Pass!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Grow Pass, Voucher Dayz, Gems#In-App_Purchases
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow Pass, Voucher Dayz, Gems#In-App_Purchases
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|October is filled with changes and surprises! Introducing the `2Grow Pass`` and the `2Royal Grow Pass``, granting you rewards when you complete tasks. With the Royal Grow Pass you can claim the new Item of the Season `2Clam Cruiser``, and it's royal version, `2Royal Clam Cruiser`` along with xArskax's Subscriber Item, the `2Purple Scarf``. Please make sure to read Morse's Dev Diary to find out more! YOU can also find more details regarding the update through our FAQ and in our joint announcement here:|left|
 add_spacer|small|
 add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7077985-october-2021-update|Would you like to open this in the forums?|

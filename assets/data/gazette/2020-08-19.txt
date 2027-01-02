@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wAugust 19th: `5Player Appreciation Week Day 3 - Friendship Ahoy!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Tactical Stealth Espionage Device, Really Dangerous Pet Llama, Growboy
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Tactical Stealth Espionage Device, Really Dangerous Pet Llama, Growboy
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Today we bring you updates on your `2Friends List``! You can now choose a status, mass edit friends list, and in case you need some time alone, you now also have the option to mute your friends, hoho!|left|
 add_spacer|small|
 add_textbox|We've also created a `2Guild Inbox`` so you can keep your guild mates updated properly! Oh and what is this? `2New Growtoken items``!|left|

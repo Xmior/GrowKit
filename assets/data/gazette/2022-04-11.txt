@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wApril 11th: `5April Update - Grow Pass!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Royal Grow Pass, Gems#Gem_Abundance, Gems#Gem_Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems#Gem_Abundance, Gems#Gem_Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Shine bright and drown out all the brightest stars with April's Grow Pass Item of the Season, `2Crescent Charm`` and its royal version, `2Royal Crescent Charm``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Yokai Mask``, chosen by SpicyCheetos!|left|
 add_spacer|small|
 add_textbox|Please make sure to read our announcement to find out more!|left|

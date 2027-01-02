@@ -6,7 +6,16 @@
   "by": [
    "Atheroma",
    "Vijuki"
+  ],
+  "pics": [
+   "Atheroma"
   ]
  },
- "year": "From the day it was added to the wiki, 9 December 2024"
+ "year": "From the day it was added to the wiki, 9 December 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/7a5f3a4ea1.webp",
+   "from": "the Growtopia Wiki (9 Dec 2024)"
+  }
+ }
 }

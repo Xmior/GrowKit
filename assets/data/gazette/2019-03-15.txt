@@ -1,7 +1,8 @@
 set_default_color|`o
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the wiki had it as "3-15-19newbanner.png"
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 15th: `5St. Patrick's Week!``|left|
 add_spacer|small|
 add_textbox|Dear Growtopians,|left|

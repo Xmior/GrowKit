@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wFebruary 13th: `5Valentine's Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Valentine's Goodies, Well of Love
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Perilous Pirate Ship, Valentine's Goodies, Well of Love
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Our Lunar New Year celebration has ended and Valentine's Week has begun! Celebrate this romantic week with the new `8Well of Love`` where you can stack up your `8Golden Booty Chest`` and receive a new consumable that will double your chance of getting `8Golden Heart Crystals``!|left|
 add_spacer|small|
 add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary`` here:|left|

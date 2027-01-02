@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wDecember 11th: `5December Update - Winterfest Calendar``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Winterfest Calendar - 2021, Gems#Gem_Abundance, Gems#Gem_Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Winterfest Calendar - 2021, Gems#Gem_Abundance, Gems#Gem_Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|The season of gift giving is finally here which could only mean one thing, the `2Winterfest Calendar`` has returned and will bless everyone with gifts for the holidays! Grab yourself one or maybe more to start receiving amazing icy gifts! Find out more by reading Morse's Dev Diary!|left|
 add_spacer|small|
 add_textbox|Find out more by reading Morse's Dev Diary!|left|

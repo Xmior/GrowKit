@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wJune 18th: `5PVP Card Battle!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Pegasus Wings, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Pegasus Wings, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
 add_textbox|Ready to fight your foes?! We've just released the new `2PVP Card Battle!`` Get your cards ready to compete and earn gems for beating other players!|left|
 add_spacer|small|
 add_textbox|Find more details in our joint announcement with ThePsyborg's Dev Diary|left|

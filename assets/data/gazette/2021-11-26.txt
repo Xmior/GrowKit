@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wNovember 26th: `5Black Friday!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Store Packs#Gem Abundance, Store Packs#Gem Bounty, Monochrome Blast
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Store Packs#Gem Abundance, Store Packs#Gem Bounty, Monochrome Blast
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Buckle up because the `2Black Friday Sale`` is finally here. Bundled with every purchase of "Gem Abundance", "Gem Bounty", "It's Rainin' Gems", "Gems Fountain", and "Chest o' Gems" will be the `2Black Friday Black Boxes``! In addition, `2Cashback Coupons`` will also be making a return this year! Not just that! Say hi to the new `2Black Friday Black Box Xtreme``! And enjoy the double gems drop while smashing blocks for 48 hours! Please make sure to read `2Morse's Dev Diary`` to find out more!|left|
 add_spacer|small|
 add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7096157-black-friday-2021|Would you like to open this in the forums?|

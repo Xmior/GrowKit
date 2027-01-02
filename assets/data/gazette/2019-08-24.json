@@ -5,7 +5,16 @@
   "rev": 163043,
   "by": [
    "HealLV"
+  ],
+  "pics": [
+   "HealLV"
   ]
  },
- "year": "From the day it was added to the wiki, 24 August 2019"
+ "year": "From the day it was added to the wiki, 24 August 2019",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/301028a3af.webp",
+   "from": "the Growtopia Wiki (24 Aug 2019)"
+  }
+ }
 }

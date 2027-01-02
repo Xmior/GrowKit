@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wAugust 24th: `5Player Appreciation Week Day 2 - IT'S (NOT) A FRIENDLY WORLD``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Crystal Crown, Store Packs#Gem Bounty, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Crystal Crown, Store Packs#Gem Bounty, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Today, we have the completely revamped `2World Select Screen``, allowing you to filter and view worlds in a different way. We've also added some commands like `2/unfriend`` (temporarily disabled for a fix) and `2/favrm`` for you to use when you are ready to move on from unfavorable things.|left|
 add_spacer|small|
 add_textbox|Lastly, there's a 30% off on this special Voucher Dayz store event!|left|

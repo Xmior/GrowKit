@@ -5,10 +5,14 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wAugust 26th: `5Player Appreciation Week Day 4 - MA LADIES AND GENTLEMEN, IT'S SURGERY TIME!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Zodiac Ring, Zodiac Wings, Growtoken Store
-add_textbox|It's finally the weekend, but we're not resting yet. `2Locke`` is in town for some awesome wares like the `2Growmoji Chest``, an `2exclusive cosmetic item``, `2untradeable Locke Megaphones``, and items previously available in the Gem Store, which by the way is having a `2storewide sale for today!`` Don't miss your chance!|left|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Zodiac Ring, Zodiac Wings, Growtoken Store
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
 add_spacer|small|
-add_textbox|Make sure to read Morse's daily Dev Diary for more details!|left|
+add_textbox|Grab your scalpels and prepare to stitch up some wounds with the tweaked versions of `2Doctor's Duel`` and `2Malady Mash`` Daily Challenges! Not your thing? Try `2/grumpy`` and `2/shy``.|left|
+add_spacer|small|
+add_textbox|Lastly, if you are into star signs, do check out the magical, `2Zodiac Ring``, available until PAW 2021 is over! Not just that, the `2Zodiac Wings`` is also now back in the store. Make sure to read Morse's daily Dev Diary for more details!|left|
 add_spacer|small|
 add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7063472-player-appreciation-week-2021-update#post7063484|Would you like to open this in the forums?|
 add_layout_spacer|3imageslayout|

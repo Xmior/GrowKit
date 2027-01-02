@@ -5,7 +5,16 @@
   "rev": 162777,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "LegenSceptil"
   ]
  },
- "year": "From the day it was added to the wiki, 21 August 2019"
+ "year": "From the day it was added to the wiki, 21 August 2019",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/0fd185b8e0.webp",
+   "from": "the Growtopia Wiki (21 Aug 2019)"
+  }
+ }
 }

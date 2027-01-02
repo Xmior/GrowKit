@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wJune 4th: `5Super Pineapple Party!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Super Pineapple Party Crate
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Super Pineapple Party Crate
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|`2Super Pineapple Party`` has officially begun! Splice the unsplicable, gather your pineapples, and let's get juicy! Can't eat more? Don't worry, that's what friends are for! And oh, throughout the Pineapple Party Week, all Pineapple Trees will grow roots on fertile soil!|left|
 add_spacer|small|
 add_textbox|Oh, and one more thing. Don't be surprised if your title is missing... because it's not! We've just released a new `2Title Option``, which will allow you to enable and disable the titles you have unlocked! You just need to wrench yourself to see this new option!|left|

@@ -2,10 +2,31 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "UbiWeek 2022 - Prince of Persia!",
  "wiki": {
-  "rev": 214806,
+  "rev": 214759,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 28 January 2022"
+ "year": "From the day it was added to the wiki, 28 January 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/4cafb119ca.webp",
+   "from": "the Growtopia Wiki (28 Jan 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/f0405df7a8.webp",
+   "from": "the Growtopia Wiki (28 Jan 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/b423332c68.webp",
+   "from": "the Growtopia Wiki (28 Jan 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/723ff60af6.webp",
+   "from": "the Growtopia Wiki (28 Jan 2022)"
+  }
+ }
 }

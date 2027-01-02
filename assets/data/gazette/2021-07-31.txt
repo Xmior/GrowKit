@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJuly 31st: `5Voucher Dayz!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz, Store Packs#Gem Bounty, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz, Store Packs#Gem Bounty, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Customize your world with different patterns and vibrant colors. Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Available from the 30th of July to the 1st of August. Enjoy!|left|
 add_spacer|small|
 add_textbox|Find out more details in our announcement below:|left|

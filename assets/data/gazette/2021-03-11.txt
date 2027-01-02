@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 11th: `5St. Patrick's Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Grow Air Balloon, St. Patrick's Pack, Hooves of Cernunnos
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow Air Balloon, St. Patrick's Pack, Hooves of Cernunnos
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|It's time to wear green, dance on merry jigs, and spread some cheer as we celebrate `2St. Patrick's Day`` in Growtopia!|left|
 add_spacer|small|
 add_textbox|Find more details in our joint announcement with Morse's `2Dev Diary`` here:|left|

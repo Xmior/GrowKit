@@ -5,8 +5,17 @@
   "rev": 162688,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "LegenSceptil"
   ]
  },
  "year": "From the day it was added to the wiki, 19 August 2019",
- "day": "The wiki still had the date of the Gazette before it, August 1st; this is the day it was added there"
+ "day": "The wiki still had the date of the Gazette before it, August 1st; this is the day it was added there",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/3485f64543.webp",
+   "from": "the Growtopia Wiki (19 Aug 2019)"
+  }
+ }
 }

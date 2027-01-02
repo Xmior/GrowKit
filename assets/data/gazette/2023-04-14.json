@@ -5,7 +5,16 @@
   "rev": 236102,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 16 April 2023"
+ "year": "From the day it was added to the wiki, 16 April 2023",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/0b9e1cd1ab.webp",
+   "from": "the Growtopia Wiki (16 Apr 2023)"
+  }
+ }
 }

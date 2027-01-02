@@ -1,7 +1,8 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJanuary 2nd: `5January Update Notice``|left|
 add_spacer|small|
 # The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season/2022, Gems, Gems
@@ -9,15 +10,9 @@ add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_bt
 add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
 add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
 add_spacer|small|
-add_textbox|Start the year strong and release your phenomenal power with January's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_textbox|Unfortunately, the January Item of the Season will take a little longer than expected to arrive due to circumstances out of our control. For more details, see our official announcement here:|left|
 add_spacer|small|
-add_label_with_icon|small|Item of the Season: `2Scarf of Chains``|left|24|
-add_label_with_icon|small|Royal Item of the Season: `2Royal Scarf of Chains``|left|24|
-add_label_with_icon|small|Subscriber Item: `8Worn Obsidian Pickaxe`` chosen by Vismo|left|24|
-add_spacer|small|
-add_textbox|please make sure to check our announcement to find out more!|left|
-add_spacer|small|
-add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7165227-january-2023-update|Would you like to open this in the forums?|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7168846-january-iots-delayed-until-further-notice|Would you like to open this in the forums?|
 add_layout_spacer|3imageslayout|
 add_layout_spacer|3imageslayout|
 add_spacer|small|

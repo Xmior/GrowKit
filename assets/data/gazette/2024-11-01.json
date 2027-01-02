@@ -5,7 +5,16 @@
   "rev": 246745,
   "by": [
    "Atheroma"
+  ],
+  "pics": [
+   "Atheroma"
   ]
  },
- "year": "From the day it was added to the wiki, 5 November 2024"
+ "year": "From the day it was added to the wiki, 5 November 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/3a2e1972e0.webp",
+   "from": "the Growtopia Wiki (5 Nov 2024)"
+  }
+ }
 }

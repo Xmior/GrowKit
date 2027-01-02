@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wOctober 11th: `5Wonder Week - Lucid Wings!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Lucid Wings, Royal Grow Pass, Gems#In-App_Purchases
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Lucid Wings, Royal Grow Pass, Gems#In-App_Purchases
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Get ready for a wonderful and exciting week ahead with `2Wonder Week``! Between October 11th and 17th, we will release a brand new cosmetic item in the game, which can be bought in the store and will also be available by participating in different game activities!|left|
 add_spacer|small|
 add_textbox|It's take-off time! Today we're releasing the `2Lucid Wings``! Perfect for those who dream of flying high and reaching for the sky. These wings leave a trail of magical dust that signifies a lucid dream and expand once you jump! Is that all true or are you in a dream?|left|

@@ -5,6 +5,9 @@
   "rev": 183967,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
  "year": "From the day it was added to the wiki, 17 August 2020",
@@ -12,6 +15,14 @@
   "interface/large/news_banner.rttex": {
    "cache": "CDNContent78",
    "from": "cache CDNContent78 (same day)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/c635f76d58.webp",
+   "from": "the Growtopia Wiki (17 Aug 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/33dfa2057e.webp",
+   "from": "the Growtopia Wiki (17 Aug 2020)"
   }
  }
 }

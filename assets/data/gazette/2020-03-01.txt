@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wMarch 1st: `5March Update!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Road to Glory Pack, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Road to Glory Pack, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
 add_textbox|We already kick-started March with an awesome update that improved your (messy) inventory! Now, we're also making your shopping easier with another quality-of-life update to the `2Shop!`` Also, the new item of the month and a neat-o Subscriber Item designed by Kulchvyach are also out now! Go check them out!|left|
 add_spacer|small|
 add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?570110-March-Update|Would you like to open this in the forums?|

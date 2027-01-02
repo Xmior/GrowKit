@@ -2,10 +2,31 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "Halloween Week!",
  "wiki": {
-  "rev": 190312,
+  "rev": 189890,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 23 October 2020"
+ "year": "From the day it was added to the wiki, 23 October 2020",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/0a4e279384.webp",
+   "from": "the Growtopia Wiki (23 Oct 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/65db100494.webp",
+   "from": "the Growtopia Wiki (23 Oct 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/72278a8256.webp",
+   "from": "the Growtopia Wiki (23 Oct 2020)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/5dc633be8e.webp",
+   "from": "the Growtopia Wiki (23 Oct 2020)"
+  }
+ }
 }

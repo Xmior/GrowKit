@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wDecember 17th: `5Winterfest!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Mystic Snow Fox, Winterfest Calendar - 2020, Store_Packs#Gem_Packs
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Mystic Snow Fox, Winterfest Calendar - 2020, Store_Packs#Gem_Packs
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|The happiest time for everyone is here! Well, except for Growch - he's not very fond of it...yet! Help us bring him the holiday cheer, and he might share his gift ideas to us! And make sure to find them before `2Winterfest`` ends!|left|
 add_spacer|small|
 add_textbox|This year, we have the brand-new `8Royal Winter Seals`` branch filled with awesome items and a super special new aura to aim towards! You can choose which branch you want to add your seals to, so it's totally up to you which cool items you aim for!|left|

@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wFebruary 24th: `5Premium Subscription Gem Increase!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Bounty, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Bounty, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Great news for `2365-Day and 30-Day premium subscribers!`` Sparkle up your life as we are increasing the `2free daily gems to 4,000!`` Definitely more value for the same price so don't forget to play every day and claim your reward!|left|
 add_spacer|small|
 add_textbox|And the `2Growtopia Survey for the February Updates`` is still open! Complete the survey on your mobile device to let us know what you think!|left|

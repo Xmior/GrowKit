@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wNovember 14th: `5The Aliens Have Landed``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Alien Scanners, Store_Packs#Gem_Abundance, Store_Packs#Gem_Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Alien Scanners, Store_Packs#Gem_Abundance, Store_Packs#Gem_Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|After travelling through hyperspace, some Curious Space Critters finally arrived for a short visit to `2Growtopia``! Equip yourself with the `2Alien Scanner`` when harvesting trees and look out for `2Alien Landing Pods`` hidden in the lush forests of Growtopia.|left|
 add_spacer|small|
 add_textbox|You never know what you might find! Will it be a piece from the lost Growtopian City? Or, something from an unknown Alien Civilization?|left|

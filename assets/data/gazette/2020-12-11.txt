@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wDecember 11th: `5Brr-lloon Warz!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Mystic Snow Fox, Balloon Warz Pack, Ultra Balloon Warz Fight Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Mystic Snow Fox, Balloon Warz Pack, Ultra Balloon Warz Fight Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Winter is here and we're kicking off this holiday season with the splash of the frostiest warz of all! Ready your balloons for another freezing year of the fun `2Brr-lloonWarz``! Find more details in our joint announcement with `2ThePsyborg's Dev Diary`` here:|left|
 add_spacer|small|
 add_textbox|And don't forget, the new Item of the Month `8Mystic Snow Fox`` and NabsPlays' Subscriber Item `8Dungarees`` are out now as well! Go check them out! Find more details in our joint announcement with ThePsyborg's Dev Diary here:|left|

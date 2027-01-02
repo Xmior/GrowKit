@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJanuary 30th: `5UbiWeek 2022 - Rabbids!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Riding Rabbid, Royal Grow Pass, Gems#Gem_Abundance
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Riding Rabbid, Royal Grow Pass, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Get ready for an exciting week ahead with `2UbiWeek 2022``! Between January 24th and 30th, Growtopia will become the home to some of your favorite Ubisoft characters and elements that are from other universes! So, make sure that you give them a proper welcome!|left|
 add_spacer|small|
 add_textbox|It's been an awesome week so far but we're not done yet! For today, let's all welcome the crazy world of `2Rabbids`` to Growtopia! Introducing the `2Riding Rabbid``, one of the most curious creatures you'll ever meet in the game! Make sure to make a space for them on your back, because they'll be guiding you through your wildest adventures while protecting you!|left|

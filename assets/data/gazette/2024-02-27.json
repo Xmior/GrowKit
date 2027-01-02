@@ -5,7 +5,16 @@
   "rev": 241075,
   "by": [
    "Nesqwik"
+  ],
+  "pics": [
+   "Nesqwik"
   ]
  },
- "year": "From the day it was added to the wiki, 27 February 2024"
+ "year": "From the day it was added to the wiki, 27 February 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/7e2a6d4d94.webp",
+   "from": "the Growtopia Wiki (27 Feb 2024)"
+  }
+ }
 }

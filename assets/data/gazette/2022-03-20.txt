@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 20th: `5Spring Sale & Voucher Dayz!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz, Royal Grow Pass, Gems#Gem_Abundance
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz, Royal Grow Pass, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|St. Patrick's Week might be over, but we are not done yet! To celebrate the beginning of a new season, we're bringing you the `2Spring Sale``! Discounts available when purchasing a wide array of items with Gems and Vouchers! So, hurry up as the sale only lasts for 24 hours! Happy Sunday!|left|
 add_spacer|small|
 add_textbox|Make sure to read Morse's Dev Diary for more details!|left|

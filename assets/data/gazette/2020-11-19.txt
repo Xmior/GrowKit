@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wNovember 19th: `5Thanksgiving Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Celestial Dragon Charm, Turkey Hunting Pack, Weather Machine - Celebrity Hills
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Celestial Dragon Charm, Turkey Hunting Pack, Weather Machine - Celebrity Hills
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Gobble up Growtopians, Thanksgiving has returned! Celebrate this turkeytastic season with a gorgeous roast! Before you can do that, make sure to catch Turkeys across your worlds!|left|
 add_spacer|small|
 add_textbox|We promise you, this year's new Thanksgiving item sucks a lot! Introducing the `8Turkey Sucker``! As the name implies, it allows you to capture Turkeys in a breeze. But be aware, it may break with a chance to receive the new `8Organic Turkey`` granting you the chance to obtain exclusive new items!|left|

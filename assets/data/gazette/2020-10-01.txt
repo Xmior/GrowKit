@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wOctober 1st: `5Wing Week: Neon Wings!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Haunted Jack O' Lantern, Neon Wings, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Haunted Jack O' Lantern, Neon Wings, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Spread your wings and welcome the new annual event, `2Wing Week`` is here! Between October 1st and 7th, we will release 1 specific brand new wing in the game each day, obtainable in the store and available by competing in game activities!|left|
 add_spacer|small|
 add_textbox|Today we're releasing the `2Neon Wings``! Find more details in our joint announcement with ThePsyborg's `2Dev Diary`` here:|left|

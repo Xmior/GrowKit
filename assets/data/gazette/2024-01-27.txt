@@ -1,7 +1,8 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJanuary 27th: `5Anniversary Week Celebration!``|left|
 add_spacer|small|
 # The pictures' numbers are the wiki's. Its buttons led to its pages on: Mega Party Pack, Weather Machine - Crack in Reality, Gems

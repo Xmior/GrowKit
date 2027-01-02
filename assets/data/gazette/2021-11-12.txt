@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wNovember 12th: `5Voucher Dayz!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz/2021, Store_Packs#Gem_Abundance, Store_Packs#Gem_Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz/2021, Store_Packs#Gem_Abundance, Store_Packs#Gem_Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|It's Bow-vember! Get with the Glitch! A `2Digital Bow`` for the digital age is available from the 12th to the 14th of November! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items during those days. Enjoy!|left|
 add_spacer|small|
 add_textbox|Prepare your anomalizers and running shoes, because the `2Winter Clash`` has returned. The race to the top begins right NOW!|left|

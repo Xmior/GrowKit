@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wApril 1st: `5Easter Week & April Update!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Grow X Rocket Wings, Golden Egg Carton, Egg Rescue Ticket
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow X Rocket Wings, Golden Egg Carton, Egg Rescue Ticket
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Who's eggs-cited for `2Easter Week?`` This 2021, start hunting as millions of eggs have been hidden all over Growtopia. Collect some Magic Eggs to grow your Bunny Eggs, and unlock the `8Golden Egg Carton`` via the store! Enter `2EGGRESCUE`` using an Egg Rescue Ticket and bring the Eggs to the Baskets to win awesome prizes! We've also got an eggs-clusive `2Easter Marvelous Mission`` so enjoy this egg-ceptional week and hop away!|left|
 add_spacer|small|
 add_textbox|Find more details in our joint announcement with Morse's Dev Diary here:|left|

@@ -1,7 +1,8 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the wiki had it as "WonderWeek2023Day1.png"
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wOctober 9th: `5Wonder Week: Cosmic Force!``|left|
 add_spacer|small|
 # Picture buttons come here. The wiki's led to its pages on: Cosmic Force, Gems, Wonder Provider

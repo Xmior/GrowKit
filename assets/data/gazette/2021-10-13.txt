@@ -1,13 +1,18 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wOctober 13th: `5Wonder Week: Neon Party Cape!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Robot Lord Cape, Royal Grow Pass, Gems#In-App_Purchases
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Neon Party Cape, Royal Grow Pass, Gems#In-App_Purchases
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Get ready for a wonderful and exciting week ahead with `2Wonder Week``! Between October 11th and 17th, we will release a brand new cosmetic item in the game, which can be bought in the store and will also be available by participating in different game activities!|left|
 add_spacer|small|
-add_textbox|Day 4 has come to the fore! Can you handle the power of the `2Robot Lord Cape``? This cape really packs a punch! The release of power on punch is so immense the cape struggles to contain the new-found strength that you wield!|left|
+add_textbox|It's day 3 already! Get ready to join the party with the most techno-fabulous `2Neon Party Cape``! Glide through your worlds with neon prowess as the energy from the cape fills your body! The double jump is certainly on target, that's for sure!|left|
 add_spacer|small|
 add_textbox|Please make sure to read Morse's Dev Diary to find out more!|left|
 add_spacer|small|

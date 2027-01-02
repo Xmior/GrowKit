@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJuly 1st: `5Item of the Month!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Soul Scythe, Store Packs#Gem Bounty, Road to Glory Pack
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Soul Scythe, Store Packs#Gem Bounty, Road to Glory Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|We bid goodbye to our friends who fly, as we dive deep into the abyss for `2July's Item of the Month`` that you don't want to miss, the `8Soul Scythe``. Aside from that, get hold of the `8Brass Staff``, this month's `2Subscriber Item`` by erwinher, out now!|left|
 add_spacer|small|
 add_textbox|Find more details in our announcement here:|left|

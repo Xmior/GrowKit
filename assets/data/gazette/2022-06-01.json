@@ -2,10 +2,19 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "June Update - Grow Pass!",
  "wiki": {
-  "rev": 223375,
+  "rev": 222796,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 1 June 2022"
+ "year": "From the day it was added to the wiki, 1 June 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/9ba77802e7.webp",
+   "from": "the Growtopia Wiki (1 Jun 2022)"
+  }
+ }
 }

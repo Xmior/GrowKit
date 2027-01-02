@@ -1,10 +1,15 @@
 set_default_color|`o
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wApril 9th: `5Easter Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Item Of The Month, Easter Basket, Egg Rescue Ticket
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Month, Easter Basket, Egg Rescue Ticket
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|It's `2Easter`` in Growtopia! In addition to the unique items and random events millions of eggs have been hidden all over Growtopia for you to find!|left|
 add_spacer|small|
 add_textbox|Join the hunt and collect eggs in `2EGGRESCUE`` by consuming an Egg Rescue Ticket. Bring them to the Egg Baskets to win prizes!|left|

@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJune 28th: `5Pegasus Persuit!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Pure Being of Light and Shadow, Pegasus Lance, Store Packs#Gem Bounty
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Pure Being of Light and Shadow, Pegasus Lance, Store Packs#Gem Bounty
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Spread your wings and soar high up in the clouds during this `2Pegasus Pursuit`` event! Hold on to your dreams and search for `8Pegasus Chests`` available from `2Startopia``, `2Surgery``, and `2Fishing``.|left|
 add_spacer|small|
 add_textbox|Know more about this event by reading the `2Dev Diary`` below:|left|

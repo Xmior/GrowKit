@@ -2,10 +2,19 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "Player Appreciation Week Day 6 - A Noteworthy Day!!",
  "wiki": {
-  "rev": 238490,
+  "rev": 238284,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 2 September 2023"
+ "year": "From the day it was added to the wiki, 2 September 2023",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/9229aaf57a.webp",
+   "from": "the Growtopia Wiki (2 Sep 2023)"
+  }
+ }
 }

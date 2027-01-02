@@ -5,7 +5,29 @@
   "rev": 215861,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot",
+   "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 11 February 2022"
+ "year": "From the day it was added to the wiki, 11 February 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/2f12910e23.webp",
+   "from": "the Growtopia Wiki (11 Feb 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/a38928affb.webp",
+   "from": "the Growtopia Wiki (12 Feb 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/23fe0e12ba.webp",
+   "from": "the Growtopia Wiki (12 Feb 2022)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/33edda94e3.webp",
+   "from": "the Growtopia Wiki (12 Feb 2022)"
+  }
+ }
 }

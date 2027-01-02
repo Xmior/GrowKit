@@ -1,13 +1,18 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wJanuary 25th: `5UbiWeek 2022 - Assassin's Creed!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Wings of Daidalos, Gems#Gem_Abundance, Royal Grow Pass
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Ezio, Gems#Gem_Abundance, Royal Grow Pass
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Get ready for an exciting week ahead with `2UbiWeek 2022``! Between January 24th and 30th, Growtopia will become the home to some of your favorite Ubisoft characters and elements that are from other universes! So, make sure that you give them a proper welcome!|left|
 add_spacer|small|
-add_textbox|It's Day 3 or should we say Day-dalos 3? Today we welcome another universe to Growtopia and it is the magical `2Immortals Fenyx Rising``! Experience the `2Wings of Daidalos`` and reach new heights! This sparkling wing captures the elegant movement and grace from `2Immortals Fenyx Rising`` in classic Growtopia style!|left|
+add_textbox|It's `2UbiWeek Day 2`` so without further ado, let's welcome our next Ubisoft universe! This one needs no introduction, experience `2Ezio`` in Growtopia in all its essence! Transform to the legendary assassin himself and take a lea of faith from the tallest of roof tops!|left|
 add_spacer|small|
 add_textbox|Make sure to read our joint announcement and Morse's Dev Diary below for more details!|left|
 add_spacer|small|

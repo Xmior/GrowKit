@@ -5,7 +5,16 @@
   "rev": 150741,
   "by": [
    "Awesome187"
+  ],
+  "pics": [
+   "Icyles"
   ]
  },
- "year": "From the day it was added to the wiki, 20 April 2019"
+ "year": "From the day it was added to the wiki, 20 April 2019",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/14d8233c3e.webp",
+   "from": "the Growtopia Wiki (6 Apr 2018)"
+  }
+ }
 }

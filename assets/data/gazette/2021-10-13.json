@@ -2,10 +2,32 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "Wonder Week: Neon Party Cape!",
  "wiki": {
-  "rev": 208453,
+  "rev": 208404,
   "by": [
    "Vijuki"
+  ],
+  "pics": [
+   "Vijuki",
+   "Bambam Bot"
   ]
  },
- "year": "From the day it was added to the wiki, 13 October 2021"
+ "year": "From the day it was added to the wiki, 13 October 2021",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/540a46be34.webp",
+   "from": "the Growtopia Wiki (13 Oct 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/3f5d269297.webp",
+   "from": "the Growtopia Wiki (13 Oct 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/f133196a4b.webp",
+   "from": "the Growtopia Wiki (11 Oct 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/33dfa2057e.webp",
+   "from": "the Growtopia Wiki (4 Oct 2021)"
+  }
+ }
 }

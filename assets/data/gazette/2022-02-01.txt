@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wFebruary 1st: `5Lunar New Year Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Oriental Spice Spray, Royal Grow Pass, Gems#Gem_Abundance
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Oriental Spice Spray, Royal Grow Pass, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|It is time to kick-off Lunar Year with a roar that is deadly but delighting! May the `2Year of the Tiger`` be kind, adventurous, and full of enthusiasm for you! This year, the `8Zodiac Animals`` will be making a return with some exciting new animals to unlock! Don't forget to purchase `8Oriental Spice Spray`` from the store to unlock the awesome `8Zodiac Animals!``|left|
 add_spacer|small|
 add_textbox|Also, make sure to check out this year's limited Dragon item, the `8Draconic Soul Cannon``, as it's now here to add some punching power to your set!|left|

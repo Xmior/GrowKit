@@ -1,7 +1,8 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wFebruary 2nd: `5February Update - Grow Pass``|left|
 add_spacer|small|
 # The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season, Gems, Gems

@@ -2,10 +2,32 @@
  "source": "The Growtopia Wiki's news box (Template:WPNews)",
  "title": "December Update - Winterfest!",
  "wiki": {
-  "rev": 212983,
+  "rev": 211451,
   "by": [
+   "Vijuki"
+  ],
+  "pics": [
+   "Bambam Bot",
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 17 December 2021"
+ "year": "From the day it was added to the wiki, 17 December 2021",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/a7f960e726.webp",
+   "from": "the Growtopia Wiki (16 Dec 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "file": "images/wiki/eb8616f37d.webp",
+   "from": "the Growtopia Wiki (17 Dec 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "file": "images/wiki/551866c266.webp",
+   "from": "the Growtopia Wiki (17 Dec 2021)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/wiki/723ff60af6.webp",
+   "from": "the Growtopia Wiki (17 Dec 2021)"
+  }
+ }
 }

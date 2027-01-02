@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wMarch 26th: `5Crown of Seasons!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Crown of Seasons, Grow Air Balloon, Store Packs#Gem Packs
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Crown of Seasons, Grow Air Balloon, Store Packs#Gem Packs
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Ever wondered how if feels when all four seasons are bundled together? Well, wonder no more as the all new `8Crown of Seasons`` has Spring, Summer, Autumn, and Winter packed in one sensational item and will be available in the shop from the `226th to 28th of March``!|left|
 add_spacer|small|
 add_textbox|Note that to avoid refund fraud, Crown of Seasons will be untradeable for 120 days and will become tradeable on the 1st of August 2021. Find more details in our joint announcement with Morse's Dev Diary here:|left|

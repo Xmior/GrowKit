@@ -1,17 +1,22 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wApril 15th: `5April Update - Grow Pass!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Egg Rescue Ticket, Easter Basket, Gems#Gem_Abundance
-add_textbox|A smile will go a mile! `2Grow4Good Week`` is back in cooperation with `2Operation Smile``, a nonprofit organization changing the lives of children all over the world one smile at a time!|left|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Egg Rescue Ticket, Easter Basket, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
 add_spacer|small|
-add_textbox|Come together as one community and complete daily tasks that count as acts of kindness! With your fellow Growtopians, reach the global milestones, and increase your personal points. YOU could be rewarded with some generosity badges, maybe a Grow4Good Ambassador's Sash, or even a brand new special Title! This is all while extending your help to mend smiles of children with cleft lip and cleft palate.|left|
+add_textbox|Are you an Easter eggs-pert? Because `2Easter Week`` has just started! Millions of eggs are hidden all over Growtopia, so get scrambling and find them all! Also, keep an eye on those `2Magic Eggs`` as they will help you grow your `2Bunny Eggs`` to unlock the `8Golden Egg Carton`` from the store!|left|
 add_spacer|small|
-add_textbox|Read Morse's Dev Diary below for more details!|left|
+add_textbox|Make sure you visit the `2EGGRESCUE`` World by using an `2Egg Rescue Ticket`` and deliver those eggs to the baskets to win amazing prizes!|left|
 add_spacer|small|
-add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7130145-grow4good-week-2022|Would you like to open this in the forums?|
+add_textbox|Read Morse's Dev Diary below for all the egg-stra special details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7128161-easter-week-2022|Would you like to open this in the forums?|
 add_layout_spacer|3imageslayout|
 add_layout_spacer|3imageslayout|
 add_spacer|small|
@@ -22,14 +27,6 @@ add_spacer|small|
 add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7125835-april-2022-update|Would you like to open this in the forums?|
 add_layout_spacer|3imageslayout|
 add_layout_spacer|3imageslayout|
-add_spacer|small|
-add_textbox|This is the third topic of several discussions we'll be having with the community for `5PAW 2022``: `2User Interface Improvements``. We're looking for suggestions and tweaks you think would be beneficial and we look forward to reading and responding to your thoughts! Click the forum link below to give your valuable insights:|left|
-add_spacer|small|
-add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/update-discussions/7129656-player-appreciation-week-2022-user-interface-improvements%20|Would you like to open this in the forums?|
-add_layout_spacer|3imageslayout|
-add_layout_spacer|3imageslayout|
-add_spacer|small|
-add_textbox|We got some great news for you all! The `5Render World`` feature has now been fixed. You can render your world with `5/renderworld`` command. Let us know if you face any issues, happy building and rendering!|left|
 add_spacer|small|
 add_textbox|The Growtopia survey for the March Update is now open! By completing the survey, you will receive `22 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
 # Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=UQxoxF5_lDk&feature=youtu.be

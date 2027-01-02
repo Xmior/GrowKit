@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wOctober 21st: `5Halloween Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Royal Grow Pass, Store_Packs#Gem_Bounty, Gems#In-App_Purchases
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Store_Packs#Gem_Bounty, Gems#In-App_Purchases
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Join us in this spine-chilling journey through the week, for some mysterious surprises! Want to know what's lurking this Halloween? Decipher `2ThePsyborg's`` Dev Diary to know more about the event here:|left|
 add_spacer|small|
 add_textbox|Visit `2GROWGANOTH`` and stay away from the Evil Eye's sight - we need you alive, for now!|left|

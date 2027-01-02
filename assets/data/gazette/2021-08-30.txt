@@ -1,10 +1,15 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
 add_textbox|`wAugust 30th: `5Player Appreciation Week Ends!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Zodiac Ring, Zodiac Wings, Growtoken Store
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Zodiac Ring, Zodiac Wings, Growtoken Store
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
 add_textbox|Just like that, this year's Pretty Awesome Week has come to an end! We hope you enjoyed all the new features and items this week has offered. See you next year!|left|
 add_spacer|small|
 add_textbox|The new Item of the Month `8Crystal Crown`` and koreaTOFU's Subscriber Item `8Gem Mask`` are still available! Go check them out! The Growtopia Survey for `2Player Appreciation Week 2021`` is now open! By completing the survey you will receive `23 Growtokens`` if you have Advanced Account Protection enabled. Claim your reward and complete the survey on your mobile device to let us know what you think!|left|
