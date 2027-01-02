@@ -422,7 +422,7 @@ function itemElement(item) {
     type.textContent = ACTION_TYPES[item.action_type] || `Type ${item.action_type}`;
     const rarity = document.createElement("span");
     rarity.className = "item-row-fact";
-    rarity.textContent = item.rarity === 999 ? "No rarity" : `Rarity ${item.rarity}`;
+    rarity.textContent = item.rarity === 999 ? "No rarity" : item.rarity === undefined ? "" : `Rarity ${item.rarity}`;
     const element = document.createElement("span");
     element.className = "item-row-fact about-element";
     const info = elementOf(item);
@@ -508,18 +508,18 @@ const compareRows = [
   ["Element", (item) => ELEMENTS[elementNumber(item)]?.name || "Unknown"],
   ["Recipe", (item) => recipeOf(item)?.join(" + ") || "None"],
   ["Hits to break", (item) => item.break_hits],
-  ["Healing time", (item) => `${item.drop_chance}s`],
+  ["Healing time", (item) => item.drop_chance === undefined ? undefined : `${item.drop_chance}s`],
   ["Grow time", (item) => `${seedOf(item)?.grow_time || 0}s`],
   ["Stack size", (item) => item.max_amount],
-  ["Tradeable", (item) => !(item.item_category & CATEGORY.untradeable)],
-  ["Drops seeds", (item) => !(item.editable_type & BIT.seedless)],
-  ["Destroyable", (item) => !(item.editable_type & BIT.permanent)],
-  ["Wrench settings", (item) => Boolean(item.editable_type & BIT.editable)],
+  ["Tradeable", (item) => item.item_category === undefined ? undefined : !(item.item_category & CATEGORY.untradeable)],
+  ["Drops seeds", (item) => item.editable_type === undefined ? undefined : !(item.editable_type & BIT.seedless)],
+  ["Destroyable", (item) => item.editable_type === undefined ? undefined : !(item.editable_type & BIT.permanent)],
+  ["Wrench settings", (item) => item.editable_type === undefined ? undefined : Boolean(item.editable_type & BIT.editable)],
 ];
 
 function compareValue(cell, value) {
   if (typeof value !== "boolean") {
-    cell.textContent = value;
+    cell.textContent = value ?? "Not in this file"; // old text files leave fields out
     return;
   }
   const box = document.createElement("span");
@@ -704,7 +704,7 @@ window.onItemsDecoded = (data) => {
   byId = new Map(all.map((item) => [item.item_id, item]));
   ItemIcons.setLookup((id) => byId.get(id));
   if (archiveEntry) {
-    document.getElementById("search_info").textContent = `${all.length} items from the archived items.dat "${archiveEntry.label}" (version ${data.version}). Click an item to open it.`;
+    document.getElementById("search_info").textContent = `${all.length} items from the archived ${archiveEntry.text ? "text file" : "items.dat"} "${archiveEntry.label}"${archiveEntry.text ? "" : ` (version ${data.version})`}. Click an item to open it.`;
     const types = [...new Set(all.map((item) => item.action_type))].filter((type) => ACTION_TYPES[type]);
     types.sort((a, b) => ACTION_TYPES[a].localeCompare(ACTION_TYPES[b]));
     field("filter_type").append(...types.map((type) => new Option(ACTION_TYPES[type], type)));
@@ -730,7 +730,18 @@ async function archiveBlob(file) {
   const response = await fetch(`assets/data/archive/${archiveEntry.file}`);
   if (!response.ok) throw new Error(`${archiveEntry.name} was not found.`);
   document.querySelector(".page-head h1").textContent = `Item Search · ${archiveEntry.label}`;
-  return new Blob([pako.ungzip(new Uint8Array(await response.arrayBuffer()))]);
+  const bytes = pako.ungzip(new Uint8Array(await response.arrayBuffer()));
+  if (!archiveEntry.text) return new Blob([bytes]);
+  const { data } = ItemDefs.parseArchived(new TextDecoder("latin1").decode(bytes));
+  // Seeds the file gives no looks are drawn white, in the shape the game makes from their ID
+  for (const item of data.items) {
+    const n = item.item_id >> 1;
+    item.seed_base ??= n & 15;
+    item.seed_overlay ??= (n * 2) & 15;
+    item.seed_color ??= { a: 255, r: 255, g: 255, b: 255 };
+    item.seed_overlay_color ??= { a: 255, r: 255, g: 255, b: 255 };
+  }
+  return data;
 }
 
 (async () => {
@@ -746,7 +757,8 @@ async function archiveBlob(file) {
     ]);
     elements = elementData;
     petSheets = petData;
-    item_decoder(dat, true);
+    if (archiveEntry?.text) window.onItemsDecoded(dat);
+    else item_decoder(dat, true);
   } catch (error) {
     document.getElementById("search_info").textContent = `The item list could not be loaded: ${error.message}`;
   }

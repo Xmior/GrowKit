@@ -1,5 +1,33 @@
 [
   {
+    "label": "Buildo v0.01 tiles (Nov 2012)",
+    "name": "tile_definitions.txt",
+    "file": "2c375a93f21f.txt.gz",
+    "version": 0,
+    "items": 10,
+    "size": 1842,
+    "text": true,
+    "ownIds": true
+  },
+  {
+    "label": "Buildo v0.01 items (Nov 2012)",
+    "name": "item_definitions.txt",
+    "file": "006f3f1757fb.txt.gz",
+    "version": 0,
+    "items": 54,
+    "size": 8366,
+    "text": true
+  },
+  {
+    "label": "v0.92 \u2013 v1.10 (Nov 2012 \u2013 Feb 2013)",
+    "name": "item_definitions.txt",
+    "file": "3b66ce0dc2d8.txt.gz",
+    "version": 0,
+    "items": 110,
+    "size": 13786,
+    "text": true
+  },
+  {
     "label": "Aug 2015",
     "name": "2015-august-items.dat",
     "file": "66ab0cec1008.dat.gz",
@@ -25,6 +53,15 @@
     "items": 4802,
     "size": 527581,
     "credit": "Provided by Cernodile"
+  },
+  {
+    "label": "2017 Beta (text file)",
+    "name": "item_definitions-2017.txt",
+    "file": "b4ebb96b00c9.txt.gz",
+    "version": 0,
+    "items": 5367,
+    "size": 1090937,
+    "text": true
   },
   {
     "label": "Startopia 2018 Console",

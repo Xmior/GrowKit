@@ -90,8 +90,9 @@ const ItemDefs = (() => {
     [2648, 12], [2660, 12], [2684, 12], [2672, 12], [2814, 20], [2834, 20], [3500, 12], [3478, 16], [4784, 8]];
 
   // text: the file's bytes as Latin-1, one character a byte, like every other string here
-  function parse(text, version) {
-    const items = [], warnings = [], recipes = new Map(), forced = new Map(), bloom = new Map(), ignored = new Set();
+  // asWritten: for reading an old file, not making items.dat: odd IDs may be items (tile_definitions.txt), gaps stay out of `defined`
+  function parse(text, version, asWritten = false) {
+    const items = [], warnings = [], recipes = new Map(), forced = new Map(), bloom = new Map(), ignored = new Set(), defined = new Set();
     let last = null, stopped = false;
     const warn = (line, message) => warnings.push({ line, message });
     const pick = (map, word, prefix, line, what, fallback) => {
@@ -104,6 +105,7 @@ const ItemDefs = (() => {
     const add = (item) => {
       while (items.length < item.item_id) { const n = nullItem(items.length, version); items.push(n, seedOf(n, version)); }
       typeFlags(item);
+      defined.add(item.item_id);
       items[item.item_id] = item;
       items[item.item_id + 1] = seedOf(item, version);
       last = item;
@@ -116,12 +118,12 @@ const ItemDefs = (() => {
     const newId = (word, line) => {
       const id = parseInt(word, 10);
       if (!Number.isInteger(id) || id < 0 || id > 65534) { warn(line, `"${word}" isn't an item ID; line skipped`); return -1; }
-      if (id % 2) { warn(line, `Item ${id} skipped: odd IDs belong to seeds`); return -1; }
-      if (id < items.length) warn(line, `Item ${id} is defined twice; the later one is used`);
+      if (id % 2 && !asWritten) { warn(line, `Item ${id} skipped: odd IDs belong to seeds`); return -1; }
+      if (asWritten ? defined.has(id) : id < items.length) warn(line, `Item ${id} is defined twice; the later one is used`);
       return id;
     };
     // Written as r,g,b,a; 0,0,0,0 leaves the seed the colour made from its ID
-    const color = (s, own) => { const [r = 0, g = 0, b = 0, a = 255] = String(s).split(",").map((n) => Number(n) & 255); return r || g || b || a ? { a, r, g, b } : own; };
+    const color = (s, own) => { const [r = 0, g = 0, b = 0, a = 255] = String(s).split(",").map((n) => Number(n) & 255); return r || g || b || a ? { a, r, g, b } : asWritten ? undefined : own; };
 
     text.split(/\r?\n/).forEach((raw, index) => {
       const line = index + 1, row = raw.trim();
@@ -131,7 +133,7 @@ const ItemDefs = (() => {
         const id = newId(p[1], line); if (id < 0) return;
         // The 2012 add_tile has no type of its own: its material doubles as one
         const old = command === "add_tile", o = old ? 0 : 1;
-        if (p.length < 14 + o) return warn(line, `Item ${id} has too few columns; line skipped`);
+        if (p.length < (asWritten ? 12 : 14) + o) return warn(line, `Item ${id} has too few columns; line skipped`);
         const material = old ? squash(p[3].replace(/^TILE_MATERIAL_/, "")) : "";
         add({
           ...blank(id, version), name: p[2],
@@ -177,6 +179,7 @@ const ItemDefs = (() => {
       } else if (command === "setup_seed") {
         const id = parseInt(p[1], 10), seed = items[id];
         if (id !== last.item_id + 1) return warn(line, `setup_seed names ${p[1]}, but the item above it is ${last.item_id}; line skipped`);
+        defined.add(id);
         const value = (key) => { const i = p.indexOf(key); return i > 0 ? p[i + 1] : undefined; };
         if (value("bg_color")) seed.seed_color = color(value("bg_color"), seed.seed_color);
         if (value("fg_color")) seed.seed_overlay_color = color(value("fg_color"), seed.seed_overlay_color);
@@ -227,12 +230,31 @@ const ItemDefs = (() => {
       forced.set(id, value);
       return value;
     };
+    if (items.length % 2) items.push(nullItem(items.length, version)); // only when odd IDs are items
     for (let id = 0; id < items.length; id += 2) {
       const rarity = rarityOf(id);
       items[id].rarity = items[id + 1].rarity = rarity;
       items[id + 1].grow_time = bloom.get(id) || growTime(rarity);
     }
-    return { data: { version, item_count: items.length, items }, warnings, ignored: [...ignored] };
+    return { data: { version, item_count: items.length, items }, warnings, ignored: [...ignored], defined };
+  }
+
+  // An old text file as the archive shows it: only the items it lists, without the fields it says nothing about
+  function parseArchived(text) {
+    const has = (command) => new RegExp(`^\\s*${command}\\|`, "m").test(text);
+    const { data, warnings, defined } = parse(text, 23, true);
+    const columns = text.match(/^add_(?:item|tile)\|.*$/m)?.[0].split("|").length ?? 0;
+    const drop = ["max_amount"];
+    if (columns < 15) drop.push("break_hits", "drop_chance"); // tile_definitions.txt has no HP
+    if (!has("set_flags")) drop.push("editable_type", "item_category");
+    // Without rarities the seeds' looks and grow times would be today's rules, not the file's
+    if (!has("force_rarity")) drop.push("rarity", "grow_time", "seed_base", "seed_overlay", "tree_base", "tree_leaves", "ingredient1", "ingredient2");
+    const items = data.items.filter((item) => defined.has(item.item_id));
+    for (const item of items) {
+      for (const key of drop) delete item[key];
+      if (!has("desc") || item.str_version_22 === "No info.") delete item.str_version_22;
+    }
+    return { data: { version: "text", item_count: items.length, items }, warnings };
   }
 
   const hex = (n) => (Number(n) & 255).toString(16).toUpperCase().padStart(2, "0");
@@ -276,5 +298,5 @@ const ItemDefs = (() => {
     return { version, item_count: items.length, items };
   }
 
-  return { VERSIONS, convert, SEED, CLOTHES, blank, seedOf, typeFlags, nullItem, parse, growTime, versionFields };
+  return { VERSIONS, convert, SEED, CLOTHES, blank, seedOf, typeFlags, nullItem, parse, parseArchived, growTime, versionFields };
 })();

@@ -44,6 +44,8 @@ const search = document.getElementById("diff_search");
 const decoded = new Map();
 let versions = [];
 let latestById = new Map();
+let latestByName = new Map();
+let ownIds = false; // the newer file numbers its items its own way, so icons go by name
 let diff = { added: [], changed: [], nulls: [] };
 let kind = "added";
 let page = 0;
@@ -71,8 +73,13 @@ async function fileBytes(entry) {
   return entry.file ? pako.ungzip(bytes) : bytes;
 }
 
+const isText = (entry) => entry.text || /\.txt$/i.test(entry.local?.name ?? "");
+const formatOf = (entry) => (isText(entry) ? "text" : `v${entry.version}`);
 async function loadVersion(entry) {
-  if (!decoded.has(entry)) decoded.set(entry, decode(new Blob([await fileBytes(entry)])));
+  if (!decoded.has(entry)) {
+    const bytes = await fileBytes(entry);
+    decoded.set(entry, isText(entry) ? ItemDefs.parseArchived(new TextDecoder("latin1").decode(bytes)).data : decode(new Blob([bytes])));
+  }
   return decoded.get(entry);
 }
 
@@ -161,7 +168,7 @@ function row({ item, changes, seed, sprite }) {
   const icon = document.createElement("canvas");
   icon.className = "item-icon";
   // Sheets are current, so the current item gives the right cell when it still exists
-  ItemIcons.draw(icon, latestById.get(item.item_id) || item);
+  ItemIcons.draw(icon, (ownIds ? latestByName.get(item.name) : latestById.get(item.item_id)) || item);
   const name = document.createElement("span");
   name.className = "item-row-name";
   name.textContent = item.name;
@@ -261,7 +268,11 @@ async function compare() {
     diff = buildDiff(oldData, newData);
     kind = "added";
     page = 0;
-    statusText.textContent = `${a.label} (v${oldData.version}) → ${b.label} (v${newData.version})`;
+    ownIds = Boolean(b.ownIds);
+    const format = (data) => (data.version === "text" ? "text" : `v${data.version}`);
+    statusText.textContent = `${a.label} (${format(oldData)}) → ${b.label} (${format(newData)})`;
+    if (a.ownIds || b.ownIds) statusText.textContent += ". tile_definitions.txt numbers its items differently, so the same ID can be another item.";
+    else if (isText(a) || isText(b)) statusText.textContent += ". Fields the text file doesn't have are left out.";
     document.getElementById("diff_panel").hidden = false;
     renderDiff();
   } catch (error) {
@@ -272,7 +283,7 @@ async function compare() {
 function fillTable() {
   const rows = versions.filter((entry) => entry.file).reverse().map((entry) => {
     const line = document.createElement("tr");
-    for (const text of [entry.label, `v${entry.version}`, entry.items, GK.formatSize(entry.size)]) line.insertCell().textContent = text;
+    for (const text of [entry.label, formatOf(entry), entry.items, GK.formatSize(entry.size)]) line.insertCell().textContent = text;
     if (entry.credit) {
       const credit = document.createElement("small");
       credit.className = "archive-credit";
@@ -343,7 +354,7 @@ document.getElementById("diff_next").addEventListener("click", () => { page++; r
   try {
     const manifest = await fetch("assets/data/archive.json").then((r) => r.json());
     versions = [...manifest, LATEST];
-    const options = () => versions.map((entry, i) => new Option(entry.file ? `${entry.label} (v${entry.version}, ${entry.items})` : entry.label, i)).reverse();
+    const options = () => versions.map((entry, i) => new Option(entry.file ? `${entry.label} (${formatOf(entry)}, ${entry.items})` : entry.label, i)).reverse();
     pickA.append(...options());
     pickB.append(...options());
     pickB.value = versions.length - 1;
@@ -351,6 +362,7 @@ document.getElementById("diff_next").addEventListener("click", () => { page++; r
     fillTable();
     const latest = await loadVersion(LATEST);
     latestById = new Map(latest.items.map((item) => [item.item_id, item]));
+    latestByName = new Map([...latest.items].reverse().map((item) => [item.name, item]));
     ItemIcons.setLookup((id) => latestById.get(id));
     info.textContent = `${manifest.length} archived versions, from ${manifest[0].items} items to ${manifest[manifest.length - 1].items}. Listed by item count, since file dates aren't reliable.`;
   } catch (error) {
