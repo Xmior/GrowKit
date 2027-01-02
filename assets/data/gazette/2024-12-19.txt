@@ -1,0 +1,28 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 19th: `5Winterfest!``|left|
+add_spacer|small|
+# Three picture buttons come here. Only their lower edges are in the screenshots
+add_spacer|small|
+add_textbox|Snow worries, Growtopians, the most wonderful time of the year is finally here! `2Winterfest`` is back, and it's snow joke how much fun we've packed into this frosty festival!|left|
+add_spacer|small|
+add_textbox|GROWCH is feeling a bit grumpy again this year! Don't let his icy attitude fool you, he just needs a little generosity to turn that frown upside down! Shower him with gifts to make his heart grow, and as his heart warms with love, you'll unlock a blizzard of new items for everyone to enjoy!|left|
+add_spacer|small|
+add_textbox|`cWinterfest Bingo`` is also here! Dive into Growtopia's endless activities, check off those Bingo Card boxes, and snag frosty rewards along the way! Feeling like the rewards aren't cool enough for you? No problem! Reset your card and discover a fresh set of prizes to keep you dashing through the holiday season!|left|
+add_spacer|small|
+add_textbox|But wait, there's snow much more! Collect `1Royal Winter Seals`` and submit them to any of the four reward branches, where you can choose the rewards that jingle your bells the most!|left|
+add_spacer|small|
+add_textbox|Looking for even more holiday cheer? For the first three days of `2Winterfest``, grab the `8WinterFest Starter Pack`` or the `8WinterFest Value Pack`` to stock up on some festive items and start the event in style! And don't forget to mark your calendars for `4Merry Monday`` and `4Festive Friday`` throughout the month, as they will bring some more surprises!|left|
+add_spacer|small|
+add_textbox|Learn more about the coldest event of the year by reading ThePsyborg's Dev Diary!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

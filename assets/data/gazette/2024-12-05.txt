@@ -1,0 +1,55 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 5th: `5Voucher Dayz & New Guardians``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's the season to sleigh your way through some unwrapped fan-favorite classics with `2Voucher Dayz`` from the 5th to the 8th of December!|left|
+add_spacer|small|
+add_textbox|Unleash the sweetest shots in Growtopia with the `8Candy Cane Bow``, rock your ultimate elf-tastic look with the `8Candy Cane Elf Set``, light up the night like a Christmas tree with the `8Fairy Light Wings`` and unleash the snow-pocalypse with the legendary `8Axe of Ragnarok``! But that's not all - the `8Kranken Galactic Block`` and the `8Vending Machine`` will also be making a comeback!|left|
+add_spacer|small|
+add_textbox|Purchase selected Gem Packs from the store to earn vouchers and redeem them to get these special items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below for more information!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The results are out! Let us all welcome `2Moniuet`` and `2AureliusLucille`` as our new `8Guardians``! These amazing players are here to help keep our community thriving, fun, and friendly! Be sure to give them warm greetings when you see them in-game!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Take flight with a twist and become the real M.V.P (Most Valuable Pilot) with the December Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Augmented Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Augmented Wings``|left|24|
+add_spacer|small|
+# The rest of this part isn't in the screenshots
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The most magical time of the year is just around the corner, and what better way to count down to `2Winterfest`` than with the `8Winterfest Calendar``? It's back, merrier than ever, and bursting with daily delights to keep your spirits bright all season long! Make sure to grab one while you can from the store as the stock is limited!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_url_button|survey|`wGive us your opinion!``|noflags|OPENSURVEY||
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

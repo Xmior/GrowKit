@@ -1,0 +1,32 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 25th: `5Merry Christmas!``|left|
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshots
+add_spacer|small|
+add_textbox|Merry Christmas, Growtopians! The holiday magic is here, and we've got something truly special just for you, the `8WinterFest Big Day Bundle``! Available only for `2the next 24 hours``, check it out in the Store now!|left|
+add_spacer|small|
+add_textbox|GROWCH's heart has finally reached level 11, which means that it's time to slice and dice with frosty flair using the all new `8Icy Daggers of Deepest Winter``! Get ready to experience the sharpest, coolest, and most ice-citing weapon to ever grace Growtopia! Make sure to get it while you can as it's only available in the store for `2the next 24 hours``!|left|
+add_spacer|small|
+add_textbox|To avoid refund fraud, the `8Icy Daggers of Deepest Winter`` will be untradeable from December 24th, 2024 and will become tradeable from May 1st, 2025.|left|
+add_spacer|small|
+add_textbox|`cWinterfest Bingo`` is also here! Dive into Growtopia's endless activities, check off those Bingo Card boxes, and snag frosty rewards along the way! Feeling like the rewards aren't cool enough for you? No problem! Reset your card and discover a fresh set of prizes to keep you dashing through the holiday season!|left|
+add_spacer|small|
+add_textbox|But wait, there's snow much more! Collect `1Royal Winter Seals`` and submit them to any of the four reward branches, where you can choose the rewards that jingle your bells the most!|left|
+add_spacer|small|
+add_textbox|Don't forget to mark your calendars for `4Merry Monday`` and `4Festive Friday`` throughout the month, as they will bring some more surprises!|left|
+add_spacer|small|
+add_textbox|Learn more about the coldest event of the year by reading ThePsyborg's Dev Diary!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Take flight with a twist and become the real M.V.P (Most Valuable Pilot) with the December Grow Pass items!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

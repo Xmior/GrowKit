@@ -1,0 +1,16 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wJan 7th:`` The new `5Inactive Player Lock Deletion`` feature is scheduled to turn on Friday the 10th at 12 PM Growtopia `5/time``.  Be there for the land grab!  See our facebook page for more information.|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` We're testing a new trade confirmation screen to help reduce trade scams.  One weird thing is it doesn't show the seed images correctly, er.. working on it|left|24|
+add_label_with_icon|small|`2NEW:`` We hit 10,000 online at once!  We've upped the limit to 11,000|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a drop game/trust game can result in a ban, don't do it!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+# The buttons below this one aren't in the screenshots
+end_dialog|gazette||OK|

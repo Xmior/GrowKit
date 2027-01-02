@@ -1,0 +1,21 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 28th: `5Diamond Builders Bonanza Returns!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Attention Winterfest Club Members! It's time to shine with the exclusive `2Diamond Builder's Bonanza``, packed with all the crystal-clear essentials to take your style from frosty to fabulous! Make sure to grab it while it lasts, as it is only available every Saturday of December for 24 hours in limited quantities!|left|
+add_spacer|small|
+add_textbox|Ready to scroll and roll through your `2Dunegons`` adventurers? This weekend, the `8Scrolls Value Pack`` is getting a dungeon-rous makeover you wouldn't want to miss! Not only will you get `210 extra Scrolls`` to keep your dungeon runs from hitting a dead scroll, but we're throwing in a whopping `2360 Seals`` to help you out with your `2Winterfest`` shenanigans! Beware, the clock is ticking, and this deal will scroll away by the end of the weekend. So, grab it now while you still can!|left|
+add_spacer|small|
+add_textbox|GROWCH is feeling a bit grumpy again this year! Don't let his icy attitude fool you, he just needs a little generosity to turn that frown upside down! Shower him with gifts to make his heart grow, and as his heart warms with love, you'll unlock a blizzard of new items for everyone to enjoy!|left|
+# The screenshot cuts this text. Its end is from another Gazette with the same text
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

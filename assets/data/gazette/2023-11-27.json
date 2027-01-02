@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 3 screenshots of the game",
+ "title": "Cyber Monday!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "34758",
+   "from": "cache 34758"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+   "cache": "440901188",
+   "from": "cache 440901188"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+   "cache": "23683",
+   "from": "cache 23683"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn12.rttex": {
+   "cache": "02410202408",
+   "from": "cache 02410202408"
+  }
+ }
+}

@@ -16,6 +16,14 @@
   "interface/large/news_banner.rttex": {
    "file": "images/wiki/0e767091fd.webp",
    "from": "the Growtopia Wiki (29 Mar 2024)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "cache": "95135824",
+   "from": "cache 95135824; a screenshot of 28 March 2024 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "file": "images/shots/ubicrate-2024.webp",
+   "from": "a screenshot of the game, 29 March 2024"
   }
  }
 }

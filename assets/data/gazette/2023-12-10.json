@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Voucher Dayz!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2023-12-10-banner.webp",
+   "from": "a screenshot of the game, 10 December 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+   "cache": "53458",
+   "from": "cache 53458"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "file": "images/shots/winterfest-calendar-2023.webp",
+   "from": "a screenshot of the game, 12 December 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470"
+  }
+ }
+}

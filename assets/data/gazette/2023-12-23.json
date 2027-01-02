@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Diamond Builders Bonanza & Winterfest!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2023-12-22-banner.webp",
+   "from": "a screenshot of the game, 22 December 2023 (the same banner)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+   "file": "images/shots/winterfest-event-pack-2023.webp",
+   "from": "a screenshot of the game, 19 December 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "71983403",
+   "from": "cache 71983403"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+   "cache": "71983403",
+   "from": "cache 71983403"
+  }
+ }
+}

@@ -7,5 +7,23 @@
    "Sorenesss"
   ]
  },
- "year": "From the day it was added to the wiki, 7 December 2023"
+ "year": "From the day it was added to the wiki, 7 December 2023",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2023-12-10-banner.webp",
+   "from": "a screenshot of the game, 10 December 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+   "cache": "53458",
+   "from": "cache 53458; a screenshot of 7 December 2023 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "71983403",
+   "from": "cache 71983403; a screenshot of 7 December 2023 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470; a screenshot of 7 December 2023 shows the same picture"
+  }
+ }
 }

@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from 3 screenshots of the game",
+ "title": "Anniversary Week Celebration!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "78552386",
+   "from": "cache 78552386"
+  }
+ }
+}

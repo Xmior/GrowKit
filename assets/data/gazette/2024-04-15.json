@@ -7,5 +7,11 @@
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 15 April 2024"
+ "year": "From the day it was added to the wiki, 15 April 2024",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2024-04-16-banner.webp",
+   "from": "a screenshot of the game, 16 April 2024"
+  }
+ }
 }

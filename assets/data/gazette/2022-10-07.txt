@@ -1,0 +1,44 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wOctober 7th: `5October Update - Grow Pass & Guardian Application``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get that digital glow and neon powers with October's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Growtronic Halo``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Growtronic Halo``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Sprout Hat`` chosen by PAEDRIP|left|24|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+# The link is from the 1 October 2022 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7155566-october-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|We have now opened the `2Guardian applications``! Please keep in mind we're not going to accept any applications for a Moderator position, as Guardians are the entry point for becoming a Moderator.|left|
+add_spacer|small|
+add_textbox|We are accepting `8applications only on this survey``, you can't apply anywhere else as we will never share the link in any other platforms!|left|
+add_spacer|small|
+add_textbox|So, are you ready to become a Guardian? Fill out the survey below which will be open for a week and visit the forums for more information! Good luck!|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|guardian_survey|interface/large/gazette/gazette_3columns_forum_btn03.rttex|3imageslayout|||
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the September Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_url_button|survey|`wGive us your opinion!``|noflags|OPENSURVEY||
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

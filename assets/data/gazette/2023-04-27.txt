@@ -1,0 +1,28 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wApril 27th: `5Grow4Good Week Ends!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|As `2Grow4Good 2023`` comes to an end, we are beyond thrilled to announce that together, we have raised an astounding $10,000 for `2Operation Smile`` to help children with cleft lip and cleft palate! Thanks to your generosity and dedication, they will receive life-changing surgeries that will gift them amazing smiles and newfound confidence! Your support has not only brightened their lives but also made a lasting impact on their families and communities!|left|
+add_spacer|small|
+add_textbox|Even though the `2Grow4Good 2023`` has officially ended, don't worry you can still claim your rewards! Just click on the Grow4Good Store Banner and go to the rewards tab to claim your remaining rewards! So, hurry up before it's too late!|left|
+add_spacer|small|
+add_textbox|Find out more by reading our announcement below!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Take the April Grow Pass items for they are drippin' in gold, we're sure you'll be diggin' the shine! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2World Owner Blingin' Chain``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal World Owner Blingin' Chain``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Bamboo Scythe`` chosen by PandaSchrute|left|24|
+# The screenshots end here
+add_quick_exit|

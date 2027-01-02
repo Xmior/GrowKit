@@ -1,0 +1,37 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 26th: `5PAW Day 1 - Surgery Update!``|left|
+add_spacer|small|
+# Only the upper half of these buttons is in the screenshots
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|We've got some super exciting news for you! It's `2Player Appreciation Week``, and that means it's time to celebrate YOU - the awesome players who make our game and community one of the best places to be!|left|
+add_spacer|small|
+add_textbox|Get ready to scrub in and turn your worlds into high-tech hospitals with our brand-new `2Surgery Update``! With the `eSurgWorld Blast Pack``, you can grab your very own `#Reception Desk`` and become the chief of your own Growtopia General!|left|
+add_spacer|small|
+add_textbox|But that's not all! We're introducing the `#Auto Surgeon Station``, the latest and greatest in patient care, ready to cure those pesky `4Maladies``!|left|
+add_spacer|small|
+add_textbox|Speaking of `4Maladies``, they're getting a makeover too! These tricky conditions can now be triggered by specific in-game actions, so watch your muscles, or you might end up with a case of `9Torn Punching Muscle`` after too much breaking! But don't worry, you'll have all the tools at your disposal to diagnose, treat, and send your patients on their way, healthy and happy!|left|
+add_spacer|small|
+add_textbox|Last but not least, for the first 4 days of `2Player Appreciation Week``, we're going all out with a whopping `250%`` more `cGems`` on all primary store packs purchases! Don't miss out on this amazing opportunity to stock up on some gems!|left|
+add_spacer|small|
+add_textbox|Make sure to check out ThePsyborg's Dev Diary to know all about this update!|left|
+add_spacer|small|
+# The link is from the 27 August 2024 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7233788-player-appreciation-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Channel the ultimate power and conjure the mystic arts with the August Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Arcane Armor``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Arcane Armor``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Aurora Scarf`` chosen by oku!|left|24|
+# The screenshots end here
+add_quick_exit|

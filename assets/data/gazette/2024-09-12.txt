@@ -1,0 +1,45 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wSeptember 12th: `5Harvest Festival!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The Harvest Starter Pack" isn't known
+# The real number of the picture "Get The Harvest Value Pack" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2Harvest Festival`` is finally here! It's time to dig in, get your hands dirty, and harvest those trees to gather some `8Mooncakes``! The moon is high, the fields are ripe, and the only thing missing is you!|left|
+add_spacer|small|
+add_textbox|This year's festival is packed with more a-PEEL-ing rewards! Collect `8Mooncakes`` and offer them up to the Harvest Spirits - who knows what you'll reap from these offerings? Also, don't forget to sharpen your scythes because `2Harvest Heroes`` is starting tomorrow!|left|
+add_spacer|small|
+add_textbox|What's a festival without some a-maize-ing deals? For the next 24 hours, the `2HarvestFest Starter Pack`` and the `2HarvestFest Value Pack`` will be on sale! Get them while you can as they're both loaded with everything you need to make this `2Harvest Festival`` one for the record books!|left|
+add_spacer|small|
+add_textbox|We are also back with a new Sponsored Item `8Weather Machine - Pinuski's Petal Purrfect Haven``! Congrats Pinuski on completing all the Epic Quests!|left|
+add_spacer|small|
+add_textbox|If you're looking to add a little extra timber to your toolset and give your swag a tree-mendous boost, the `8Axed Tree`` is here to save the day! Available now in the store till the end of `2Harvest Festival``!|left|
+add_spacer|small|
+add_textbox|Please make sure to read MystikCorpse's Dev Diary to find more details!|left|
+add_spacer|small|
+# A part between the screenshots may be missing here
+# The link is from the 13 September 2024 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7234955-harvest-festival-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The `2Guardian applications`` has been open for almost a week now! Please keep in mind we're not going to accept any applications for a Moderator position, as Guardians are the entry point for becoming a Moderator.|left|
+add_spacer|small|
+add_textbox|We are accepting `8applications only on this survey``, you can't apply anywhere else as we will never share the link on any other platforms!|left|
+add_spacer|small|
+add_textbox|So, are you ready to become a Guardian? Fill out the survey below which will be open for one more week and visit the forums for more information! Good luck!|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|guardian_survey|interface/large/gazette/gazette_3columns_forum_btn03.rttex|3imageslayout|||
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

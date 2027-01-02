@@ -25,6 +25,178 @@
 "short": "captured at login"
 },
 {
+"date": "2025-01-02",
+"file": "2025-01-02.txt",
+"title": "January Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2025-01-02-banner.webp",
+"from": "a screenshot of the game, 2 January 2025"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "0011020240",
+"from": "cache 0011020240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-12-30",
+"file": "2024-12-30.txt",
+"title": "Merry Monday!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-12-25-banner.webp",
+"from": "a screenshot of the game, 25 December 2024 (the same banner)"
+}
+}
+},
+{
+"date": "2024-12-28",
+"file": "2024-12-28.txt",
+"title": "Diamond Builders Bonanza Returns!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-12-25-banner.webp",
+"from": "a screenshot of the game, 25 December 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"cache": "0271220240",
+"from": "cache 0271220240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+}
+}
+},
+{
+"date": "2024-12-26",
+"file": "2024-12-26.txt",
+"title": "Icy Daggers of Deepest Winter!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-12-25-banner.webp",
+"from": "a screenshot of the game, 25 December 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn13.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+}
+}
+},
+{
+"date": "2024-12-25",
+"file": "2024-12-25.txt",
+"title": "Merry Christmas!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-12-25-banner.webp",
+"from": "a screenshot of the game, 25 December 2024"
+}
+}
+},
+{
+"date": "2024-12-24",
+"file": "2024-12-24.txt",
+"title": "Aurora Robe!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-12-24-banner.webp",
+"from": "a screenshot of the game, 24 December 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn12.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+}
+}
+},
+{
+"date": "2024-12-19",
+"file": "2024-12-19.txt",
+"title": "Winterfest!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "01912020240",
+"from": "cache 01912020240"
+}
+}
+},
+{
+"date": "2024-12-13",
+"file": "2024-12-13.txt",
+"title": "Fist of Infinity!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-12-13-banner.webp",
+"from": "a screenshot of the game, 13 December 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "02111202407",
+"from": "cache 02111202407"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "0011020240",
+"from": "cache 0011020240"
+}
+}
+},
+{
 "date": "2024-12-09",
 "file": "2024-12-09.txt",
 "title": "Dungeons!",
@@ -44,6 +216,147 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/7a5f3a4ea1.webp",
 "from": "the Growtopia Wiki (9 Dec 2024)"
+}
+}
+},
+{
+"date": "2024-12-07",
+"file": "2024-12-07.txt",
+"title": "Diamond Builders Bonanza Return & Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"cache": "0091220240",
+"from": "cache 0091220240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+}
+}
+},
+{
+"date": "2024-12-05",
+"file": "2024-12-05.txt",
+"title": "Voucher Dayz & New Guardians",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "0011020240",
+"from": "cache 0011020240"
+}
+}
+},
+{
+"date": "2024-12-02",
+"file": "2024-12-02.txt",
+"title": "Cyber Monday",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {}
+},
+{
+"date": "2024-12-01",
+"file": "2024-12-01.txt",
+"title": "December Update - Grow Pass, Winterfest Calendar & Black Friday!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "02111202407",
+"from": "cache 02111202407"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "0091220240",
+"from": "cache 0091220240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "02410202408",
+"from": "cache 02410202408"
+}
+}
+},
+{
+"date": "2024-11-28",
+"file": "2024-11-28.txt",
+"title": "Black Friday",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "02111202407",
+"from": "cache 02111202407"
+}
+}
+},
+{
+"date": "2024-11-21",
+"file": "2024-11-21.txt",
+"title": "Thanksgiving Week",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "02111202407",
+"from": "cache 02111202407"
+}
+}
+},
+{
+"date": "2024-11-14",
+"file": "2024-11-14.txt",
+"title": "Voucher Dayz",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "0011020240",
+"from": "cache 0011020240"
 }
 }
 },
@@ -89,6 +402,81 @@
 }
 },
 {
+"date": "2024-10-21",
+"file": "2024-10-21.txt",
+"title": "October Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-10-21-banner.webp",
+"from": "a screenshot of the game, 21 October 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "0011020240",
+"from": "cache 0011020240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-10-16",
+"file": "2024-10-16.txt",
+"title": "Wonder Week Day 3: Cursed Stone Chestplate!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-10-16-banner.webp",
+"from": "a screenshot of the game, 16 October 2024"
+}
+}
+},
+{
+"date": "2024-10-14",
+"file": "2024-10-14.txt",
+"title": "Wonder Week: Solar Surfer",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {}
+},
+{
+"date": "2024-10-10",
+"file": "2024-10-10.txt",
+"title": "Growtopia Dungeons Open Beta!",
+"ocr": true,
+"source": "Typed from 5 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2024-10-01",
 "file": "2024-10-01.txt",
 "title": "October Update - Grow Pass & Growtopian Dungeons!",
@@ -112,6 +500,58 @@
 }
 },
 {
+"date": "2024-09-26",
+"file": "2024-09-26.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-09-19",
+"file": "2024-09-19.txt",
+"title": "September Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-09-02-banner.webp",
+"from": "a screenshot of the game, 2 September 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
 "date": "2024-09-13",
 "file": "2024-09-13.txt",
 "title": "Harvest Festival!",
@@ -127,6 +567,162 @@
 "interface/large/news_banner.rttex": {
 "cache": "0120924007",
 "from": "cache 0120924007 (1 day earlier)"
+}
+}
+},
+{
+"date": "2024-09-12",
+"file": "2024-09-12.txt",
+"title": "Harvest Festival!",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0120924007",
+"from": "cache 0120924007"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2024-09-12-btn1.webp",
+"from": "a screenshot of the game, 12 September 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"file": "images/shots/2024-09-12-btn2.webp",
+"from": "a screenshot of the game, 12 September 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "0120924007",
+"from": "cache 0120924007"
+}
+}
+},
+{
+"date": "2024-09-04",
+"file": "2024-09-04.txt",
+"title": "September Update - Grow Pass & Guardian Application!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-09-02-banner.webp",
+"from": "a screenshot of the game, 2 September 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-09-02",
+"file": "2024-09-02.txt",
+"title": "September Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-09-02-banner.webp",
+"from": "a screenshot of the game, 2 September 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-09-01",
+"file": "2024-09-01.txt",
+"title": "Player Appreciation Week - SMDP & New Growpass Season!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0260820240",
+"from": "cache 0260820240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+}
+}
+},
+{
+"date": "2024-08-30",
+"file": "2024-08-30.txt",
+"title": "Player Appreciation Week - PAW Voucher Dayz Special!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0260820240",
+"from": "cache 0260820240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-08-29",
+"file": "2024-08-29.txt",
+"title": "Player Appreciaction Week - Save! Battle! Cook!",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0260820240",
+"from": "cache 0260820240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "0260820240",
+"from": "cache 0260820240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
 }
 }
 },
@@ -153,6 +749,58 @@
 }
 },
 {
+"date": "2024-08-26",
+"file": "2024-08-26.txt",
+"title": "PAW Day 1 - Surgery Update!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0260820240",
+"from": "cache 0260820240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "0260820240",
+"from": "cache 0260820240"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-08-15",
+"file": "2024-08-15.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2024-08-08",
 "file": "2024-08-08.txt",
 "title": "Garuda's Glory!",
@@ -175,6 +823,32 @@
 }
 },
 {
+"date": "2024-08-01",
+"file": "2024-08-01.txt",
+"title": "August Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-08-01-banner.webp",
+"from": "a screenshot of the game, 1 August 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
 "date": "2024-07-26",
 "file": "2024-07-26.txt",
 "title": "Beach Party!",
@@ -193,6 +867,58 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/6c4a283a0c.webp",
 "from": "the Growtopia Wiki (26 Jul 2024)"
+}
+}
+},
+{
+"date": "2024-07-22",
+"file": "2024-07-22.txt",
+"title": "July Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-07-22-banner.webp",
+"from": "a screenshot of the game, 22 July 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "21070924",
+"from": "cache 21070924"
+}
+}
+},
+{
+"date": "2024-07-18",
+"file": "2024-07-18.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -351,6 +1077,96 @@
 "interface/large/news_banner.rttex": {
 "cache": "2604202400",
 "from": "cache 2604202400 (same day)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2024-04-26-btn1.webp",
+"from": "a screenshot of the game, 26 April 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn11.rttex": {
+"cache": "2604202400",
+"from": "cache 2604202400; a screenshot of 26 April 2024 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn12.rttex": {
+"file": "images/shots/2024-04-26-btn3.webp",
+"from": "a screenshot of the game, 26 April 2024"
+}
+}
+},
+{
+"date": "2024-04-22",
+"file": "2024-04-22.txt",
+"title": "April Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-04-16-banner.webp",
+"from": "a screenshot of the game, 16 April 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-04-18",
+"file": "2024-04-18.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-04-16",
+"file": "2024-04-16.txt",
+"title": "April Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-04-16-banner.webp",
+"from": "a screenshot of the game, 16 April 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -365,7 +1181,13 @@
 "Vijuki"
 ]
 },
-"year": "From the day it was added to the wiki, 15 April 2024"
+"year": "From the day it was added to the wiki, 15 April 2024",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-04-16-banner.webp",
+"from": "a screenshot of the game, 16 April 2024"
+}
+}
 },
 {
 "date": "2024-04-07",
@@ -383,6 +1205,32 @@
 "interface/large/news_banner.rttex": {
 "cache": "0704202400",
 "from": "cache 0704202400 (same day)"
+}
+}
+},
+{
+"date": "2024-04-02",
+"file": "2024-04-02.txt",
+"title": "UbiWeek 2024 - Day 5!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-04-02-banner.webp",
+"from": "a screenshot of the game, 2 April 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "95135824",
+"from": "cache 95135824"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "95135824",
+"from": "cache 95135824"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/ubicrate-2024.webp",
+"from": "a screenshot of the game, 2 April 2024"
 }
 }
 },
@@ -409,6 +1257,41 @@
 }
 },
 {
+"date": "2024-03-30",
+"file": "2024-03-30.txt",
+"title": "UbiWeek 2024 - Day 3!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-03-30-banner.webp",
+"from": "a screenshot of the game, 30 March 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "95135824",
+"from": "cache 95135824"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"file": "images/shots/ubicrate-2024.webp",
+"from": "a screenshot of the game, 2 April 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-03-29",
+"file": "2024-03-29.txt",
+"title": "UbiWeek 2024 - Day 2!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {}
+},
+{
 "date": "2024-03-28",
 "file": "2024-03-28.txt",
 "title": "UbiWeek 2024 - Day 1",
@@ -428,6 +1311,66 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/0e767091fd.webp",
 "from": "the Growtopia Wiki (29 Mar 2024)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "95135824",
+"from": "cache 95135824; a screenshot of 28 March 2024 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/ubicrate-2024.webp",
+"from": "a screenshot of the game, 29 March 2024"
+}
+}
+},
+{
+"date": "2024-03-23",
+"file": "2024-03-23.txt",
+"title": "Spring Clash!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-03-12-banner.webp",
+"from": "a screenshot of the game, 12 March 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-03-21",
+"file": "2024-03-21.txt",
+"title": "March Update - Grow Pass Update!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-03-12-banner.webp",
+"from": "a screenshot of the game, 12 March 2024 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -450,6 +1393,70 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/a2ec1a09fb.webp",
 "from": "the Growtopia Wiki (14 Mar 2024)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "8558459",
+"from": "cache 8558459; a screenshot of 14 March 2024 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "8558459",
+"from": "cache 8558459; a screenshot of 14 March 2024 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470; a screenshot of 14 March 2024 shows the same picture"
+}
+}
+},
+{
+"date": "2024-03-12",
+"file": "2024-03-12.txt",
+"title": "March Update - Grow Pass Update!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-03-12-banner.webp",
+"from": "a screenshot of the game, 12 March 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-03-07",
+"file": "2024-03-07.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -472,6 +1479,28 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/d3669b191a.webp",
 "from": "the Growtopia Wiki (6 Mar 2024)"
+}
+}
+},
+{
+"date": "2024-03-01",
+"file": "2024-03-01.txt",
+"title": "March Update Notice!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -520,6 +1549,20 @@
 }
 },
 {
+"date": "2024-02-16",
+"file": "2024-02-16.txt",
+"title": "Valentine's Week!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-02-16-banner.webp",
+"from": "a screenshot of the game, 16 February 2024"
+}
+}
+},
+{
 "date": "2024-02-14",
 "file": "2024-02-14.txt",
 "title": "Valentine's Week",
@@ -542,6 +1585,32 @@
 }
 },
 {
+"date": "2024-02-12",
+"file": "2024-02-12.txt",
+"title": "February Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-02-12-banner.webp",
+"from": "a screenshot of the game, 12 February 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2024-02-02",
 "file": "2024-02-02.txt",
 "title": "New Joystick Controls!",
@@ -560,6 +1629,28 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/c3e851f353.webp",
 "from": "the Growtopia Wiki (1 Feb 2024)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "61347868",
+"from": "cache 61347868; a screenshot of 2 February 2024 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470; a screenshot of 2 February 2024 shows the same picture"
+}
+}
+},
+{
+"date": "2024-02-01",
+"file": "2024-02-01.txt",
+"title": "Lunar New Year Week & New Grow Pass Season!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "61347868",
+"from": "cache 61347868"
 }
 }
 },
@@ -586,6 +1677,86 @@
 }
 },
 {
+"date": "2024-01-26",
+"file": "2024-01-26.txt",
+"title": "Anniversary Week Celebration!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "78552386",
+"from": "cache 78552386"
+}
+}
+},
+{
+"date": "2024-01-25",
+"file": "2024-01-25.txt",
+"title": "Anniversary Week Celebration!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "78552386",
+"from": "cache 78552386"
+}
+}
+},
+{
+"date": "2024-01-08",
+"file": "2024-01-08.txt",
+"title": "January Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2024-01-08-banner.webp",
+"from": "a screenshot of the game, 8 January 2024"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2024-01-04",
+"file": "2024-01-04.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2024-01-02",
 "file": "2024-01-02.txt",
 "title": "January Update - Grow Pass!",
@@ -604,6 +1775,284 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/7db599d50b.webp",
 "from": "the Growtopia Wiki (2 Jan 2024)"
+}
+}
+},
+{
+"date": "2024-01-01",
+"file": "2024-01-01.txt",
+"title": "Winterfest!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-31",
+"file": "2023-12-31.txt",
+"title": "New Year's Eve Voucher Dayz Special!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-29",
+"file": "2023-12-29.txt",
+"title": "Festive Friday!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-28",
+"file": "2023-12-28.txt",
+"title": "Winterfest!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-27",
+"file": "2023-12-27.txt",
+"title": "Mantle of Deepest Winter!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+}
+}
+},
+{
+"date": "2023-12-26",
+"file": "2023-12-26.txt",
+"title": "Boxing Day!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+}
+}
+},
+{
+"date": "2023-12-25",
+"file": "2023-12-25.txt",
+"title": "Merry Christmas!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+}
+}
+},
+{
+"date": "2023-12-24",
+"file": "2023-12-24.txt",
+"title": "Winterfest!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-23",
+"file": "2023-12-23.txt",
+"title": "Diamond Builders Bonanza & Winterfest!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-22",
+"file": "2023-12-22.txt",
+"title": "Snowglobe Staff!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-22-banner.webp",
+"from": "a screenshot of the game, 22 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-20",
+"file": "2023-12-20.txt",
+"title": "Winterfest!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-20-banner.webp",
+"from": "a screenshot of the game, 20 December 2023"
+}
+}
+},
+{
+"date": "2023-12-19",
+"file": "2023-12-19.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-19-banner.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-event-pack-2023.webp",
+"from": "a screenshot of the game, 19 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+}
+}
+},
+{
+"date": "2023-12-18",
+"file": "2023-12-18.txt",
+"title": "Merry Monday!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-18-banner.webp",
+"from": "a screenshot of the game, 18 December 2023"
 }
 }
 },
@@ -631,6 +2080,84 @@
 }
 },
 {
+"date": "2023-12-13",
+"file": "2023-12-13.txt",
+"title": "Infinity Aura!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-13-banner.webp",
+"from": "a screenshot of the game, 13 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-calendar-2023.webp",
+"from": "a screenshot of the game, 12 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "71983403",
+"from": "cache 71983403"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+}
+}
+},
+{
+"date": "2023-12-12",
+"file": "2023-12-12.txt",
+"title": "December Update - Grow Pass & Winterfest Calendar!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-10-banner.webp",
+"from": "a screenshot of the game, 10 December 2023 (the same banner)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-calendar-2023.webp",
+"from": "a screenshot of the game, 12 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2023-12-10",
+"file": "2023-12-10.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-10-banner.webp",
+"from": "a screenshot of the game, 10 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/winterfest-calendar-2023.webp",
+"from": "a screenshot of the game, 12 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+}
+}
+},
+{
 "date": "2023-12-07",
 "file": "2023-12-07.txt",
 "title": "Voucher Dayz!",
@@ -641,7 +2168,25 @@
 "Sorenesss"
 ]
 },
-"year": "From the day it was added to the wiki, 7 December 2023"
+"year": "From the day it was added to the wiki, 7 December 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-12-10-banner.webp",
+"from": "a screenshot of the game, 10 December 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458; a screenshot of 7 December 2023 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "71983403",
+"from": "cache 71983403; a screenshot of 7 December 2023 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470; a screenshot of 7 December 2023 shows the same picture"
+}
+}
 },
 {
 "date": "2023-12-01",
@@ -684,6 +2229,110 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/172bb5a223.webp",
 "from": "the Growtopia Wiki (24 Nov 2023)"
+}
+}
+},
+{
+"date": "2023-11-28",
+"file": "2023-11-28.txt",
+"title": "November Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-11-28-banner.webp",
+"from": "a screenshot of the game, 28 November 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2023-11-27",
+"file": "2023-11-27.txt",
+"title": "Cyber Monday!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "34758",
+"from": "cache 34758"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "440901188",
+"from": "cache 440901188"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "23683",
+"from": "cache 23683"
+},
+"interface/large/gazette/gazette_3columns_feature_btn12.rttex": {
+"cache": "02410202408",
+"from": "cache 02410202408"
+}
+}
+},
+{
+"date": "2023-11-24",
+"file": "2023-11-24.txt",
+"title": "Black Friday!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "440901188",
+"from": "cache 440901188"
+},
+"interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+"cache": "440901188",
+"from": "cache 440901188"
+},
+"interface/large/gazette/gazette_3columns_feature_btn11.rttex": {
+"cache": "440901188",
+"from": "cache 440901188"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "440901188",
+"from": "cache 440901188"
+}
+}
+},
+{
+"date": "2023-11-21",
+"file": "2023-11-21.txt",
+"title": "Thanksgiving Week and Updated In-Game Tutorial!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "450741322",
+"from": "cache 450741322"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"file": "images/shots/2023-11-21-btn1.webp",
+"from": "a screenshot of the game, 21 November 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "450741322",
+"from": "cache 450741322"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "450741322",
+"from": "cache 450741322"
 }
 }
 },
@@ -1093,6 +2742,32 @@
 }
 },
 {
+"date": "2023-09-01",
+"file": "2023-09-01.txt",
+"title": "Player Appreciation Week Day 5 - Now UI see them, now you don't!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-09-01-banner.webp",
+"from": "a screenshot of the game, 1 September 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "06235020",
+"from": "cache 06235020"
+}
+}
+},
+{
 "date": "2023-08-30",
 "file": "2023-08-30.txt",
 "title": "Player Appreciation Week Day 3 - Trade Scam? More Like Trade-Scan!",
@@ -1173,6 +2848,32 @@
 }
 },
 {
+"date": "2023-08-18",
+"file": "2023-08-18.txt",
+"title": "Garuda's Glory",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/wiki/fc78f7078e.webp",
+"from": "the Growtopia Wiki (17 Aug 2023)"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "681509219",
+"from": "cache 681509219"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "681509219",
+"from": "cache 681509219"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "681509219",
+"from": "cache 681509219"
+}
+}
+},
+{
 "date": "2023-08-17",
 "file": "2023-08-17.txt",
 "title": "Garuda's Glory",
@@ -1191,6 +2892,58 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/fc78f7078e.webp",
 "from": "the Growtopia Wiki (17 Aug 2023)"
+}
+}
+},
+{
+"date": "2023-08-10",
+"file": "2023-08-10.txt",
+"title": "Voucher Dayz",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2023-08-08",
+"file": "2023-08-08.txt",
+"title": "TikTok Content Creator Program!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-08-08-banner.webp",
+"from": "a screenshot of the game, 8 August 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -1261,6 +3014,32 @@
 }
 },
 {
+"date": "2023-07-20",
+"file": "2023-07-20.txt",
+"title": "Voucher Dayz",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2023-07-13",
 "file": "2023-07-13.txt",
 "title": "Summerfest",
@@ -1298,6 +3077,58 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/d4e306368a.webp",
 "from": "the Growtopia Wiki (7 Jul 2023)"
+}
+}
+},
+{
+"date": "2023-07-06",
+"file": "2023-07-06.txt",
+"title": "Beach Party",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "64947",
+"from": "cache 64947"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "19118637",
+"from": "cache 19118637"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+}
+}
+},
+{
+"date": "2023-07-01",
+"file": "2023-07-01.txt",
+"title": "July Update - Grow Pass",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2023-07-01-banner.webp",
+"from": "a screenshot of the game, 1 July 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -1422,6 +3253,54 @@
 }
 },
 {
+"date": "2023-05-29",
+"file": "2023-05-29.txt",
+"title": "May Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2023-05-26",
+"file": "2023-05-26.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2023-05-16",
 "file": "2023-05-16.txt",
 "title": "May Update - Grow Pass!",
@@ -1507,6 +3386,28 @@
 }
 },
 {
+"date": "2023-04-27",
+"file": "2023-04-27.txt",
+"title": "Grow4Good Week Ends!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2023-04-20",
 "file": "2023-04-20.txt",
 "title": "Grow4Good Week!",
@@ -1585,6 +3486,54 @@
 "interface/large/news_banner.rttex": {
 "cache": "5400164",
 "from": "cache 5400164 (same day)"
+}
+}
+},
+{
+"date": "2023-03-27",
+"file": "2023-03-27.txt",
+"title": "March Update - Grow Pass",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
+"date": "2023-03-26",
+"file": "2023-03-26.txt",
+"title": "Spring Sale and Voucher Dayz!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
 }
 }
 },
@@ -1849,6 +3798,28 @@
 }
 },
 {
+"date": "2023-02-20",
+"file": "2023-02-20.txt",
+"title": "February Update - Grow Pass",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "08303",
+"from": "cache 08303"
+}
+}
+},
+{
 "date": "2023-02-17",
 "file": "2023-02-17.txt",
 "title": "Voucher Dayz",
@@ -1867,6 +3838,32 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/d774de887a.webp",
 "from": "the Growtopia Wiki (17 Feb 2023)"
+}
+}
+},
+{
+"date": "2023-02-11",
+"file": "2023-02-11.txt",
+"title": "Valentine's Week!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "85214",
+"from": "cache 85214"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"cache": "85214",
+"from": "cache 85214"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "85214",
+"from": "cache 85214"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "85214",
+"from": "cache 85214"
 }
 }
 },
@@ -2206,6 +4203,32 @@
 }
 },
 {
+"date": "2022-12-04",
+"file": "2022-12-04.txt",
+"title": "Voucher Dayz",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"cache": "35343",
+"from": "cache 35343"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "41799",
+"from": "cache 41799"
+}
+}
+},
+{
 "date": "2022-12-03",
 "file": "2022-12-03.txt",
 "title": "Diamond Builders Bonanza Return & Voucher Dayz",
@@ -2216,7 +4239,13 @@
 "Sorenesss"
 ]
 },
-"year": "From the day it was added to the wiki, 3 December 2022"
+"year": "From the day it was added to the wiki, 3 December 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999; a screenshot of 3 December 2022 shows the same picture"
+}
+}
 },
 {
 "date": "2022-12-02",
@@ -2247,6 +4276,28 @@
 "interface/large/news_banner.rttex": {
 "cache": "35343",
 "from": "cache 35343 (same day)"
+}
+}
+},
+{
+"date": "2022-11-29",
+"file": "2022-11-29.txt",
+"title": "November Update - Grow Pass",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "41799",
+"from": "cache 41799"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "41799",
+"from": "cache 41799"
 }
 }
 },
@@ -2595,6 +4646,32 @@
 }
 },
 {
+"date": "2022-10-07",
+"file": "2022-10-07.txt",
+"title": "October Update - Grow Pass & Guardian Application",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "95135",
+"from": "cache 95135"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "41799",
+"from": "cache 41799"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "41799",
+"from": "cache 41799"
+}
+}
+},
+{
 "date": "2022-10-01",
 "file": "2022-10-01.txt",
 "title": "October Update - Grow Pass",
@@ -2735,6 +4812,32 @@
 "interface/large/news_banner.rttex": {
 "cache": "46961",
 "from": "cache 46961 (1 day earlier)"
+}
+}
+},
+{
+"date": "2022-09-09",
+"file": "2022-09-09.txt",
+"title": "Harvest Festival!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "42943",
+"from": "cache 42943"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "42943",
+"from": "cache 42943"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2022-09-09-btn2.webp",
+"from": "a screenshot of the game, 9 September 2022"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"file": "images/shots/2022-09-09-btn3.webp",
+"from": "a screenshot of the game, 9 September 2022"
 }
 }
 },
@@ -2895,6 +4998,32 @@
 }
 },
 {
+"date": "2022-08-18",
+"file": "2022-08-18.txt",
+"title": "Player Appreciation Week Day 4 - Mo'ai Think You Should Join Our Discord!",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2022-08-18-banner.webp",
+"from": "a screenshot of the game, 18 August 2022"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "70322",
+"from": "cache 70322"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+}
+}
+},
+{
 "date": "2022-08-17",
 "file": "2022-08-17.txt",
 "title": "Player Appreciation Week Day 3 - A Marvelous Day for Growtoken Huntin'!",
@@ -3012,7 +5141,25 @@
 "Vijuki"
 ]
 },
-"year": "From the day it was added to the wiki, 6 August 2022"
+"year": "From the day it was added to the wiki, 6 August 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "84595",
+"from": "cache 84595; a screenshot of 6 August 2022 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940; a screenshot of 6 August 2022 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "33811",
+"from": "cache 33811; a screenshot of 6 August 2022 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470; a screenshot of 6 August 2022 shows the same picture"
+}
+}
 },
 {
 "date": "2022-08-05",
@@ -3033,6 +5180,32 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/8d06d3b3fa.webp",
 "from": "the Growtopia Wiki (1 Aug 2022)"
+}
+}
+},
+{
+"date": "2022-08-04",
+"file": "2022-08-04.txt",
+"title": "Summerfest Ends!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "84595",
+"from": "cache 84595"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "70322",
+"from": "cache 70322"
 }
 }
 },
@@ -3116,6 +5289,32 @@
 }
 },
 {
+"date": "2022-07-18",
+"file": "2022-07-18.txt",
+"title": "July Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "50485",
+"from": "cache 50485"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "70322",
+"from": "cache 70322"
+}
+}
+},
+{
 "date": "2022-07-16",
 "file": "2022-07-16.txt",
 "title": "Voucher Dayz!",
@@ -3193,7 +5392,25 @@
 "Vijuki"
 ]
 },
-"year": "From the day it was added to the wiki, 9 July 2022"
+"year": "From the day it was added to the wiki, 9 July 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "50485",
+"from": "cache 50485; a screenshot of 9 July 2022 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940; a screenshot of 9 July 2022 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "33811",
+"from": "cache 33811; a screenshot of 9 July 2022 shows the same picture"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470; a screenshot of 9 July 2022 shows the same picture"
+}
+}
 },
 {
 "date": "2022-07-08",
@@ -3483,6 +5700,28 @@
 "interface/large/news_banner.rttex": {
 "file": "images/wiki/8d0f9358e7.webp",
 "from": "the Growtopia Wiki (13 May 2022)"
+}
+}
+},
+{
+"date": "2022-05-12",
+"file": "2022-05-12.txt",
+"title": "Cinco De Mayo Week Ends!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "70322",
+"from": "cache 70322"
 }
 }
 },
@@ -3904,6 +6143,32 @@
 }
 },
 {
+"date": "2022-02-25",
+"file": "2022-02-25.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from 3 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "53458",
+"from": "cache 53458"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+}
+}
+},
+{
 "date": "2022-02-18",
 "file": "2022-02-18.txt",
 "title": "Valentine's Week Ends!",
@@ -4000,6 +6265,32 @@
 "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
 "file": "images/wiki/723ff60af6.webp",
 "from": "the Growtopia Wiki (1 Feb 2022)"
+}
+}
+},
+{
+"date": "2022-01-31",
+"file": "2022-01-31.txt",
+"title": "UbiWeek 2022 - Tom Clancy's Splinter Cell!",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2022-01-31-banner.webp",
+"from": "a screenshot of the game, 31 January 2022"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2022-01-31-btn1.webp",
+"from": "a screenshot of the game, 31 January 2022"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
 }
 }
 },
@@ -4208,6 +6499,28 @@
 }
 },
 {
+"date": "2022-01-22",
+"file": "2022-01-22.txt",
+"title": "Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "23683",
+"from": "cache 23683"
+}
+}
+},
+{
 "date": "2022-01-17",
 "file": "2022-01-17.txt",
 "title": "Brr-lloonWarz!",
@@ -4307,6 +6620,54 @@
 "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
 "file": "images/wiki/cc3ca97fc1.webp",
 "from": "the Growtopia Wiki (6 Jan 2022)"
+}
+}
+},
+{
+"date": "2021-12-31",
+"file": "2021-12-31.txt",
+"title": "Voucher Dayz & the End of Winterfest",
+"ocr": true,
+"source": "Typed from 4 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "14938",
+"from": "cache 14938"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+}
+}
+},
+{
+"date": "2021-12-29",
+"file": "2021-12-29.txt",
+"title": "December Update - Diamond Dust Returns",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "123321",
+"from": "cache 123321"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2021-12-29-btn1.webp",
+"from": "a screenshot of the game, 29 December 2021"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
 }
 }
 },
@@ -4417,6 +6778,32 @@
 }
 },
 {
+"date": "2021-12-05",
+"file": "2021-12-05.txt",
+"title": "Voucher Dayz & November Update Feedback Survey (Part 2)",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "83999",
+"from": "cache 83999"
+},
+"interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+"cache": "14938",
+"from": "cache 14938"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "57470",
+"from": "cache 57470"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2021-12-05-btn3.webp",
+"from": "a screenshot of the game, 5 December 2021"
+}
+}
+},
+{
 "date": "2021-12-01",
 "file": "2021-12-01.txt",
 "title": "December Update - Grow Pass & Winterfest Calendar!",
@@ -4448,6 +6835,54 @@
 "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
 "file": "images/wiki/723ff60af6.webp",
 "from": "the Growtopia Wiki (1 Dec 2021)"
+}
+}
+},
+{
+"date": "2021-11-30",
+"file": "2021-11-30.txt",
+"title": "Sale Season Ends!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "64109",
+"from": "cache 64109"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "14474",
+"from": "cache 14474"
+}
+}
+},
+{
+"date": "2021-11-28",
+"file": "2021-11-28.txt",
+"title": "Discount Day!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2021-11-28-banner.webp",
+"from": "a screenshot of the game, 28 November 2021"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "64109",
+"from": "cache 64109"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"cache": "20737",
+"from": "cache 20737"
 }
 }
 },
@@ -4587,6 +7022,28 @@
 "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
 "file": "images/wiki/ed352d8f8b.webp",
 "from": "the Growtopia Wiki (1 Nov 2021)"
+}
+}
+},
+{
+"date": "2021-11-08",
+"file": "2021-11-08.txt",
+"title": "November Update!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"cache": "64109",
+"from": "cache 64109"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"cache": "14474",
+"from": "cache 14474"
 }
 }
 },
@@ -5007,6 +7464,32 @@
 }
 },
 {
+"date": "2021-09-03",
+"file": "2021-09-03.txt",
+"title": "Item of the Month!",
+"ocr": true,
+"source": "Typed from a screenshot of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "39940",
+"from": "cache 39940"
+}
+}
+},
+{
 "date": "2021-09-01",
 "file": "2021-09-01.txt",
 "title": "Item of the Month!",
@@ -5156,6 +7639,32 @@
 "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
 "file": "images/wiki/e45e7d2673.webp",
 "from": "the Growtopia Wiki (26 Aug 2021)"
+}
+}
+},
+{
+"date": "2021-08-25",
+"file": "2021-08-25.txt",
+"title": "Player Appreciation Week Day 3 - SMELLS LIKE... WRENCH DRESSING?",
+"ocr": true,
+"source": "Typed from 2 screenshots of the game",
+"year": "From the date in the screenshot's file name",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shots/2021-08-25-banner.webp",
+"from": "a screenshot of the game, 25 August 2021"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"file": "images/shots/2021-08-25-btn1.webp",
+"from": "a screenshot of the game, 25 August 2021"
+},
+"interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+"cache": "31334",
+"from": "cache 31334"
+},
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "31334",
+"from": "cache 31334"
 }
 }
 },
@@ -9169,6 +11678,21 @@
 }
 },
 {
+"date": "2014-05-02",
+"file": "2014-05-02.txt",
+"title": "The Spelunkorama & Cinco De Mayo update!",
+"ocr": true,
+"source": "Typed from a screenshot of an old video of the game",
+"short": "top part only",
+"year": "From the wiki: Cinco De Mayo Week began on 2 May only in 2014 (3 May in 2013, 1 May in 2015)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/spelunkorama-2014.webp",
+"from": "the screenshot"
+}
+}
+},
+{
 "date": "2014-03-14",
 "file": "2014-03-14.txt",
 "title": "St. Patrick's Week is here!",
@@ -9227,6 +11751,15 @@
 "from": "the v1.49 client"
 }
 }
+},
+{
+"date": "2014-01-07",
+"file": "2014-01-07.txt",
+"title": "Inactive Player Lock Deletion",
+"ocr": true,
+"source": "Typed from two screenshots of an old video of the game",
+"short": "nearly complete",
+"year": "From \"Friday the 10th\": 10 January 2014 was a Friday"
 },
 {
 "date": "2013-12-21",
@@ -9316,6 +11849,39 @@
 "short": "complete, its World of the Day is 12 October's"
 },
 {
+"date": "2013-10-05",
+"file": "2013-10-05.txt",
+"title": "ROLLBACK!",
+"ocr": true,
+"source": "Typed from three screenshots of an old video of the game",
+"short": "nearly complete",
+"year": "Growtopia's second rollback, October 2013; the 8 October 2013 Gazette says it ended"
+},
+{
+"date": "2013-10-02",
+"file": "2013-10-02.txt",
+"title": "We've hit 6,500+ players",
+"ocr": true,
+"source": "Typed from a screenshot of an old video of the game",
+"short": "nearly complete",
+"year": "From the 8 October 2013 Gazette, which has the variable /sb cost too"
+},
+{
+"date": "2013-09-18",
+"file": "2013-09-18.txt",
+"title": "Harvest Festival has begun!",
+"ocr": true,
+"source": "Typed from three screenshots of an old video of the game",
+"short": "nearly complete",
+"year": "From the first Harvest Festival, September 2013",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/harvest-festival-2013.webp",
+"from": "the screenshot"
+}
+}
+},
+{
 "date": "2013-09-16",
 "file": "2013-09-16.txt",
 "title": "DO NOT RUN DROP GAMES!",
@@ -9325,6 +11891,15 @@
 "year": "The date is from the person who shared the screenshot; lists of Worlds of the Day have 13THFRIDAY on 19 September 2013, and nothing on the 16th"
 },
 {
+"date": "2013-09-12",
+"file": "2013-09-12.txt",
+"title": "Wild West Pack",
+"ocr": true,
+"source": "Typed from two screenshots of an old video of the game",
+"short": "nearly complete",
+"year": "From the Wild West Pack, and from its World of the Day, 13THFRIDAY: 13 September 2013 was a Friday"
+},
+{
 "date": "2013-08-31",
 "file": "2013-08-31.txt",
 "title": "A new themed pack is ready to go",
@@ -9332,6 +11907,21 @@
 "source": "Typed from a screenshot of the game with the chat over it; only the top part, the rest isn't in it",
 "short": "top part only",
 "year": "From the V1.40 client of August 2013, and Growtopia's Facebook post of 31 August 2013 about waiting for Apple"
+},
+{
+"date": "2013-08-24",
+"file": "2013-08-24.txt",
+"title": "Improvements to the recycling system",
+"ocr": true,
+"source": "Typed from a screenshot of an old video of the game",
+"short": "top part only",
+"year": "From the City Pack, which came out in August 2013",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/city-pack-2013.webp",
+"from": "the screenshot"
+}
+}
 },
 {
 "date": "2013-08-22",

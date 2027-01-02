@@ -1,0 +1,39 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 21st: `5Thanksgiving Week and Updated In-Game Tutorial!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The Thanksgiving Event Pack!" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get your appetite for adventure ready, because `2Thanksgiving Week`` is finally here! Gear up for a turkey-tastic showdown, as you face off against the feathery maestro `6Sgt. Stuffins'`` in an epic battle of wits and wingbeats! Deal damage to this gobbling guardian to earn mouth-watering rewards and carve your path to victory! Hone your turkey-taming skills and secure the top spot on the leaderboard to earn the illustrious `9Thanksgiving Title`` to become a certified Growtopia turkey hunter!|left|
+add_spacer|small|
+add_textbox|Celebrate `2Thanksgiving Week`` with the `8Thanksgiving Event Pack`` and enjoy an abundance of goodies that'll make your feathers ruffle with excitement! Make sure to|left|
+add_spacer|small|
+# The rest of this text isn't in the screenshots
+add_textbox|Feast on all the turkey-ific details by reading ThePsyborg's Dev Diary!|left|
+add_spacer|small|
+# The link is from the 17 November 2023 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7203316-thanksgiving-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Explore the revamped `2In-Game Tutorial`` with the help of `8Crazy Jim``, who you can directly get a hold of by using the new button at the top left! Need a nudge? Use the hint button for a quick tip to complete your tasks and thrive in the Growtopian world!|left|
+add_spacer|small|
+add_textbox|Read all about the updated in-game tutorial by reading ThePsyborg's Dev Diary!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Dive into the dark side of the moon and unleash your inner creature of the night with the November Grow Pass items!|left|
+# The screenshot cuts this text. Its end is from another Gazette with the same text
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

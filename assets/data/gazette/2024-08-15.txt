@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 15th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Gear up for a blast from the past with `2Voucher Dayz``! This month, we're rolling out the red carpet for another round of some of your beloved classic `2Voucher Dayz`` items from the 15th to the 18th of August!|left|
+add_spacer|small|
+add_textbox|Cloak yourself in the shadows and surprise your enemies with the `8Dark Assassin Set``, walk right into the spotlight and bedazzle everyone around you with the `8Superstar Sneakers``, create a buzz and sting whoever comes your way with the `8Paper Wasp Pet``! But that's not all - the `8Small Seed Pack``, `8Superstart Background``, and the `8Vending Machine`` will also be making a comeback!|left|
+add_spacer|small|
+add_textbox|Purchase selected Gem Packs from the store to earn vouchers and redeem them to get these special items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below for more information!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

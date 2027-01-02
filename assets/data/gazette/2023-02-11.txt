@@ -1,0 +1,25 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wFebruary 11th: `5Valentine's Week!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Sweet as candy, warm as a hug, `2Valentine's Week`` is here, welcome the love bug! Use your `8Pure Love Essences`` and celebrate this euphoric week by opening your `8Golden Booty Chests`` that contain some lovely items! And while love is in the air, we encourage you to check out the `2Bear that Cares``!|left|
+add_spacer|small|
+add_textbox|We've also bundled every purchase of "Gem Abundance", "Gem Bounty", and "It's Rainin' Gems" with some `2Super Golden Booty Chests`` to help you find that `8Golden Heart Crystal`` you're looking for!|left|
+add_spacer|small|
+add_textbox|Make sure to read the Dev Diary below for all the sweet deets!|left|
+add_spacer|small|
+# The link is from the 10 February 2023 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7174870-valentines-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

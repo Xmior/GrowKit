@@ -1,0 +1,15 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wSeptember 1st: `5Player Appreciation Week Day 5 - Now UI see them, now you don't!``|left|
+add_spacer|small|
+# Only the upper half of these buttons is in the screenshots
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+# The screenshot ends here
+add_quick_exit|

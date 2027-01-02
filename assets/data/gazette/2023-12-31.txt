@@ -1,0 +1,26 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 31st: `5New Year's Eve Voucher Dayz Special!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The WinterFest Event Pack" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Grab your sparkles and join the celebrations on this `2New Year's Eve Voucher Dayz Special`` with the `8Sparkling Sticks``, available now in the store for the next 24 hours! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|`2Winterfest 2023`` is coming to an end! Make sure to give the legendary GROWCH a final visit as he is feeling a bit chilly and needs your help to warm his heart and melt his icy demeanor - quite literally!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

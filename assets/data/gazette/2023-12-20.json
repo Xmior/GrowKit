@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Winterfest!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2023-12-20-banner.webp",
+   "from": "a screenshot of the game, 20 December 2023"
+  }
+ }
+}

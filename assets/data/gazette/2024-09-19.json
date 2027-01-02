@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 3 screenshots of the game",
+ "title": "September Update - Grow Pass!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2024-09-02-banner.webp",
+   "from": "a screenshot of the game, 2 September 2024 (the same banner)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "08303",
+   "from": "cache 08303"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "cache": "21070924",
+   "from": "cache 21070924"
+  }
+ }
+}

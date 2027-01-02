@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game",
+ "title": "Discount Day!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2021-11-28-banner.webp",
+   "from": "a screenshot of the game, 28 November 2021"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "39940",
+   "from": "cache 39940"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "cache": "64109",
+   "from": "cache 64109"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+   "cache": "20737",
+   "from": "cache 20737"
+  }
+ }
+}

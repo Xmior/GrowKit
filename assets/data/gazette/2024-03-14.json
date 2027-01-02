@@ -15,6 +15,18 @@
   "interface/large/news_banner.rttex": {
    "file": "images/wiki/a2ec1a09fb.webp",
    "from": "the Growtopia Wiki (14 Mar 2024)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+   "cache": "8558459",
+   "from": "cache 8558459; a screenshot of 14 March 2024 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+   "cache": "8558459",
+   "from": "cache 8558459; a screenshot of 14 March 2024 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470; a screenshot of 14 March 2024 shows the same picture"
   }
  }
 }

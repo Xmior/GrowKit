@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of an old video of the game",
+ "short": "top part only",
+ "title": "Improvements to the recycling system",
+ "year": "From the City Pack, which came out in August 2013",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/city-pack-2013.webp",
+   "from": "the screenshot"
+  }
+ }
+}

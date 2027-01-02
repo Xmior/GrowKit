@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game",
+ "title": "Voucher Dayz",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "83999",
+   "from": "cache 83999"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "35343",
+   "from": "cache 35343"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn04.rttex": {
+   "cache": "53458",
+   "from": "cache 53458"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "41799",
+   "from": "cache 41799"
+  }
+ }
+}

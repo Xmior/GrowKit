@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of an old video of the game",
+ "short": "top part only",
+ "title": "The Spelunkorama & Cinco De Mayo update!",
+ "year": "From the wiki: Cinco De Mayo Week began on 2 May only in 2014 (3 May in 2013, 1 May in 2015)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/spelunkorama-2014.webp",
+   "from": "the screenshot"
+  }
+ }
+}

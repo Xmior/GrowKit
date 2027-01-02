@@ -1,0 +1,27 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 18th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Gear up for a blast from the past with `2Voucher Dayz``! This month, we're rolling out the red carpet for another round of some of your beloved classic `2Voucher Dayz`` items from the 18th to the 21st of July!|left|
+add_spacer|small|
+add_textbox|Ride in style and show off your radical moves with the `8Radical Rider``, craft your own path through the skies with the `8DIY Wings``, give your world a touch of vintage flair with the `8Steampunk Lock``, and traverse the realms of the underworld with the `8Ferryman of the Underworld``! But that's not all - the `8Kranken Galactic Block`` and the `8Vending Machine`` will also be making a comeback!|left|
+add_spacer|small|
+add_textbox|Purchase selected Gem Packs from the store to earn vouchers and redeem them to get these special items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below for more information!|left|
+add_spacer|small|
+# The link is from the 27 June 2024 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7225256-june-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

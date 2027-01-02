@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "UbiWeek 2022 - Tom Clancy's Splinter Cell!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2022-01-31-banner.webp",
+   "from": "a screenshot of the game, 31 January 2022"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "file": "images/shots/2022-01-31-btn1.webp",
+   "from": "a screenshot of the game, 31 January 2022"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "39940",
+   "from": "cache 39940"
+  }
+ }
+}

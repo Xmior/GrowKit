@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from three screenshots of an old video of the game",
+ "short": "nearly complete",
+ "title": "Harvest Festival has begun!",
+ "year": "From the first Harvest Festival, September 2013",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/harvest-festival-2013.webp",
+   "from": "the screenshot"
+  }
+ }
+}

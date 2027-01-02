@@ -1,0 +1,34 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wFebruary 25th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Fly high through the clouds and bewitch anyone who comes your way with the `2Enchanted Broomstick`` now available in the store! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the 25th to the 27th of February. Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to read the announcement below for more details!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Glide and smash the glass ceiling with this February's Grow Pass Item of the Season, `2Shattered Wings`` and its royal version, `2Royal Shattered Wings``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Baby Seal Hat``, chosen by MagiMeee!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+# The link is from the 18 February 2022 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7114110-february-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update (Part 2) is still open! By completing the survey, you will receive `21 Growtoken`` if you have|left|
+add_spacer|small|
+# The screenshot cuts the text here
+add_quick_exit|

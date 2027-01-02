@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from 3 screenshots of the game",
+ "title": "Black Friday",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "02111202407",
+   "from": "cache 02111202407"
+  }
+ }
+}

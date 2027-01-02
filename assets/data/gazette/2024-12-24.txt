@@ -1,0 +1,21 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 24th: `5Aurora Robe!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn12.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's time to dress to impress with the shimmering new `8Aurora Robe``! Leave your friends star-struck with the magical glow of the northern lights and radiate brighter than the frosty night sky with this celestial garment! Don't let this opportunity slip through your frostbitten fingers as it's only available in the store for `2the next 24 hours``!|left|
+add_spacer|small|
+add_textbox|GROWCH is feeling a bit grumpy again this year! Don't let his icy attitude fool you, he just needs a little generosity to turn that frown upside down! Shower him with gifts to make his heart grow, and as his heart warms with love, you'll unlock a blizzard of new items for everyone to enjoy!|left|
+add_spacer|small|
+add_textbox|`cWinterfest Bingo`` is also here! Dive into Growtopia's endless activities, check off those Bingo Card boxes, and snag frosty rewards along the way! Feeling like the rewards aren't cool enough for you? No problem! Reset your card and discover a fresh set of prizes to keep you dashing through the holiday season!|left|
+# The screenshot cuts this text. Its end is from another Gazette with the same text
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

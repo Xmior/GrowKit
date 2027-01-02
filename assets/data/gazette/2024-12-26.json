@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Icy Daggers of Deepest Winter!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2024-12-25-banner.webp",
+   "from": "a screenshot of the game, 25 December 2024 (the same banner)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn13.rttex": {
+   "cache": "01912020240",
+   "from": "cache 01912020240"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn08.rttex": {
+   "cache": "01912020240",
+   "from": "cache 01912020240"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+   "cache": "01912020240",
+   "from": "cache 01912020240"
+  }
+ }
+}

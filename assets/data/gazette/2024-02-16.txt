@@ -1,0 +1,21 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wFebruary 16th: `5Valentine's Week!``|left|
+add_spacer|small|
+# Three picture buttons come here. Only their lower edges are in the screenshots
+add_spacer|small|
+add_textbox|Love is in the air, which can only mean one thing! `@Valentine's Week`` is finally here! Get ready to feel the heartbeat of this year's `@Valentine's`` celebration, where romance blooms and friendship flourishes!|left|
+add_spacer|small|
+add_textbox|Calling all love-struck Growtopians! Prepare to be enchanted by the newest addition to your daily routine, the `cEssence of Love Daily Challenge``! Immerse yourself in the heart-melting activities of `@Valentine's Week`` where every action fills your heart with joy and your pockets with lovey rewards!|left|
+add_spacer|small|
+add_textbox|Don't forget to dip your treasures into the `#Well of Love`` and watch the power of love transform them into precious rewards, straight from the depth of affection!|left|
+add_spacer|small|
+add_textbox|The fun and festivities continue on `@Valentine's Week`` Day 2 with an extra dose of golden delight with every purchase of selected primary store packs.|left|
+add_spacer|small|
+add_textbox|Read ThePsyborg's Dev Diary for all the love-tastic details!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

@@ -1,0 +1,27 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wApril 18th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Gear up for a blast from the past with `2Voucher Dayz``! This month, we're rolling out another round of some of your beloved classic `2Voucher Dayz`` items from the 18th to the 21st of April!|left|
+add_spacer|small|
+add_textbox|Show off your latest magic trick with the `8Rabbit Top Hat``, bedazzle anyone who comes your way with the `8Superstar Sneakers``, and take the skies of Growtopia with the `8Hyperlight Wings``! But that's not all - the `8Swordsman Set``, `8Small Seed Pack``, and `8Vending Machine`` will also be making a comeback!|left|
+add_spacer|small|
+add_textbox|Purchase selected Gem Packs from the store to earn vouchers and redeem them to get these special items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

@@ -7,5 +7,11 @@
    "Sorenesss"
   ]
  },
- "year": "From the day it was added to the wiki, 3 December 2022"
+ "year": "From the day it was added to the wiki, 3 December 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "83999",
+   "from": "cache 83999; a screenshot of 3 December 2022 shows the same picture"
+  }
+ }
 }

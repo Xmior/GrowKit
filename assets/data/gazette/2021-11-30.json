@@ -1,0 +1,20 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game",
+ "title": "Sale Season Ends!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "39940",
+   "from": "cache 39940"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "cache": "64109",
+   "from": "cache 64109"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "cache": "14474",
+   "from": "cache 14474"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 3 screenshots of the game",
+ "title": "Thanksgiving Week and Updated In-Game Tutorial!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "450741322",
+   "from": "cache 450741322"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+   "file": "images/shots/2023-11-21-btn1.webp",
+   "from": "a screenshot of the game, 21 November 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+   "cache": "450741322",
+   "from": "cache 450741322"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "450741322",
+   "from": "cache 450741322"
+  }
+ }
+}

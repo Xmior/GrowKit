@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Harvest Festival!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "42943",
+   "from": "cache 42943"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "cache": "42943",
+   "from": "cache 42943"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "file": "images/shots/2022-09-09-btn2.webp",
+   "from": "a screenshot of the game, 9 September 2022"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+   "file": "images/shots/2022-09-09-btn3.webp",
+   "from": "a screenshot of the game, 9 September 2022"
+  }
+ }
+}

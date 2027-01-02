@@ -5,7 +5,11 @@ add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
 add_textbox|`wApril 26th: `5Grow4Good Week!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Grow4Good Pass, Angel and Devil, Gems
+# The pictures are from a screenshot. The wiki's buttons led to its pages on: Grow4Good Pass, Angel and Devil, Gems
+# The real numbers of the first and last pictures aren't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn11.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn12.rttex|3imageslayout|||
 add_textbox|Let's grow hope, health, and happiness for children around the world this `2Grow4Good Week``, presented to you in partnership with `2Save The Children``! Together, we can build a brighter future for our children!|left|
 add_spacer|small|
 add_textbox|Get ready to make a difference in Growtopia and help make the world a better place by partaking in various in-game activities, working together towards global milestones, and topping the leaderboards! As you contribute towards our charitable goals, you'll have the chance to earn the prestigious `#Grow4Good Ambassador's Sash`` or even the coveted `#Grow4Good Title``! Let's unite as a community to achieve greatness and spread positivity around the world!|left|

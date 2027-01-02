@@ -1,0 +1,25 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wSeptember 9th: `5Harvest Festival!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The Mystical Lantern" isn't known
+# The real number of the picture "Get The Offering Table" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Look at the sky, the moon signals that `2Harvest Festival`` has returned! Light up your lanterns and join the parade around, offer `2Mooncakes`` for magic to be found! Also, don't forget to equip your scythes because `2Harvest Heroes`` is now live!|left|
+add_spacer|small|
+add_textbox|Make sure to check out the Dev Diary for the bountiful details!|left|
+add_spacer|small|
+# The link is from the 10 September 2022 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7151647-harvestfest-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

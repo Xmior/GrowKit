@@ -1,0 +1,21 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wOctober 16th: `5Wonder Week Day 3: Cursed Stone Chestplate!``|left|
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshots
+add_spacer|small|
+add_textbox|Are you ready to wonder what's in store? It's `2Wonder Week`` and we've got a week full of wonder-ful new items dropping every single day!|left|
+add_spacer|small|
+add_textbox|It's time to gear up and embrace the curse as `2Wonder Week`` rolls into day 3! Introducing the `8Cursed Stone Chestplate``, a powerful piece of armor forged from anicent stone and cursed with dark magic! Wear it if you dare, and feel it's ominous power as you march through your adventures!|left|
+add_spacer|small|
+add_textbox|Still want a little extra magic everyday? Grab the `8Wonder Provider`` and place it in your world to unlock daily rewards! Everyday, it'll treat you to a random surprise from a variety of wonderful items!|left|
+add_spacer|small|
+add_textbox|That's not all! The treasures of the past wonders is just a chest away with the `8Chest of Wonders``! Break it open, and you're guaranteed to get one of the amazing `2Wonder Week`` items from previous years!|left|
+add_spacer|small|
+add_textbox|Wondering what else is wonderful? Make sure to read MystikCorpse's Dev Diary below!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

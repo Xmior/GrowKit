@@ -1,0 +1,23 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wSeptember 26th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Darkness has descended upon Growtopia this `2Voucher Dayz`` with the arrival of the `8Corrupted Set``, once belonging to a fallen knight who served a shadowy lord! Now available from the 26th to the 29th of September! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items during those days! Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below for more information!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

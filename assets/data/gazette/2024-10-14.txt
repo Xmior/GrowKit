@@ -1,0 +1,25 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The top of this Gazette isn't in the screenshots: its date line and any banner are missing
+# The date is worked out from the screenshot's (the night of 14 to 15 October) and from Day 3, and the headline here isn't the game's
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshot
+add_spacer|small|
+add_textbox|Are you ready to wonder what's in store? It's `2Wonder Week`` and we've got a week full of wonder-ful new items dropping every single day!|left|
+add_spacer|small|
+add_textbox|Feel the heat as you catch cosmic waves and glide through the skies like a true space surfer with the `8Solar Surfer``!|left|
+add_spacer|small|
+add_textbox|Still want a little extra magic everyday? Grab the `8Wonder Provider`` and place it in your world to unlock daily rewards! Everyday, it'll treat you to a random surprise from a variety of wonderful items!|left|
+add_spacer|small|
+add_textbox|That's not all! The treasures of the past wonders is just a chest away with the `8Chest of Wonders``! Break it open, and you're guaranteed to get one of the amazing `2Wonder Week`` items from previous years!|left|
+add_spacer|small|
+add_textbox|Wondering what else is wonderful? Make sure to read MystikCorpse's Dev Diary below!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshot ends here
+add_quick_exit|

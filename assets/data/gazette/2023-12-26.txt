@@ -1,0 +1,25 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 26th: `5Boxing Day!``|left|
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshots
+add_spacer|small|
+# The first texts aren't in the screenshots
+add_textbox|Crack, pop, and unwrap your way to winter royalty with the magic of the `1Royal Winter Seals``! Craft your own winter tale and choose your destiny by directing your seals to the branch that speaks to your frosty heart!|left|
+add_spacer|small|
+add_textbox|Bundle up and dive into a blizzard of surprises with the `8WinterFest Event Pack``, available in the store throughout the entire duration of the event! Celebrate `2Winterfest`` with a bunch of the most essential festive goodies!|left|
+add_spacer|small|
+add_textbox|Don't miss out on the joyous festive spirit of `4Festive Friday`` during `2Winterfest``! It's the gift that keeps on granting you these `9Special Winter Wishes``!|left|
+add_spacer|small|
+add_textbox|Learn more about the coldest event of the year by reading MystikCorpse's Dev Diary!|left|
+add_spacer|small|
+# The link is from the 15 December 2023 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7205299-winterfest-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

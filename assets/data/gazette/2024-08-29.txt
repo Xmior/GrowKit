@@ -1,0 +1,35 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 29th: `5Player Appreciaction Week - Save! Battle! Cook!``|left|
+add_spacer|small|
+# Only the upper half of these buttons is in the screenshots
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|We've got some super exciting news for you! It's `2Player Appreciation Week``, and that means it's time to celebrate YOU - the awesome players who make our game and community one of the best places to be!|left|
+add_spacer|small|
+add_textbox|It's a paw-sitively packed day with excitement! Time to dust off your decks and shuffle up some strategy because `2PVP Card Battle`` is back! It's time to duel your fellow Growtopians and prove who's the ultimate card master!|left|
+add_spacer|small|
+add_textbox|Need a little boost to keep your Growtopian cooking journey going? Guess what, we have re-enabled the `2Gemonade`` gem buff from cooking! So, get ready to whip up some delicious dishes and rake in those bonus gems!|left|
+add_spacer|small|
+add_textbox|But that's not all, for the next 24 hours only, we're slashing prices across the store up to `225%`` discount on a wide array of items! Don't miss out on these incredible deals. Head to the store now and save big while you can!|left|
+add_spacer|small|
+add_textbox|Last chance to make use of the whopping `250%`` more `cGems`` on all primary store packs purchases! Don't miss out on this amazing opportunity as it's only available for the next 24 hours!|left|
+add_spacer|small|
+add_textbox|Make sure to check out ThePsyborg's Dev Diary and our joint announcement below to know all about this Player Appreciation Week!|left|
+add_spacer|small|
+# The link is from the 27 August 2024 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7233788-player-appreciation-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Channel the ultimate power and conjure the mystic arts with the August Grow Pass items!|left|
+# The screenshot cuts this text. Its end is from another Gazette with the same text
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

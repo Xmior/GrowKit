@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 4th: `5Summerfest Ends!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2Summerfest`` has now come to an end, and shorely you've had a good time. Although, you could be sad about it ending, salt water heals all wounds, and we want you to seas the day! Thank you for your participation and Summerfest shell return next year!|left|
+add_spacer|small|
+add_textbox|Charge the energies within your body and blast an electrifying bolt with August's Item of the Season, `2Lightning Boots`` and it's royal version, `2Royal Lightning Boots``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Blue Gem Lock Mask``, chosen by AlvisTyy!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

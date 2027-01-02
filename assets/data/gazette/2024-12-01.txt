@@ -1,0 +1,33 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 1st: `5December Update - Grow Pass, Winterfest Calendar & Black Friday!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The most magical time of the year is just around the corner, and what better way to count down to `2Winterfest`` than with the `8Winterfest Calendar``? It's back, merrier than ever, and bursting with daily delights to keep your spirits bright all season long! Make sure to grab one while you can from the store as the stock is limited!|left|
+add_spacer|small|
+add_textbox|Take flight with a twist and become the real M.V.P (Most Valuable Pilot) with the December Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Augmented Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Augmented Wings``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Bow Hair Clip`` chosen by AixLeft!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|It's time to unleash your inner bargain hunter and dive into the biggest shopping frenzy of the year as `2Black Friday`` weekend is still ongoing!|left|
+add_spacer|small|
+add_textbox|Get ready to score jaw-dropping deals on Gem Packs and snag exclusive `bBlack Friday Black Boxes`` as bonuses! These boxes are jam-packed with sleek, black-themed goodies that will have you looking sharp and stylish while roaming|left|
+add_spacer|small|
+# The screenshot cuts the text here
+add_quick_exit|

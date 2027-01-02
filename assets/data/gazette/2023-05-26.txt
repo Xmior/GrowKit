@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wMay 26th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Life's a lot sweeter, for we have not just one, but two exclusive items this `2Voucher Dayz``! Time to shoot some sweet gumballs with the `2Gatling Gum`` and instantly grow all your trees by 24 hours with the `2Deluxe World Spray`` available in the store from 26th to 28th of May. Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items during those days! Enjoy!|left|
+add_spacer|small|
+add_textbox|Find out more by reading our announcement below!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

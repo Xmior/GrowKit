@@ -1,0 +1,17 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wOctober 5th:`` `4ROLLBACK!`` We had a catastrophic bug introduced in yesterdays patch that requires a rollback, as the economy was trashed.|left|
+add_spacer|small|
+add_textbox|We've fixed the issues, but we've had to 'rewind' the server about 16 hours. Tapjoy/IAP has been reapplied to your accounts and we've enabled some special perks over the next two days.|left|
+add_spacer|small|
+add_label_with_icon|small|`2ROLLBACK:`` For the next 48 hours it is `5Rollback Weekend`` - everyone will be harvesting more than usual during this time, and a new, limited edition `5Rollback Plaque II`` will be available|left|24|
+add_label_with_icon|small|`2ROLLBACK:`` All IAP purchased during the rollback period has not only been re-applied to your account, but doubled|left|24|
+add_label_with_icon|small|`2NEW:`` Two new actions and 16 new items have been added|left|24|
+add_label_with_icon|small|`2NERF-ALERT:`` Both `5Coral`` and `5Tomatoes`` have been slightly nerfed - even players in the forums were yelling at us to nerf them, that's a first!|left|24|
+add_label_with_icon|small|`2NEWISH:`` `5/sb`` cost is now variable, do `5/sb`` alone first to see the current cost!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons below aren't in the screenshots
+end_dialog|gazette||OK|

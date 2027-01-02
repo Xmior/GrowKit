@@ -1,0 +1,39 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 28th: `5Black Friday``|left|
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshots
+add_spacer|small|
+# The text before this isn't in the screenshots
+add_textbox|Feeling the rush yet? Don't blink, because our `eExclusive Hourly Store Specials`` will keep you on your toes! Snag up to a whopping 90% discount on selected store items that change every hour, and collect `4Cashback Coupons`` while you're at it!|left|
+add_spacer|small|
+add_textbox|For the grand finale, we're going all out with `bBlack Friday Black Boxes`` and the ultra-rare `bBlack Friday Black Box Extremes``! Keep an eye on the store for when they pop up as they will be available for a limited time and in limited quantities!|left|
+add_spacer|small|
+add_textbox|Make sure to check out MystikCorpse's Dev Diary for all the latest bang on news!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Feel the bass drop and turntable your world into a non-stop dance floor with the November Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Muscial Maestro``|left|24|
+add_spacer|small|
+# The rest of this part isn't in the screenshots
+# The link is from the 1 November 2024 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7238895-november-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the October Update (Part 2) is still open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_url_button|survey|`wGive us your opinion!``|noflags|OPENSURVEY||
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wOctober 2nd:`` We've hit `56,500+ players`` on at once during primetime!  While awesome, it presents an equally awesome problem of `5too much super-broadcast`` spam.|left|
+add_spacer|small|
+add_textbox|Starting today, the gem cost to `5/sb`` grows/shrinks dynamically to match the player count online.  Type `5/sb`` alone to see the current cost to send a message to everyone in the game.  The normal `5/broadcast`` gem cost hasn't changed.|left|
+add_spacer|small|
+add_label_with_icon|small|`2TWEAK:`` `5/sb`` cost is now variable|left|24|
+add_label_with_icon|small|`2TWEAK:`` `5/broadcasts`` no longer play that annoying "beep" sound, only `5/sb``'s do|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons below aren't in the screenshot
+end_dialog|gazette||OK|

@@ -1,0 +1,28 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 13th: `5Infinity Aura!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The Winterfest 2023 Calendar" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Unleash your creativity as you customize the hues of your aura with the all new `8Infinity Aura``! Dive into the prismatic world and let the color chaos begin through your Growtopian journey! Available in the store only on the `213th and 14th of December``!|left|
+add_spacer|small|
+add_label_with_icon|small|Note: The `8Infinity Aura`` will not be returning to the store again this month.|left|24|
+add_spacer|small|
+add_textbox|To avoid refund fraud, the `8Infinity Aura`` will be untradeable from December 13th, 2023 and will become tradeable again from April 15th, 2024.|left|
+add_spacer|small|
+add_textbox|Read all the colorful details on the Dev Diary below!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

@@ -1,0 +1,30 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 27th: `5Cyber Monday!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn12.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready to dazzle and double up because we're turning `2Cyber Monday`` into a gem-azing Monday! Shower your world with sparkling treasure using the all new `8Weather Machine - Rainin' Gems``, available in the store for the next 24 hours!|left|
+add_spacer|small|
+add_textbox|That's not all! Hold onto your pickaxes because you also have the chance to earn `4Double Gems`` from breaking blocks during this 1-day smashing spree!|left|
+add_spacer|small|
+add_textbox|But wait, there's more glitter in the mix! We're extending the `2Black Friday`` festivities through `2Cyber Monday``, so you have extra time to snag those bargains and treasure-filled surprises!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Dive into the dark side of the moon and unleash your inner creature of the night with the November Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Bloodmoon Wings``|left|24|
+# The screenshots end here
+add_quick_exit|

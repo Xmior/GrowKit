@@ -1,0 +1,29 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJanuary 2nd: `5January Update - Grow Pass!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's time to soar to new heights and show off your virtuous style with the January Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Wings of Virtue``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Wings of Virtue``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Friendly Doggy Block`` chosen by 14DEViL!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the December Update is now open! By completing the survey, you will receive `23 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us|left|
+add_spacer|small|
+# The screenshot cuts the text here
+add_quick_exit|

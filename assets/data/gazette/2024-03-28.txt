@@ -3,10 +3,15 @@ add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
 add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
-add_textbox|`wMarch 28th: `5UbiWeek 2024 - Day 1``|left|
+add_textbox|`wMarch 28th: `5UbiWeek 2024 - Day 1!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz/2024, Sargon's Bandolier, UbiCrate
-add_textbox|It's crossover overload with `2UbiWeek 2024``! Five Ubiverses will be arriving to Growtopia starting `2March 28 to April 4th``, with extra-special sontent releasing on specific days. Make sure to check every day to not miss all the fantastic things coming in!|left|
+# The pictures are from a screenshot. The wiki's buttons led to its pages on: Voucher Dayz/2024, Sargon's Bandolier, UbiCrate
+# The real number of the picture "Get The UbiCrate" isn't known
+# The first button, "Get Qays and Layla", isn't here: its top is cut in the screenshot
+add_layout_spacer|3imageslayout|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_textbox|It's crossover overload with `2UbiWeek 2024``! Five Ubiverses will be arriving to Growtopia starting `2March 28th to April 4th``, with extra-special content releasing on specific days. Make sure to check every day to not miss all the fantastic things coming in!|left|
 add_spacer|small|
 add_textbox|Have a blast with your friends by completing activities across Growtopia and kee your eyes wide open for `9UbiTokens``! Gathering enough `9UbiTokens`` will unlock the jam-packed `6UbiCrate`` in the Store! Lastly, we wish you luck with the `1Scavenger Hunt`` where big rewards await you!|left|
 add_spacer|small|

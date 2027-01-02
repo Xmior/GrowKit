@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game",
+ "title": "Garuda's Glory",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/wiki/fc78f7078e.webp",
+   "from": "the Growtopia Wiki (17 Aug 2023)"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+   "cache": "681509219",
+   "from": "cache 681509219"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "681509219",
+   "from": "cache 681509219"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+   "cache": "681509219",
+   "from": "cache 681509219"
+  }
+ }
+}

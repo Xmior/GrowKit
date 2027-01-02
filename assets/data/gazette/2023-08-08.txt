@@ -1,0 +1,25 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 8th: `5TikTok Content Creator Program!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Head on over to the `2Growtopia TikTok Content Creator Program Application`` by visiting the link down below to apply and join today!|left|
+add_spacer|small|
+# A picture button comes here: TikTok Content Creator Program Application. Its file and link can't be read from a picture
+add_textbox|Get ready to drop some sick beats this summer, so turn up the volume and feel the vibes with the August Grow Pass Items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Soundwave Helm``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Soundwave Helm``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Axolotl Bucket Hat`` chosen by yiN|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

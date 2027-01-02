@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 4 screenshots of the game",
+ "title": "Player Appreciaction Week - Save! Battle! Cook!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "0260820240",
+   "from": "cache 0260820240"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "0260820240",
+   "from": "cache 0260820240"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "cache": "21070924",
+   "from": "cache 21070924"
+  }
+ }
+}

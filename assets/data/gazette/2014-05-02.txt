@@ -1,0 +1,9 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMay 2nd:`` `5The Spelunkorama & Cinco De Mayo update!`` That's right, we're doing both at the|left|
+add_spacer|small|
+# The screenshot cuts the text here
+end_dialog|gazette||OK|

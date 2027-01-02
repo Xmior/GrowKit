@@ -1,0 +1,23 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 26th: `5Icy Daggers of Deepest Winter!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn13.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|GROWCH's heart has finally reached level 11, which means that it's time to slice and dice with frosty flair using the all new `8Icy Daggers of Deepest Winter``! Get ready to experience the sharpest, coolest, and most ice-citing weapon to ever grace Growtopia! Make sure to get it while you can as it's only available in the store till tomorrow!|left|
+add_spacer|small|
+add_textbox|To avoid refund fraud, the `8Icy Daggers of Deepest Winter`` will be untradeable from December 24th, 2024 and will become tradeable from May 1st, 2025.|left|
+add_spacer|small|
+add_textbox|`cWinterfest Bingo`` is also here! Dive into Growtopia's endless activities, check off those Bingo Card boxes, and snag frosty rewards along the way! Feeling like the rewards aren't cool enough for you? No problem! Reset your card and discover a fresh set of prizes to keep you dashing through the holiday season!|left|
+add_spacer|small|
+add_textbox|But wait, there's snow much more! Collect `1Royal Winter Seals`` and submit them to any of the four reward branches, where you can choose the rewards that jingle your bells the most!|left|
+# The screenshot cuts this text. Its end is from another Gazette with the same text
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

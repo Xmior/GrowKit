@@ -1,0 +1,17 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wNovember 29th: `5November Update - Grow Pass``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Rule the desert and become the master of the dunes with November's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Cape of Dunes``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Cape of Dunes``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Mask of Courage`` chosen by PMT|left|24|
+# The screenshot ends here
+add_quick_exit|

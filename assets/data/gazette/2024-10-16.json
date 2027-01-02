@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Wonder Week Day 3: Cursed Stone Chestplate!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2024-10-16-banner.webp",
+   "from": "a screenshot of the game, 16 October 2024"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The top of this Gazette isn't in the screenshots: its date line and any banner are missing
+# The date is the screenshot's, and the headline here isn't the game's
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Time to leap into the land of Fairy Tales with the `2Console Classix 2`` and enchant everyone that comes your way with the magical power of the Unicorns! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event for the next 24 hours. Enjoy!|left|
+add_spacer|small|
+add_textbox|Find out more by reading our announcement!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The bells ringing and the snowflakes forming marks the season of giving. `2Winterfest 2021`` has finally arrived! While Growch may be a bit grumpy, you being nice to him and spreading some festive cheer might turn that frown upside down! He could sprinkle a surprise or two in the way, so make sure to keep some space in those backpacks!|left|
+add_spacer|small|
+add_textbox|It's going to be a jolly good time, so don't forget to read Morse's Dev Diary for some frosty details!|left|
+add_spacer|small|
+# The link is from the 16 December 2021 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7102082-winterfest-2021#post7102828|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Celebrate the end of `2Winterfest`` with 20% more Seals when you use them in the `2Winterfest Skyward Reward Branch``! Hurry up as this bonus will only last for 1 more day!|left|
+add_spacer|small|
+add_textbox|Please read more about `2Rollback IX`` and what it means for you in our announcement:|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the Holiday Season now open! By completing the survey, you will receive `21 Grow Voucher`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know how excited are you for the Holiday Season!|left|
+add_spacer|small|
+add_url_button|survey|`wGive us your opinion!``|noflags|OPENSURVEY||
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+# Community buttons come here: Community Hub, Official Growtopia Discord Server, Growtorials: Trading. Their links can't be read from a picture
+# The screenshots end here
+add_quick_exit|

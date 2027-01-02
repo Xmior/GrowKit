@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 6th: `5Beach Party``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The summer season is upon us! Brace yourselves for some sunny weekends starting from June till August with Growtopia's exclusive `2Beach Party`` events!|left|
+add_spacer|small|
+add_textbox|To take part in this event, visit the `2BEACHPARTYGAME`` world and grab yourself a `2Beach Party Ticket`` or a `2Beach Party Training Ticket`` and shell-ebrate with your friends! Collect as many pearls as you can to earn yourself some exclusive rewards! So, water you waiting for?!|left|
+add_spacer|small|
+add_textbox|Also, get ready to take a bite with the new jaw-some `2Pearl Shark Crown``! Don't be afraid to dive in and make a splash with this fin-tastic new item, available this weekend only!|left|
+add_spacer|small|
+add_textbox|Check out all the sunny details by reading MystikCorpse's Dev Diary below!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

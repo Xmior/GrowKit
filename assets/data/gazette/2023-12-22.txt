@@ -1,0 +1,27 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 22nd: `5Snowglobe Staff!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The WinterFest Event Pack" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|After countless Winter Gifts and a lot of chilly charm, GROWCH'S Heart has finally reached Level 11 unlocking the frost-tastic `8Snowglobe Staff``! Turn your Growtopian adventures into a winter masterpiece and explore a flurry of magical abilities with our 1-day exclusive offer now available in the store!|left|
+add_spacer|small|
+add_textbox|To avoid refund fraud, the `8Snowglobe Staff`` will be untradeable from December 22nd, 2023 and will become tradeable again from April 19th, 2024.|left|
+add_spacer|small|
+add_textbox|The legendary GROWCH is feeling a bit chilly this year and needs your help to warm his heart and melt his icy demeanor - quite literally!|left|
+add_spacer|small|
+add_textbox|Get ready to embark on a Bingo adventure like no other with the `cWinterFest Bingo``! Participate in different game activities during `2Winterfest`` to collect items and check off corresponding boxes on your Bingo Card to earn rewards! Not vibing with what's displayed on your Bingo Card? Fear not! Hit the `bReset Card`` button to reset your Bingo Card, unveiling a new set of frost-tastic surprises! However, beware - with great resets comes frosty risks!|left|
+add_spacer|small|
+add_textbox|Crack, pop, and unwrap your way to winter royalty with the magic of the `1Royal Winter Seals``! Craft your own winter tale and choose your destiny by directing your seals to the branch that speaks to your frosty heart!|left|
+add_spacer|small|
+add_textbox|Bundle up and dive into a blizzard of surprises with the `8WinterFest Event Pack``, available in the store throughout the entire duration of the event! Celebrate `2Winterfest`` with a bunch of the most essential festive goodies!|left|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

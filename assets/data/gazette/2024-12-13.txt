@@ -1,0 +1,27 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 13th: `5Fist of Infinity!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Brace yourselves, Growtopians, because the `8Fist of Infinity`` has arrived to deliver a cosmic knockout! Wield the force of the infinity and send your punches to outer space! Don't miss out and grab the `8Fist of Infinity`` now and let your power go beyond all limits! Available in the store from the `213th to the 15th of December``!|left|
+add_spacer|small|
+add_label_with_icon|small|Note: The `8Fist of Infinity`` will not be returning to the store again this month.|left|24|
+add_spacer|small|
+add_textbox|To avoid refund fraud, the `8Fist of Infinity`` will be untradeable from December 13th, 2024 and will become tradeable from April 17th, 2025.|left|
+add_spacer|small|
+add_textbox|Make sure to check out MystikCorpse's Dev Diary for all the powerful details!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

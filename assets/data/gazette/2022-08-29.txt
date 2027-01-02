@@ -1,7 +1,6 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: the closest CDN cache still has another Gazette's
 add_textbox|`wAugust 29th: `5August Update - Grow Pass!``|left|
 add_spacer|small|
 # The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season/2022, Gems, Gems

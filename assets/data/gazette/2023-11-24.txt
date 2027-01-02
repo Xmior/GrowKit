@@ -1,0 +1,32 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 24th: `5Black Friday!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn11.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Mark your calendars and set those alarms because the `2Black Friday`` Weekend is finally here! Score up to a staggering 90% discount on selected items in the store that change faster than a game of musical chairs! Don't miss out on these incredible Gem Pack deals to receive `4Cashback Coupons``!|left|
+add_spacer|small|
+add_textbox|Feeling confident? Crack open enough `bBlack Friday Black Boxes`` to receive a bonus `bBlack Friday Black Box Xtreme`` filled with mysterious `2Black Friday`` surprises!|left|
+add_spacer|small|
+add_textbox|Also, keep an eye out for the `8Black Ultraviolet Sword`` as it will be making surprise appearances in `bBlack Friday Black Boxes`` throughout the event!|left|
+add_spacer|small|
+add_textbox|Make sure to check out MystikCorpse's Dev Diary for all the latest bang on news!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Dive into the dark side of the moon and unleash your inner creature of the night with the November Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Bloodmoon Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Bloodmoon Wings``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Twisted Horns`` chosen by UnlimitedTigers|left|24|
+# The screenshots end here
+add_quick_exit|

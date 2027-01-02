@@ -7,5 +7,23 @@
    "Vijuki"
   ]
  },
- "year": "From the day it was added to the wiki, 6 August 2022"
+ "year": "From the day it was added to the wiki, 6 August 2022",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "84595",
+   "from": "cache 84595; a screenshot of 6 August 2022 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "39940",
+   "from": "cache 39940; a screenshot of 6 August 2022 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+   "cache": "33811",
+   "from": "cache 33811; a screenshot of 6 August 2022 shows the same picture"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470; a screenshot of 6 August 2022 shows the same picture"
+  }
+ }
 }

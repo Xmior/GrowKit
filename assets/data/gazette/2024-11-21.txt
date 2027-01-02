@@ -1,0 +1,31 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 21st: `5Thanksgiving Week``|left|
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshots
+add_spacer|small|
+add_textbox|Get ready to ruffle some feathers because `2Thanksgiving Week`` is back and it is stuffed with action!|left|
+add_spacer|small|
+add_textbox|Turkeys are running wild, and it's up to YOU to catch them with your turkey-wrangling skills to summon the infamous `6Sgt. Stuffins``! Team up with fellow Growtopians and deal as much damage as you can to take this tough turkey down. Not only will defeating `6Sgt. Stuffins`` reward you with bountiful prizes, but will also help you net the top spot on the leaderboard to earn the coveted `9Thanksgiving Title`` to show off your turkey-taming skills!|left|
+add_spacer|small|
+add_textbox|Feeling generous this `2Thanksgiving``? Join forces with `6Sgt. Stuffins`` by buying the all-new `4Stuffins' Support Package``! Packed with turkey-themed goodies, this special package also restores `6Sgt. Stuffins'`` health, giving everyone more time to score big and stack up those rewards!|left|
+add_spacer|small|
+add_textbox|Don't miss out on the `8Thanksgiving Starter Pack`` and the `8Thanksgiving Value Pack`` brimming with festive delights to kick off your turkey-chasing adventure! Available only for the next 24 hours in the store, so catch them when you still can!|left|
+add_spacer|small|
+add_textbox|Feast on all the turkey-ific details by reading MystikCorpse's Dev Diary!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Feel the bass drop and turntable your world into a non-stop dance floor with the November Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Muscial Maestro``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Muscial Maestro``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Alpharune Hat`` chosen by CaNtheMineR!|left|24|
+# The screenshots end here
+add_quick_exit|

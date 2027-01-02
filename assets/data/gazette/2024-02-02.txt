@@ -3,10 +3,14 @@ add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
 add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_spacer|small|
-add_textbox|`wFeburary 2nd: `5New Joystick Controls!``|left|
+add_textbox|`wFebruary 2nd: `5New Joystick Controls!``|left|
 add_spacer|small|
-# Picture buttons come here. The wiki's led to its pages on: Lunar Spice Spray, REALMOFNIAN, Royal Grow Pass
-add_textbox|Level up your gaming experience with the new `2Joystick Controls Feature``, brining a whole new dimension to the adventure-packed world of Growtopia! Make sure to head over to the `2Personal Settings`` menu to enable it an enjoy!|left|
+# The pictures are from a screenshot. The wiki's buttons led to its pages on: Lunar Spice Spray, REALMOFNIAN, Royal Grow Pass
+# The first button, "Get The Lunar Spice Spray", isn't here: its top is cut in the screenshot
+add_layout_spacer|3imageslayout|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_textbox|Level up your gaming experience with the new `2Joystick Controls Feature``, bringing a whole new dimension to the adventure-packed world of Growtopia! Make sure to head over to the `2Personal Settings`` menu to enable it an enjoy!|left|
 add_spacer|small|
 add_label_with_icon|small|Note: This feature is only available on mobile devices.|left|24|
 add_spacer|small|

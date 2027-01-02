@@ -1,0 +1,20 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game",
+ "title": "March Update Notice!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "57470",
+   "from": "cache 57470"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "08303",
+   "from": "cache 08303"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "cache": "08303",
+   "from": "cache 08303"
+  }
+ }
+}

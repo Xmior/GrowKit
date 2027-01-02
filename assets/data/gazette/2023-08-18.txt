@@ -1,0 +1,19 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# Only the lower edge of the banner is in the screenshot: it's the day before's
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 18th: `5Garuda's Glory``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Feel the wind across Growtopia as you soar the skies with Garuda's Wings, and boast your strength and power with Garuda's Armor! Sense greatness as `2Garuda's Glory`` has just arrived!|left|
+add_spacer|small|
+add_textbox|Test your luck within the `8Garuda Chests`` in search of glorious items, you might just get lucky! Head to the store and explore the scary worlds of Growtopia with the `8Realm of Spirits`` available only from the 17th till the 20th of August!|left|
+add_spacer|small|
+# The screenshot ends here
+add_quick_exit|

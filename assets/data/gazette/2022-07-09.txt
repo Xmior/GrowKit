@@ -1,13 +1,13 @@
 set_default_color|`$
 add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
 add_spacer|small|
-# The banner isn't here: no CDN cache of these days is known
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
 add_textbox|`wJuly 9th: `5Beach Party!``|left|
 add_spacer|small|
-# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems, Gems
-add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+# The pictures are from a screenshot. The wiki's buttons led to its pages on: Royal Grow Pass, Gems, Gems
 add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
-add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
 add_spacer|small|
 add_textbox|Beach Party has come ashore for another round starting today the 9th of July till the 11th of July! Make sure to visit the `2BEACHPARTYGAME`` World and grab a `2Beach Party Ticket`` to dig out the Growtopian sands and shell-ebrate your clam-ourous success with glowing pearls!|left|
 add_spacer|small|

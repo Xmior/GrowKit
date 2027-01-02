@@ -1,0 +1,11 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 30th: `5Merry Monday!``|left|
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshot
+add_spacer|small|
+# The screenshot ends here
+add_quick_exit|

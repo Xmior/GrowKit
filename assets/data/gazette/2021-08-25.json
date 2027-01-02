@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "Player Appreciation Week Day 3 - SMELLS LIKE... WRENCH DRESSING?",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2021-08-25-banner.webp",
+   "from": "a screenshot of the game, 25 August 2021"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "file": "images/shots/2021-08-25-btn1.webp",
+   "from": "a screenshot of the game, 25 August 2021"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+   "cache": "31334",
+   "from": "cache 31334"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+   "cache": "31334",
+   "from": "cache 31334"
+  }
+ }
+}

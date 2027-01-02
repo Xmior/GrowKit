@@ -1,0 +1,29 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wMarch 30th: `5UbiWeek 2024 - Day 3!``|left|
+add_spacer|small|
+# Only the upper half of these buttons is in the screenshots
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The UbiCrate" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's crossover overload with `2UbiWeek 2024``! Five Ubiverses will be arriving to Growtopia starting `2March 28th to April 4th``, with extra-special content releasing on specific days. Make sure to check every day to not miss all the fantastic things coming in!|left|
+add_spacer|small|
+add_textbox|Have a blast with your friends by completing activities across Growtopia and keep your eyes wide open for `9UbiTokens``! Gathering enough `9UbiTokens`` will unlock the jam-packed `6UbiCrate`` in the Store! Lastly, we wish you luck with the `cScavenger Hunt`` where big rewards await you!|left|
+add_spacer|small|
+add_textbox|Are you seeing what we're seeing!? Beautify your world with magical building blocks and freely roam the land of the gods, with the `8Immortal Fenyx Rising Lock``!|left|
+add_spacer|small|
+add_textbox|Make sure to read our joint announcement and ThePsyborg's Dev Diaries below for more details!|left|
+add_spacer|small|
+# The link is from the 28 March 2024 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7218345-ubiweek-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

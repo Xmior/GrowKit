@@ -1,0 +1,25 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The top of this Gazette isn't in the screenshots: its date line and any banner are missing
+# The date is that year's Cyber Monday (the screenshot is from the day after), and the headline here isn't the game's
+add_spacer|small|
+# Picture buttons come here. They aren't in the screenshot
+add_spacer|small|
+add_textbox|The weekend may be over, but the deals are still breaking blocks - literally! It's `2Cyber Monday``, and we're serving up gem-packed surprises to kickstart your week!|left|
+add_spacer|small|
+add_textbox|Smash blocks like there's no tomorrow for a chance to earn `4Double Gems``!|left|
+add_spacer|small|
+add_textbox|But wait, there's a bonus to this Monday madness, the iconic `8Weather Machine - Rainin' Gems`` is hitting the store for a limited time! It's the perfect way to shower your worlds with some shiny goodness!|left|
+add_spacer|small|
+add_textbox|Oh, and guess what? The `2Black Friday`` extravaganza isn't over yet! That's right - all the epic deals and discounts are still going strong for the rest of today! So if you thought you missed out on the shopping frenzy, think again - it's your last chance to snag those amazing deals before they vanish!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshot ends here
+add_quick_exit|

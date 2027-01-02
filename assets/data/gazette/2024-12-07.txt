@@ -1,0 +1,42 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 7th: `5Diamond Builders Bonanza Return & Voucher Dayz!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn06.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Attention Winterfest Club Members! It's time to shine with the exclusive `2Diamond Builder's Bonanza``, packed with all the crystal-clear essentials to take your style from frosty to fabulous! Make sure to grab it while it lasts, as it is only available every Saturday of December for 24 hours in limited quantities!|left|
+add_spacer|small|
+add_textbox|It's the season to sleigh your way through some unwrapped fan-favorite classics with `2Voucher Dayz`` from the 5th to the 8th of December!|left|
+add_spacer|small|
+add_textbox|Unleash the sweetest shots in Growtopia with the `8Candy Cane Bow``, rock your ultimate elf-tastic look with the `8Candy Cane Elf Set``, light up the night like a Christmas tree with the `8Fairy Light Wings`` and unleash the snow-pocalypse with the legendary `8Axe of Ragnarok``! But that's not all - the `8Kranken Galactic Block`` and the `8Vending Machine`` will also be making a comeback!|left|
+add_spacer|small|
+add_textbox|Purchase selected Gem Packs from the store to earn vouchers and redeem them to get these special items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below for more information!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The results are out! Let us all welcome `2Moniuet`` and `2AureliusLucille`` as our new `8Guardians``! These amazing players are here to help keep our community thriving, fun, and friendly! Be sure to give them warm greetings when you see them in-game!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Take flight with a twist and become the real M.V.P (Most Valuable Pilot) with the December Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Augmented Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Augmented Wings``|left|24|
+# The screenshots end here
+add_quick_exit|

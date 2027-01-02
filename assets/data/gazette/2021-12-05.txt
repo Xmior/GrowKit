@@ -1,0 +1,26 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 5th: `5Voucher Dayz`` `w& `5November Update Feedback Survey (Part 2)``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+# The real number of the picture "Get The Winterfest 2021 Calendar" isn't known
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Sprinkle a bit of enchantment and magic to your set with the `2Fairy Light Wings``! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the `23rd to the 5th of December``. Enjoy!|left|
+add_spacer|small|
+add_textbox|The season of gift giving is finally here which could only mean one thing, the `2Winterfest Calendar`` has returned and will bless everyone with gifts for the holidays! Grab yourself one or maybe more to start receiving amazing icy gifts!|left|
+add_spacer|small|
+add_textbox|Please make sure to read Morse's Dev Diary to find out more!|left|
+add_spacer|small|
+# The link is from the 1 December 2021 Gazette, which has the same text
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7096642-december-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+# The screenshots end here
+add_quick_exit|

@@ -1,0 +1,24 @@
+{
+ "ocr": true,
+ "source": "Typed from 2 screenshots of the game",
+ "title": "UbiWeek 2024 - Day 3!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2024-03-30-banner.webp",
+   "from": "a screenshot of the game, 30 March 2024"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "cache": "95135824",
+   "from": "cache 95135824"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn06.rttex": {
+   "file": "images/shots/ubicrate-2024.webp",
+   "from": "a screenshot of the game, 2 April 2024"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn05.rttex": {
+   "cache": "08303",
+   "from": "cache 08303"
+  }
+ }
+}

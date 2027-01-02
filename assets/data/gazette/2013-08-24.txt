@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wAugust 24th:`` Major improvements to the recycling system added today.  Please let us know if anything is broken... no rollbacks!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEWISH:`` Build your own metropolis with the `5City Pack``.  Includes your very own `5ATM Machine`` (rare/perma)|left|24|
+add_label_with_icon|small|`2NEWISH:`` `4Dr. Destructo`` event added, be afraid.  Very afraid.|left|24|
+add_spacer|small|
+# The rest isn't in the screenshot
+end_dialog|gazette||OK|

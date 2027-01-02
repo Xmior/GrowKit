@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wNovember 30th: `5Sale Season Ends!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Sale Season has now officially ended! We hope you have enjoyed all the astounding offers we had in store for you! However, that doesn't mean the fun is over. Stay tuned for more exciting stuff very soon!|left|
+add_spacer|small|
+add_textbox|The aliens are still roaming around `2Growtopia``! Equip yourself with the `2Alien Scanner`` when harvesting trees and maybe you will find yourself an `2Alien Landing Pod`` hidden in the lush forests of Growtopia!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update is now open! By|left|
+add_spacer|small|
+# The screenshot cuts the text here
+add_quick_exit|

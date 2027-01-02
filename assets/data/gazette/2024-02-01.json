@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game",
+ "title": "Lunar New Year Week & New Grow Pass Season!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "61347868",
+   "from": "cache 61347868"
+  }
+ }
+}

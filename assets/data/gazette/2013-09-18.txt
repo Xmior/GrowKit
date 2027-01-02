@@ -1,0 +1,16 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wSept 18th:`` Growtopia's `5Harvest Festival`` has begun!  Items honoring Autumn/harvest festivals from around the world (including Korea's `5Chuseok``) will be available for the next week.|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `5Harvest Pack`` added to store - includes a `5Harvest Moon Blast`` (`5this week only``)|left|24|
+add_label_with_icon|small|`2NEW:`` Two `5Harvest Festival`` related special events added (`5this week only``)|left|24|
+add_label_with_icon|small|`2NEW:`` Harvest trees to find `5Mooncakes`` and `5Songpyeon``.  Higher rarity trees increase the drop rates (`5this week only``)|left|24|
+add_label_with_icon|small|`2NEW:`` Mix `5Mooncakes`` and `5Songpyeons`` in a Laboratory or E-Z Cook Oven to create `5many amazing new items``|left|24|
+add_label_with_icon|small|`2NEW:`` `5Songpyeons`` give the `5Lucky Mod`` (`5Harvest Festival`` bonus: Get one for every `51000 gems`` bought via IAP!)|left|24|
+add_label_with_icon|small|`4WARNING:`` Mods, you now have permission to ban `4drop game hosts`` from the game.  DO NOT RUN DROP GAMES!|left|24|
+add_spacer|small|
+# The rest isn't in the screenshots
+end_dialog|gazette||OK|

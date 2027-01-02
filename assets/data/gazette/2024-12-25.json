@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from 3 screenshots of the game",
+ "title": "Merry Christmas!",
+ "year": "From the date in the screenshot's file name",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/shots/2024-12-25-banner.webp",
+   "from": "a screenshot of the game, 25 December 2024"
+  }
+ }
+}
