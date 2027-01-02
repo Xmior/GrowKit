@@ -1,0 +1,11 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMarch 17th: `5St. Patrick's Week!``|left|
+add_spacer|small|
+add_smalltext|People will be wearing `2green`` and dancing merry jigs all over Growtopia as we celebrate with special events and new items.|left|
+add_spacer|small|
+add_smalltext|For the bold among you, visit worlds `5BLARNEY1`` through `5BLARNEY8`` to test your mettle.|left|
+add_quick_exit|

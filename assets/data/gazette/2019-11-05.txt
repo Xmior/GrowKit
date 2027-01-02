@@ -1,0 +1,17 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wNovember 5th: `5Halloween Week Ends!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|`2Halloween`` has ended and we've managed to stay safe from Growganoth's swirly evil!|left|
+add_spacer|small|
+add_textbox|You can get rid of your spooky costume now, but before digging through your closet, don't forget to check out the rest of November's updates here:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Laser Scimitar``|left|24|
+add_label_with_icon|small|October Subscriber's Item: `8Wolfy Tank Top``|left|24|
+add_spacer|small|
+add_textbox|Check out the update on our Chat System - you can now sort your messages with different chat tabs!|left|
+# The screenshot ends here
+add_quick_exit|

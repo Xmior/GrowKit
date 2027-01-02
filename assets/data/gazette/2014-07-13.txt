@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+# A duct-tape message covers this paragraph and the first two lines of the list; the text was read through it
+add_textbox|`wJuly 13th:`` `5THE MAGIC OF MUSIC!`` Introducing the `5Rockin' Pack``. More boring items to collect? WRONG, you can actually `5live jam`` real songs with your friends!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW`` : `5Rockin' Pack`` added to store|left|24|
+add_label_with_icon|small|`2NEW`` : `5Spike Juice`` added to store (`5Growtoken item``)|left|24|
+add_label_with_icon|small|`2NEW`` : `5Hair fixes``: Any item that looks like hair now works like hair! You can put hats on top of it!|left|24|
+add_label_with_icon|small|`2NEW`` : Item sponser price reduced to 3,000 world locks - if you have a ton and nothing to spend them on, be imortalized in the game!|left|24|
+# The screenshot ends here
+add_quick_exit|

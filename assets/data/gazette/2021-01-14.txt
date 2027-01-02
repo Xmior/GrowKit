@@ -1,0 +1,14 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wJanuary 14th: `5Anniversary Week Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Crown of the Cosmos, Store_Packs#Gem_Packs, Road to Glory Pack
+add_textbox|Thank you for helping us celebrate this amazing game's eighth year. We are so excited to share many more years packed with awesome updates with you. The future is bright!|left|
+add_spacer|small|
+add_textbox|And don't forget, the new Item of the Month `8Crown of the Cosmos`` and ReddMA's Subscriber Item `8Playful Pitchfork`` are out now!|left|
+add_spacer|small|
+add_textbox|Lastly, the `2Growtopia Survey for January`` is now available! Complete the survey on your mobile device to let us know what you think about the update!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

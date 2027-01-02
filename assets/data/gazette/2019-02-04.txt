@@ -1,0 +1,24 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_20190204.png"
+add_textbox|`wFebruary 4th: `5Dragon Invasion!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|Can you hear it? The beating of wings, the roaring of fire? DRAGONS are coming, and they want our treasure! Collect all-new scaly beasts, glittering armor, toasted villages, and more as the `2Dragon Invasion`` arrives and sets its sights on those Treasure Blasts of ours!|left|
+add_spacer|small|
+add_textbox|Oh, and don't forget, the `2Chinese New Year`` is still on! Make sure to check our official social media pages for events and awesome rewards!|left|
+add_spacer|small|
+add_textbox|Here's what else you may have missed:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Dragon Warrior's Shield!|left|24|
+add_spacer|small|
+add_textbox|You can find details on the full update here:|left|
+add_spacer|small|
+add_url_button|comment|`wFebruary Update!``|noflags|https://www.growtopiagame.com/forums/showthread.php?530668-February-Update|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|February's IOTM: `8Dragon Warrior's Shield!``|left|
+add_quick_exit|

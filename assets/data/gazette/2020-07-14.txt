@@ -1,0 +1,29 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 14th: `5Apology Week!``|left|
+add_spacer|small|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|In light of the recent rollback incident, we are doing an `2Apology Week`` to help everyone catch up on the progress lost. Starting today you will be able to get unique benefits for 7 days - `2July 14th to 20th!``|left|
+add_spacer|small|
+add_label_with_icon|small|Lucky, Skill Spice, and Beer-Battered Fish & Chips Mods are active on all accounts|left|24|
+add_label_with_icon|small|8% tree growth time reduction|left|24|
+add_label_with_icon|small|25% increased XP on all activities|left|24|
+add_label_with_icon|small|10% discount on all store items|left|24|
+add_label_with_icon|small|25% gem bonus on IAPs|left|24|
+add_label_with_icon|small|Rollback Plaque VII|left|24|
+add_label_with_icon|small|Game events will be activated on each day|left|24|
+add_label_with_icon|small|And free Growtokens when you logon within Apology Week!|left|24|
+add_spacer|small|
+add_textbox|For more details, check our announcement here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?585967-Apology-Week!&p=4296820#post4296820|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

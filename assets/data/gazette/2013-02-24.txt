@@ -1,0 +1,19 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+# A Tapjoy message covers the lower half; the text was read through it
+add_textbox|`oFeb 24th -`` `wApology Weekend is over!  We're still dealing with some server issues, pardon our dust and restarts.``|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW STUFF:`` A lot of new wallpaper background colors added as requested, for you pixel artists|left|24|
+add_label_with_icon|small|`2NEW STUFF:`` Some other items as well...|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The guide's link isn't known, and the Facebook button's is the one later Gazettes use
+add_url_button|comment|`wSeil's Growtopia For Newbies Guide``|noflags|||0|0|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wAbout & Rules``|noflags|0|0|
+# The screenshot ends here
+add_quick_exit|

@@ -1,0 +1,9 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 22nd:`` `5Minor patch today with some misc changes:``|left|
+add_spacer|small|
+add_label_with_icon|small|`5Wall Clock change:`` You can now punch `5Wall Clocks`` to see the time in text form too|left|24|
+add_spacer|small|
+add_label_with_icon|small|`5Country Flag disabled:`` We've disabled the `5Country Flag`` sewing recipe today due to a rendering glitch we just noticed, we'll re-enable it after the V2.25 client is out. Can't believe nobody figured out how to make it yet, it's quite cool.|left|24|
+add_quick_exit|

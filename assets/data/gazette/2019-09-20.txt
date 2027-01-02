@@ -1,0 +1,25 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wSeptember 20th: `5Harvest Fest Ends!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|`2Harvest Fest`` is over! We really hope you enjoyed it this year and obtained just enough mooncakes to get all the items you want!|left|
+add_spacer|small|
+add_textbox|Also, don't miss out on the rest of the recent September updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Riding World Lock`` - this world lock can take you anywhere!|left|24|
+add_label_with_icon|small|Subscriber's Item: `8Masquerade Ball Mask`` designed by Ch4knuGT|left|24|
+add_label_with_icon|small|Time-Tossed Update - All-new blocks and items alike have been thrown out of their proper periods and scattered throughout Growtopia!|left|24|
+add_spacer|small|
+add_textbox|And if you missed the `2Player Appreciation Week`` celebration then check out our latest video about the PAW event!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=lNwQvIvyAiE|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|September's IOTM: `8Riding World Lock!``|left|
+add_quick_exit|

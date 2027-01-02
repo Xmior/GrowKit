@@ -1,0 +1,42 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wFeburary 2nd: `5New Joystick Controls!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Lunar Spice Spray, REALMOFNIAN, Royal Grow Pass
+add_textbox|Level up your gaming experience with the new `2Joystick Controls Feature``, brining a whole new dimension to the adventure-packed world of Growtopia! Make sure to head over to the `2Personal Settings`` menu to enable it an enjoy!|left|
+add_spacer|small|
+add_label_with_icon|small|Note: This feature is only available on mobile devices.|left|24|
+add_spacer|small|
+add_textbox|Get ready to paws for celebration as we dive into the `4Year of the Dragon`` this `2Lunar New Year Week``! Grab yourself a `8Lunar Spice Spray`` from the store to unlock the latest edition of the `8Zodiac Animals, the fierce Zodiac Dragon!``|left|
+add_spacer|small|
+add_textbox|The `4Legendary Monster Nian`` has made its way back to the `2REALMOFNIAN``! Equip yourself with the mightiest fireworks to help scare the Nian back to the mountains and earn some egg-citing prizes! Make sure to check the store out for all the information you will need!|left|
+add_spacer|small|
+add_textbox|The Master of Thunder, Raijin, has decided to join the `2Lunar New Year Week`` festivities this year! Collect enough sparks by opening `9Lunar Chests`` until `#Raijin's Blessing`` strikes and blesses your next Lunar Chest opening with the chance to get the legendary `2Raijin's Taiko``!|left|
+add_spacer|small|
+add_textbox|Also, make sure to check out this year's limited Dragon item, the `8Draconic Spirit Mount`` as it's now here to add a touch of dragon magic to your Growtopian adventures!|left|
+add_spacer|small|
+add_textbox|And last but certainly not the least, the `2Lucky Token Raffle`` is now live! To join, place the `8Year of the Dragon Lucky Token`` in your world for a chance to win some amazing rewards!|left|
+add_spacer|small|
+add_textbox|Read MystikCorpse's Dev Diary for the whole fun details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7212436-lunar-new-year-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Unleash your inner astronaut and thrust your way into adventures with the February Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Rocket Lance``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Rocket Lance``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Half Kakuja Mask`` chosen by Fencey|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7212427-february-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

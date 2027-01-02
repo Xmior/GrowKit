@@ -1,0 +1,16 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|Feb 26th - `wNew item today!``|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW STUFF:`` `#Baneful Mask`` added (Sponsored by `wi20HH``)  It will be even cooler after the new client later...|left|24|
+add_label_with_icon|small|`1BALANCE:`` `#The Rollback Plaque`` is no longer a "perma item".  It will sometimes drop itself when destroyed, but no seeds.|left|24|
+add_label_with_icon|small|`4BUGFIX:`` Fixed the 'freeze if you destroy a door when you go through it' bug.. so sorry, no more floating tricks!|left|24|
+add_label_with_icon|small|Rarity 999 was a little confusing, so we've changed it to just not show rarity for those kinds of items.  Will need a client update to fully switch over though.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The guide's link isn't known
+add_url_button|comment|`wSeil's Growtopia For Newbies Guide``|noflags|||0|0|
+# The screenshot ends here
+add_quick_exit|

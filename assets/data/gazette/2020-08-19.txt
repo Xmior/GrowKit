@@ -1,0 +1,23 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 19th: `5Player Appreciation Week Day 3 - Friendship Ahoy!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Tactical Stealth Espionage Device, Really Dangerous Pet Llama, Growboy
+add_textbox|Today we bring you updates on your `2Friends List``! You can now choose a status, mass edit friends list, and in case you need some time alone, you now also have the option to mute your friends, hoho!|left|
+add_spacer|small|
+add_textbox|We've also created a `2Guild Inbox`` so you can keep your guild mates updated properly! Oh and what is this? `2New Growtoken items``!|left|
+add_spacer|small|
+add_textbox|Make sure to check out the full announcement and ThePsyborg's daily Dev Diary for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6875598-player-appreciation-week-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Oh and one last thing, all items that were made `2untradable`` are `2tradable`` again!|left|
+add_spacer|small|
+add_textbox|Also, the `2Growtopia Survey for July`` is still available! Complete the survey on your mobile device to let us know what you think about the update!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

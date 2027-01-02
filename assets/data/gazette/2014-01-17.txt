@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJan 17th:`` Our one year anniversary party is over!  Let's make 2014 an amazing year!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEWISH:`` `5Door Mover`` and `5Thermonuclear Blast`` added to the store|left|24|
+add_label_with_icon|small|`2NEWISH:`` Trade confirmation screen added to help reduce trade scams|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a drop/trust game can result in a ban, don't do it!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

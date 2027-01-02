@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner and the headline aren't in the screenshot
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|As we continue to celebrate Winterfest, someone is still not enjoying it to the fullest! While his heart may be at its fullest, hes still an old grump. Continue to bring Growch the holiday cheer and make him the happiest!|left|
+add_spacer|small|
+add_textbox|`2Winterfest`` is here, and it's the happiest time of the year! Well, except for the Growch- he's not enjoying it... yet! Bring him holiday cheer, and he might share his favorite gift ideas with you. Make sure to find them before `2Winterfest`` ends!|left|
+add_spacer|small|
+add_textbox|This Winterfest also comes with the all-new `2Royal Winter Wonders track - collect Royal Winter Seals`` from special events (or as rewards from Store purchases) all throughout Winterfest and unlock fantastic prizes, including some VERY cool powers. These special powers will only work while Winterfest is on, so get them fast to get the most use out of them (the items are yours to keep forever, of course)!|left|
+add_quick_exit|

@@ -1,0 +1,12 @@
+set_default_color|`w
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`oFeb 13th -`` `#Valentine's Week`` is active!  It ends the 16th, after that you'll have to wait a year to get those items again!|left|
+add_spacer|small|
+add_label_with_icon|small|`2RECENTLY ADDED:`` 5 new Valentine items out there! Their are three different ways to get them...|left|24|
+add_label_with_icon|small|`2RECENTLY ADDED:`` 10 new growable items! (All 80+ Rarity) (The Fedora item sponsored by `#i20HH``)|left|24|
+add_label_with_icon|small|`2RECENTLY ADDED:`` Two new store items: `oValentine's Goodies`` and `oGangland Style``|left|24|
+add_label_with_icon|small|The iOS update was `2approved``, trading system is now available to everyone! (`#V1.09+`` is now required to log in)|left|24|
+add_label_with_icon|small|Locks are now automatically picked up when destroyed (if you have room) (credit to Seil for the idea)|left|24|
+# A signature follows; only its top edge is in the screenshot
+add_quick_exit|

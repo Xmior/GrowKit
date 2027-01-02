@@ -1,0 +1,20 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wApril 1st: `5Cooking update``|left|
+add_spacer|small|
+add_smalltext|The E-Z Cook Oven just doesn't cut it... it's time we had real cooking in Growtopia! Mix, grind, and heat your way to the coveted Mac n' Cheese Star with our big Cooking update!|left|
+add_spacer|small|
+add_smalltext|Food that you cook grants `2"Food Buffs"`` - half hour bonuses. You can only use one `2Food Buff`` at a time, eating something else replaces the one you have.|left|
+add_spacer|small|
+add_smalltext|`#Eggs Benedict`` can no longer be made in a Laboratory or E-Z Cook Oven. It must be made by Cooking in a real oven from now on, and its `9Extra XP`` bonus is now a `2Food Buff``.|left|
+add_spacer|small|
+add_smalltext|Need recipes to cook with? Ask your friends, because we ain't talkin'!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The link behind this button isn't known, and the pictures end here
+add_url_button|comment|`wApril Item of the Month: `9Zraei's Dragoscarf``|noflags|||0|0|
+add_quick_exit|

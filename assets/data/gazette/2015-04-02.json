@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "EASTER WEEK HAS STARTED!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/easter-week-2015.png",
+   "from": "the v1.86 client"
+  }
+ },
+ "year": "From the person who shared the screenshot"
+}

@@ -1,0 +1,44 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wOctober 28th: `5Voucher Dayz``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz/2022, Item Of The Season/2022, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Vengeance is sweet! But it gets sweeter with this Voucher Dayz item, `2Fist of Vengeance`` available now in the store! Purchase select Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the `228th to 30th of October``! Enjoy!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156815-voucher-dayz-%E2%80%93-october-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The `2Halloween Week`` is still ongoing! Adorn your spookiest outfit and set your way for some trick or treating rounds across the worlds of Growtopia to collect those Halloween Candy! Want some extra candy? We got you! Just make sure to visit the store and complete some quick treats tasks!|left|
+add_spacer|small|
+add_textbox|Don't know what to do with your extra candy? Go visit the `2Shady Salesman`` located around `2Growganoth Worlds`` and exchange them for some mysterious gift boxes!|left|
+add_spacer|small|
+add_textbox|Also, `2GROWGANOTH`` has once again risen so make your way through his realm to finally check off your squad ghouls!|left|
+add_spacer|small|
+add_textbox|No hocus pocus here, better read Morse's Dev Diary to know more about the event!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156747-halloween-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Get that digital glow and neon powers with October's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Growtronic Halo``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Growtronic Halo``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Sprout Hat`` choosen by PAEDRIP|left|24|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7155566-october-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the September Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=Q-bNLb2_gB0
+add_quick_exit|

@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 17th: `5Burns & Blocks!``|left|
+add_spacer|small|
+add_smalltext|It's Player Appreciation Week, Day 1!|left|
+add_smalltext|Today, we're updating the vending machine with new visuals to show its status.|left|
+add_smalltext|We're also adding a pretty hot item: Burning Hands - and 6 others!|left|
+add_smalltext|Go find them all!|left|
+# The screenshot ends here
+add_quick_exit|

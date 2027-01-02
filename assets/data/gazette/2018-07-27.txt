@@ -1,0 +1,11 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wJuly 27th: `5Block Bashers begins!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians!|left|
+add_spacer|small|
+add_textbox|This is not a drill! I repeat, this is not a drill! Get your hammers out, because `2Block Bashers`` is back!|left|
+add_spacer|small|
+add_textbox|Points will be awarded when you break blocks with an anomalizing hammer equipped! Let the challenge begin!|left|
+add_quick_exit|

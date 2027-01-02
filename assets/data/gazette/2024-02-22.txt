@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wFeburary 22nd: `5Voucher Dayz``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz/2024, Royal Grow Pass, Store Packs#Gem Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Gear up for a blast from the past with `2Voucher Dayz``! This month, we're rolling out the red carpet for some beloved classic `2Voucher Dayz`` items from the 22nd to the 25th of February!|left|
+add_spacer|small|
+add_textbox|Prepare to yeild the power of the `8Fist of Vengeance``, adorn yourself with the elegance of the `8Showman's Mantle``, and unleash your inner rockstar with the `8Microphone Madness``! But that's not all - the `8Black Tie Baller Set``, `8Kranken's Galactic Block``, and `8Vending Machine`` will also be making a smashing comeback!|left|
+add_spacer|small|
+add_textbox|Purchase seletected Gem Packs from the store to earn vouchers and redeem them to get these special items. Enjoy!|left|
+add_spacer|small|
+add_textbox|Please make sure to check out announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7215021-voucher-dayz-february|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Unleash your inner astronaut and thrust your way into adventures with the February Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Rocket Lance``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Rocket Lance``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Half Kakuja Mask`` chosen by Fencey|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7212427-february-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 15th:`` `7OH NO! GROWTOPIA IS HAUNTED!`` Uninvited spectral inhabitants have invaded the most decrepit and unused worlds! Calling all B.O.O. (Battlers Of the Otherworldly)  members for help. Team-work is key in capturing these spooky spirits.  Good luck.|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# Only the top edge of the next line is in the screenshot, so it's left out
+add_quick_exit|

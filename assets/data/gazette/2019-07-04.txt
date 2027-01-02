@@ -1,0 +1,28 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "6jul19news_banner.png"
+add_textbox|`wJuly 4th: `5Summerfest has ended!``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|Summerfest has ended! It has been a fun week indeed! We hope you enjoyed the fireworks and this year's Summerfest items! Also, congratulations to everyone who were able to grab a hold of a Phoenix Hair!|left|
+add_spacer|small|
+add_textbox|And don't miss out on July's Update:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Turn into a caped hero with the `8Nightking's Cape``!|left|24|
+add_label_with_icon|small|July's Subscriber's Item: The epic `8Executioner's Axe`` designed by rsrssh.|left|24|
+add_label_with_icon|small|Sponsored Item: Another incredible player finished all the Epic Quests! Look futuristic in `8EzCookOven's Robotic Tentacles`` sponsored by EZCookOven.|left|24|
+add_spacer|small|
+add_textbox|Plus, don't forget about Blockfor's Order! The Surgery Packs are back in the main store now! So, how many surgeries can you do?|left|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel as we've released a new video, The first ever Growtopia Meet-up!:|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=7YNnNAbVPjo|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|July's IOTM: `8Nightking's Cape!``|left|
+add_quick_exit|

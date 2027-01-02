@@ -1,0 +1,31 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJan 6th: `5ANNIVERSARY WEEK!``|left|
+add_spacer|small|
+add_textbox|This week is Growtopia's FOURTH ANNIVERSARY! Celebrate with all your friends! Special party items will appear randomly in worlds where lots of people gather, so join in the fun.|left|
+add_spacer|small|
+add_label_with_icon|small|We're also offering `525% more gems`` with all in-app purchases this week, so start spending!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|Savings has a new hero: `5Sales-Man``! Dial `553785`` on your Telephone to chat with him.|left|1412|
+add_spacer|small|
+add_label_with_icon|small|`5Surgery has been surgically enhanced!`` You can now continue your surgery even if the patient leaves (shh, it's magic), and if you can't find a patient at all, try our new robotic patients!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|There's a new holiday on a random day every month: `5Surgery Day``! On Surgery Day, Malpractice and Recovering are much shorter, special surgical events happen, and you can find new prizes inside your patients' bodies. Don't miss it!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|Having bad luck? When you get common prizes from Surgery, you'll also get a `3Caduceus`` as a bonus. Sales-Man will take them in exchange for rare prizes!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|There are `56 new surgical tools``, and you now need to `5diagnose`` patients before you can fix them. It's a lot more complex and lot more interesting!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|`5Wolfworld just got extra hairy!`` There are new prizes, new traps, a whole new Wolfworld, and the `5Trial Of The Wolf``... whatever that is!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|There's also another `5random holiday`` every month: `5All Howl's Eve``! This is the only day you can enter the halls of Valhowla - if you've earned the right - to find secret treasures.|left|1412|
+add_spacer|small|
+add_label_with_icon|small|Having more bad luck? When you get common prizes from Wolfworld, you'll also get a `3Wolf Ticket`` as a bonus. `5Sales-Man`` will sell you rare Wolfworld prizes in exchange for them!|left|1412|
+add_spacer|small|
+add_label_with_icon|small|`4MAJOR CHANGE:`` Because they only seem to encourage terrible behavior, `5Growtokens`` are no longer earned from worlds at all. You can still earn them from `5Crazy Jim``, and now you can also buy them from `4Sales-Man`` with `3Caducei`` and `3Wolf Tickets``. We'll add other ways to earn them in the future.|left|1412|
+add_spacer|small|
+add_textbox|- @Seth and @Hamumu|left|
+add_quick_exit|

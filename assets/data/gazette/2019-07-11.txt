@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 11th: `5Roots Update!``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|Deep beneath our feet, something wonderful has arrived! Grab a `8Bountiful Blast`` for some top-quality soil, plant all-new bountiful seeds, and watch them take root! Over time, your roots will mature, and you'll be able to harvest the results for great rewards!|left|
+add_spacer|small|
+add_textbox|`2Roots`` is an update that's all about a different kind of farming, with a long-term focus on great rewards through planning and patience. Mmm, agriculture!|left|
+add_spacer|small|
+add_textbox|Oh, and don't miss out on July's Update (with EVEN MORE coming soon):|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Turn into a caped hero with the `8Nightking's Cape``!|left|24|
+add_label_with_icon|small|July's Subscriber's Item: The epic `8Executioner's Axe`` designed by rsrssh.|left|24|
+add_label_with_icon|small|Sponsored Item: Another incredible player finished all the Epic Quests! Look futuristic in `8EzCookOven's Robotic Tentacles`` sponsored by EZCookOven, of course.|left|24|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel as we've released a new video: Root update features!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=-mCDNMlFaAo|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|July's IOTM: `8Nightking's Cape!``|left|
+add_quick_exit|

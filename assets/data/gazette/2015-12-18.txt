@@ -1,0 +1,23 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wDec 18th:`` `5IT'S WINTERFEST!`` Our Winter Holiday celebration has begun!|left|
+add_spacer|small|
+add_textbox|Celebrate the holidays with your fellow Growtopians! It's 2 weeks of gifts, giving, and The Growch! Visit the world GROWCH to meet him.|left|
+add_spacer|small|
+add_textbox|`5Daily Challenge`` is back, but participate at your own risk as we're still testing it and the scoring may still be suspect.|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bot`` (including just `5idling bots``) even with an alt will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` Ignore broadcasts that mention `5drop games``, `5quitting``, `5giveaways``, `5free stuff`` and `5"casino"``. Nearly all are just scams.  Don't get scammed!|left|24|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_url_button||`wWOTD:`` `1ELEMANTEL`` `wby`` `#LuceMan``|NOFLAGS|OPENWORLD|ELEMANTEL|0|0|
+add_url_button||`wVOTW: `1Wouldn't Change It``|NOFLAGS|https://www.youtube.com/watch?v=wO1xDA1_mO4|Watch 'Wouldn't Change It' by TRILOBIT on YouTube?|0|0|
+end_dialog|gazette||OK|

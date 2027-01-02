@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "Black Friday!",
+ "source": "Typed from Kensuke GT's YouTube video \"Black Friday Event! | Growtopia\" (youtube.com/watch?v=dhwAScGKViI), which scrolls through all of it",
+ "credit": "Kensuke GT",
+ "year": "From the day the video was uploaded, 24 November 2017 (23 November in the US)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/black-friday-2017.png",
+   "from": "the video, so it's a little blurry"
+  }
+ }
+}

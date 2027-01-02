@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` Betting will be illegal in Growtopia from July 13th onward. Shut down your casinos now before you get in trouble!|left|24|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 3rd:`` `2SUMMERFEST WEEK HAS STARTED!!`` Shoot some fireworks and hit the beaches because it's finally here!|left|
+add_spacer|small|
+add_label_with_icon|small|`5SPONSOR: mythicdawn`` and `5angel42`` bring you something from the deep|left|24|
+add_label_with_icon|small|`5SPONSOR: Hercule``, `5PRONGS``, and `5HERMIUS`` have summoned a magnificent beast|left|24|
+add_label_with_icon|small|`5SPONSOR: Devinn`` and `5PonyGarYelow`` have called forth...|left|24|
+# The screenshot ends here
+add_quick_exit|

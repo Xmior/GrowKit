@@ -1,0 +1,36 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "June24_GrowPass.png"
+add_textbox|`wJune 1st: `5June Update - Grow Pass``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems, Alien Scanner
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready to reign supreme and rule the lands of Growtopia with the June Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Horned Crown``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Horned Crown``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Cat Bucket Hat`` chosen by Mreow!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7225256-june-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Hold onto your jetpacks because the `2Aliens`` are back once again in Growtopia! That's right, your favorite extraterrestrial visitors are landing again, and they've brought a galaxy of fun and rewards with them!|left|
+add_spacer|small|
+add_textbox|To join in on this stellar adventure, make SUre you equip the `8Alien Scanner``! This nifty gadget is your ticket to discovering `8Alien Landing Pods`` hidden within the trees you harvest! Each pod is packed with otherworldly rewards that will make your eyes twinkle like the stars! Happy harvesting, and may the alien fortune be with you!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below to find more information!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7225062-the-aliens-are-back-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the May Update is now open! By completing the survey, you will receive `21 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

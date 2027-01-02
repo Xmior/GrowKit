@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wJanuary 19th: `5Item Duplication Issue``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|The maintenance related to this issue is now over, and to thank you for your patience, blocks will drop twice more gems for one day!|left|
+add_spacer|small|
+add_textbox|If you want to know more about the issue that happened, check our forum post here:|left|
+add_spacer|small|
+add_url_button|comment|`wForum Page``|noflags|https://www.growtopiagame.com/forums/forumdisplay.php?43-Announcements|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Don't forget to check out the rest of the January update:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Hovernator Drone`` - a new leash that follows you around, buzz-bombs your targets, and comes in different colours!|left|24|
+add_label_with_icon|small|A new `2Winter Clash Branch`` and `8Legendary Branch Item`` is now available!|left|24|
+add_label_with_icon|small|`2Treasure Hunt`` - sift through icy terrain and ruins for pieces of a larger puzzle! Can you put together the clues and unlock the treasures of the gods?|left|24|
+add_spacer|small|
+add_textbox|You can find the full update here:|left|
+add_spacer|small|
+add_url_button|comment|`wJanuary Update!``|noflags|https://www.growtopiagame.com/forums/showthread.php?526299-January-Update|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|January's IOTM: `8Hovernator Drone!``|left|
+add_quick_exit|

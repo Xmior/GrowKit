@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wMay 13th: `5Cinco De Mayo Week Ends!``|left|
+add_spacer|small|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|This year's `2Cinco de Mayo`` has ended but May is far from over! Now is the time to provide your valuable feedback. The `8Growtopia Survey`` for the `8May Update`` is now open! Complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Plasma Heart`` is still available! Grab it for its still hot!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

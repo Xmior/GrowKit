@@ -1,0 +1,40 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "Summer 2024.png"
+add_textbox|`wJuly 11th: `5SummerFest``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow Pass, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The heat is on as we officially kick off `2SummerFest`` this year! Gear up and get ready to make waves as it's time to shine brighter than the summer sun!|left|
+add_spacer|small|
+add_textbox|Rise the new heights with this year's scorching Phoenix Item, the dazzling `4Phoenix Mantle``! Speaking of making a splash, dive deep into the underwater realms with our new Neptune Item, the `eNeptune's Weather Machine - Atlantis``!|left|
+add_spacer|small|
+add_textbox|But wait, there's more! From the second day onwards, we're turning up the hear with the `2Phoenix Rising``! Limited number of old `8Phoenix Items`` will be making a comeback, so keep your eyes peeled and your wings ready! For all the fiery details about the Phoenix Rising, head over to the store!|left|
+add_spacer|small|
+add_textbox|Last but not least, don't miss out on our sun-sational deals! For the first 24 hours of the event, you can grab the `2SummerFest Starter Pack`` and the `2SummerFest Value Pack``! These packs are packed with all the summer essentials you need to make a splash and bask in the glory of SummerFest!|left|
+add_spacer|small|
+add_textbox|Check out all the sunny details by reading MystikCorpse's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7228554-summerfest-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Unleash your wild side and conquer the Growtopian wilderness with style with the July Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Primal Spirit``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Primal Spirit``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Red Itak`` chosen by texxs!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7227773-july-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Content Creator Program, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

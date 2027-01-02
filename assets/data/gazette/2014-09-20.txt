@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wSept 20th:`` The ladies of Growtopia have spoken - they want more clothing choices!  Today we've added `513`` new items specifically for the fairer gender.|left|
+add_spacer|small|
+add_textbox|`5STICK ON THIS:`` Today we introduce `5Block Glue``.  It's sort of tricky to understand (for `5pro builders`` only!), but it allows you to control how borders work on blocks that have auto-tiling.|left|
+add_spacer|small|
+add_label_with_icon|small|`5NEW:`` Tons of new female clothes items - find 'em yourself!|left|24|
+add_label_with_icon|small|`5NEW:`` `5Block Glue`` gives you more control of the visuals|left|24|
+add_label_with_icon|small|`5NEW:`` `5Cardboard Box`` sponsored by `5JakeShore``, `5Amdex1`` and `5Bankai``|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting about a `4drop game`` (or variant like trust test, etc) is illegal and will...|left|24|
+# The screenshot ends here
+add_quick_exit|

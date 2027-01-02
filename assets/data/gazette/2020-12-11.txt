@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wDecember 11th: `5Brr-lloon Warz!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Mystic Snow Fox, Balloon Warz Pack, Ultra Balloon Warz Fight Pack
+add_textbox|Winter is here and we're kicking off this holiday season with the splash of the frostiest warz of all! Ready your balloons for another freezing year of the fun `2Brr-lloonWarz``! Find more details in our joint announcement with `2ThePsyborg's Dev Diary`` here:|left|
+add_spacer|small|
+add_textbox|And don't forget, the new Item of the Month `8Mystic Snow Fox`` and NabsPlays' Subscriber Item `8Dungarees`` are out now as well! Go check them out! Find more details in our joint announcement with ThePsyborg's Dev Diary here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|http://www.growtopiagame.com/forums/forum/general/announcements/6955313-december-2020-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

@@ -1,0 +1,40 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wOctober 19th: `5Halloween``!``|left|
+add_spacer|small|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's time to dust off your cobwebs, light your jack-o'-lanterns, and get ready for a hauntingly good time as `2Halloween`` has just started! Go trick-or-treating with your fellow Growtopians and gather as many `#Halloween Candy`` as you can while showing off your ghastly, gourd-geous costumes! Don't forget to pay the `aShady Salesman`` a visit to exchange these `#Halloween Candy`` for some bone-chilling gift boxes!|left|
+add_spacer|small|
+add_textbox|Dare to tread into the darkness and emerge with prizes that will - send shivers down your spine!? Make your way up to the maw of or use the enchanted `8Elder Sigil`` to teleport yourself `bGROWGANOTH`` as many times as you want for a short period of time!|left|
+add_spacer|small|
+add_textbox|Sink your teeth into our fang-tastic `2Halloween`` surprises with the `8Halloween Starter Pack``, available for just the next 3 days! That's not it, you can get the `8Halloween Event Pack`` from the store throughout the entire duration of the event to unleash your inner bat-tle spirit with some ghoulishly awesome items!|left|
+add_spacer|small|
+add_textbox|Get ready to face your fears and embrace your ghostly spirit with `2Frightening Fridays`` during Halloween! Maybe you'll get the spook-tacular `8Dark King's Crown``!|left|
+add_spacer|small|
+add_textbox|Learn more about the spookiest event of the year by reading MystikCorpse's Dev Diary!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7200327-halloween-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Show that natural glow and bloom from inside and out with these October Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Petals of Purity``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Petals of Purity``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Rebel Shades`` chosen by Demogorgon|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7198790-october-update-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the September Update is now open! By completing the survey, you will receive `21 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

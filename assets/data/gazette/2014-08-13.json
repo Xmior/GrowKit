@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; the title, the banner and everything below the last line aren't in it",
+ "short": "middle part only",
+ "year": "From the person who shared the screenshot",
+ "title": "Player Appreciation Week - SUPER MOD DANCE PARTY!!!",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/super-mod-dance-party-2014.png",
+   "from": "the v1.67 client (the screenshot doesn't show the banner)"
+  }
+ }
+}

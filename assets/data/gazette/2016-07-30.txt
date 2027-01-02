@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 30th:`` `2SUMMERFEST IS HERE!`` One week of fun in the sun with unique events and items! `5Pheonix Pacifer`` is back, because so few were given away last year (about 150) we are keeping them limited at 500 total.  (about 350 left)|left|
+add_spacer|small|
+add_textbox|There is also another item limited to 500 during this Summerfest.  Can you find them?  Now go hit the beach!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bot`` (including just `5idling bots``) even with an alt will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_quick_exit|

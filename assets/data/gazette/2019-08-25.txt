@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "paw_7_2019.png"
+add_textbox|`wAugust 25th: `5Player Appreciation Week Day 7 - TIME TO PARTY!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|It's Player Appreciation Week 2019, Day 7!|left|
+add_spacer|small|
+add_textbox|Our beloved `2PAW`` is drawing to a close, but we've saved the best for last! Another new super-cool `8Weather Machine - Meteor Shower`` has been added, plus an all-new dance to take for a spin!|left|
+add_spacer|small|
+add_textbox|Find all the items added to this year's PAW and, of course, visit the `2SUPERMODDANCEPARTY`` worlds today to join the celebration with all your Mods! Let's try out the new dance together!|left|
+add_spacer|small|
+add_textbox|Also, don't forget to check out the rest of the August updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Astro Shades!`` Look cool at the speed of light!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8The Burnished Sword``, designed by GusBhas!|left|24|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video plus the announcement of our HUUUGE giveaway winners!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|August's IOTM: `8Astro Shades!``|left|
+add_quick_exit|

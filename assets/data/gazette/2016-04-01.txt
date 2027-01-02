@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wApril 1st:`` `5The Ultimate Update`` - We had to hire 7 more artists.  We had to spend the last 5 months focusing on this.|left|
+add_spacer|small|
+add_textbox|We almost couldn't keep the secret, it was so big.  We worked 12 hour days.  This update couldn't fit any other items because of it, but it was all worth it.|left|
+add_spacer|small|
+add_textbox|It's finally here... the one item that `5EVERYONE`` on the forums has been demanding since Growtopia launched.  The item that will change `5EVERYTHING``.|left|
+# The screenshot ends here
+add_quick_exit|

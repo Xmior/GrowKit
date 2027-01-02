@@ -1,0 +1,14 @@
+set_default_color|`w
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`oJan 21th -`` `2Welcome to Growtopia!``  Ok, we're aware basically every single person you trade with is a scammer, we'll probably be adding a secure trade system.  Until then, only trust people you know!  Try the forums to find other trustworthy names too.|left|
+add_spacer|small|
+add_label_with_icon|small|The V1.05 client is now available for android and has been submitted to Apple|left|24|
+add_label_with_icon|small|`$/me`` command added (try `$/me smirks``)|left|24|
+add_label_with_icon|small|`$/status`` now also shows your X/Y position in the world|left|24|
+add_label_with_icon|small|Fixed issue with some people incorrectly getting the "you are banned" message|left|24|
+add_label_with_icon|small|You no longer start in a world where you last quit, if you don't have edit access to that area|left|24|
+add_label_with_icon|small|/yes and /no actions added (V1.05+ only)|left|24|
+add_label_with_icon|small|If you don't have a `$GrowID``, get one ASAP or you might...|left|24|
+# The screenshot ends here
+add_quick_exit|

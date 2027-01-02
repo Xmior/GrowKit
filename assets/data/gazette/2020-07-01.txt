@@ -1,0 +1,19 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 1st: `5Rollback VI and Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Pegasus Wings, Road to Glory Pack, Beach Blast Bingo
+add_textbox|The heat is on and what better way to beat it than a party in the beach! Get your `8Beach Blast Bingo`` and start splashing! And of course there's another limited `8Phoenix`` item floating around as a rare drop from the `8Super Fireworks``! Only 500 of these will ever exist, so hit the beach and start the hunt!|left|
+add_spacer|small|
+add_textbox|But wait, there's more! This year's `2Summerfest``, a new item set series has arrived. First of the new `8Neptune's item`` is a watery weapon that holds the power of waves! Only 500 are available in the game! Find more details in our joint announcement with ThePsyborg's Dev Diary here:|left|
+add_spacer|small|
+add_textbox|Don't forget that the new `8Item of the Month`` and the `8Subscriber Item`` designed by CowCrash are also out now! Go check them out!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?584310-SummerFest-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

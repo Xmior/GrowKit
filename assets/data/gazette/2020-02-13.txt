@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "Gazette-valentine-2020.png"
+add_textbox|`wFebruary 13th: `5Valentine's Week!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians!|left|
+add_spacer|small|
+add_textbox|Valentine's Week has begun! It's that precious time when true love blooms, secret admirers reveal their feelings, and blocks - not hearts - are broken! To celebrate, we've added lots of romantic (golden!) new items, plus the chance to get a Super Golden Booty Chest!|left|
+add_spacer|small|
+add_textbox|Also, we re-designed The Gazette, your first and foremost source for all new Growtopia information, you can open it in-game by typing the command /news!|left|
+add_spacer|small|
+add_textbox|Let's not forget the rest of the February updates:|left|
+add_spacer|small|
+add_textbox|Oh, and don't forget to check out the rest of the February update:|left|
+add_spacer|small|
+add_label_with_icon|small|February IOTM: `8Medusa's Crown!`` A gift from the great Gorgon herself, this crown not only gives you the power to blast blocks with her serpentine gaze; it also lets you turn your enemies - and hey, maybe even friends - to stone!|left|24|
+add_label_with_icon|small|Subscriber Item: `8Walking Cane!`` Tired of jumping to and fro? Starting to feel like breaking blocks is a young Growtopian's game? Well, if you're going to retire, you should have a sweet cane to help you do it! Grab it and enjoy endless - and super-classy - support in your twilight years!|left|24|
+add_spacer|small|
+add_textbox|Also, watch the first episode of our new YouTube series `2The Recap`` where we share with you a quick rundown of the funny and cool moments in our community events:|left|
+add_spacer|small|
+add_url_button|comment|`wThe Recap``|noflags|https://www.youtube.com/watch?v=Ua6OblCS_14|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Spread love and cheers and enjoy the game!|left|
+add_spacer|small|
+add_textbox|- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|February's IOTM: `8Medusa's Crown!``|left|
+add_quick_exit|

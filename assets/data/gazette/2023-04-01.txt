@@ -1,0 +1,27 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wApril 1st: `5April Update - Grow Pass``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Take the April Grow Pass items for they are drippin' in gold, we're sure you'll be diggin' the shine! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2World Owner Blingin' Chain``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal World Owner Blingin' Chain``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Bamboo Scythe`` chosen by PandaSchrute|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7179897-april-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the March Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://twitch.tv/growtopiagameofficial
+add_quick_exit|

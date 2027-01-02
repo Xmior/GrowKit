@@ -1,0 +1,24 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wFebruary 4th: `5Lunar New Year Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Packs, Oriental Spice Spray
+add_textbox|Let's welcome the `2Year of the Ox`` with a lot of new items! This year, we have the all new `8Zodiac Animals`` that will feature 8 animals based on the Zodiacs for the last 8 years that Growtopia has been with us! And don't forget to purchase `8Oriental Spice Spray`` to increase the count to unlock `8Zodiac Animals!`` Be sure to check them out from the store!|left|
+add_spacer|small|
+add_textbox|And don't forget this year's limited Dragon item, the `8Draconic Soul Aura!`` It's now here to give you a menacing, fiery look!|left|
+add_spacer|small|
+add_textbox|Also, make sure to take part in this year's `2Lucky Token Raffle!`` Just place the Year of the Ox Lucky Token in your world for a chance to win awesome rewards!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6992874-lunar-new-year-2021|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Perilous Pirate Ship`` and Dispersing's Subscriber Item `8Stylish Draped Trench Coat`` are out now as well!|left|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

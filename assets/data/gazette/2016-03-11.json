@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "St. Patrick's Day",
+ "source": "Typed from a screenshot of the game; the title and everything below the gem bonus aren't in it",
+ "short": "top part only",
+ "year": "From Growtopia's Facebook post of 11 March 2016, which has the same 25% gem bonus",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/st-patricks-day-2017.png",
+   "from": "the v1.85 client, which has the same banner a year earlier"
+  }
+ }
+}

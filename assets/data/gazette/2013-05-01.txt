@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wMay 1st -`` `2SERVER STABLE!`` Ok, it looks like the server stability issues we were having earlier this week have been resolved.|left|
+add_spacer|small|
+add_textbox|So now we can focus on adding features and preparing for a special holiday event coming soon that will include some brand new mechanics...|left|
+add_spacer|small|
+add_label_with_icon|small|`2RECENTLY ADDED:`` `#Stinky Bucket`` has been added. (Sponsored by `wStinkbuckets``, with thanks to `wIcyTooth`` and `wDJ6654``)|left|24|
+add_label_with_icon|small|`2RECENTLY ADDED:`` Some other new items have also been added.  No item pack, so you'll just have to find the new stuff yourself!|left|24|
+add_label_with_icon|small|Check the forums, `#Meow`` usually has a contest or two going.|left|24|
+# The screenshot ends here
+add_quick_exit|

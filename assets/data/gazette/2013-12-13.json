@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from two screenshots of the game; everything below the signature isn't in them",
+ "short": "nearly complete",
+ "title": "Prehistoric Pack",
+ "year": "From the Prehistoric Pack update, 13 December 2013",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/prehistoric-pack-2013.png",
+   "from": "the v1.48 client"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "ocr": true,
+ "source": "Typed from two screenshots of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+ "title": "March Update - St. Patrick's Week!",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "near": "2022-03-22",
+   "from": "the v3.83 client"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "near": "2022-03-22",
+   "from": "the v3.83 client"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+   "near": "2022-03-22",
+   "from": "the v3.83 client"
+  }
+ },
+ "wiki": {
+  "rev": 217396,
+  "by": [
+   "Vijuki"
+  ]
+ }
+}

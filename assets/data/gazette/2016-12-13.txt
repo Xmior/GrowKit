@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wDecember 13th:`` `5The Grand Tournament`` hath finished!|left|
+add_spacer|small|
+add_textbox|The Grand Tournament has come to an end. Congratulations to `5MusicOfMine`` who won first place and over 17 million gems.|left|
+add_spacer|small|
+add_textbox|Didn't win anything? Well, practice your pet battles because this is a monthly thing!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

@@ -1,0 +1,19 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wOctober 1st: `5Update Delay``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|We have an update on the October Update Delay for Mobile & PC as well as on the issues, which were introduced yesterday. We can confirm that the most severe issues, crashing the game, are now resolved on Mobile, please download the latest version for Android as soon as you can.|left|
+add_spacer|small|
+add_textbox|Currently, the investigation on issues affecting the PC version is still ongoing. As soon as they are also resolved and as soon we have more information on the release of the October Update, we will let you know.|left|
+add_spacer|small|
+add_url_button|comment|`wForum Details``|noflags|https://www.growtopiagame.com/forums/showthread.php?559663-October-Update-Delay-on-Mobile-amp-PC|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|September's IOTM: `8Riding World Lock!``|left|
+add_quick_exit|

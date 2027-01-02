@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 26th: `5Crown of Seasons!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Crown of Seasons, Grow Air Balloon, Store Packs#Gem Packs
+add_textbox|Ever wondered how if feels when all four seasons are bundled together? Well, wonder no more as the all new `8Crown of Seasons`` has Spring, Summer, Autumn, and Winter packed in one sensational item and will be available in the shop from the `226th to 28th of March``!|left|
+add_spacer|small|
+add_textbox|Note that to avoid refund fraud, Crown of Seasons will be untradeable for 120 days and will become tradeable on the 1st of August 2021. Find more details in our joint announcement with Morse's Dev Diary here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7015071-crown-of-seasons|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|And the Growtopia Survey for the March Update is now open! Complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Grow Air Balloon`` and Atatip's Subscriber Item `8Feathered Pauldrons`` are out now as well!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

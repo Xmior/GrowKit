@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wAugust 21st: `5Player Appreciation Week Day 5 - It's called GROWunity!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Infinity Weather Machine, Road to Glory Pack
+add_textbox|Today we're adding a cool new `2Weather Machine``! Also, a new `8Ghost Block`` and `8Creepy Baby Gate`` has been added to the game! Oh and Block check out the new `8Mannequins`` as well!|left|
+add_spacer|small|
+add_textbox|Make sure to check out the full announcement and ThePsyborg's daily Dev Diary for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6875598-player-appreciation-week-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Also, the `2Growtopia Survey for July`` is still available! Complete the survey on your mobile device to let us know what you think about the update!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

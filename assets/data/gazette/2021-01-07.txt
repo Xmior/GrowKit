@@ -1,0 +1,24 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJanuary 7th: `5Anniversary Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Crown of the Cosmos, Store_Packs#Gem_Packs, Party-In-A-Box
+add_textbox|This year we celebrate 8 wonderful years of Growtopia! We are throwing everyone an `2eight``ies party! Totally full of fun retro, crazy confetti and party get up, to get you up and partying like never before!|left|
+add_spacer|small|
+add_textbox|We also adjusted the daily limit for primary store purchases as we've seen a need for it based on user behavior and feedback. Oh there's more, the primary store packs offers `280% more gems`` during the Anniversary Week!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary`` here:|left|
+add_spacer|small|
+add_textbox|Find more details in our announcement here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6980003-anniversary-week-2021|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|And don't forget, the new Item of the Month `8Crown of the Cosmos`` and ReddMA's Subscriber Item `8Playful Pitchfork`` are out now as well!|left|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

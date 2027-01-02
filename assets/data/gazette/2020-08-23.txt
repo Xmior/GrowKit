@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wAugust 23rd: `5Player Appreciation Week Day 7 - Super Mod Dance Party!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Road to Glory Pack
+add_textbox|Our beloved PAW is drawing to a close, but we've saved the best for last! We've added a `2new emote``, more `2transmutable items`` and few more items for you to discover. Oh and last but not least there are two `2new Growmojis``! Woohoo!|left|
+add_spacer|small|
+add_textbox|And of course, what better way to end the PAW celebration than having a party with everyone? Visit the `2SUPERMODDANCEPARTY`` worlds today and join the celebration with all the Mods and Guardians! Don't forget to do the dance!|left|
+add_spacer|small|
+add_textbox|Make sure to check out the full announcement and the ThePsyborg's daily Dev Diary for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6875598-player-appreciation-week-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Please note, due to the extended maintenance yesterday, we've extended PAW sale by 24 hours! `2Get 20% off on secondary store items and packs``, plus an additional `25% off on all Growtoken items``. If you experience missing items, please contact the Customer Support Team for assistance.|left|
+add_spacer|small|
+add_textbox|Also, the `2Growtopia Survey for July`` is still available! Complete the survey on your mobile device to let us know what you think about the update!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

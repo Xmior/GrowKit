@@ -122,8 +122,8 @@ function viewOf(target) {
 }
 
 function paint(view) {
-  const [w, h] = (screenSelect?.value || "1280x960").split("x").map(Number);
   const { target, state } = view;
+  const [w, h] = (state.screen || screenSelect?.value || "1280x960").split("x").map(Number);
   view.frame = DialogRender.render(view.dialog, w, h, state, { ...NO_MEDIA, images: view.images });
   const { width, height } = view.frame.image;
   if (target.width !== width || target.height !== height) {
@@ -257,11 +257,12 @@ function refresh() {
 const ready = (async () => {
   await Promise.all([DialogRender.load(), loadItems()]);
 })();
-// For pages that only show dialogs: DialogPreview.draw(text, canvas) paints just the window, without a world behind it
-window.DialogPreview = { draw: async (text, target) => {
+// For pages that only show dialogs: DialogPreview.draw(text, canvas) paints just the window, without a world behind it.
+// full: as tall as its content, with no scrolling inside. screen: the game screen's size, "1280x960".
+window.DialogPreview = { draw: async (text, target, { full = false, screen = "" } = {}) => {
   await ready;
   pictures.clear();
-  viewOf(target).state.bare = true;
+  Object.assign(viewOf(target).state, { bare: true, full, screen });
   return draw(text, target);
 } };
 if (EDITOR) {

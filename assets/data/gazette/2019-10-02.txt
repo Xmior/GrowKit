@@ -1,0 +1,21 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wOctober 2nd: `5Update Delay!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|As promised, we have another update on the issues that you encountered after the recent recommended update.|left|
+add_spacer|small|
+add_textbox|For PC, please make sure to keep your integrated graphics card drivers up to date. Check out the link below to find out how. If you are running the game on a PC with a NVIDIA RTX graphics card and still experiencing issues, please make sure to update the game to Version 2.997. We have included a fix to this version which should improve the compatibility.|left|
+add_spacer|small|
+add_textbox|While we continue working on resolving all reported issues for Android, all critical issues should be resolved now, please make sure to download the latest update.|left|
+add_spacer|small|
+add_textbox|If you have issues updating the driver, encounter issues after updating the drivers or after updating to the latest Android version, please report them on the forums or reach out to our Customer Support Team for further assistance.|left|
+add_spacer|small|
+add_url_button|comment|Update on Issues with PC|noflags|https://www.growtopiagame.com/forums/showthread.php?559733-Update-on-Issues-with-PC-Update-your-Drivers!|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team``|left|
+add_quick_exit|

@@ -1,0 +1,32 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wAugust 6th: `5Beach Party!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Gems, Beach Party Ticket, Royal Grow Pass
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Hello there, buoys and gulls! `2Beach Party`` returns for the last time this summer starting today the 6th of August till the 8th of August! Make sure to visit the `2BEACHPARTYGAME`` World and grab a `2Beach Party Ticket`` to dig out the Growtopian sands and shell-ebrate your clam-ourous success with glowing pearls! We've also prepared some new rewards for you! So, avoid pier pressure and have the time of your lives!|left|
+add_spacer|small|
+add_textbox|Not just that, we are back with another Sponsored Item `2bllade's Celestius``! Congrats bllade on completing all the Epic Quests and keep an eye out for a flashing sword!|left|
+add_spacer|small|
+add_textbox|Check out all the sunny details in Morse's Dev Diary below:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7147584-beach-party-august-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Charge the energies within your body and blast an electrifying bolt with August's Item of the Season, `2Lightning Boots`` and it's royal version, `2Royal Lightning Boots``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Blue Gem Lock Mask``, chosen by AlvisTyy!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7146147-august-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update (Part 2) is still open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://youtu.be/SOucfTlhkms
+add_quick_exit|

@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "SUMMERFEST IS HERE!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From Summerfest 2016 (30 June)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/summerfest-2016.png",
+   "from": "the v1.64 client"
+  }
+ }
+}

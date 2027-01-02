@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMarch 14th:`` `5St. Patrick's Week`` is here!  It will be a non-stop party with special events and special parkours created by mods!  Can you get to the end and kiss the `5Blarney Stone``?|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` Two new items added... can you find them?!|left|24|
+# The screenshot ends here
+add_quick_exit|

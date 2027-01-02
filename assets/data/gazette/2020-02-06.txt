@@ -1,0 +1,28 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wFebruary 6th: `5Spelunkorama Strikes Back!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians!|left|
+add_spacer|small|
+add_textbox|Are you ready to explore some deeper caves beyond the `2Cave Blast`` and gather some ores? That's right, Spelunkorama Strikes Back! Get ready to find the all NEW `8Magic Stones`` which illuminates a `2special door`` to explore a whole new cave system and mine its `8Magic Ore`` deposits!|left|
+add_spacer|small|
+add_textbox|The ancient magic deposits are so strong that even the rarest pickaxes won't break them. You'll need to collect `8Mining Explosives`` scattered throughout the caves in order to break the Ores and reveal their riches. These unstable caves only last for a limited time, so get ready to nab as much treasure as you can before the cave collapses!|left|
+add_spacer|small|
+add_textbox|Oh, and don't forget to check out the rest of the February update:|left|
+add_spacer|small|
+add_label_with_icon|small|February IOTM: `8Medusa's Crown!`` A gift from the great Gorgon herself, this crown not only gives you the power to blast blocks with her serpentine gaze; it also lets you turn your enemies - and hey, maybe even friends - to stone!|left|24|
+add_label_with_icon|small|Subscriber Item: `8Walking Cane!`` Tired of jumping to and fro? Starting to feel like breaking blocks is a young Growtopian's game? Well, if you're going to retire, you should have a sweet cane to help you do it! Grab it and enjoy endless - and super-classy - support in your twilight years!|left|24|
+add_spacer|small|
+add_textbox|Also, watch the first episode of our new YouTube series `2The Recap`` where we share with you a quick rundown of the funny and cool moments in our community events:|left|
+add_spacer|small|
+add_url_button|comment|`wThe Recap``|noflags|https://www.youtube.com/watch?v=Ua6OblCS_14|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|February's IOTM: `8Medusa's Crown!``|left|
+add_quick_exit|

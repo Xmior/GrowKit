@@ -945,10 +945,12 @@ const DialogRender = (() => {
     const contentW = bounds.any ? Math.max(80, bounds.x1 - bounds.x0) : 260;
     const contentH = bounds.any ? Math.max(40, bounds.y1 - bounds.y0) : 120;
     const scrollW = dialog.resize ? Math.min(contentW, maxScrollW) + 10 : maxScrollW;
-    const scrollH = dialog.resize ? Math.min(contentH, maxScrollH) + 10 : maxScrollH;
+    // state.full: the window is as tall as what's in it, so nothing scrolls inside
+    const scrollH = state.full ? contentH + 10 : dialog.resize ? Math.min(contentH, maxScrollH) + 10 : maxScrollH;
     const w = scrollW + insetX + 20;
     const h = scrollH + insetY + 10;
-    return { steps, contentH, scrollW, scrollH, insetX, insetY, x: (screenW - w) / 2, y: (screenH - h) / 2, w, h, maxScroll: Math.max(0, contentH + 10 - scrollH) };
+    const tall = state.full ? Math.max(screenH, Math.ceil(h + marginY * 2)) : screenH;
+    return { steps, contentH, scrollW, scrollH, insetX, insetY, tall, x: (screenW - w) / 2, y: (tall - h) / 2, w, h, maxScroll: Math.max(0, contentH + 10 - scrollH) };
   }
 
   /* Painting */
@@ -984,9 +986,10 @@ const DialogRender = (() => {
   // state.bare leaves out the world, and the returned image is only the window and its close button.
   function render(dialog, screenW, screenH, state, media) {
     // Scrolling alone does not move anything inside the dialog
-    const situation = JSON.stringify([screenW, screenH, state.hover, state.focus, [...state.checks], [...state.inputs], media.icons.size, [...media.images.keys()]]);
+    const situation = JSON.stringify([screenW, screenH, !!state.full, state.hover, state.focus, [...state.checks], [...state.inputs], media.icons.size, [...media.images.keys()]]);
     if (planned?.dialog !== dialog || planned.situation !== situation) planned = { dialog, situation, plan: layout(dialog, screenW, screenH, state, media) };
     const { plan } = planned;
+    screenH = plan.tall;
     // The world and the empty dialog only change with its size, not while it scrolls
     const key = [screenW, screenH, plan.w, plan.h, dialog.background, dialog.border, !!state.bare].join();
     if (backdrop?.key !== key) {

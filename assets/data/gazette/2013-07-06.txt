@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 6th:`` Love farming?  Well, use those hard earned gems to buy the new `5Farm Pack``!  Did I mention it includes a `5Dear John Tractor`` and a `5Cow`` you can milk?|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `5Farm Pack`` added.  If you're going to farm, do it in style!|left|24|
+add_label_with_icon|small|`2NEW:`` New kinds of objects like `5Chickens`` and `5Cows`` that produce eggs and milk.  Don't egg your neighbors, kids!|left|24|
+add_label_with_icon|small|`2NEWISH:`` `5/trade`` command added, it's another way to initiate a trade with someone|left|24|
+add_label_with_icon|small|`2UPGRADE:`` The In-App-Purchase system for both Android and iOS was upgraded last week, works better now|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

@@ -1,0 +1,21 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wOctober 8th:`` Rollback Weekend has ended!  `5Rollback Plaque II``'s are no longer creatable, so I hope you made a few while could.|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEWISH:`` Two new actions and 16 new items have been added|left|24|
+add_label_with_icon|small|`2NERF-ALERT:`` Both `5Coral`` and `5Tomatoes`` have been slightly nerfed - even players in the forums were yelling at us to nerf them, that's a first!|left|24|
+add_label_with_icon|small|`2TWEAK:`` `5/sb`` cost is now variable (`550 Gem minimum``), do `5/sb`` alone first to see the current cost!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# From here on it's from a second screenshot, taken on 12 October; the World of the Day is that day's
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_spacer|small|
+add_url_button||`wWOTD:`` `1PAID`` `wby`` `#teryjaki``|NOFLAGS|OPENWORLD|PAID|0|0|
+end_dialog|gazette||OK|

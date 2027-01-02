@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 12th: `5St. Patrick's Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Galaxy Aura, Road to Glory Pack, St. Patrick's Pack
+add_textbox|Get ready for all the green you can handle and many merry jigs as we celebrate `2St. Patrick`` with brand-new items and lots of luck! For the bold among you, visit worlds `2BLARNEY1`` through `2BLARNEY``9 to test your parkour prowess! The way the reward for kissing the blarney stone is given has been slightly changed. Now, the rare rewards each come from specific worlds but have higher drop chances.|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=lSi9FJzCZ6A&t=2s
+add_quick_exit|

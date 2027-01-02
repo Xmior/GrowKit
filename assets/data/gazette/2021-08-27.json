@@ -1,0 +1,13 @@
+{
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only, the Harvest Festival banner came up by mistake",
+ "cache": "31334",
+ "ocr": true,
+ "year": "From Player Appreciation Week 2021",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/harvest-festival-2020.png",
+   "from": "the screenshot"
+  }
+ }
+}

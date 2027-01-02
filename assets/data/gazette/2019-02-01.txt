@@ -1,0 +1,20 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_20190201.png"
+add_textbox|`wFebruary 1st: `5Chinese New Year + Item of the Month``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|It's time to rejoice in one of the world's most celebrated events: the Chinese New Year! Have a fun and fortunate time with family and friends, and make sure you enjoy all the new blocks and items we've added (and those scrumptious cookies)!|left|
+add_spacer|small|
+add_textbox|That's not all! The new Item of the Month is here to kick off February (and maybe even hint at its update)! Stand up to your enemies and unleash the warrior within the new `8Dragon Warrior's Shield`` (available in random colors)!|left|
+add_spacer|small|
+add_textbox|The month has just started and more surprises are coming, so stay tuned!|left|
+add_spacer|small|
+add_textbox|Enjoy the festival, and Gong Xi Fa Cai!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|February's IOTM: `8Dragon Warrior's Shield!``|left|
+add_quick_exit|

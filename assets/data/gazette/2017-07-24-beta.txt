@@ -1,0 +1,21 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_spacer|small|
+add_textbox|`wJuly 24th: `5The Balloon Warz event has started!``|left|
+add_spacer|small|
+add_smalltext|The event consists of two phases: `5Preparation``, and `5War``.|left|
+add_spacer|small|
+add_smalltext|We're in `5Preparation`` at the moment, so get your hands on as many balloons as possible in order to prepare for the war!|left|
+add_spacer|small|
+add_smalltext|You have 36 hours to feed the balloon-o-matics and get as much ammo as you can for your team.|left|
+add_spacer|small|
+add_smalltext|Please note that dirt will be extremely valuable during this beta test, to help you enjoy the event ;-). Of course, this will not happen on the live servers.|left|
+add_spacer|small|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING!`` Misbehaving on beta server will get `5ALL your accounts`` on the `5live servers`` punished as well, so please play nice.|left|24|
+add_spacer|small|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshots end here
+add_quick_exit|

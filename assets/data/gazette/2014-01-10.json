@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from two screenshots of the game; anything below the signature isn't in them",
+ "short": "nearly complete",
+ "title": "One Year Anniversary!",
+ "year": "From Growtopia's first anniversary, January 2014",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/one-year-anniversary-2014.png",
+   "from": "the v1.49 client"
+  }
+ }
+}

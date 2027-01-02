@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wNov 29th:`` The NIGHT OF THE COMET is over!  Don't worry though - like most comets, this one is on an orbit, and will swing back around at regular intervals.|left|
+add_spacer|small|
+add_textbox|`5WORLD RECLAMATION PROJECT:`` We will soon be resetting `5World Locked worlds`` that have been inactive for more than ONE YEAR, *or* the WL owner hasn't logged on in ONE YEAR, freeing up some very good world names up for new owners.  Instead of happening on a certain date, it will slowly happen over time.|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting about a `4drop game`` (or variant like trust...|left|24|
+# The screenshot ends here
+add_quick_exit|

@@ -1,0 +1,20 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+ "title": "April Update - Grow Pass!",
+ "cache": "53458",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "69605",
+   "from": "cache 69605 (5 days later)"
+  }
+ },
+ "wiki": {
+  "rev": 219185,
+  "by": [
+   "Vijuki",
+   "NekoPillow"
+  ]
+ }
+}

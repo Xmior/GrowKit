@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from two screenshots of the game; everything below the signature isn't in them",
+ "short": "nearly complete",
+ "year": "From the person who shared the screenshot",
+ "title": "OUT OF THIS WORLD - Mars Blast and Astro Pack",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/astro-pack-2013.png",
+   "from": "the v1.44 client"
+  }
+ }
+}

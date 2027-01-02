@@ -1,0 +1,17 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Beta Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 4th`` - `4BETA SERVER``!  This server is using a copy of the real server data - nothing you do here will carry over to the real game, it's all temporarily and will eventually be deleted.|left|
+add_spacer|small|
+add_label_with_icon|small|`2BUGS?:`` If you find a bug, please post on the `5Beta Server Bugs And Issues`` thread in the Growtopia forums.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+# The screenshot ends here
+add_quick_exit|

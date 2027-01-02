@@ -1,0 +1,35 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wApril 26th: `5Grow4Good Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Grow4Good Pass, Angel and Devil, Gems
+add_textbox|Let's grow hope, health, and happiness for children around the world this `2Grow4Good Week``, presented to you in partnership with `2Save The Children``! Together, we can build a brighter future for our children!|left|
+add_spacer|small|
+add_textbox|Get ready to make a difference in Growtopia and help make the world a better place by partaking in various in-game activities, working together towards global milestones, and topping the leaderboards! As you contribute towards our charitable goals, you'll have the chance to earn the prestigious `#Grow4Good Ambassador's Sash`` or even the coveted `#Grow4Good Title``! Let's unite as a community to achieve greatness and spread positivity around the world!|left|
+add_spacer|small|
+add_textbox|Embrace your inner angel or unleash your mischievous side with the brand new item `8Angel and Devil`` available now in the store! Make sure to grab it while you can!|left|
+add_spacer|small|
+add_textbox|Please make sure to read ThePsyborg's Dev Diary to find more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7221540-grow4good-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Elevate your game with the latest innovation in Growtopian transportation and glide through the skies with ease using the April Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Growtronic Glider``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Growtronic Glider``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Ice Hockey Helmet`` chosen by Jayfeeq!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7218821-april-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the March Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

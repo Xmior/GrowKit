@@ -1,0 +1,12 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wFebruary 1st: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Packs, Road to Glory Pack
+add_textbox|The new Item of the Month `8Perilous Pirate Ship`` and Dispersing's Subscriber Item `8Stylish Draped Trench Coat`` are out now! Go check them out!|left|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

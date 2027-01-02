@@ -1,0 +1,21 @@
+set_default_color|`o
+# The top of this Gazette isn't in the screenshot: its date line, any banner and the first news are missing
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|[...]|left|
+add_spacer|small|
+# Only the lower half of this line is in the screenshot
+add_label_with_icon|small|`4BUGFIX:`` `5Stick Horse`` now has the speedy mod|left|24|
+add_label_with_icon|small|`4WARNING:`` Mods, you now have permission to ban `4drop game hosts`` from the game.  DO NOT RUN DROP GAMES!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_spacer|small|
+add_url_button||`wWOTD:`` `113THFRIDAY``|NOFLAGS|OPENWORLD|13THFRIDAY|0|0|
+end_dialog|gazette||OK|

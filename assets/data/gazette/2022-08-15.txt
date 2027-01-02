@@ -1,0 +1,32 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wAugust 15th: `5Player Appreciation Week Day 1 - Locke & Roll!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Gems, Royal Grow Pass, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's finally time for `5Player Appreciation Week 2022!`` We will be releasing new features, quality of life changes, balancing changes, items and much more during the next 7 days based on your awesome feedback and ideas!|left|
+add_spacer|small|
+add_textbox|Here We Go! `2Day 1 of PAW`` is here, and we are starting off big! `2The World Select`` menu now has a dedicated `2WOTD`` button and a Home button. Your arms can now turn into blades and your eyes will have fire in them!|left|
+add_spacer|small|
+add_textbox|A few more items for you to check out, so dont forget to read the Morse's Dev Diary for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7148358-player-appreciation-week-2022?p=7148557#post7148557|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Charge the energies within your body and blast an electrifying bolt with August's Item of the Season, `2Lightning Boots`` and it's royal version, `2Royal Lightning Boots``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Blue Gem Lock Mask``, chosen by AlvisTyy!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7146147-august-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://youtu.be/SOucfTlhkms
+add_quick_exit|

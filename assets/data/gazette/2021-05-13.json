@@ -1,0 +1,20 @@
+{
+ "source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+ "cache": "22027",
+ "ocr": true,
+ "year": "From May 2021's Item of the Month, the Plasma Heart",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "22027"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "cache": "22027"
+  }
+ },
+ "wiki": {
+  "rev": 198436,
+  "by": [
+   "Vijuki"
+  ]
+ }
+}

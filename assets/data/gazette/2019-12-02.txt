@@ -1,0 +1,24 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_banner121319.png"
+add_textbox|`wDecember 2nd: `5Cyber Monday!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|`2Winterfest`` is here, and it's the happiest fime of the year! Well, except for the Growch- he's not enjoying it... yet! Bring him holiday cheer, and he might share his favorite gift ideas with you. Make sure to find them before `2Winterfest`` ends!|left|
+add_spacer|small|
+add_textbox|The Growch will live up to his name and get angry again before long, but don't worry - if you help his heart grow, holiday happiness won't be far behind!|left|
+add_spacer|small|
+add_textbox|This Winterfest also comes with the all-new `2Royal Winter Wonders track - collect Royal Winter Seals`` from special events (or as rewards from Store purchases) all throughout Winterfest and unlock fantastic prizes, including some VERY cool powers. These special powers will only work while Winterfest is on, so get them fast to get the most use out of them (the items are yours to keep forever, of course)! Don't forget to check out the rest of the December update:|left|
+add_spacer|small|
+add_label_with_icon|small|December's IOTM: `8Dueling Star Fighters!``|left|24|
+add_label_with_icon|small|November's Subscriber Item: `8Defiant Jester's Mask``|left|24|
+add_label_with_icon|small|`2Transmutabooth Update``|left|24|
+add_spacer|small|
+add_textbox|Happy Winterfest, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|October's IOTM: `8Dueling Star Fighters!``|left|
+add_quick_exit|

@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wApril 22nd: `5Grow4Good Week Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Grow X Rocket Wings, Store Packs#Gem Bounty, Road to Glory Pack
+add_textbox|With `2Grow4Good Week`` ending, we would like to thank everyone for the generosity that you showed both in-game and in real life. We are happy to announce that with your help, we were able to raise a total of `2$10,163.00 for Operation Smile``. With this, they can provide at least `243 new smiles`` to children all over the world.|left|
+add_spacer|small|
+add_textbox|We hope that you enjoyed this event, the cool items, and the opportunity to provide surgical care for children with cleft conditions.|left|
+add_spacer|small|
+add_textbox|The Growtopia Survey for `2April 2021 Update`` is now open! Complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Grow X Rocket Wings`` and March's Subscriber Item `8Dashing Dolphin Hat`` chosen by ALEXALORE are out now as well!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

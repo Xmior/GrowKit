@@ -1,0 +1,37 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJanuary 13th: `5Anniversary Week Celebration``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season/2023, Weather Machine - Crack in Reality, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|2023 marks the `210th Anniversary of Growtopia``! Together in this decade-long adventure of punching, building, and growing, we have built a fun, creative, and passionately engaged community! We wouldn't be here without each and every one of you, and we can't thank you enough for sticking with us!|left|
+add_spacer|small|
+add_textbox|For this year, we're going back to celebrate our favorite memories and items with the return of some of your all time favorites! A limited number of classic `8Items of the Months`` will be returning back for this `210th Year Anniversary``, to give you the chance to get these memorable items once again! So, make sure to check the store as it will have all the information you will need!|left|
+add_spacer|small|
+add_textbox|Oh there's more, the primary store packs offer `2100% more gems`` just for today! Go get those extra gems while you can!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7165230-anniversary-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Start the year strong and release your phenomenal power with January's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Scarf of Chains``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Scarf of Chains``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Worn Obsidian Pickaxe`` chosen by Vismo|left|24|
+add_spacer|small|
+add_textbox|please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7165227-january-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the December Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://twitch.tv/growtopiagameofficial
+add_quick_exit|

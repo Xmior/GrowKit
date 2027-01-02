@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "PAW 24 1.png"
+add_textbox|`wAugust 27th: `5PAW Day 2 - TradeScan!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Gems, Grow Pass, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|We've got some super exciting news for you! It's `2Player Appreciation Week``, and that means it's time to celebrate YOU - the awesome players who make our game and community one of the best places to be!|left|
+add_spacer|small|
+add_textbox|It's `2PAW Day 2`` and with that, we're bringing back the `2TradeScan``! Tired of feeling like your trades are more of a trade-off? Fear no more, as the `2TradeScan`` will help you check the value of items before trading them! No more getting scammed in the spam and getting less than what your items are worth!|left|
+add_spacer|small|
+add_textbox|Also, for the fist 4 days of `2Player Appreciation Week``, we're going all out with a whopping `250%`` more `1Gems`` on all primary store packs purchases!|left|
+add_spacer|small|
+add_textbox|Make sure to check out ThePsyborg's Dev Diary and our join announcement below to know all about this Player Appreciation Week!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7233788-player-appreciation-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Channel the ultimate power and conjure the mystic arts with the August Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Arcane Armor``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Arcane Armor``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Aurora Scarf`` chosen by oku!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7230689-august-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Content Creator Program, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

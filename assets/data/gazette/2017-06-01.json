@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From The Adventure Pack Strikes Back! update (2017)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/adventure-pack-strikes-back-2017.png",
+   "from": "the screenshot"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJuly 1st: `5SummerFest!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Soul Scythe, Store Packs#Gem Bounty, Road to Glory Pack
+add_textbox|The new Item of the Month `8Soul Scythe`` and erwinher's Subscriber Item `8Brass Staff`` are out now! Go check them out!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update is now open! By completing the survey you will receive 1 `2Growtoken`` if you have Advanced Account Protection enabled. Claim your reward and complete the survey on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

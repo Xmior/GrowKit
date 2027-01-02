@@ -1,0 +1,34 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "Ubi2024Day2png.png"
+add_textbox|`wMarch 28th: `5UbiWeek 2024 - Day 1``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz/2024, Sargon's Bandolier, UbiCrate
+add_textbox|It's crossover overload with `2UbiWeek 2024``! Five Ubiverses will be arriving to Growtopia starting `2March 28 to April 4th``, with extra-special sontent releasing on specific days. Make sure to check every day to not miss all the fantastic things coming in!|left|
+add_spacer|small|
+add_textbox|Have a blast with your friends by completing activities across Growtopia and kee your eyes wide open for `9UbiTokens``! Gathering enough `9UbiTokens`` will unlock the jam-packed `6UbiCrate`` in the Store! Lastly, we wish you luck with the `1Scavenger Hunt`` where big rewards await you!|left|
+add_spacer|small|
+add_textbox|We're back today with a hungry surprise! Dive into the world of Growtopia and battle your foes with high tech-lasers! Control the `8Mecha Sharkjira`` created by Glutwell Corporation and destroy whatever comes your way!|left|
+add_spacer|small|
+add_textbox|Make sure to read our joint announcement and ThePsyborg's Dev Diary below for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7218345-ubiweek-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Wield the power of angels and become the ultimate fashion diety with the March Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Celestial Tendrils``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Celestial Tendrils``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Digital Ninja Mask`` chosen by Porkfit!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7212427-february-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

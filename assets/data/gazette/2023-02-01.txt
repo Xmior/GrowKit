@@ -1,0 +1,34 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wFebruary 1st: `5February Update - Grow Pass``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season, Alien Scanner, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Fly high in the sky with honor and glory with February's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Wings of Glory``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Wings of Glory``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Delicate Desk Lamp`` chosen by Wikael|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7172895-february-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Jumping into hyperspace and making their way through the lush forests of Growtopia are our friends and Curious Space Critters, the `2Aliens``! This time around, they are coming back with some stylish street fashion which you can transform to! Make sure to equip your `2Alien Scanner`` in search for `2Alien Landing Pods`` when harvesting trees in hopes of finding some mysterious items!|left|
+add_spacer|small|
+add_textbox|Please make sure to read Morse's Dev Diary to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7173047-aliens-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://twitch.tv/growtopiagameofficial
+add_quick_exit|

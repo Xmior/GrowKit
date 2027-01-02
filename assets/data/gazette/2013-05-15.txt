@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wMay 15th:`` `2BREAKING NEWS!`` There's been an explosion at `5GrowTech Pharma``!  More details are available on our Facebook page.|left|
+add_spacer|small|
+add_label_with_icon|small|`2RECENLY ADDED:`` `5Password Door`` - it works like it sounds.  Should open up some new creative possibilities.|left|24|
+add_label_with_icon|small|`2BALANCE:`` Random event spawning tweaked to adjust with current player levels|left|24|
+add_label_with_icon|small|`2TWEAK:`` At `5@Meow``'s request, Doors and Password Doors now allow much longer display texts.|left|24|
+add_label_with_icon|small|`2TWEAK:`` Fixed (improved?) issue with rubber banding when jumping above worlds.|left|24|
+add_label_with_icon|small|Check the forums, `#Meow`` usually has a contest or two going.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# A button follows; only its top edge is in the screenshot
+add_quick_exit|

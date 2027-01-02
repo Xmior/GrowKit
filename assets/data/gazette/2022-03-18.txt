@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 18th: `5Voucher Dayz & Spring Clash!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz, Royal Grow Pass, Gems#Gem_Abundance
+add_textbox|Wear it like a star and shine like a diamond with the `2Superstar Sneakers`` now available in the store! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the 18th to the 20th of March. Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to read the announcement below for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7121372-voucher-dayz-march-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The new season of `2Spring Clash`` starts today! All branches are available along with the new Legendary item, `8Banner Bandolier``! So, prepare your scanners and race to the top!|left|
+add_spacer|small|
+add_textbox|Feel the vicious power of the wolves with March's Grow Pass Item of the Season, `2Alpha Wolf`` and its royal version, `2Royal Alpha Wolf``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Joyful Bun Hair``, chosen by Kitty!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the February Update is now open! By completing the survey, you will receive `22 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=RZ1p_vB7Atw&feature=youtu.be
+add_quick_exit|

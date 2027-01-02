@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJuly 1st: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Soul Scythe, Store Packs#Gem Bounty, Road to Glory Pack
+add_textbox|We bid goodbye to our friends who fly, as we dive deep into the abyss for `2July's Item of the Month`` that you don't want to miss, the `8Soul Scythe``. Aside from that, get hold of the `8Brass Staff``, this month's `2Subscriber Item`` by erwinher, out now!|left|
+add_spacer|small|
+add_textbox|Find more details in our announcement here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7048443-july-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

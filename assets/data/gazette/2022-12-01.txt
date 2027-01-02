@@ -1,0 +1,29 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 1st: `5December Update - Grow Pass & Winterfest Calendar``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Winterfest Calendar - 2022, Item Of The Season/2022, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The wind blows a little bit colder so keep yourself warm with December's Grow Pass items. Also, make sure to check out the newest Subscriber's Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Red Panda Spirit``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Red Panda Spirit``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Tattered Cloak`` chosen by Luzk|left|24|
+add_spacer|small|
+add_textbox|Keeping the much loved tradition of gift giving with the return of the `2Winterfest Calendar``! Make sure to get one while you can as they are full of festive goodies and blocks! This year, you will be able to see all the items you can get for each day!|left|
+add_spacer|small|
+add_textbox|Please make sure to read Psyborg's `2Dev Diary`` to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156798-december-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=Q-bNLb2_gB0
+add_quick_exit|

@@ -1,0 +1,16 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMay 1st: `5May Update!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Galactic Goodies
+add_textbox|The new `8Item of the Month`` and the `8Subscriber Item`` designed by Armourfnafs are also out now! Go check them out!|left|
+add_spacer|small|
+add_textbox|Also, we released a new and exciting update for Startopia! Check out the details in our joint announcement with ThePsyborg's Dev Diary here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?580502-June-Update-Dev-Diary-Startopia-2-0&goto=newpost|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=uT0-5eEJjnc&list=UUNFTBaDHB4_Y8eFa8YssSMQ
+add_quick_exit|

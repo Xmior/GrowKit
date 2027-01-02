@@ -1,0 +1,42 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wNovember 25th: `5Black Friday!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Gems, Item of The Season/2022, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The `2Black Friday`` Weekend is here! Get up to 90% discount on selected items that changes every hour! Score incredible Gem Pack deals to receive exclusive `2Black Friday Black Boxes`` and get some `2Cashback Coupons`` too! Are you asking for more? Well, players who open a number of `2Black Friday Black Boxes`` will receive a bonus `2Black Friday Black Box Xtreme`` that contains some of the rarest and most valuable Black Friday items!|left|
+add_spacer|small|
+add_textbox|We're not stopping there cause you have the chance to earn `2Double Gems`` by breaking blocks in this 3-day smashing spree!|left|
+add_spacer|small|
+add_textbox|Make sure to read Morse's Dev Diary to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156780-black-friday-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|To our beloved Growtopian Community, we bring you `2News and Updates`` about the current state of the game, read more about it here!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7163426-community-update-2022-2|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Rule the desert and become the master of the dunes with November's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Cape of Dunes``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Cape of Dunes``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Mask of Courage`` chosen by PMT|left|24|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156750-november-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the October Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=Q-bNLb2_gB0
+add_quick_exit|

@@ -1,0 +1,14 @@
+{
+ "ocr": true,
+ "title": "Zephyr Helm + Bonus Winterfest Calendar!",
+ "source": "Typed from Manne Manet's YouTube video \"Growtopia part 8\" (youtube.com/watch?v=KpuiqEJoPc0); only the top part, the rest isn't in it",
+ "short": "top part only",
+ "credit": "Manne Manet",
+ "year": "From the day the video was uploaded, 2 December 2017, and Growtopia's Facebook post with the same text",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/zephyr-helm-2017.png",
+   "from": "Growtopia's Facebook post of 1 December 2017"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+ "title": "Roots Update!",
+ "year": "From the Roots update, 11 July 2019",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/roots-2019.png",
+   "from": "the screenshot"
+  }
+ },
+ "wiki": {
+  "rev": 155149,
+  "by": [
+   "Vijuki"
+  ]
+ }
+}

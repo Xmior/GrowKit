@@ -1,0 +1,11 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wApril 2nd:`` EASTER WEEK HAS STARTED!  All week mischievous bunnies will be hiding eggs all over Growtopia!  Who knows what magical powers they hold?|left|
+add_spacer|small|
+add_label_with_icon|small|`5NEW: Easter Week`` activities!  Special events, a new villain, new items, and eggs. So many eggs (`5Limited time``)|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a `4drop game`` (or variant like trust test, etc) is illegal and will result in an eventual ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``. They just steal your account or worse!|left|24|
+add_quick_exit|

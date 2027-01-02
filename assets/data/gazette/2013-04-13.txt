@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 13th`` - `2SCHOOLS IN!`` Today we introduce the `#Education Pack``!  Expert on a subject?  Setup your own school and run a few classes to teach the masses.|left|
+add_spacer|small|
+add_textbox|In other news, we're working on a huge server upgrade.  We hope to have it ready in a week or two.|left|
+add_spacer|small|
+add_textbox|`wCheck out today's changes:``|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `#Education Pack`` - Comes with everything you need to run your own school!  Includes the `#Growtopia Lunchbox`` which isn't available any other way.|left|24|
+add_label_with_icon|small|`2NEW:`` `#Crimson Eagle Wings`` (Sponsored by `wMorphieus``)|left|24|
+add_label_with_icon|small|`2NEW:`` `#Bulletin Board`` - It has a neat chatwall functionality and can be tweaked to work in different ways.  The `#Education Pack`` comes with one.|left|24|
+add_label_with_icon|small|`2BALANCE:`` Crossing a `#Finish Line`` now resets your respawn checkpoint.|left|24|
+# The text goes on, but only the top edge of the next line is in the screenshot
+add_quick_exit|

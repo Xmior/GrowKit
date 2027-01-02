@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "GarudaBanner2024.png"
+add_textbox|`wAugust 8th: `5Garuda's Glory!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Wings of Ahool, Gems, Garuda Chest
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Soar into the weekend as `2Garuda's Glory`` is back! The skies are calling, and we've got some exiting stuff lined-up that will surely take your adventure to new heights!|left|
+add_spacer|small|
+add_textbox|For a limited time only, the mythical `8Garuda Chest`` is up for grabs in the store! Crack one open and try your luck. you might just find some truly excellent rewards that will have your flying higher than ever!|left|
+add_spacer|small|
+add_textbox|But that's not all! Prepare to spread your wings further with the brand-new `8Wings of Ahool``! These majestic wings will have you gliding through Growtopia like a bat out of a myth! Grab them while you can to unleash your inner bird of prey and rise above the rest!|left|
+add_spacer|small|
+add_textbox|Make sure to check out MystikCorpse's Dev Diary to learn more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7231362-garuda-s-glory-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Channel the ultimate power and conjure the mystic arts with the August Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Arcane Armor``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Arcane Armor``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Aurora Scarf`` chosen by oku!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7230689-august-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Content Creator Program, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

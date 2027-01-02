@@ -1,0 +1,17 @@
+set_default_color|`o
+# The screenshot starts below the title. The banner is the one in the v1.67 client of 20 August 2014, which names the same Super Mod Dance Party
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wAugust 13th:`` `6Player Appreciation Week`` is ending after today! This is your last 24 hours of appreciation!|left|
+add_textbox|Each day we've introduced a new feature to the game, and 3 (or 4) new items that will be available forever. Today, we have a very short-term feature, so don't miss it...|left|
+add_spacer|small|
+add_label_with_icon|small|`2SUPER MOD DANCE PARTY!!!`` Visit the worlds SUPERMODDANCEPARTY1-SUPERMODDANCEPARTY5 to join our mods in an all-day dance party.  All of them will be moving between all the SUPERMODDANCEPARTY worlds all day, so drop in when you can to party!|left|24|
+add_label_with_icon|small|Don't forget: lots more gems for IAP and Tapjoy, four new Supporter skin colors, the `5/renderworld`` command, Growtopians now blink, the `5/facepalm`` command, and (currently disabled) the /sdb command!|left|24|
+add_spacer|small|
+add_label_with_icon|small|`5Crystal Cape`` sponsored by EdVoid20, HemeTems, and Aboge.|left|24|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting about a `4drop game`` (or variant like trust...|left|24|
+# The screenshot ends here
+add_quick_exit|

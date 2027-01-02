@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "ST. PATRICK'S WEEK HAS STARTED!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it. A volume pop-up covers a few words, shown as [...]",
+ "short": "top part only, a few words covered",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/st-patricks-day-2017.png",
+   "from": "the v1.85 client"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wSeptember 2nd:`` `5Systems Update``! Some big improvements in Growtopia have gone in today:|left|
+add_spacer|small|
+add_textbox|`5World Ratings`` - players can now specify a category for their world (wrench your World Lock to choose). If you pick a category, players can rate your world, and it will appear in ranked lists. It's not about getting players to visit your world anymore, it's about getting them to LIKE it.|left|
+add_textbox|`5Growtoken Overhaul`` - You now earn Growtokens in new ways: You can earn up to 3 Growtokens a day from Daily Quests and Life Goals. In addition to that, earn up to 7 Growtokens a day by having a highly rated world (in the new World Ratings).|left|
+add_textbox|`5Telephone`` - A handy new item that lets you call people... try dialing 12345 to talk to Crazy Jim. Who knows who you'll find at other phone numbers?|left|
+add_textbox|`5Daily Quests`` - Every day, Crazy Jim wants a few specific items to be brought to him. He'll pay you a Growtoken for your time!|left|
+add_textbox|`5Life Goals`` - Crazy Jim is also a (non)certified life coach! Complete his Life Goals, which can be just about anything, to raise your Awesomeness. The more Awesome you are, the harder the goals become, but the bigger the prizes.|left|
+add_textbox|`5Epic Quests`` - The ultimate goals in Growtopia! If you can complete all of Crazy Jim's Epic Quests, we'll be so impressed, we'll create a custom item just for you!|left|
+add_textbox|`5Daily Bonuses`` - As you level up, gain access to new bonuses you can earn once a day. Wrench yourself for details!|left|
+add_textbox|`5A Huge Mysterious Riddle`` - Good luck!|left|
+add_textbox|`5Seed Pack adjustments`` - Small Seed Packs now cost 100 Gems, and Rare Seed...|left|
+add_quick_exit|

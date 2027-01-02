@@ -1,0 +1,10 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 10th: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Grow Air Balloon, Store_Packs#Gem_Bounty, Road to Glory Pack
+add_textbox|The wait is over! Floating into March with a pop, the new Item of the Month `8Grow Air Balloon`` is out now!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

@@ -1,0 +1,24 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_20190301.png"
+add_textbox|`wMarch 1st: `5IOTM + Spring Clash Branch``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|Get a hold of our new Item of the Month: `8Morty the Elephant's`` fashionable ears and remember your awesomeness for all time, because elephants NEVER forget!|left|
+add_spacer|small|
+add_textbox|Also, the new `2Spring Clash`` starts today! The first two branches are now available, so go ahead and discover more fantastic prizes!|left|
+add_spacer|small|
+add_textbox|Lastly, forged in honor of the finest kitty in at least twenty worlds, the `8Foppy 4.0`` mask combines a stylish color scheme with robotic technology! This is the subscriber item for February 2019, and was sponsored by DanyRed.|left|
+add_spacer|small|
+add_textbox|And do not forget to check out our official Youtube channel as we have released a new video `2The Casino Hunt``!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=oClwPsR6GWU|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|March's IOTM: `8Morty the Elephant!``|left|
+add_quick_exit|

@@ -1,0 +1,42 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJanuary 27th: `5Anniversary Week Celebration!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Mega Party Pack, Weather Machine - Crack in Reality, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2Anniversary Week`` is finally here! Get ready to throw the ultimate virtual party as we celebrate 11 years of adventure, creativity, and friendship in Growtopia!|left|
+add_spacer|small|
+add_textbox|First off, for our loyal players who've en with us for a decade, we're unveiling the prestigious `#10-Year Anniversary Achievement``! Wear it proudly to showcase your Growtopia journey! But that's not all, we're also introducing an exclusive `c10-Year Anniversary Title`` for our loyal decaders! It's time to let the world know who the Growtopia OG is!|left|
+add_spacer|small|
+add_textbox|This year, we've also pumped up the party with our in game `eEuphoric Event``! Earn points by indulging in the ultimate celebration by consuming party items until the world explodes into euphoria! Complete for the title of the ultimate `#Pa```9rty`` `eAn```#im```9al`` by climbing the ranks of our brand-new leaderboard! The top players with the highest points will be crowned `#Pa```9rty`` `eAn```#im```9al```#s``! Special rewards await those who top the charts, ensuring you party prowness doesn't go unnoticed!|left|
+add_spacer|small|
+add_textbox|We are also back with 2 new Sponsored Item `8Crabbitz's Golden Grab Claw`` and `8erwinher's Saijo O Wazmono``! Congrats Crabbitz and erwinher on completing all the Epic Quests.|left|
+add_spacer|small|
+add_textbox|As we enter the groove of the `2Anniversary Week``, the gem-doubling magic might fade away, but the tradition of receiving `9Golden Party-in-a Box`` with each primary store pack purchase remains! It's a golden touch that keeps giving throughout the est of the celebration!|left|
+add_spacer|small|
+add_textbox|Make sure to read ThePsyborg's Dev Diary for the whole fun details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7209893-anniversary-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Get ready for an out-of-this world experience as you embark on a cosmic escapade with the January Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Astral Crest``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Astral Crest``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Mid-Pacific Owl`` chosen by Caviared|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7205961-january-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the December Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

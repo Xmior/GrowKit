@@ -1,0 +1,36 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wMay 22nd: `5New Moderators!``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|To kick off the teams' initiative in providing more presence in the game and on the Forum, we would like to introduce our new batch of moderators!|left|
+add_spacer|small|
+add_textbox|Meet `5@Misthios``, `5@Sabaei``, `5@Ottowo``, `5@Bleulabel`` and `5@Zruul``! Let's all welcome them warmly!|left|
+add_spacer|small|
+add_textbox|Wait, there's more! We are serious when we say there will be more of us in the game and to make sure that we cover better support across all time zones, we partnered with a studio in Canada! Meet themin game and know them better through their introductions here:|left|
+add_spacer|small|
+add_url_button|comment|`wPartners from Canada!``|noflags|https://www.growtopiagame.com/forums/showthread.php?544478-Meet-Our-Partners-From-Canada!|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|And, don't forget to check out the rest of May's updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Genie's Lamp!|left|24|
+add_label_with_icon|small|Spring Clash Branch 4 and Legendary Branch update!|left|24|
+add_label_with_icon|small|New addition to the Monthly Bundle, the ILL Growmoji!|left|24|
+add_label_with_icon|small|Scarfy-scarf is the May's Subscriber Item chosen by TraxyGT!|left|24|
+add_spacer|small|
+add_textbox|All that and more! Check out the full update here:|left|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia Forums``|noflags|https://www.growtopiagame.com/forums/showthread.php?542042-May-Update|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel as we've released a new video, The Great Hunt Episode 2: Hunting Casino Worlds Again:|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RtBOMOy9PVw|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|May's IOTM: `8Genie's Lamp!``|left|
+add_quick_exit|

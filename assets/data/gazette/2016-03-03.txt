@@ -1,0 +1,11 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMarch 3rd:`` `5GONE CRABBY!`` Something smells fishy you say? Why yes it does. Every body of water from the mighty oceans to the tiniest puddles now contain new aquatic friends to catch. And possibly eat.|left|
+add_spacer|small|
+add_spacer|small|
+add_textbox|`wMarch 1st:`` `5EXP BALANCE PATCH!`` How XP gains work was adjusted, everybody should get XP easier now.  Check the forums for `5Hamumu's`` post with more details!|left|
+# The screenshot ends here
+add_quick_exit|

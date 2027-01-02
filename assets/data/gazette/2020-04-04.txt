@@ -1,0 +1,21 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wApril 4th: `5April Update!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It may be April Fool's Day, but these updates are no joke! We've released a bunch of really cool quality-of-life updates for you this month! But first, let's start off with the Items of the Month `8Boastful Brawler Hair`` and `8Powerful Ponytail Hair``, plus the Subscriber's Item `8Chilled Smile Mask`` designed by XMenkel!|left|
+add_spacer|small|
+add_textbox|We've also added `2support for notched Mobile Devices``, you can activate the option in the game settings!|left|
+add_spacer|small|
+add_textbox|And didn't we just say we have a bunch more surprises? Well, check out `5ThePsyborg's Dev Diary`` about these quality-of-life updates!|left|
+add_spacer|small|
+add_textbox|hhttps://www.growtopiagame.com/forums/showthread.php?572573-April-Update-2020-Dev-Diary&p=4207981#post4207981|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=lSi9FJzCZ6A&t=2s
+add_quick_exit|

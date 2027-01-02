@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wApril 1st: `5April Update - Grow Pass``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Egg Rescue Ticket, Easter Basket, Royal Grow Pass
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|It's that time of the year when the Growtopia gets a little more egg-citing, and we're not yolking around! It's finally time for the egg-straordinary `2Easter Week``!|left|
+add_spacer|small|
+add_textbox|Prepare your baskets and get ready for an egg-splosive adventure in `2EGGRESCUE`` worlds! Grab some `8Egg Rescue Tickets`` from the store and scramble into action to eggs-plore the locations of these hidden eggs!|left|
+add_spacer|small|
+add_textbox|But wait, there's more! For those of you with a golden appetite, the `9Easter Golden Streak`` is here to satisfy it! Unlock the `wGolden Egg Carton`` and you'll be on your way to getting some egg-ceptional rewards! Remember, the more rewards you claim, the better your chances of snagging an eggs-clusive epic prize!|left|
+add_spacer|small|
+add_textbox|Please make sure to read MystikCorpse's Dev Diary to find all the eggs-cellent details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7218832-easter-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Elevate your game with the latest innovation in Growtopian transportation and glide through the skies with ease using the April Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Growtronic Glider``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Growtronic Glider``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Ice Hockey Helmet`` chosen by Jayfeeq!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7218821-april-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the March Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

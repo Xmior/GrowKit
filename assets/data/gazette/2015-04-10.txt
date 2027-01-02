@@ -1,0 +1,12 @@
+set_default_color|`o
+# The screenshot starts below the title, so a banner (if there was one) isn't known
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 10th:`` EASTER WEEK IS OVER! No more egg shells to clean up at least.|left|
+add_spacer|small|
+add_label_with_icon|small|`5BALANCE: Tapjoy`` free gem offers now permanently pay nearly twice as much as before|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a `4drop game`` (or variant like trust test, etc) is illegal and will result in an eventual ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``. They just steal your account or worse!|left|24|
+add_label_with_icon|small|`4WARNING:`` We will `4NEVER`` ask for your...|left|24|
+# The screenshot ends here
+add_quick_exit|

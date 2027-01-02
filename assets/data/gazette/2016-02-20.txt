@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wFeb 20th:`` `5Valentine's Week`` has ended! Not to worry, something new is just around the corner...|left|
+add_spacer|small|
+add_textbox|`5SERVER UPGRADED (2/18):`` We've added 24 more CPU cores to our setup, we should be able to handle anything now!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bot`` (including just `5idling bots``) even with an alt will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_spacer|small|
+# A button follows; only its top edge is in the screenshot
+add_quick_exit|

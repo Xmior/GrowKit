@@ -1,0 +1,46 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "WonderWeek2023Day4.png"
+add_textbox|`wOctober 12th: `5Wonder Week: Heart of Diamond Crown!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Heart of Diamond Crown, Gems, Wonder Provider
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready for a wonderful and exciting week ahead as Wonder Week is back yet again this year from October 9th to 15th!|left|
+add_spacer|small|
+add_textbox|Shine bright like a diamond as it's day 4! Prepare to dazzle and captivate the worlds of Growtopia with the `8Heart of Diamond Crown``! Adorn your set and show off your gem-nius fashion with this sparkling masterpiece, but be careful as everyone will be carat-stalking your every move!|left|
+add_spacer|small|
+add_textbox|Get the `8Wonder Provider`` and discover a plethora of amazing new items for seven days straight, and maybe you might just find your new favorite! Loved something from the previous years but missed out on it? Worry not as the `8Chest of Wonders`` is available to help you with just that!|left|
+add_spacer|small|
+add_textbox|Wondering what else is wonderful? Make sure to read ThePsyborg's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7200315-wonder-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Show that natural glow and bloom from inside and out with these October Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Petals of Purity``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Petals of Purity``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Rebel Shades`` chosen by Demogorgon|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7198790-october-update-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Are you ready to become an Assassin? Walk the path of shadows and serve the light with Ratonhnhaké:ton (Connor), Kassandra, and Basim leaping to our pixel realm for this special Assassin's Creed Weekend! Transform into your favorite Assassin starting from the 28th of September until October 1st!|left|
+add_spacer|small|
+add_textbox|Learn more about the Creed in our announcement below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7198787-assassin-s-creed-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the August Update (Part 1) is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

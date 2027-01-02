@@ -1,0 +1,19 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wFebruary 18th: `5Valentine's Week Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Royal Grow Pass, Gems#Gem_Abundance, Gems#Gem_Bounty
+add_textbox|All good things must come to an end, we hope you all had a lovely time during this year's `2Valentine's Week``! But don't worry, we have some more fun stuff in store for you around the corner, so stay tuned!|left|
+add_spacer|small|
+add_textbox|Glide and smash the glass ceiling with this February's Grow Pass Item of the Season, `2Shattered Wings`` and its royal version, `2Royal Shattered Wings``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Baby Seal Hat``, chosen by MagiMeee!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7114110-february-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update (Part 2) is now open! By completing the survey, you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=RZ1p_vB7Atw&feature=youtu.be
+add_quick_exit|

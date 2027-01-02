@@ -1,0 +1,10 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 3rd: `5Subscriber Item!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Bounty, Road to Glory Pack
+add_textbox|The new Subscriber Item `8Feathered Pauldrons`` chosen by Atatip is out now! Unfortunately, the release of the Item of the Month will be delayed due to an unforeseen issue.|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

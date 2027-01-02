@@ -1,0 +1,31 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_banner2feb2020.png"
+add_textbox|`wJanuary 23rd: `5Lunar New Year Week!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|A fine and friendly February to you all! Awesome things are coming to you this month, like an all-new (and all-subterranean) update, and the ever-romantic Valentine's Day spectacular, but until then, we want to kick things off with a few amazing new additions for your closet:|left|
+add_spacer|small|
+add_label_with_icon|small|February IOTM: `8Medusa's Crown!`` A gift from the great Gorgon herself, this crown not only gives you the power to blast blocks with her serpentine gaze; it also lets you turn your enemies - and hey, maybe even friends - to stone!|left|24|
+add_label_with_icon|small|Subscriber Item: `8Walking Cane!`` Tired of jumping to and fro? Starting to feel like breaking blocks is a young Growtopian's game? Well, if you're going to retire, you should have a sweet cane to help you do it! Grab it and enjoy endless - and super-classy - support in your twilight years!|left|24|
+add_spacer|small|
+add_textbox|New featured `2Content Creators`` are finally here! We've scouted for the best content creators we have out there basing the selection of the new batch on the quality of their contents. So, without further ado, meet this cycle's Featured Content Creators:|left|
+add_spacer|small|
+add_url_button|comment|`wJenulot``|noflags|https://www.twitch.tv/jenulot|Would you like to open this link?|0|0|
+add_spacer|small|
+add_url_button|comment|`wGrowtopiaReal``|noflags|https://www.instagram.com/growtopiareal|Would you like to open this link?|0|0|
+add_spacer|small|
+add_url_button|comment|`wVinOscar``|noflags|https://www.youtube.com/channel/UC0OwFV2jrzzqGDzFjvwUTuw/videos|Would you like to open this link?|0|0|
+add_spacer|small|
+add_url_button|comment|`wVendinq``|noflags|https://www.youtube.com/channel/UCRI3xBgsvaSOoxIU2I8NRlQ|Would you like to open this link?|0|0|
+add_spacer|small|
+add_url_button|comment|`wKreena``|noflags|https://www.youtube.com/channel/UCwMU7iQHGigz3uUS_NC055Q|Would you like to open this link?|0|0|
+add_spacer|small|
+add_url_button|comment|`wEAWizrd``|noflags|https://www.youtube.com/channel/UCmJ5QPisLv4M5XA4yoMFXNw|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|January's IOTM: `8Ancient Shards!``|left|
+add_quick_exit|

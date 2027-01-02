@@ -1,0 +1,27 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "banner_astro_shades.png"
+add_textbox|`wAugust 27th: `5PAW IS OVER!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|Sadly, Player Appreciation Week has come to an end, but there are more cool events to come soon!|left|
+add_spacer|small|
+add_textbox|Enjoy your new items and new features and tell us which of them you liked the most! Share your feedback on the forum and on our official YouTube channel!|left|
+add_spacer|small|
+add_textbox|Also, don't forget to check out the rest of the August updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Astro Shades!`` Look cool at the speed of light!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8The Burnished Sword``, designed by GusBhas!|left|24|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video plus the announcement of our HUUUGE giveaway winners!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|August's IOTM: `8Astro Shades!``|left|
+add_quick_exit|

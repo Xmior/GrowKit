@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMarch 11:`` `5St. Patrick's Day`` Put on something green because for the next week we'll be celebrating with unique events and items.|left|
+add_spacer|small|
+add_textbox|For those looking for a challenge, the `5Blarney Worlds`` (`5BLARNEY1`` to `5BLARNEY8``) have been opened! Kiss the `5Blarney Stone`` for a special prize.|left|
+add_spacer|small|
+add_textbox|`5St. Pat's Gem Bonus:`` Like last year, buying Gems give `525%`` more (and even `5Lucky Clovers``, depending on what you buy) during this holiday week!|left|
+# The screenshot ends here
+add_quick_exit|

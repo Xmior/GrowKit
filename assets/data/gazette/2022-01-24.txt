@@ -1,0 +1,24 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wJanuary 24th: `5UbiWeek 2022 - Far Cry III : Blood Dragon!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Pet Blood Dragon, Blood Dragon Lock, Gems#Gem_Abundance
+add_textbox|Get ready for an exciting week ahead with `2UbiWeek 2022``! Between January 24th and 30th, Growtopia will become the home to some of your favorite Ubisoft characters and elements that are from other universes! So, make sure that you give them a proper welcome!|left|
+add_spacer|small|
+add_textbox|To kick things off, it's none other than the future retro neon world of `2Far Cry III: Blood Dragon``! Experience cyber neon greatness in Growtopia and wreak havoc with the `2Blood Dragon Pet``!|left|
+add_spacer|small|
+add_textbox|Not just that, the `2Blood Dragon Lock`` is also here to radically change the look of your world! Placing this item in your world will fill your background with the iconic landscape from `2Far Cry Ill: Blood Dragon!``|left|
+add_spacer|small|
+add_textbox|Make sure to read our joint announcement and Morse's Dev Diary below for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7111149-ubiweek-2022?p=7111587#post7111587|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Shield yourself with this January's Grow Pass Item of the Season, `2Guardian Armor`` and its royal version, `2Royal Guardian Armor``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Earth Suit``, chosen by Discold!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the December Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=NDAUj1ysik0&feature=youtu.be
+add_quick_exit|

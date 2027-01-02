@@ -1,0 +1,34 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_banner1may2019'.png"
+add_textbox|`wMay 1st: `5May Update!``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|May is here and we have plenty of new stuff for you!|left|
+add_spacer|small|
+add_label_with_icon|small|Something horrible is brewing - the new Gross-Out update and event! It'll be exploding into Growtopia for the weekend starting May 3rd!|left|24|
+add_label_with_icon|small|The new Item of the Month! Discover a whole new you with the Genie's Lamp!|left|24|
+add_label_with_icon|small|Branch 4 of the Spring Clash and the Legendary Branch are now available! Cool new rewards await!|left|24|
+add_label_with_icon|small|New addition to the Monthly Bundle: the Ill Growmoji!|left|24|
+add_label_with_icon|small|Scarfy-scarf is May's Subscriber Item, chosen by TraxyGT!|left|24|
+add_spacer|small|
+add_textbox|All that and more! Check out the full update here:|left|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia Forums``|noflags|https://www.growtopiagame.com/forums/showthread.php?542042-May-Update|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|The Da Vinci Wings has been unlocked too! Please this announcement for more details:|left|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia Forums``|noflags|https://www.growtopiagame.com/forums/showthread.php?537884-Da-Vinci-Thingamabob-Change-and-Auto-Farmer-Suspension-Announcement|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel as we've released a new video, The Great Hunt Episode 2: Hunting Casino Worlds Again:|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RtBOMOy9PVw|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|May's IOTM: `8Genie's Lamp!``|left|
+add_quick_exit|

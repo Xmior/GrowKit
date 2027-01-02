@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wJune 9th: `5Super Pineapple Party``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Pineapple Panic Pack, Pineapple Guzzler Power Pack, Tropical Fruit Crate
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|What we thought was the juiciest event in Growtopia, is now made even juicier! Experience the tropical `2Super Pineapple Party`` and shake it up with your friends! Fuel up on delicious pineapples or feed them to your friends until they bloat!|left|
+add_spacer|small|
+add_textbox|This year, we're adding some new tropical fruits to the mix, which you can get by taking on new quests! So, get ready to go on a fruity adventure to find all the bussin' rewards!|left|
+add_spacer|small|
+add_textbox|Get your fill of the sweetest party news by reading MystikCorpse's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7186599-super-pineapple-party-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The fantastical underworld awaits you with the June Grow Pass Items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Spirit Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Spirit Wings``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Friendly Donkey Block`` chosen by Acne|left|24|
+add_spacer|small|
+add_textbox|We are also happy to announce that we have added the long awaited `2World Cup Winner's Jersey 2022`` to the `2Sportsball Pack``, which is available in the Growtopia Store!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7186803-june-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the May Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://twitch.tv/growtopiagameofficial
+add_quick_exit|

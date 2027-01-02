@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wSeptember 1st: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Ouroboros Charm, Zodiac Wings, Growtoken Store
+add_textbox|The Fall is upon us which could only mean one thing, `2Harvest Festival`` has returned! Get ready to experience a prolific week full of new bountiful items! Also `2Harvest Heroes`` has started! So sharpen your scythes and let's go cropping!|left|
+add_spacer|small|
+add_textbox|Let a thousand flowers bloom wherever you go with the new `8Crystal of Hoa``! Available in the store today until Harvest Fest ends!|left|
+add_spacer|small|
+add_textbox|Make sure to check out Morse's Dev Diary for all the fruitful details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7073469-harvest-fest-2021-update?p=7074030#post7074030|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The new Item of the Month, the `8Ouroboros Charm`` SolaBowe's Subscriber's Item `8Stingray Hat`` are still available now! Go check them out!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

@@ -1,0 +1,30 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+ "title": "April Update!",
+ "year": "From the pictures: the v3.35 client of April 2020 has the same buttons",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/april-update-2020.png",
+   "from": "the screenshot"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "file": "images/backpack-button-2020.png",
+   "from": "the screenshot"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+   "near": "2020-04-24",
+   "from": "the v3.35 client"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+   "near": "2020-04-24",
+   "from": "the v3.35 client"
+  }
+ },
+ "wiki": {
+  "rev": 172233,
+  "by": [
+   "Vijuki"
+  ]
+ }
+}

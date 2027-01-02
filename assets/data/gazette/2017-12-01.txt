@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wDecember 1st: `5Zephyr Helm + Bonus Winterfest Calendar!``|left|
+add_spacer|small|
+add_smalltext|We've captured mystic winds in gleaming gold to deliver the most perfectly lofty Item of the Month yet: The Zephyr Helm!|left|
+add_spacer|small|
+add_smalltext|But that's not all! To celebrate the season, we're also awarding a BONUS Winterfest Calendar with every purchase! This unique gift is jam-packed with great goodies - 25 days of them! Wow - that's like a DOUBLE Item of the Month!|left|
+# The video closes the Gazette here, without scrolling down
+add_quick_exit|

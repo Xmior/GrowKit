@@ -1,0 +1,25 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wJune 17th:`` `2BETA TEST!`` You are currently on the new server using an outdated backup. Nothing you do right now will get saved, this isn't the real game data! Type /beta to go back to the real game.|left|
+add_spacer|small|
+add_textbox|`wNOTE:`` Any nasty broadcasts will cause your accounts on the REAL server to get banned, so watch it!|left|
+add_spacer|small|
+add_label_with_icon|small|`5SPONSOR: TypoPig`` and `5IcyMeltz`` bring you a cool new item!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``. They just steal your account or worse!|left|24|
+add_label_with_icon|small|`4WARNING:`` We will `4NEVER`` ask for your password. Don't get tricked into giving it out!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_spacer|small|
+add_url_button||`wWOTD:`` `1ELEMENTGATES`` `wby`` `#ViP``|NOFLAGS|OPENWORLD|ELEMENTGATES|0|0|
+add_spacer|small|
+# The video's link is from the Growtopia Wiki's list of Videos of the Week (#50); its question is worded like later ones
+add_url_button||`wVOTW: `1Rude``|NOFLAGS|https://www.youtube.com/watch?v=HKEqS_k0vJw|Watch 'Rude' by BuZydh on YouTube?|0|0|
+end_dialog|gazette||OK|

@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJune 10th: `5June Feedback Survey!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Pure Being of Light and Shadow, Store Packs#Gem Bounty, Road to Glory Pack
+add_textbox|Wow-cher days are back! Purchase selected IAPs from the store to earn vouchers and redeem special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the 25th to 27th of June. Enjoy!|left|
+add_spacer|small|
+add_textbox|Find out more details in our announcement below:|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update is now open! By completing the survey you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Claim your reward and complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Pure Being of Light and Shadow`` and albedos' Subscriber Item `8Horn Headband`` are out now! Go check them out!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

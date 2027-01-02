@@ -1,0 +1,31 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wSeptember 10th: `5Harvest Festival!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Mooncake Magnificence, Mystical Lantern, Offering Table
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Look at the sky, the moon signals that `2Harvest Festival`` has returned! Light up your lanterns and join the parade around, offer `2Mooncakes`` for magic to be found! Also, don't forget to equip your scythes because `2Harvest Heroes`` is now live!|left|
+add_spacer|small|
+add_textbox|Make sure to check out the Dev Diary for the bountiful details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7151647-harvestfest-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Wield special runic powers using the might of ancient magic with September's Item of the Season `2Master Magic`` and it's royal version, `2Royal Master Magic``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Dachshund Statue``, chosen by Misthios!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7151446-september-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the August Update (Part 1) is now open! By completing the survey, you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Offering Table, https://discord.gg/growtopia, https://youtu.be/xvjgUBs8EvM
+add_quick_exit|

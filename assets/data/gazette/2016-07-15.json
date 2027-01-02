@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "OH NO! GROWTOPIA IS HAUNTED!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the B.O.O. banner in the v2.35 client (July 2016)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/boo-2016.png",
+   "from": "the v2.35 client"
+  }
+ }
+}

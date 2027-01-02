@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+# The top isn't in the screenshot; only the bottom edge of a button shows, so it's left out
+add_textbox|August 25th: Big balance patch done, see below for the exact changes.|left|
+add_spacer|small|
+add_label_with_icon|small|`2BUFF:`` `5Roshamo Block``, `5E-Z Cook Oven``, `5Tangram Block``, `5Purple Stuff``, `5Orange and Blue Portal``, `5Orange Stuff``, `5High Tech Wall``, `5Table Lamp``, `5Slot Machine``, `5Treasure Chest`` are now `2more farmable``|left|24|
+add_label_with_icon|small|`5BALANCE: Ice``, `5Space Connector``, `5Marble Block``, `5Evil Brick Background``, `5Director's Chair``, `5High Tech Block``, `5Ladder``, `5Copper Plumping`` are now `2more farmable``, but take `4slightly more hits to break``|left|24|
+add_label_with_icon|small|`4NERF:`` `5Chandelier``, `5Pinball Bumper`` and `5Venus GuyTraps`` take `4more hits to break`` as they were way OP|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a `4drop game`` (or variant like trust test, etc) is illegal and will result in an eventual ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``. They just steal your account or worse!|left|24|
+add_label_with_icon|small|`4WARNING:`` We will `4NEVER`` ask for your password. Don't get tricked into giving it out!|left|24|
+add_quick_exit|

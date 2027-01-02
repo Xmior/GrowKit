@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wOctober 7th:`` `5Growassic Park!``|left|
+add_spacer|small|
+add_textbox|Become a paleontologist, or foolishly try to tame mother nature, in our new Paleontology update. More items than we've ever released in one update before: over 100!|left|
+add_spacer|small|
+add_textbox|Keep your eyes peeled for fossils in the rocks in your world, they are tricky to spot!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bot`` (including just `5idling bots``) even with an alt will likely result in losing `5ALL`` your...|left|24|
+# The screenshot ends here
+add_quick_exit|

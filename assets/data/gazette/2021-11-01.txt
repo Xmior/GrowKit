@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wNovember 1st: `5November Update - Grow Pass!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Voucher Dayz/2021, Store_Packs#Gem_Abundance, Store_Packs#Gem_Bounty
+add_textbox|It's Bow-vember! Get with the Glitch! A `2Digital Bow`` for the digital age is available from the 12th to the 14th of November! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items during those days. Enjoy!|left|
+add_spacer|small|
+add_textbox|Prepare your anomalizers and running shoes, because the `2Winter Clash`` has returned. The race to the top begins right NOW!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the October Update (Part 2) is still open! By completing the survey, you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7088892-november-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=EKZKVZiJGMQ
+add_quick_exit|

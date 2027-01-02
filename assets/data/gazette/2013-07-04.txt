@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wJuly 4th:`` Happy 4th of July, Americans!  Today we've added some minor changes noted below.|left|
+add_spacer|small|
+add_textbox|This weekend we'll be introducing a `5brand spanking new`` item pack.  Not telling what the theme is!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `5/trade`` command added, it's another way to initiate a trade with someone|left|24|
+add_label_with_icon|small|`2TWEAK:`` A confirmation dialog now always appears when you drop items, to cut down on accidental drops|left|24|
+add_label_with_icon|small|`2UPGRADE:`` Logging in and changing worlds will be snappier now, thanks to some recent server optimizations|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

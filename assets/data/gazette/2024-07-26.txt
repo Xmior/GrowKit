@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "beach party news banner.png"
+add_textbox|`wJuly 26th: `5Beach Party!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow Pass, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready to soak UP the sun and dive into our summer celebration starting from June till August with Growtopia's exclusive `2Beach Party`` events!|left|
+add_spacer|small|
+add_textbox|Head over to the world `2BEACHPARTYGAME`` and grab yourself a `8Beach Party Ticket`` or a `8Beach Party Training Ticket``, and dive into the fin-tastic sands of Growtopia to harvest those magical pearls! Trade your shiny pearls with the barista in the world for some pearly chests packed with exclusive rewards!|left|
+add_spacer|small|
+add_textbox|Here's the real catch of the day: This weekend's exclusive item is the `pCurse of the Pink Pearl``! So, make sure to get it while you can, and not let this opportunity disappear away from you! Make SUre to check out our announcement below for all the sunny details!|left|
+add_spacer|small|
+add_textbox|Make sure to check out our announcement below for all the sunny details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7230183-beach-party-july-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Unleash your wild side and conquer the Growtopian wilderness with style with the July Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Primal Spirit``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Primal Spirit``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Red Itak`` chosen by texxs!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7227773-july-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Content Creator Program, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

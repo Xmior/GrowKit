@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wDec 6th:`` Today we finally offer a way to change your GrowID!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` Added `5Birth Certificate`` to the store|left|24|
+add_label_with_icon|small|`2RECENT TWEAK:`` Added a sound effect when items are added/removed when using the trade system|left|24|
+add_label_with_icon|small|`2RECENT TWEAK:`` Must now be standing close to someone to add them as a friend|left|24|
+# A red WARNING line follows; only its top edge is in the screenshot
+add_quick_exit|

@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wMarch 25th`` - Want to earn a `#magic wand``?  Check out the contest `#@Meow`` is doing in the forums. She's also been creating full world screenshots by special reqiest...|left|
+add_spacer|small|
+add_label_with_icon|small|`4BUGFIX:`` Fixed issue where the `#Cursed Hat`` could actually make you ultra powerful.  Magic is crazy like that.|left|24|
+add_label_with_icon|small|`2RECENTLY ADDED:`` The `#Fantasy Pack``|left|24|
+add_label_with_icon|small|`2RECENTLY ADDED:`` Type `#/top`` to view honored worlds|left|24|
+add_label_with_icon|small|`2TWEAK:`` Lowered price of `#/broadcast`` to `w50 Gems``|left|24|
+add_spacer|small|
+add_url_button||`wWOTD:`` `1THEVULCANO`` by `wHallgeir80``|NOFLAGS|OPENWORLD|THEVULCANO|0|0|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# Another button follows; only its top edge is in the screenshot
+add_quick_exit|

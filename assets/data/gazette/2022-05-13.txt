@@ -1,0 +1,30 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wMay 13th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz, Royal Grow Pass, Gems#Gem_Abundance
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Scoot over different worlds with the `2Golden Radical Rider``! Equipped with sparkly wheels and a powerful motor! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the 13th to the 15th of May. Enjoy! Make wre to read the announcement below for more details!|left|
+add_spacer|small|
+add_textbox|Make sure to read the announcement below for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7133506-voucher-dayz-%E2%80%93-may-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|This month, your vision will go up to 20/20 with May's Item of the Season, `2Neurovision`` and it's royal version, `2Royal Neurovision``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Koala Ears``, chosen by Noowtie!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7131193-may-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the April Update is still open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=UQxoxF5_lDk&feature=youtu.be
+add_quick_exit|

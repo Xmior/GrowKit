@@ -1,0 +1,9 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+# The chat covers part of these lines; they were read through it
+add_textbox|`wAugust 31st:`` A new themed pack is ready to go but we have to wait until all platforms can update to the V1.40 client.  We'll update you on the ETA as soon as we know!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEWISH:`` Build your own metropolis with the `5City...``|left|24|
+# The screenshot ends here, in the middle of the line
+add_quick_exit|

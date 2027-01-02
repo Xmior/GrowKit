@@ -1,0 +1,13 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wOctober 1st: `5October Update Notice!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Ouroboros Charm, Voucher Dayz, Gems#In-App_Purchases
+add_textbox|Excited for new updates? Are you now wondering whywe don't have the Item of the Month preview posted yet? Well, this October, a brand new system on how you can get a hold of the monthly items will be introduced with many more rewards to look forward to. This means, however, that the October Update, including this new feature, will not be released on October 1st, but in the coming days, so stay tuned!|left|
+add_spacer|small|
+add_textbox|The Growtopia Survey for `2September 2021 Update`` is now open! By completing the survey you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Claim your reward and complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month, the `8Ouroboros Charm`` SolaBowe's Subscriber's Item `8Stingray Hat`` are still available now! Go check them out!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

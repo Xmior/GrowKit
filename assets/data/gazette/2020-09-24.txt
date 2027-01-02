@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wSeptember 24th: `5Harvest Fest!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Mechanical Butler, Mooncake Magnificence, Road to Glory Pack
+add_textbox|Autumn is here which means `2Harvest Festival`` has returned! A bountiful fe(a)st of fantastic items awaits, but only available during this event! Also `2Harvest Heroes`` has started! Sharpen your scythes, let's start cropping!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary``|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6907096-harvest-festival-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|And don't forget the new Item of the Month `2Mechanical Butler`` and the Subscriber Item designed by NVISIBLE are out now!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

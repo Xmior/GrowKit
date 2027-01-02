@@ -1,0 +1,30 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "news_banner102819.png"
+add_textbox|`wOctober 28th: `5Halloween Week + Chat System Update!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|Put on your spookiest costume and go trick or treating as it's time for the scariest week of the year... `2Halloween!`` Instead of creepy sweets, we've got great new items for you to discover.|left|
+add_spacer|small|
+add_textbox|Visit `2GROWGANOTH`` and stay away from the Evil Eye's sight - we need you alive... for now!|left|
+add_spacer|small|
+add_textbox|We're happy to finally release the overhaul of the `2Chat System`` that we teased about a couple of months ago. Among other things, you can now sort your messages with different chat tabs!|left|
+add_spacer|small|
+add_textbox|For more details, please check our update here:|left|
+add_spacer|small|
+add_url_button|comment|`wHalloween Week & Chat System Update!``|noflags|https://www.growtopiagame.com/forums/showthread.php?561358-Initial-Update-New-Chat-System|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Also, don't miss out on the rest of the October updates:|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW Item of the Month:`` Just in time for the spookiest of seasons, the `8Cursed spirit Pendant`` is here to spread shadows and freaky fun! Grab it quick, though - once October ends, so will your chances of EVER getting one from the Store again!|left|24|
+add_label_with_icon|small|`2NEW Subscriber's Item:`` Chosen by FarmWizard, the `8Superfly Hat``, which will be available starting on the 4th, is the slickest headgear for the smoothest Growtopian, and it's YOURS for being a Subscriber in September!|left|24|
+add_label_with_icon|small|`2NEW Featured Content Creators:`` `8OrionKM``, `8WinterMPW``, `8VendProfitsGT``, `8OneJing``, `8Johnxxgt``, `8Jamew7``|left|24|
+add_spacer|small|
+add_textbox|Explore and happy gaming!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|October's IOTM: `8Cursed Spirit Pendant!``|left|
+add_quick_exit|

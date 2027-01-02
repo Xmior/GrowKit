@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wDec 16th:`` Tiny patch added today - the `5/ignore`` option was improved.  All the better to ignore pesky jerks with!|left|
+add_spacer|small|
+# The screenshot ends in the middle of this line; its last words are from the 13 December Gazette, which has the same one
+add_label_with_icon|small|`2NEW:`` `5Prehistoric Pack`` - Going clubbing has a whole new meaning! Includes full Caveman and Cavewoman outfits and items to build your own home sweet cave|left|24|
+add_quick_exit|

@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; only the top part. A duct-tape message covers some of it, so a few punctuation marks there are guesses",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot",
+ "title": "THE MAGIC OF MUSIC!",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/rockin-pack-2014.png",
+   "from": "the v1.64 client"
+  }
+ }
+}

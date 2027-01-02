@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wAugust 1st: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Road to Glory Pack
+add_textbox|The new `8Item of the Month`` and the `8Subscriber Item`` designed by Slenor are also out now! Go check them out!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?585967-Apology-Week!&p=4296820#post4296820|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Also, the `2Growtopia Survey for July`` is still available! Complete the survey on your mobile device to let us know what you think about the update!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

@@ -1,0 +1,37 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 17th: `5Thanksgiving Week!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems, Thanksgiving Starter Pack
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get your appetite for adventure ready, because `2Thanksgiving Week`` is finally here! Gear up for a turkey-tastic showdown, as you face off against the feathery maestro `6Sgt. Stuffins'`` in an epic battle of wits and wingbeats! Deal damage to this gobbling guardian to earn mouth-watering rewards and carve your path to victory! Hone your turkey-taming skills and secure the top spot on the leaderboard to earn the illustrious `9Thanksgiving Title`` to become a certified Growtopia turkey hunter!|left|
+add_spacer|small|
+add_textbox|Celebrate the start of `2Thanksgiving Week`` with the `8Thanksgiving Starter Pack``, only available for the next 24 hours! That's not all, you can get the `8Thanksgiving Event Pack`` from the store throughout the entire duration of the event and enjoy an abundance of goodies that'll make your feathers ruffle with excitement!|left|
+add_spacer|small|
+add_textbox|Feast on all the turkey-ific details by reading ThyPsyborg's Dev Diary!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7203316-thanksgiving-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Dive into the dark side of the moon and unleash your inner creature of the night with the November Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Bloodmoon Wings``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Bloodmoon Wings``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Twisted Horns`` chosen by UnlimitedTigers|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7202278-november-update-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the October Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

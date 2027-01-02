@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMay 30th:`` `5MAGICAL ADVENTURE TIME!``  Who doesn't love a beautiful and gracefull creature of legend?  The rumors are true, Unicorns have come to Growtopia!|left|
+add_spacer|small|
+add_textbox|`5WANT THE LATEST NEWS?`` Follow `5@growtopiagame`` on twitter!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW`` : Prancing spiral horned mythical animals weren't the only thing added today... what else?|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a drop/trust game results in a ban, don't do it!|left|24|
+# The screenshot ends here
+add_quick_exit|

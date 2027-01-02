@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "It's WinterFest in Growtopia!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From Growtopia's Facebook post of 21 December 2013, which has nearly the same text",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/winterfest-2013.png",
+   "from": "the v1.81 client, which has the same banner a year later"
+  }
+ }
+}

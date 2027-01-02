@@ -1,0 +1,17 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wApril 1st: `5April Update - Grow Pass!``|left|
+add_spacer|small|
+# The buttons' links can't be read from a picture
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Shine bright and drown out all the brightest stars with April's Grow Pass Item of the Season, `2Crescent Charm`` and its royal version, `2Royal Crescent Charm``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Yokai Mask``, chosen by SpicyCheetos! Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the March Update is now open! By completing the survey, you will receive `22 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=RZ1p_vB7Atw&feature=youtu.be
+add_quick_exit|

@@ -1,0 +1,14 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wFebruary 24th: `5Premium Subscription Gem Increase!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Store_Packs#Gem_Bounty, Road to Glory Pack
+add_textbox|Great news for `2365-Day and 30-Day premium subscribers!`` Sparkle up your life as we are increasing the `2free daily gems to 4,000!`` Definitely more value for the same price so don't forget to play every day and claim your reward!|left|
+add_spacer|small|
+add_textbox|And the `2Growtopia Survey for the February Updates`` is still open! Complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Perilous Pirate Ship`` and Dispersing's Subscriber Item `8Stylish Draped Trench Coat`` are out now as well!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

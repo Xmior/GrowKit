@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wOctober 13h:`` New mods!  `#@Diichaan``, `#@Morphieus``, `#@ISG``, `#@JesusSheep``, and `#@Zerkon`` (formerly Minecraftis) have joined our moderation team in the fight to keep Growtopia a safer place!  At least one more is coming too...|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW??:`` A new item pack will soon be released...!|left|24|
+add_label_with_icon|small|`2SYSTEM:`` We've been hitting `57,000+`` users on weekends!  Great, but our logon server has been chugging a bit and causing problems, optimizations are on the way.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The link and its question are from the 22 April 2019 Gazette
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_quick_exit|

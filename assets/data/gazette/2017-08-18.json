@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot, and Player Appreciation Week 2017",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/player-appreciation-week-2017-day-2.png",
+   "from": "the screenshot"
+  }
+ }
+}

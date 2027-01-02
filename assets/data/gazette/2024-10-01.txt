@@ -1,0 +1,44 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wOctober 1st: `5October Update - Grow Pass & Growtopian Dungeons!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow Pass, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready to flex your firepower and pump up your adventures to the max with the October Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Muscle Minigun``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Muscle Minigun``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Porky Slippers`` chosen by wPalm!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7237070-october-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The cave walls have cracked open, and we are beyond excited to announce the release of `2Growtopia Dungeons``!|left|
+add_spacer|small|
+add_textbox|In this beta testing phase, you are to explore the shadowy depths of this new feature together with your fellow Growtopians! We want your feed back, your suggestions, tips, victory stories, and yes - even your epic fails! With your help, we'll make `2Dungeons`` the most challenging and fun-filled adventure ever to hit Growtopia!|left|
+add_spacer|small|
+add_textbox|So, what are you waiting for? Then dungeon doors are open, the challenges await, and the adventure is calling. See you in game!|left|
+add_spacer|small|
+add_textbox|Fight your way through hordes of enemies of all shapes and sizes to claim your spot at the top! The Dungeons' Beta access is now available for our dedicated users. Make your way over and start your adventure today! Beware all, Thy shall be tested!|left|
+add_spacer|small|
+add_textbox|Please make sure to read ThePsyborg's Dev Diary along with our joint announcement to find more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7234092-dungeon-action-beta-test|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The time has come to official close the `2Guardian Applications``! We want to extend a massive thank you to everyone who applied. Your passion for keeping Growtopia safe and fun is truly inspiring!|left|
+add_spacer|small|
+add_textbox|Our team will now begin the selection process and carefully review each application. If you've applied, please be patient, as this can take some time. We'll reach out to the selected applicated as soon as the process is complete.|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the September Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Content Creator Program, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

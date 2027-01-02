@@ -1,0 +1,25 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "1aug19newsbanner.png"
+add_textbox|`wAugust 1st: `5Item of the Month and Subscriber Item!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|It's August, everybody! This month's packed with content and we're hitting off with:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Astro Shades!`` Look cool at the speed of light!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8The Burnished Sword``, designed by GusBhas!|left|24|
+add_spacer|small|
+add_textbox|Hungry for more? Stay tuned, because we have all kinds of fun to come, including the glory of the always-popular Player Appreciation Week! Oh, and don't miss the rest of July's Updates:|left|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video plus the announcement of our HUUUGE giveaway winners!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|August's IOTM: `8Astro Shades!``|left|
+add_quick_exit|

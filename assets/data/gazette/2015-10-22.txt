@@ -1,0 +1,17 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wOct 22nd:`` `5The rumblings of an ancient evil...`` Some strange cultists have been sighted in various worlds. Are their ravings that of madmen or is the doom they warn of more than just a legend?|left|
+add_spacer|small|
+add_textbox|`4NOTE``: We've had some server performance issues and had to limit our concurrent users to 45k for now - we've ordered new hardware that should be installed by the end of the month so hang in there!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client`` or `5bot`` even with an alt will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` Ignore broadcasts that mention `5drop games``, `5quitting``, `5giveaways``, `5free stuff`` and `5"casino"``. Nearly all are just scams.  Don't get scammed!|left|24|
+add_spacer|small|
+# The button's link and question can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+# A second button follows; only its top edge is in the screenshot
+add_quick_exit|

@@ -1,0 +1,14 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wNovember 18th: `5Thanksgiving Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Turkey Hunting Pack, Alien Scanner, Store_Packs#Gem_Abundance
+add_textbox|Ring! Ring! It's time to huddle around and give thanks together because `2Thanksgiving Week`` is back! Get ready to catch, cook, and consume turkeys for amazing surprises! It's so good that you might feel like flying, and who knows, your aura might change as well. Also, make sure to be on the lookout for these flying feathers, you never know what they can be used for!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7092035-aliens-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=EKZKVZiJGMQ
+add_quick_exit|

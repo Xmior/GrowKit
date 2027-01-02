@@ -1,0 +1,17 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 10th`` - `2Hey, Growtopians!`` Congrats to the winners of `wMeow's World Making Contest!``  The winners are: `#LUDO``, `#PIRATEHUNTER``, `#TEHEPIC``, and `#PAWS``.|left|
+add_spacer|small|
+add_textbox|Latest changes:|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEWISH:`` Five new splicable items added including a functional `#Mailbox``.|left|24|
+add_label_with_icon|small|`2NEWISH:`` `#Tiny Horsie`` added to the store, for those that wish to travel in true style.. of a sort.|left|24|
+add_label_with_icon|small|`5BALANCE:`` `#/broadcast`` cost set to `$100 Gems`` for now. Should we cheapen it again now that the weekend is over?|left|24|
+add_label_with_icon|small|`5BALANCE:`` 'Drop games' (a scammer trick) are not allowed!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The link and its question are from the 22 April 2019 Gazette
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_quick_exit|

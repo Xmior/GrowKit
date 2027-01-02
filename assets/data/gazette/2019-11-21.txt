@@ -1,0 +1,24 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "news_banner_20191121.png"
+add_textbox|`wNovember 21st: `5Thanksgiving Week!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|`2Thanksgiving`` is upon us and what better way to celebrate a season of thanks than with a gorgeous roast turkey? Smells divine, tastes even finer!|left|
+add_spacer|small|
+add_textbox|Of course, you'll need to catch one, first - so get ready to hunt them across your worlds! Once your captured turkey has gobbled its last, it'll serve a new purpose: Gracing your dinner table! Prep the oven, because it's TURKEY TIME!|left|
+add_spacer|small|
+add_textbox|Oh and don't forget to check the rest of November's update here:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Laser Scimitar``|left|24|
+add_label_with_icon|small|October Subscriber's Item: `8Wolfy Tank Top``|left|24|
+add_label_with_icon|small|New Chat System Update|left|24|
+add_spacer|small|
+add_textbox|Super-special thanks to you, and happy gaming!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|October's IOTM: `8Cursed Spirit Pendant!``|left|
+add_quick_exit|

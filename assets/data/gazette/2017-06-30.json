@@ -1,0 +1,14 @@
+{
+ "ocr": true,
+ "title": "SummerFest",
+ "source": "Typed from a screenshot of the game; anything below the Item of the Month button isn't in it",
+ "short": "nearly complete",
+ "year": "From the person who shared the screenshot, and the v2.56 client's banner",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/summerfest-2017.png",
+   "from": "the v2.56 client"
+  }
+ },
+ "credit": "Tlaloc1"
+}

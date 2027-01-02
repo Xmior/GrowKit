@@ -1,0 +1,19 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wDecember 15th: `5Apology Day Is Over``|left|
+add_spacer|small|
+add_smalltext|Dear Growtopians,|left|
+add_spacer|small|
+add_smalltext|Thanks for bearing with us through the rollback process. If you have any questions please see the link below.|left|
+add_spacer|small|
+add_smalltext|Winterfest is just around the corner, so get ready for a great festive season!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team``|left|
+add_spacer|small|
+# The links behind these buttons aren't known. The second one runs off the window in the game too
+add_url_button|comment|`wRollback Q&A``|noflags|||0|0|
+add_spacer|small|
+add_url_button|comment|`wDecember's Item of the Month: `9Zephyr Helm + Bonus Winterfes...``|noflags|||0|0|
+# The screenshot ends here
+add_quick_exit|

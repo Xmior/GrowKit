@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wAugust 1st: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Crystal Crown, Store Packs#Gem Bounty, Road to Glory Pack
+add_textbox|Shine bright this August and let the power flow with the newest Item of the Month, `8Crystal Crown``. Aside from that, bring on the bling with the `8Gem Mask``, July's `2Subscriber Item`` by koreaTOFU out now! Find more details in our announcement here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7056288-august-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update (Part 2) is now open! By completing the survey, you will receive 1 Growtoken if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think! And remember, the new Item of the Month Soul Scythe is still available! Don't miss out!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

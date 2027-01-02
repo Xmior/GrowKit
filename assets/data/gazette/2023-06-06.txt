@@ -1,0 +1,17 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/gui_shop_grow_pass.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJune 6th: `5Green Game Jam Player's Choice Award!``|left|
+add_spacer|small|
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Growtopians, you are an amazing community for making a real impact in preserving and protecting the environment! We thank you for participating in the `2Wildlife Weekend`` event last March. The world is greener and the air cleaner, as you have planted `815,824 trees in Irregele Milato, Mozambique``, through `2Ecologi`` and `2Eden Reforestation Projects``.|left|
+add_spacer|small|
+add_textbox|As you already know, the `2Wildlife Weekend`` update was released in cooperation with `2Green Game Jam 2023``, so we can learn, share, and act while `2#Playing4thePlanet``. And this year, from June 5th to 11th, we encourage you to vote for Growtopia to win the Player's Choice Award! What are you waiting for? Jump into the `2#GreenGameJam`` and vote now!|left|
+add_spacer|small|
+add_url_button|comment|`wVote for Growtopia!``|noflags|https://greengamejam.playing4theplanet.org/participants/growtopia|Would you like to vote for Growtopia?|0|0|
+add_quick_exit|

@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wOctober 12th: `5Wonder Week: Sakura's Revenge!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Sakura's Revenge, Royal Grow Pass, Gems#In-App_Purchases
+add_textbox|Get ready for a wonderful and exciting week ahead with `2Wonder Week``! Between October 11th and 17th, we will release a brand new cosmetic item in the game, which can be bought in the store and will also be available by participating in different game activities!|left|
+add_spacer|small|
+add_textbox|It's day 2, so, without further ado, it's time to fulfill all your secret ninja dreams with these most deadly, and elegant, of hand fans: `2Sakura's Revenge``! These razor-sharp blades are perfect for hiding your devious smile behind before you cut through your foes in style!|left|
+add_spacer|small|
+add_textbox|Please make sure to read Morse's Dev Diary to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7077985-october-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The `2Royal Grow Pass`` is still available! Purchase it from the store to claim the new Item of the Season `2Clam Cruiser``, and it's royal version, `2Royal Clam Cruiser`` along with xArskax's Subscriber Item, the `2Purple Scarf``.|left|
+add_spacer|small|
+add_textbox|The Growtopia Survey for `2September 2021 Update`` is still open! By completing the survey you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

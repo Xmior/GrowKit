@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wFebruary 7th: `5Duplicated Items Release (Part 1)``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians!|left|
+add_spacer|small|
+add_textbox|We have unlocked most of the items that were made unusable due to the duplication issue. YOU can view the full details here:|left|
+add_spacer|small|
+add_url_button|comment|`wForum Post``|noflags|https://www.growtopiagame.com/forums/showthread.php?529055-Item-Duplication-Glitch-(01-19)|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_quick_exit|

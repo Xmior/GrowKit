@@ -1,0 +1,33 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "paw_6_2019.png"
+add_textbox|`wAugust 24th: `5Player Appreciation Week Day 6 - Hairy Pets!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|It's Player Appreciation Week 2019, Day 6!|left|
+add_spacer|small|
+add_textbox|Today, we're setting new hair trends! Rock a "woke up like this" ruffle with the `8Bed Head`` or try for a simple-yet-cute style with messy buns and braids!|left|
+add_spacer|small|
+add_textbox|Are you an animal lover? You'll surely love the new `8Raccoon and Panda Leashes!`` Aahh! They're so cute!|left|
+add_spacer|small|
+add_textbox|Also, the `2Chemsynth`` now gives experience! How nice is that?!|left|
+add_spacer|small|
+add_textbox|As always, there are a few more wonderful things for you to discover, so go find them all!|left|
+add_spacer|small|
+add_textbox|Oh, and don't forget to check out the rest of the August updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Astro Shades!`` Look cool at the speed of light!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8The Burnished Sword``, designed by GusBhas!|left|24|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video plus the announcement of our HUUUGE giveaway winners!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|August's IOTM: `8Astro Shades!``|left|
+add_quick_exit|

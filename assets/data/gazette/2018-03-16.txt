@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wMarch 16th: `5St. Patrick's Day!``|left|
+add_spacer|small|
+add_textbox|Growtopians dear,|left|
+add_textbox|Cheer up and assemble!|left|
+add_textbox|A new festival nears,|left|
+add_quick_exit|

@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 18th: `5International House of Fashion!``|left|
+add_spacer|small|
+add_smalltext|It's Player Appreciation Week, Day 2!|left|
+add_smalltext|Today, we're adding a new command for players, /foldarms, as an extra way to express yourself!|left|
+add_smalltext|That's not all - it comes along with an assortment of international fashions to change your look!|left|
+add_smalltext|Go find them all!|left|
+add_quick_exit|

@@ -1,5 +1,13 @@
 [
 {
+"date": "2027-01-02",
+"file": "2027-01-02.txt",
+"title": "January 2nd: January Update - Grow Pass",
+"source": "Captured from the game at login",
+"cache": "020120275",
+"captured": "2027-01-02"
+},
+{
 "date": "2026-12-26",
 "file": "2026-12-26.txt",
 "title": "December 26th: WinterFest!",
@@ -17,11 +25,6137 @@
 "short": "captured at login"
 },
 {
+"date": "2024-12-09",
+"file": "2024-12-09.txt",
+"title": "Dungeons!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 247761,
+"by": [
+"Atheroma",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 December 2024"
+},
+{
+"date": "2024-11-01",
+"file": "2024-11-01.txt",
+"title": "November Update - Growpass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 246745,
+"by": [
+"Atheroma"
+]
+},
+"year": "From the day it was added to the wiki, 5 November 2024"
+},
+{
+"date": "2024-10-24",
+"file": "2024-10-24.txt",
+"title": "Halloween!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 246487,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 24 October 2024",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "02410202407",
+"from": "cache 02410202407 (same day)"
+}
+}
+},
+{
+"date": "2024-10-01",
+"file": "2024-10-01.txt",
+"title": "October Update - Grow Pass & Growtopian Dungeons!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 246179,
+"by": [
+"Nesqwik",
+"Atheroma"
+]
+},
+"year": "From the day it was added to the wiki, 2 October 2024"
+},
+{
+"date": "2024-09-13",
+"file": "2024-09-13.txt",
+"title": "Harvest Festival!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 245514,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 15 September 2024",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0120924007",
+"from": "cache 0120924007 (1 day earlier)"
+}
+}
+},
+{
+"date": "2024-08-27",
+"file": "2024-08-27.txt",
+"title": "PAW Day 2 - TradeScan!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 245045,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 27 August 2024"
+},
+{
+"date": "2024-08-08",
+"file": "2024-08-08.txt",
+"title": "Garuda's Glory!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 244491,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 8 August 2024"
+},
+{
+"date": "2024-07-26",
+"file": "2024-07-26.txt",
+"title": "Beach Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243837,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 July 2024"
+},
+{
+"date": "2024-07-11",
+"file": "2024-07-11.txt",
+"title": "SummerFest",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243811,
+"by": [
+"Nesqwik",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 11 July 2024"
+},
+{
+"date": "2024-07-08",
+"file": "2024-07-08.txt",
+"title": "New Login System!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243560,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 9 July 2024",
+"images": {
+"interface/large/gui_shop_grow_pass.rttex": {
+"cache": "782024nn",
+"from": "cache 782024nn (same day)"
+}
+}
+},
+{
+"date": "2024-07-01",
+"file": "2024-07-01.txt",
+"title": "July Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243544,
+"by": [
+"Nesqwik",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 3 July 2024",
+"images": {
+"interface/large/gui_shop_grow_pass.rttex": {
+"cache": "60159999",
+"from": "cache 60159999 (same day)"
+}
+}
+},
+{
+"date": "2024-06-27",
+"file": "2024-06-27.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243516,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 27 June 2024"
+},
+{
+"date": "2024-06-13",
+"file": "2024-06-13.txt",
+"title": "Super Pineapple Party",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243381,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 13 June 2024",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "2521452",
+"from": "cache 2521452 (same day)"
+}
+}
+},
+{
+"date": "2024-06-01",
+"file": "2024-06-01.txt",
+"title": "June Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243233,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 2 June 2024"
+},
+{
+"date": "2024-05-26",
+"file": "2024-05-26.txt",
+"title": "April Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 243163,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 May 2024",
+"day": "The wiki still had the date of the Gazette before it, April 26th; this is the day it was added there"
+},
+{
+"date": "2024-04-26",
+"file": "2024-04-26.txt",
+"title": "Grow4Good Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 242021,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 27 April 2024",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "2604202400",
+"from": "cache 2604202400 (same day)"
+}
+}
+},
+{
+"date": "2024-04-15",
+"file": "2024-04-15.txt",
+"title": "April Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241976,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 April 2024"
+},
+{
+"date": "2024-04-07",
+"file": "2024-04-07.txt",
+"title": "Easter Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241797,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 10 April 2024",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0704202400",
+"from": "cache 0704202400 (same day)"
+}
+}
+},
+{
+"date": "2024-04-01",
+"file": "2024-04-01.txt",
+"title": "April Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241796,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 April 2024"
+},
+{
+"date": "2024-03-28",
+"file": "2024-03-28.txt",
+"title": "UbiWeek 2024 - Day 1",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241573,
+"by": [
+"Nesqwik",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 March 2024"
+},
+{
+"date": "2024-03-14",
+"file": "2024-03-14.txt",
+"title": "St. Patrick's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241306,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 14 March 2024"
+},
+{
+"date": "2024-03-06",
+"file": "2024-03-06.txt",
+"title": "March Update - Grow Pass Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241215,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 8 March 2024"
+},
+{
+"date": "2024-02-27",
+"file": "2024-02-27.txt",
+"title": "February Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241075,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 27 February 2024"
+},
+{
+"date": "2024-02-22",
+"file": "2024-02-22.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 241025,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 24 February 2024"
+},
+{
+"date": "2024-02-14",
+"file": "2024-02-14.txt",
+"title": "Valentine's Week",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240938,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 14 February 2024"
+},
+{
+"date": "2024-02-02",
+"file": "2024-02-02.txt",
+"title": "New Joystick Controls!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240888,
+"by": [
+"Nesqwik"
+]
+},
+"year": "From the day it was added to the wiki, 8 February 2024"
+},
+{
+"date": "2024-01-27",
+"file": "2024-01-27.txt",
+"title": "Anniversary Week Celebration!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240643,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 28 January 2024"
+},
+{
+"date": "2024-01-02",
+"file": "2024-01-02.txt",
+"title": "January Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240404,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 2 January 2024"
+},
+{
+"date": "2023-12-15",
+"file": "2023-12-15.txt",
+"title": "Winterfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240403,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 December 2023"
+},
+{
+"date": "2023-12-07",
+"file": "2023-12-07.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240065,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 7 December 2023"
+},
+{
+"date": "2023-12-01",
+"file": "2023-12-01.txt",
+"title": "December Update - Grow Pass & Winterfest Calendar!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 240016,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 December 2023"
+},
+{
+"date": "2023-11-30",
+"file": "2023-11-30.txt",
+"title": "Welcome Packs!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239960,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 30 November 2023"
+},
+{
+"date": "2023-11-17",
+"file": "2023-11-17.txt",
+"title": "Thanksgiving Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239800,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 November 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "450741322",
+"from": "cache 450741322 (same day)"
+}
+}
+},
+{
+"date": "2023-11-09",
+"file": "2023-11-09.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239704,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 November 2023"
+},
+{
+"date": "2023-11-01",
+"file": "2023-11-01.txt",
+"title": "November Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239648,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 2 November 2023"
+},
+{
+"date": "2023-10-19",
+"file": "2023-10-19.txt",
+"title": "Halloween!",
+"ocr": true,
+"source": "Typed from the cover of the video \"Growtopia Halloween Profit 2023\" on YouTube (youtube.com/watch?v=nDH_a1H3JIU); the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"year": "From the day the video was uploaded, 19 October 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"near": "2023-10-27",
+"from": "the CDN cache of 31 October 2023"
+},
+"interface/large/gazette/gazette_3columns_btn03.rttex": {
+"near": "2023-10-27",
+"from": "the CDN cache of 31 October 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+"near": "2023-10-27",
+"from": "the CDN cache of 31 October 2023"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"near": "2023-10-27",
+"from": "the CDN cache of 31 October 2023"
+}
+},
+"wiki": {
+"rev": 239568,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2023-10-15",
+"file": "2023-10-15.txt",
+"title": "Wonder Week: Crack-a-lackin Kraken!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239436,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 October 2023"
+},
+{
+"date": "2023-10-14",
+"file": "2023-10-14.txt",
+"title": "Wonder Week: Soaring Beast!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239277,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 14 October 2023"
+},
+{
+"date": "2023-10-13",
+"file": "2023-10-13.txt",
+"title": "Wonder Week: Soulforge Wings!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239241,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 October 2023"
+},
+{
+"date": "2023-10-12",
+"file": "2023-10-12.txt",
+"title": "Wonder Week: Heart of Diamond Crown!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239225,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 12 October 2023"
+},
+{
+"date": "2023-10-11",
+"file": "2023-10-11.txt",
+"title": "Wonder Week: Tornado Aura!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239207,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 11 October 2023"
+},
+{
+"date": "2023-10-10",
+"file": "2023-10-10.txt",
+"title": "Wonder Week: Synthwave Shoes!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239183,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 10 October 2023"
+},
+{
+"date": "2023-10-09",
+"file": "2023-10-09.txt",
+"title": "Wonder Week: Cosmic Force!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239147,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 October 2023"
+},
+{
+"date": "2023-10-01",
+"file": "2023-10-01.txt",
+"title": "October Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239060,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 2 October 2023"
+},
+{
+"date": "2023-09-28",
+"file": "2023-09-28.txt",
+"title": "Assassin's Creed Weekend!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 239006,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 September 2023",
+"images": {
+"interface/large/gui_voucher_dayz_banner2.rttex": {
+"cache": "57764518",
+"from": "cache 57764518 (3 days later)"
+}
+}
+},
+{
+"date": "2023-09-21",
+"file": "2023-09-21.txt",
+"title": "Harvest Festival!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 238887,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 21 September 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "01162879",
+"from": "cache 01162879 (same day)"
+}
+}
+},
+{
+"date": "2023-09-14",
+"file": "2023-09-14.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 238623,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 14 September 2023"
+},
+{
+"date": "2023-09-06",
+"file": "2023-09-06.txt",
+"title": "Rawrr!! Rawrr! Ride a neon-powered Dinosaur and slip into something cute and comfy with these September Grow Pass items!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 238522,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 September 2023",
+"day": "The wiki still had the date of the Gazette before it, September 4th; this is the day it was added there"
+},
+{
+"date": "2023-09-06",
+"id": "2023-09-06-2",
+"file": "2023-09-06-2.txt",
+"title": "September Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 238523,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 September 2023"
+},
+{
+"date": "2023-09-04",
+"file": "2023-09-04.txt",
+"title": "Player Appreciation Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 238520,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 4 September 2023"
+},
+{
+"date": "2023-09-02",
+"file": "2023-09-02.txt",
+"title": "Player Appreciation Week Day 6 - A Noteworthy Day!!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 238490,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 2 September 2023"
+},
+{
+"date": "2023-08-30",
+"file": "2023-08-30.txt",
+"title": "Player Appreciation Week Day 3 - Trade Scam? More Like Trade-Scan!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237937,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 30 August 2023",
+"day": "The wiki still had the date of the Gazette before it, August 29th; this is the day it was added there",
+"images": {
+"interface/large/wtr_lvl3_ncuewb.rttex": {
+"cache": "80930685",
+"from": "cache 80930685 (5 days earlier)"
+}
+}
+},
+{
+"date": "2023-08-29",
+"file": "2023-08-29.txt",
+"title": "Player Appreciation Week Day 2 - Pounce on over to our new Wolf Worlds!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237823,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 30 August 2023"
+},
+{
+"date": "2023-08-28",
+"file": "2023-08-28.txt",
+"title": "Player Appreciation Week Day 1 - Time to Organize the Chaos!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237737,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 August 2023",
+"images": {
+"interface/large/wtr_lvl1_salkjd.rttex": {
+"cache": "80930685",
+"from": "cache 80930685 (3 days earlier)"
+}
+}
+},
+{
+"date": "2023-08-21",
+"file": "2023-08-21.txt",
+"title": "August Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237726,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 August 2023",
+"images": {
+"interface/large/wtr_lvl1_salkjd.rttex": {
+"cache": "681509219",
+"from": "cache 681509219 (4 days earlier)"
+}
+}
+},
+{
+"date": "2023-08-17",
+"file": "2023-08-17.txt",
+"title": "Garuda's Glory",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237627,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 August 2023"
+},
+{
+"date": "2023-08-01",
+"file": "2023-08-01.txt",
+"title": "August Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237287,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 August 2023"
+},
+{
+"date": "2023-07-27",
+"file": "2023-07-27.txt",
+"title": "Soulbinder",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237250,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 July 2023"
+},
+{
+"date": "2023-07-24",
+"file": "2023-07-24.txt",
+"title": "July Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237198,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 July 2023"
+},
+{
+"date": "2023-07-13",
+"file": "2023-07-13.txt",
+"title": "Summerfest",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 237062,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 July 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "200716052",
+"from": "cache 200716052 (same day)"
+}
+}
+},
+{
+"date": "2023-07-08",
+"file": "2023-07-08.txt",
+"title": "Beach Party",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236990,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 July 2023"
+},
+{
+"date": "2023-07-07",
+"file": "2023-07-07.txt",
+"title": "Beach Party",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236988,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 July 2023",
+"day": "The wiki still had the date of the Gazette before it, June 16th; this is the day it was added there"
+},
+{
+"date": "2023-06-26",
+"file": "2023-06-26.txt",
+"title": "June Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236926,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 27 June 2023"
+},
+{
+"date": "2023-06-22",
+"file": "2023-06-22.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236913,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 22 June 2023"
+},
+{
+"date": "2023-06-16",
+"file": "2023-06-16.txt",
+"title": "Beach Party",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236861,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 16 June 2023"
+},
+{
+"date": "2023-06-09",
+"file": "2023-06-09.txt",
+"title": "Super Pineapple Party",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236720,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 9 June 2023"
+},
+{
+"date": "2023-06-06",
+"file": "2023-06-06.txt",
+"title": "June 6th: Green Game Jam Player's Choice Award!",
+"source": "Typed from two screenshots of the game; only the top part, the rest isn't in them",
+"short": "top part only",
+"cache": "5610648",
+"ocr": true,
+"year": "From Green Game Jam 2023 in the text"
+},
+{
+"date": "2023-06-02",
+"file": "2023-06-02.txt",
+"title": "June Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236564,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 2 June 2023"
+},
+{
+"date": "2023-05-16",
+"file": "2023-05-16.txt",
+"title": "May Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236520,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 21 May 2023"
+},
+{
+"date": "2023-05-05",
+"file": "2023-05-05.txt",
+"title": "Cinco De Mayo Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236384,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 5 May 2023"
+},
+{
+"date": "2023-05-01",
+"file": "2023-05-01.txt",
+"title": "May Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236301,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 May 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "0214956",
+"from": "cache 0214956 (same day)"
+}
+}
+},
+{
+"date": "2023-04-28",
+"file": "2023-04-28.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236269,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 28 April 2023"
+},
+{
+"date": "2023-04-20",
+"file": "2023-04-20.txt",
+"title": "Grow4Good Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236263,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 20 April 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "624624",
+"from": "cache 624624 (1 day earlier)"
+}
+}
+},
+{
+"date": "2023-04-14",
+"file": "2023-04-14.txt",
+"title": "April Update: Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 236102,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 16 April 2023"
+},
+{
+"date": "2023-04-07",
+"file": "2023-04-07.txt",
+"title": "Easter Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235995,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 7 April 2023"
+},
+{
+"date": "2023-04-01",
+"file": "2023-04-01.txt",
+"title": "April Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235899,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 April 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "5400164",
+"from": "cache 5400164 (same day)"
+}
+}
+},
+{
+"date": "2023-03-24",
+"file": "2023-03-24.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235840,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 25 March 2023"
+},
+{
+"date": "2023-03-17",
+"file": "2023-03-17.txt",
+"title": "St. Patrick's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235681,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 17 March 2023"
+},
+{
+"date": "2023-03-13",
+"file": "2023-03-13.txt",
+"title": "March Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235568,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 16 March 2023"
+},
+{
+"date": "2023-03-10",
+"file": "2023-03-10.txt",
+"title": "Wildlife Weekend",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235224,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 10 March 2023"
+},
+{
+"date": "2023-03-03",
+"file": "2023-03-03.txt",
+"title": "Spring Clash & Sponsorship Item",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235057,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 3 March 2023"
+},
+{
+"date": "2023-03-02",
+"file": "2023-03-02.txt",
+"title": "March Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 235022,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 2 March 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "516691",
+"from": "cache 516691 (same day)"
+}
+}
+},
+{
+"date": "2023-03-01",
+"file": "2023-03-01.txt",
+"title": "UbiWeek 2023 - Day 7",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234993,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 March 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "524141",
+"from": "cache 524141 (same day)"
+}
+}
+},
+{
+"date": "2023-02-28",
+"file": "2023-02-28.txt",
+"title": "UbiWeek 2023 - Day 6",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234972,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 28 February 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "524141",
+"from": "cache 524141 (1 day later)"
+}
+}
+},
+{
+"date": "2023-02-27",
+"file": "2023-02-27.txt",
+"title": "UbiWeek 2023 - Day 5",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234936,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 27 February 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "524141",
+"from": "cache 524141 (2 days later)"
+}
+}
+},
+{
+"date": "2023-02-26",
+"file": "2023-02-26.txt",
+"title": "UbiWeek 2023 - Day 3",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234872,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 26 February 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "524141",
+"from": "cache 524141 (3 days later)"
+}
+}
+},
+{
+"date": "2023-02-26",
+"id": "2023-02-26-2",
+"file": "2023-02-26-2.txt",
+"title": "UbiWeek 2023 - Day 4",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234913,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 26 February 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "524141",
+"from": "cache 524141 (3 days later)"
+}
+}
+},
+{
+"date": "2023-02-25",
+"file": "2023-02-25.txt",
+"title": "UbiWeek 2023 - Day 2",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234843,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 25 February 2023"
+},
+{
+"date": "2023-02-24",
+"file": "2023-02-24.txt",
+"title": "UbiWeek 2023 - Day 1",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234600,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 February 2023"
+},
+{
+"date": "2023-02-17",
+"file": "2023-02-17.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234503,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 17 February 2023"
+},
+{
+"date": "2023-02-10",
+"file": "2023-02-10.txt",
+"title": "Valentine's Week",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234352,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 10 February 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "85214",
+"from": "cache 85214 (3 days later)"
+}
+}
+},
+{
+"date": "2023-02-02",
+"file": "2023-02-02.txt",
+"title": "February Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234197,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 3 February 2023"
+},
+{
+"date": "2023-02-01",
+"file": "2023-02-01.txt",
+"title": "February Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234189,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 February 2023"
+},
+{
+"date": "2023-01-27",
+"file": "2023-01-27.txt",
+"title": "The Aliens are Back & Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 234009,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 27 January 2023"
+},
+{
+"date": "2023-01-21",
+"file": "2023-01-21.txt",
+"title": "Lunar New Year Week",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233931,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 21 January 2023"
+},
+{
+"date": "2023-01-13",
+"file": "2023-01-13.txt",
+"title": "Anniversary Week Celebration",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233540,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 January 2023",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "22257",
+"from": "cache 22257 (same day)"
+}
+}
+},
+{
+"date": "2023-01-06",
+"file": "2023-01-06.txt",
+"title": "January Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233355,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 January 2023"
+},
+{
+"date": "2023-01-02",
+"file": "2023-01-02.txt",
+"title": "January Update Notice",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233340,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 3 January 2023"
+},
+{
+"date": "2022-12-31",
+"file": "2022-12-31.txt",
+"title": "New Year's Eve Voucher Dayz Special & Diamond Builders Bonanza!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233264,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 31 December 2022"
+},
+{
+"date": "2022-12-28",
+"file": "2022-12-28.txt",
+"title": "Icicle Lance!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233117,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 December 2022"
+},
+{
+"date": "2022-12-23",
+"file": "2022-12-23.txt",
+"title": "Snow Monarch's Mantle & 5x Payouts from Tapjoy Offers!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233043,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 23 December 2022"
+},
+{
+"date": "2022-12-21",
+"file": "2022-12-21.txt",
+"title": "December Update - Special Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 233001,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 21 December 2022"
+},
+{
+"date": "2022-12-19",
+"file": "2022-12-19.txt",
+"title": "Merry Monday!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232962,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 19 December 2022"
+},
+{
+"date": "2022-12-15",
+"file": "2022-12-15.txt",
+"title": "December Update - Winterfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232874,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 15 December 2022"
+},
+{
+"date": "2022-12-10",
+"file": "2022-12-10.txt",
+"title": "Infinity Crown & Diamond Builders Bonanza!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232755,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 10 December 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "548734",
+"from": "cache 548734"
+}
+}
+},
+{
+"date": "2022-12-05",
+"file": "2022-12-05.txt",
+"title": "December Update - Grow Pass & Winterfest Calendar!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232713,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 5 December 2022"
+},
+{
+"date": "2022-12-03",
+"file": "2022-12-03.txt",
+"title": "Diamond Builders Bonanza Return & Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232691,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 3 December 2022"
+},
+{
+"date": "2022-12-02",
+"file": "2022-12-02.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232656,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 2 December 2022"
+},
+{
+"date": "2022-12-01",
+"file": "2022-12-01.txt",
+"title": "December Update - Grow Pass & Winterfest Calendar",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232610,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 December 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "35343",
+"from": "cache 35343 (same day)"
+}
+}
+},
+{
+"date": "2022-11-28",
+"file": "2022-11-28.txt",
+"title": "Cyber Monday!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232466,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 28 November 2022"
+},
+{
+"date": "2022-11-25",
+"file": "2022-11-25.txt",
+"title": "Black Friday!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232412,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 25 November 2022"
+},
+{
+"date": "2022-11-19",
+"file": "2022-11-19.txt",
+"title": "Thanksgiving Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 232193,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 19 November 2022"
+},
+{
+"date": "2022-11-11",
+"file": "2022-11-11.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231845,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 11 November 2022"
+},
+{
+"date": "2022-11-01",
+"file": "2022-11-01.txt",
+"title": "November Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231634,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 November 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "28460",
+"from": "cache 28460 (2 days earlier)"
+}
+}
+},
+{
+"date": "2022-10-31",
+"file": "2022-10-31.txt",
+"title": "Halloween Special Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231586,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 31 October 2022"
+},
+{
+"date": "2022-10-28",
+"file": "2022-10-28.txt",
+"title": "Voucher Dayz",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231557,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 28 October 2022"
+},
+{
+"date": "2022-10-23",
+"file": "2022-10-23.txt",
+"title": "Halloween Week",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231452,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 23 October 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "56376",
+"from": "cache 56376 (same day)"
+}
+}
+},
+{
+"date": "2022-10-22",
+"file": "2022-10-22.txt",
+"title": "Halloween Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231136,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 22 October 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "56258",
+"from": "cache 56258 (same day)"
+}
+}
+},
+{
+"date": "2022-10-21",
+"file": "2022-10-21.txt",
+"title": "Wonder Week: Minokawa Wings!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231099,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 21 October 2022"
+},
+{
+"date": "2022-10-20",
+"file": "2022-10-20.txt",
+"title": "Wonder Week: Kanji Scarf!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231073,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 20 October 2022"
+},
+{
+"date": "2022-10-19",
+"file": "2022-10-19.txt",
+"title": "Wonder Week: Starfire Crown!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 231045,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 19 October 2022"
+},
+{
+"date": "2022-10-18",
+"file": "2022-10-18.txt",
+"title": "Wonder Week: Super Speeder!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230974,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 18 October 2022"
+},
+{
+"date": "2022-10-17",
+"file": "2022-10-17.txt",
+"title": "Wonder Week: EQ Aura!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230939,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 17 October 2022"
+},
+{
+"date": "2022-10-16",
+"file": "2022-10-16.txt",
+"title": "Wonder Week: Shattered Spear!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230886,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 16 October 2022"
+},
+{
+"date": "2022-10-15",
+"file": "2022-10-15.txt",
+"title": "Wonder Week: Lightning Wings!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230867,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 15 October 2022"
+},
+{
+"date": "2022-10-01",
+"file": "2022-10-01.txt",
+"title": "October Update - Grow Pass",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230633,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 October 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "95135",
+"from": "cache 95135 (same day)"
+}
+}
+},
+{
+"date": "2022-09-26",
+"file": "2022-09-26.txt",
+"title": "Sponsored Item - SaeedRu's Ghutra!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230517,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 26 September 2022"
+},
+{
+"date": "2022-09-23",
+"file": "2022-09-23.txt",
+"title": "Assassin's Creed 15th Anniversary Celebration!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230456,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 23 September 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "93394",
+"from": "cache 93394 (1 day earlier)"
+}
+}
+},
+{
+"date": "2022-09-22",
+"file": "2022-09-22.txt",
+"title": "Sponsored Item - SaeedRu's Ghutra!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230361,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 22 September 2022"
+},
+{
+"date": "2022-09-16",
+"file": "2022-09-16.txt",
+"title": "Harvest Festival Ending!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230325,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 16 September 2022"
+},
+{
+"date": "2022-09-12",
+"file": "2022-09-12.txt",
+"title": "Harvest Festival!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230064,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 12 September 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "46961",
+"from": "cache 46961 (3 days earlier)"
+}
+}
+},
+{
+"date": "2022-09-11",
+"file": "2022-09-11.txt",
+"title": "Harvest Festival + Ultra World Spray!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 230009,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 11 September 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "46961",
+"from": "cache 46961 (2 days earlier)"
+}
+}
+},
+{
+"date": "2022-09-10",
+"file": "2022-09-10.txt",
+"title": "Harvest Festival!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 229969,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 10 September 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "46961",
+"from": "cache 46961 (1 day earlier)"
+}
+}
+},
+{
+"date": "2022-09-05",
+"file": "2022-09-05.txt",
+"title": "Sepetember Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 229593,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 5 September 2022"
+},
+{
+"date": "2022-09-02",
+"file": "2022-09-02.txt",
+"title": "Ultra World Spray!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 229462,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 2 September 2022"
+},
+{
+"date": "2022-08-29",
+"file": "2022-08-29.txt",
+"title": "August Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 229454,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 29 August 2022"
+},
+{
+"date": "2022-08-26",
+"file": "2022-08-26.txt",
+"title": "Garuda's Glory",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 228608,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 26 August 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "41799",
+"from": "cache 41799 (same day)"
+}
+}
+},
+{
+"date": "2022-08-22",
+"file": "2022-08-22.txt",
+"title": "Player Appreciation Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 228364,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 22 August 2022"
+},
+{
+"date": "2022-08-21",
+"file": "2022-08-21.txt",
+"title": "Player Appreciation Week Day 7 - Super Mod Dance Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 228235,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 21 August 2022"
+},
+{
+"date": "2022-08-20",
+"file": "2022-08-20.txt",
+"title": "Player Appreciation Week Day 6 - Shiftin' & Thriftin'!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 228111,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 20 August 2022"
+},
+{
+"date": "2022-08-19",
+"file": "2022-08-19.txt",
+"title": "Player Appreciation Week Day 5 - Bon-A-Pet-Treat!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 228072,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 19 August 2022"
+},
+{
+"date": "2022-08-17",
+"file": "2022-08-17.txt",
+"title": "Player Appreciation Week Day 3 - A Marvelous Day for Growtoken Huntin'!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227701,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 17 August 2022"
+},
+{
+"date": "2022-08-16",
+"file": "2022-08-16.txt",
+"title": "Player Appreciation Week Day 2 - Less torqueing, more wrenching!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227599,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 16 August 2022"
+},
+{
+"date": "2022-08-15",
+"file": "2022-08-15.txt",
+"title": "Player Appreciation Week Day 1 - Locke & Roll!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227537,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 August 2022"
+},
+{
+"date": "2022-08-12",
+"file": "2022-08-12.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227457,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 August 2022"
+},
+{
+"date": "2022-08-08",
+"file": "2022-08-08.txt",
+"title": "August Update- Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227360,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 8 August 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "53051",
+"from": "cache 53051 (2 days later)"
+}
+}
+},
+{
+"date": "2022-08-06",
+"file": "2022-08-06.txt",
+"title": "Beach Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227219,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 August 2022"
+},
+{
+"date": "2022-08-05",
+"file": "2022-08-05.txt",
+"title": "SummerFest Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227214,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 5 August 2022"
+},
+{
+"date": "2022-08-01",
+"file": "2022-08-01.txt",
+"title": "Grow Pass & Summerfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 227075,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 August 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "66139",
+"from": "cache 66139 (same day)"
+}
+}
+},
+{
+"date": "2022-07-29",
+"file": "2022-07-29.txt",
+"title": "Summerfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 226991,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 29 July 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "32568",
+"from": "cache 32568 (1 day earlier)"
+}
+}
+},
+{
+"date": "2022-07-28",
+"file": "2022-07-28.txt",
+"title": "Summerfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 226921,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 28 July 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "32568",
+"from": "cache 32568 (same day)"
+}
+}
+},
+{
+"date": "2022-07-22",
+"file": "2022-07-22.txt",
+"title": "July Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 226307,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 22 July 2022",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "53555",
+"from": "cache 53555 (same day)"
+}
+}
+},
+{
+"date": "2022-07-16",
+"file": "2022-07-16.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 226175,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 16 July 2022"
+},
+{
+"date": "2022-07-15",
+"file": "2022-07-15.txt",
+"title": "Chance of Double Gem Drop from Breaking!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225966,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 July 2022"
+},
+{
+"date": "2022-07-12",
+"file": "2022-07-12.txt",
+"title": "July Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225895,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 July 2022"
+},
+{
+"date": "2022-07-09",
+"file": "2022-07-09.txt",
+"title": "Beach Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225757,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 July 2022"
+},
+{
+"date": "2022-07-08",
+"file": "2022-07-08.txt",
+"title": "Summer Clash!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225708,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 8 July 2022"
+},
+{
+"date": "2022-07-06",
+"file": "2022-07-06.txt",
+"title": "Star Trek Prodigy Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225652,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 July 2022"
+},
+{
+"date": "2022-07-01",
+"file": "2022-07-01.txt",
+"title": "Grow Pass & Star Trek Prodigy!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225316,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 1 July 2022"
+},
+{
+"date": "2022-06-27",
+"file": "2022-06-27.txt",
+"title": "Star Trek Prodigy!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 225130,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 27 June 2022"
+},
+{
+"date": "2022-06-24",
+"file": "2022-06-24.txt",
+"title": "Beach Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 224386,
+"by": [
+"Vijuki",
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 24 June 2022"
+},
+{
+"date": "2022-06-20",
+"file": "2022-06-20.txt",
+"title": "June Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 224204,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 20 June 2022"
+},
+{
+"date": "2022-06-17",
+"file": "2022-06-17.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 223979,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 17 June 2022"
+},
+{
+"date": "2022-06-10",
+"file": "2022-06-10.txt",
+"title": "Super Pineapple Party Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 223880,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 10 June 2022"
+},
+{
+"date": "2022-06-01",
+"file": "2022-06-01.txt",
+"title": "June Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 223375,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 June 2022"
+},
+{
+"date": "2022-05-30",
+"file": "2022-05-30.txt",
+"title": "May Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 222708,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 31 May 2022"
+},
+{
+"date": "2022-05-27",
+"file": "2022-05-27.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 222434,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 27 May 2022"
+},
+{
+"date": "2022-05-20",
+"file": "2022-05-20.txt",
+"title": "Quality of Life Changes!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 222231,
+"by": [
+"Sorenesss",
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 20 May 2022"
+},
+{
+"date": "2022-05-17",
+"file": "2022-05-17.txt",
+"title": "May Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 222192,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 17 May 2022"
+},
+{
+"date": "2022-05-17",
+"id": "2022-05-17-2",
+"file": "2022-05-17-2.txt",
+"title": "New reCAPCHA System!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 222205,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 17 May 2022"
+},
+{
+"date": "2022-05-13",
+"file": "2022-05-13.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 221967,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 May 2022"
+},
+{
+"date": "2022-05-07",
+"file": "2022-05-07.txt",
+"title": "May Update - Cinco De Mayo!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 221966,
+"by": [
+"Sorenesss",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 8 May 2022"
+},
+{
+"date": "2022-05-05",
+"file": "2022-05-05.txt",
+"title": "May Update - Cinco De Mayo!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 221111,
+"by": [
+"Sorenesss"
+]
+},
+"year": "From the day it was added to the wiki, 5 May 2022"
+},
+{
+"date": "2022-05-01",
+"file": "2022-05-01.txt",
+"title": "May Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 221066,
+"by": [
+"Sorenesss",
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 2 May 2022"
+},
+{
+"date": "2022-04-29",
+"file": "2022-04-29.txt",
+"title": "Grow4Good Week Ends!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"cache": "73765",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/grow4good-thank-you-2022.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2022-04-22",
+"file": "2022-04-22.txt",
+"title": "Grow4Good Week!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"year": "From the person who shared the screenshot",
+"cache": "73765",
+"wiki": {
+"rev": 220056,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2022-04-20",
+"file": "2022-04-20.txt",
+"title": "April Update - Easter Week",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"cache": "04435"
+},
+{
+"date": "2022-04-15",
+"file": "2022-04-15.txt",
+"title": "April Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 220047,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 April 2022"
+},
+{
+"date": "2022-04-11",
+"file": "2022-04-11.txt",
+"title": "April Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 219273,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 April 2022"
+},
+{
+"date": "2022-04-08",
+"file": "2022-04-08.txt",
+"title": "Voucher Dayz!",
+"ocr": true,
+"source": "Typed from two screenshots of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"year": "From the person who shared the screenshot",
+"cache": "69605",
+"images": {
+"interface/large/news_banner.rttex": {
+"near": "2022-04-15",
+"from": "the v3.86 client"
+}
+},
+"wiki": {
+"rev": 219188,
+"by": [
+"NekoPillow"
+]
+}
+},
+{
+"date": "2022-04-01",
+"file": "2022-04-01.txt",
+"title": "April Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"cache": "53458",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "69605",
+"from": "cache 69605 (5 days later)"
+}
+},
+"wiki": {
+"rev": 219185,
+"by": [
+"Vijuki",
+"NekoPillow"
+]
+}
+},
+{
+"date": "2022-03-28",
+"file": "2022-03-28.txt",
+"title": "March Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 218731,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 31 March 2022"
+},
+{
+"date": "2022-03-25",
+"file": "2022-03-25.txt",
+"title": "Equinox Weekend!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 218393,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 25 March 2022"
+},
+{
+"date": "2022-03-21",
+"file": "2022-03-21.txt",
+"title": "Spring Clash!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 218137,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 21 March 2022"
+},
+{
+"date": "2022-03-20",
+"file": "2022-03-20.txt",
+"title": "Spring Sale & Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 218062,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 20 March 2022"
+},
+{
+"date": "2022-03-18",
+"file": "2022-03-18.txt",
+"title": "Voucher Dayz & Spring Clash!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 217900,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 March 2022"
+},
+{
+"date": "2022-03-11",
+"file": "2022-03-11.txt",
+"title": "March Update - St. Patrick's Week!",
+"ocr": true,
+"source": "Typed from two screenshots of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"near": "2022-03-22",
+"from": "the v3.83 client"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"near": "2022-03-22",
+"from": "the v3.83 client"
+},
+"interface/large/gazette/gazette_3columns_feature_btn09.rttex": {
+"near": "2022-03-22",
+"from": "the v3.83 client"
+}
+},
+"wiki": {
+"rev": 217396,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2022-03-01",
+"file": "2022-03-01.txt",
+"title": "March Update - Grow Pass!",
+"ocr": true,
+"source": "Typed from two screenshots of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"cache": "70322",
+"year": "From the person who shared the screenshot",
+"wiki": {
+"rev": 216915,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2022-02-18",
+"file": "2022-02-18.txt",
+"title": "Valentine's Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 216614,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 19 February 2022"
+},
+{
+"date": "2022-02-11",
+"file": "2022-02-11.txt",
+"title": "Valentine's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 215861,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 11 February 2022"
+},
+{
+"date": "2022-02-01",
+"file": "2022-02-01.txt",
+"title": "Lunar New Year Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 215107,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 February 2022"
+},
+{
+"date": "2022-01-30",
+"file": "2022-01-30.txt",
+"title": "UbiWeek 2022 - Rabbids!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214937,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 31 January 2022"
+},
+{
+"date": "2022-01-29",
+"file": "2022-01-29.txt",
+"title": "UbiWeek 2022 - Brawlhalla!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214868,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 29 January 2022"
+},
+{
+"date": "2022-01-27",
+"file": "2022-01-27.txt",
+"title": "UbiWeek 2022 - Prince of Persia!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214806,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 January 2022"
+},
+{
+"date": "2022-01-26",
+"file": "2022-01-26.txt",
+"title": "UbiWeek 2022 - Immortals Fenyx Rising!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214758,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 27 January 2022"
+},
+{
+"date": "2022-01-25",
+"file": "2022-01-25.txt",
+"title": "UbiWeek 2022 - Assassin's Creed!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214610,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 January 2022"
+},
+{
+"date": "2022-01-24",
+"file": "2022-01-24.txt",
+"title": "UbiWeek 2022 - Far Cry III : Blood Dragon!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214439,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 January 2022"
+},
+{
+"date": "2022-01-17",
+"file": "2022-01-17.txt",
+"title": "Brr-lloonWarz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 214325,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 17 January 2022"
+},
+{
+"date": "2022-01-14",
+"file": "2022-01-14.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 213635,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 14 January 2022"
+},
+{
+"date": "2022-01-03",
+"file": "2022-01-03.txt",
+"title": "January Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 213625,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 January 2022"
+},
+{
+"date": "2021-12-16",
+"file": "2021-12-16.txt",
+"title": "December Update - Winterfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 212983,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 17 December 2021"
+},
+{
+"date": "2021-12-13",
+"file": "2021-12-13.txt",
+"title": "December Update - Winterfest Calendar",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 211175,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 December 2021",
+"day": "The wiki still had the date of the Gazette before it, December 11th; this is the day it was added there"
+},
+{
+"date": "2021-12-11",
+"file": "2021-12-11.txt",
+"title": "December Update - Rift Wings & Diamond Builders Bonanza",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 210960,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 11 December 2021"
+},
+{
+"date": "2021-12-01",
+"file": "2021-12-01.txt",
+"title": "December Update - Grow Pass & Winterfest Calendar!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 210959,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 December 2021"
+},
+{
+"date": "2021-11-26",
+"file": "2021-11-26.txt",
+"title": "Black Friday!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 210280,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 November 2021"
+},
+{
+"date": "2021-11-18",
+"file": "2021-11-18.txt",
+"title": "Thanksgiving Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 209886,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 November 2021"
+},
+{
+"date": "2021-11-14",
+"file": "2021-11-14.txt",
+"title": "The Aliens Have Landed",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 209633,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 14 November 2021"
+},
+{
+"date": "2021-11-12",
+"file": "2021-11-12.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 209495,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 November 2021"
+},
+{
+"date": "2021-11-01",
+"file": "2021-11-01.txt",
+"title": "November Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 209494,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 5 November 2021"
+},
+{
+"date": "2021-10-21",
+"file": "2021-10-21.txt",
+"title": "Halloween Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 209019,
+"by": [
+"Vijuki",
+"Nenkai"
+]
+},
+"year": "From the day it was added to the wiki, 21 October 2021"
+},
+{
+"date": "2021-10-16",
+"file": "2021-10-16.txt",
+"title": "Wonder Week: Lightning Umbrella!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 208529,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 16 October 2021"
+},
+{
+"date": "2021-10-15",
+"file": "2021-10-15.txt",
+"title": "Wonder Week: Sacred Scarf!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 208489,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 October 2021"
+},
+{
+"date": "2021-10-14",
+"file": "2021-10-14.txt",
+"title": "Wonder Week: Robot Lord Cape!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 208486,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 14 October 2021"
+},
+{
+"date": "2021-10-13",
+"file": "2021-10-13.txt",
+"title": "Wonder Week: Neon Party Cape!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 208453,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 October 2021"
+},
+{
+"date": "2021-10-12",
+"file": "2021-10-12.txt",
+"title": "Wonder Week: Sakura's Revenge!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 208356,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 October 2021"
+},
+{
+"date": "2021-10-11",
+"file": "2021-10-11.txt",
+"title": "Wonder Week - Lucid Wings!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 208301,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 11 October 2021"
+},
+{
+"date": "2021-10-05",
+"file": "2021-10-05.txt",
+"title": "October Update - Grow Pass!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 207939,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 5 October 2021"
+},
+{
+"date": "2021-10-01",
+"file": "2021-10-01.txt",
+"title": "October Update Notice!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 207912,
+"by": [
+"Vijuki",
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 1 October 2021"
+},
+{
+"date": "2021-09-24",
+"file": "2021-09-24.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 207455,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 September 2021"
+},
+{
+"date": "2021-09-18",
+"file": "2021-09-18.txt",
+"title": "Harvest Festival!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 207371,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 September 2021"
+},
+{
+"date": "2021-09-01",
+"file": "2021-09-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 207014,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 September 2021"
+},
+{
+"date": "2021-08-30",
+"file": "2021-08-30.txt",
+"title": "Player Appreciation Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 205652,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 31 August 2021"
+},
+{
+"date": "2021-08-28",
+"file": "2021-08-28.txt",
+"title": "Player Appreciation Week Day 6 - LOCKE-D AND LOADED!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 205651,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 August 2021",
+"day": "The wiki still had the date of the Gazette before it, August 26th; this is the day it was added there",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "31334",
+"from": "cache 31334 (2 days earlier)"
+}
+}
+},
+{
+"date": "2021-08-27",
+"file": "2021-08-27.txt",
+"title": "August 27th: Player Appreciation Week Day 5 - OH CRAB, THIS IS LEGENDARY!",
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only, the Harvest Festival banner came up by mistake",
+"cache": "31334",
+"ocr": true,
+"year": "From Player Appreciation Week 2021",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/harvest-festival-2020.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2021-08-26",
+"file": "2021-08-26.txt",
+"title": "Player Appreciation Week Day 4 - MA LADIES AND GENTLEMEN, IT'S SURGERY TIME!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 205116,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 August 2021",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "31334",
+"from": "cache 31334 (same day)"
+}
+}
+},
+{
+"date": "2021-08-24",
+"file": "2021-08-24.txt",
+"title": "Player Appreciation Week Day 2 - IT'S (NOT) A FRIENDLY WORLD",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 204592,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 August 2021"
+},
+{
+"date": "2021-08-23",
+"file": "2021-08-23.txt",
+"title": "Player Appreciation Week Day 1 - I CAN SEE EEEEEVERYTHING!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 204458,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 23 August 2021"
+},
+{
+"date": "2021-08-01",
+"file": "2021-08-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 203232,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 August 2021"
+},
+{
+"date": "2021-07-31",
+"file": "2021-07-31.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 203110,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 31 July 2021"
+},
+{
+"date": "2021-07-09",
+"file": "2021-07-09.txt",
+"title": "SummerFest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 201156,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 July 2021",
+"day": "The wiki still had the date of the Gazette before it, July 1st; this is the day it was added there"
+},
+{
+"date": "2021-07-01",
+"file": "2021-07-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 200080,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 July 2021"
+},
+{
+"date": "2021-06-28",
+"file": "2021-06-28.txt",
+"title": "Pegasus Persuit!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 199781,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 June 2021"
+},
+{
+"date": "2021-06-10",
+"file": "2021-06-10.txt",
+"title": "June Feedback Survey!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 199771,
+"by": [
+"KenaaGT",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 June 2021"
+},
+{
+"date": "2021-06-03",
+"file": "2021-06-03.txt",
+"title": "Super Pineapple Party Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 198834,
+"by": [
+"KenaaGT"
+]
+},
+"year": "From the day it was added to the wiki, 3 June 2021"
+},
+{
+"date": "2021-06-01",
+"file": "2021-06-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 198798,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 June 2021"
+},
+{
+"date": "2021-05-22",
+"file": "2021-05-22.txt",
+"title": "Voucher Dayz2!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 198481,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 22 May 2021",
+"day": "The wiki still had the date of the Gazette before it, May 13th; this is the day it was added there"
+},
+{
+"date": "2021-05-21",
+"file": "2021-05-21.txt",
+"title": "Voucher Dayz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 198499,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 22 May 2021"
+},
+{
+"date": "2021-05-13",
+"file": "2021-05-13.txt",
+"title": "May 13th: Cinco De Mayo Week Ends!",
+"source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"cache": "22027",
+"ocr": true,
+"year": "From May 2021's Item of the Month, the Plasma Heart",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "22027"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"cache": "22027"
+}
+},
+"wiki": {
+"rev": 198436,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2021-05-05",
+"file": "2021-05-05.txt",
+"title": "Cinco De Mayo Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 198185,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 5 May 2021"
+},
+{
+"date": "2021-05-01",
+"file": "2021-05-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 198001,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 May 2021"
+},
+{
+"date": "2021-04-22",
+"file": "2021-04-22.txt",
+"title": "Grow4Good Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 197846,
+"by": [
+"HealLV",
+"KenaaGT"
+]
+},
+"year": "From the day it was added to the wiki, 22 April 2021"
+},
+{
+"date": "2021-04-15",
+"file": "2021-04-15.txt",
+"title": "Grow4Good Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 197358,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 16 April 2021"
+},
+{
+"date": "2021-04-08",
+"file": "2021-04-08.txt",
+"title": "Easter Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 197034,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 8 April 2021"
+},
+{
+"date": "2021-04-01",
+"file": "2021-04-01.txt",
+"title": "Easter Week & April Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 196654,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 April 2021"
+},
+{
+"date": "2021-03-26",
+"file": "2021-03-26.txt",
+"title": "Crown of Seasons!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 196460,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 26 March 2021"
+},
+{
+"date": "2021-03-18",
+"file": "2021-03-18.txt",
+"title": "Marvelous Missions!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 196160,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 March 2021"
+},
+{
+"date": "2021-03-11",
+"file": "2021-03-11.txt",
+"title": "St. Patrick's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 195434,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 11 March 2021"
+},
+{
+"date": "2021-03-10",
+"file": "2021-03-10.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 195379,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 10 March 2021"
+},
+{
+"date": "2021-03-03",
+"file": "2021-03-03.txt",
+"title": "Subscriber Item!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 195339,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 March 2021"
+},
+{
+"date": "2021-02-24",
+"file": "2021-02-24.txt",
+"title": "Premium Subscription Gem Increase!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 195091,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 February 2021"
+},
+{
+"date": "2021-02-21",
+"file": "2021-02-21.txt",
+"title": "Valentine's Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 195068,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 21 February 2021"
+},
+{
+"date": "2021-02-13",
+"file": "2021-02-13.txt",
+"title": "Valentine's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 194721,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 February 2021"
+},
+{
+"date": "2021-02-04",
+"file": "2021-02-04.txt",
+"title": "Lunar New Year Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 194573,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 4 February 2021"
+},
+{
+"date": "2021-02-01",
+"file": "2021-02-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 194299,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 February 2021"
+},
+{
+"date": "2021-01-14",
+"file": "2021-01-14.txt",
+"title": "Anniversary Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 194094,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 January 2021"
+},
+{
+"date": "2021-01-07",
+"file": "2021-01-07.txt",
+"title": "Anniversary Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 193180,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 January 2021"
+},
+{
+"date": "2020-12-17",
+"file": "2020-12-17.txt",
+"title": "Winterfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 191906,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 19 December 2020"
+},
+{
+"date": "2020-12-11",
+"file": "2020-12-11.txt",
+"title": "Brr-lloon Warz!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 191355,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 December 2020"
+},
+{
+"date": "2020-12-03",
+"file": "2020-12-03.txt",
+"title": "Winterfest Calendar & Rift Cape!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 191241,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 December 2020"
+},
+{
+"date": "2020-11-29",
+"file": "2020-11-29.txt",
+"title": "Black Friday Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 190920,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 30 November 2020"
+},
+{
+"date": "2020-11-19",
+"file": "2020-11-19.txt",
+"title": "Thanksgiving Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 190699,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 20 November 2020"
+},
+{
+"date": "2020-11-01",
+"file": "2020-11-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 190313,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 3 November 2020"
+},
+{
+"date": "2020-10-22",
+"file": "2020-10-22.txt",
+"title": "Halloween Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 190312,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 23 October 2020"
+},
+{
+"date": "2020-10-01",
+"file": "2020-10-01.txt",
+"title": "Wing Week: Neon Wings!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 189008,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 October 2020"
+},
+{
+"date": "2020-09-24",
+"file": "2020-09-24.txt",
+"title": "Harvest Fest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 188046,
+"by": [
+"Vijuki",
+"LightSwitch"
+]
+},
+"year": "From the day it was added to the wiki, 24 September 2020"
+},
+{
+"date": "2020-09-21",
+"file": "2020-09-21.txt",
+"title": "PVP Card Battle!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 187881,
+"by": [
+"ShStoke"
+]
+},
+"year": "From the day it was added to the wiki, 23 September 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "74595",
+"from": "cache 74595 (1 day later)"
+}
+}
+},
+{
+"date": "2020-09-02",
+"file": "2020-09-02.txt",
+"title": "September 2nd: PvP Card Battle Beta Test!",
+"source": "Typed from a screenshot of the beta server; only the top part, the rest isn't in it",
+"short": "beta server, top part only",
+"cache": "10858",
+"ocr": true,
+"year": "From the forum post on the PVP Card Battle beta test (2020)",
+"images": {
+"interface/large/gazette/gazette_3columns_feature_btn07.rttex": {
+"cache": "39940",
+"from": "a 2021 cache"
+}
+}
+},
+{
+"date": "2020-09-01",
+"file": "2020-09-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 185572,
+"by": [
+"LightSwitch"
+]
+},
+"year": "From the day it was added to the wiki, 1 September 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "10858",
+"from": "cache 10858 (same day)"
+}
+}
+},
+{
+"date": "2020-08-24",
+"file": "2020-08-24.txt",
+"title": "Player Appreciation Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 185186,
+"by": [
+"LightSwitch"
+]
+},
+"year": "From the day it was added to the wiki, 27 August 2020"
+},
+{
+"date": "2020-08-23",
+"file": "2020-08-23.txt",
+"title": "Player Appreciation Week Day 7 - Super Mod Dance Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 184719,
+"by": [
+"LightSwitch"
+]
+},
+"year": "From the day it was added to the wiki, 23 August 2020"
+},
+{
+"date": "2020-08-21",
+"file": "2020-08-21.txt",
+"title": "Player Appreciation Week Day 5 - It's called GROWunity!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 184411,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 21 August 2020"
+},
+{
+"date": "2020-08-20",
+"file": "2020-08-20.txt",
+"title": "Player Appreciation Week Day 4 - Give it some PAWlish!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 184332,
+"by": [
+"PixelJr",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 20 August 2020",
+"day": "The wiki still had the date of the Gazette before it, August 19th; this is the day it was added there",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent78",
+"from": "cache CDNContent78 (3 days earlier)"
+}
+}
+},
+{
+"date": "2020-08-19",
+"file": "2020-08-19.txt",
+"title": "Player Appreciation Week Day 3 - Friendship Ahoy!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 184205,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 19 August 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent78",
+"from": "cache CDNContent78 (2 days earlier)"
+}
+}
+},
+{
+"date": "2020-08-18",
+"file": "2020-08-18.txt",
+"title": "Player Appreciation Week Day 2 - Let's patch it up!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 184078,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 August 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent78",
+"from": "cache CDNContent78 (1 day earlier)"
+}
+}
+},
+{
+"date": "2020-08-17",
+"file": "2020-08-17.txt",
+"title": "Player Appreciation Week Day 1 - AWWpdate!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 183967,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 17 August 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent78",
+"from": "cache CDNContent78 (same day)"
+}
+}
+},
+{
+"date": "2020-08-01",
+"file": "2020-08-01.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 182938,
+"by": [
+"LightSwitch"
+]
+},
+"year": "From the day it was added to the wiki, 1 August 2020"
+},
+{
+"date": "2020-07-21",
+"file": "2020-07-21.txt",
+"title": "Apology Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 182655,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 25 July 2020"
+},
+{
+"date": "2020-07-14",
+"file": "2020-07-14.txt",
+"title": "July 14th: Apology Week!",
+"source": "Typed from two screenshots of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"credit": "iProgramInCpp",
+"cache": "CDNContent75",
+"ocr": true,
+"year": "From the forum post on Apology Week (2020)",
+"wiki": {
+"rev": 181761,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2020-07-03",
+"file": "2020-07-03.txt",
+"title": "Summerfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 179820,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 3 July 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent74",
+"from": "cache CDNContent74 (same day)"
+}
+}
+},
+{
+"date": "2020-07-01",
+"file": "2020-07-01.txt",
+"title": "Rollback VI and Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 179818,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 2 July 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent72",
+"from": "cache CDNContent72 (same day)"
+}
+}
+},
+{
+"date": "2020-06-18",
+"file": "2020-06-18.txt",
+"title": "PVP Card Battle!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 179574,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 18 June 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent70",
+"from": "cache CDNContent70 (same day)"
+}
+}
+},
+{
+"date": "2020-06-15",
+"file": "2020-06-15.txt",
+"title": "PVP Card Battle Feature Temporarily Disabled!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 177936,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 June 2020",
+"day": "The wiki still had the date of the Gazette before it, June 4th; this is the day it was added there",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent68",
+"from": "cache CDNContent68 (1 day earlier)"
+}
+}
+},
+{
+"date": "2020-06-04",
+"file": "2020-06-04.txt",
+"title": "Super Pineapple Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 176767,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 4 June 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent65",
+"from": "cache CDNContent65 (same day)"
+}
+}
+},
+{
+"date": "2020-06-01",
+"file": "2020-06-01.txt",
+"title": "June Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 176480,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 June 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent64",
+"from": "cache CDNContent64 (same day)"
+}
+}
+},
+{
+"date": "2020-05-01",
+"file": "2020-05-01.txt",
+"title": "May Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 176381,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 May 2020"
+},
+{
+"date": "2020-04-18",
+"file": "2020-04-18.txt",
+"title": "April Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 173230,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 20 April 2020"
+},
+{
+"date": "2020-04-09",
+"file": "2020-04-09.txt",
+"title": "Easter Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 172418,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 April 2020"
+},
+{
+"date": "2020-04-04",
+"file": "2020-04-04.txt",
+"title": "April Update!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"year": "From the pictures: the v3.35 client of April 2020 has the same buttons",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/april-update-2020.png",
+"from": "the screenshot"
+},
+"interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+"file": "images/backpack-button-2020.png",
+"from": "the screenshot"
+},
+"interface/large/gazette/gazette_3columns_feature_btn01.rttex": {
+"near": "2020-04-24",
+"from": "the v3.35 client"
+},
+"interface/large/gazette/gazette_3columns_feature_btn02.rttex": {
+"near": "2020-04-24",
+"from": "the v3.35 client"
+}
+},
+"wiki": {
+"rev": 172233,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2020-03-20",
+"file": "2020-03-20.txt",
+"title": "Spring Clash!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 172028,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 20 March 2020"
+},
+{
+"date": "2020-03-12",
+"file": "2020-03-12.txt",
+"title": "St. Patrick's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 171346,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 March 2020"
+},
+{
+"date": "2020-03-09",
+"file": "2020-03-09.txt",
+"title": "New Guardian Survey!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 171286,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 10 March 2020"
+},
+{
+"date": "2020-03-01",
+"file": "2020-03-01.txt",
+"title": "March Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 171147,
+"by": [
+"Awesome187",
+"Vijuki",
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 8 March 2020",
+"images": {
+"interface/large/news_banner.rttex": {
+"cache": "CDNContent50",
+"from": "cache CDNContent50 (1 day earlier)"
+}
+}
+},
+{
+"date": "2020-02-19",
+"file": "2020-02-19.txt",
+"title": "Valentine's Week",
+"source": "Typed from a screenshot of the game; the top and the rest aren't in it",
+"short": "middle part only",
+"cache": "CDNContent48",
+"year": "From the person who took the screenshot, and Valentine's Week 2020",
+"credit": "iProgramInCpp",
+"ocr": true
+},
+{
+"date": "2020-02-13",
+"file": "2020-02-13.txt",
+"title": "Valentine's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 170584,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 February 2020"
+},
+{
+"date": "2020-02-06",
+"file": "2020-02-06.txt",
+"title": "February 6th: Spelunkorama Strikes Back!",
+"source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"cache": "CDNContent47",
+"year": "From the Spelunkorama Strikes Back! update (2020)",
+"credit": "iProgramInCpp",
+"ocr": true,
+"wiki": {
+"rev": 170236,
+"by": [
+"HealLV"
+]
+}
+},
+{
+"date": "2020-01-23",
+"file": "2020-01-23.txt",
+"title": "Lunar New Year Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 170137,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 24 January 2020"
+},
+{
+"date": "2020-01-09",
+"file": "2020-01-09.txt",
+"title": "Anniversary Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 167996,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 9 January 2020"
+},
+{
+"date": "2020-01-02",
+"file": "2020-01-02.txt",
+"title": "Store Wars Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 167847,
+"by": [
+"Librarian Bird"
+]
+},
+"year": "From the day it was added to the wiki, 3 January 2020"
+},
+{
+"date": "2019-12-25",
+"file": "2019-12-25.txt",
+"title": "Winterfest",
+"source": "Typed from a screenshot of the game; the top and the rest aren't in it",
+"short": "middle part only",
+"credit": "iProgramInCpp",
+"ocr": true,
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2019-12-12",
+"file": "2019-12-12.txt",
+"title": "Winterfest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 166868,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 December 2019"
+},
+{
+"date": "2019-12-02",
+"file": "2019-12-02.txt",
+"title": "Cyber Monday!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 166867,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 3 December 2019"
+},
+{
+"date": "2019-12-01",
+"file": "2019-12-01.txt",
+"title": "Balloon Warz",
+"source": "Typed from a screenshot of the game; the top and the rest aren't in it",
+"short": "middle part only",
+"credit": "iProgramInCpp",
+"ocr": true,
+"year": "From the Defiant Jester's Mask and December 2019's Item of the Month"
+},
+{
+"date": "2019-11-21",
+"file": "2019-11-21.txt",
+"title": "Thanksgiving Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 166291,
+"by": [
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 21 November 2019"
+},
+{
+"date": "2019-11-05",
+"file": "2019-11-05.txt",
+"title": "Halloween Week Ends!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the Chat System update of November 2019"
+},
+{
+"date": "2019-10-28",
+"file": "2019-10-28.txt",
+"title": "Halloween Week + Chat System Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 165500,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 29 October 2019"
+},
+{
+"date": "2019-10-03",
+"file": "2019-10-03.txt",
+"title": "Item of the Month!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 164759,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 October 2019"
+},
+{
+"date": "2019-10-02",
+"file": "2019-10-02.txt",
+"title": "October 2nd: Update Delay!",
+"short": "nearly complete",
+"source": "Typed from two screenshots of the game; anything below the signature isn't in them",
+"credit": "iProgramInCpp",
+"ocr": true,
+"year": "From client v2.997 and the October update's delay (2019)"
+},
+{
+"date": "2019-10-01",
+"file": "2019-10-01.txt",
+"title": "Update Delay",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 164617,
+"by": [
+"Awesome187"
+]
+},
+"year": "From the day it was added to the wiki, 1 October 2019"
+},
+{
+"date": "2019-09-20",
+"file": "2019-09-20.txt",
+"title": "Harvest Fest Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 164584,
+"by": [
+"Awesome187"
+]
+},
+"year": "From the day it was added to the wiki, 29 September 2019"
+},
+{
+"date": "2019-09-12",
+"file": "2019-09-12.txt",
+"title": "Harvest Fest!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 164034,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 12 September 2019"
+},
+{
+"date": "2019-09-05",
+"file": "2019-09-05.txt",
+"title": "Time-Tossed",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 163750,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 5 September 2019"
+},
+{
+"date": "2019-09-01",
+"file": "2019-09-01.txt",
+"title": "Item of the Month and Subscriber Item!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 163623,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 September 2019"
+},
+{
+"date": "2019-08-27",
+"file": "2019-08-27.txt",
+"title": "PAW IS OVER!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 163579,
+"by": [
+"HealLV"
+]
+},
+"year": "From the day it was added to the wiki, 30 August 2019"
+},
+{
+"date": "2019-08-25",
+"file": "2019-08-25.txt",
+"title": "Player Appreciation Week Day 7 - TIME TO PARTY!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 163247,
+"by": [
+"HealLV"
+]
+},
+"year": "From the day it was added to the wiki, 25 August 2019"
+},
+{
+"date": "2019-08-24",
+"file": "2019-08-24.txt",
+"title": "Player Appreciation Week Day 6 - Hairy Pets!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 163043,
+"by": [
+"HealLV"
+]
+},
+"year": "From the day it was added to the wiki, 24 August 2019"
+},
+{
+"date": "2019-08-23",
+"file": "2019-08-23.txt",
+"title": "Player Appreciation Week Day 5 - School's in Session!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 162947,
+"by": [
+"HealLV"
+]
+},
+"year": "From the day it was added to the wiki, 23 August 2019"
+},
+{
+"date": "2019-08-22",
+"file": "2019-08-22.txt",
+"title": "Player Appreciation Week Day 4 - Sassy Samurai vs Vivacious Valkyrie!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 162902,
+"by": [
+"HealLV"
+]
+},
+"year": "From the day it was added to the wiki, 22 August 2019"
+},
+{
+"date": "2019-08-21",
+"file": "2019-08-21.txt",
+"title": "Player Appreciation Week Day 3 - Catwalk Cuties!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 162777,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 21 August 2019"
+},
+{
+"date": "2019-08-20",
+"file": "2019-08-20.txt",
+"title": "Player Appreciation Week Day 2 - Balancing Extravaganza!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 162717,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 20 August 2019"
+},
+{
+"date": "2019-08-19",
+"file": "2019-08-19.txt",
+"title": "Player Appreciation Week Day 1 - So Shiny!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 162688,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 19 August 2019",
+"day": "The wiki still had the date of the Gazette before it, August 1st; this is the day it was added there"
+},
+{
+"date": "2019-08-01",
+"file": "2019-08-01.txt",
+"title": "Item of the Month and Subscriber Item!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 162158,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 August 2019"
+},
+{
+"date": "2019-07-26",
+"file": "2019-07-26.txt",
+"title": "Mutant Kitchen!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 155762,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 27 July 2019"
+},
+{
+"date": "2019-07-11",
+"file": "2019-07-11.txt",
+"title": "Roots Update!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"year": "From the Roots update, 11 July 2019",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/roots-2019.png",
+"from": "the screenshot"
+}
+},
+"wiki": {
+"rev": 155149,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2019-07-04",
+"file": "2019-07-04.txt",
+"title": "Summerfest has ended!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 154979,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 6 July 2019"
+},
+{
+"date": "2019-07-01",
+"file": "2019-07-01.txt",
+"title": "July Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 154679,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 July 2019"
+},
+{
+"date": "2019-06-27",
+"file": "2019-06-27.txt",
+"title": "Summer fun has begun, and you know what that\nmeans: SUMMERFEST!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 154532,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 28 June 2019"
+},
+{
+"date": "2019-06-13",
+"file": "2019-06-13.txt",
+"title": "Blocktor's Orders!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 153464,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 13 June 2019"
+},
+{
+"date": "2019-06-07",
+"file": "2019-06-07.txt",
+"title": "Super Pineapple Party!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 152950,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 June 2019"
+},
+{
+"date": "2019-06-01",
+"file": "2019-06-01.txt",
+"title": "June Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 152669,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 June 2019"
+},
+{
+"date": "2019-05-22",
+"file": "2019-05-22.txt",
+"title": "May 22nd: New Moderators!",
+"source": "Typed from a photo of the game; the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+"ocr": true,
+"year": "From the forum posts on the new moderators and the partners from Canada (May 2019)",
+"credit": "ZBiddy",
+"wiki": {
+"rev": 152507,
+"by": [
+"Vijuki"
+]
+}
+},
+{
+"date": "2019-05-10",
+"file": "2019-05-10.txt",
+"title": "`2Cinco `wDe `4Mayo `5has ended!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 152300,
+"by": [
+"Librarian Bird"
+]
+},
+"year": "From the day it was added to the wiki, 14 May 2019"
+},
+{
+"date": "2019-05-06",
+"file": "2019-05-06.txt",
+"title": "Cinco De Mayo and Gross Out Extended!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 152148,
+"by": [
+"Librarian Bird"
+]
+},
+"year": "From the day it was added to the wiki, 10 May 2019"
+},
+{
+"date": "2019-05-01",
+"file": "2019-05-01.txt",
+"title": "May Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 151432,
+"by": [
+"Vijuki",
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 1 May 2019"
+},
+{
+"date": "2019-04-27",
+"file": "2019-04-27.txt",
+"title": "Easter Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 151265,
+"by": [
+"Librarian Bird"
+]
+},
+"year": "From the day it was added to the wiki, 28 April 2019"
+},
+{
 "date": "2019-04-22",
 "file": "2019-04-22.txt",
 "title": "April 22nd: Daily Quest Survey!",
 "source": "Bundled news.txt of the Nintendo Switch and Xbox clients (v1.0.0), the same file the original server sent",
 "year": "From April's Item of the Month, the Epoch Machine (2019)",
 "short": "from the Switch and Xbox clients"
+},
+{
+"date": "2019-04-19",
+"file": "2019-04-19.txt",
+"title": "Easter Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 150741,
+"by": [
+"Awesome187"
+]
+},
+"year": "From the day it was added to the wiki, 20 April 2019"
+},
+{
+"date": "2019-04-01",
+"file": "2019-04-01.txt",
+"title": "April Update!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 149940,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 April 2019"
+},
+{
+"date": "2019-03-22",
+"file": "2019-03-22.txt",
+"title": "St. Patrick's Week Ends",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 140827,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 23 March 2019"
+},
+{
+"date": "2019-03-15",
+"file": "2019-03-15.txt",
+"title": "St. Patrick's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 140539,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 15 March 2019"
+},
+{
+"date": "2019-03-11",
+"file": "2019-03-11.txt",
+"title": "Mentors & Apprentices",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 140429,
+"by": [
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 11 March 2019"
+},
+{
+"date": "2019-03-01",
+"file": "2019-03-01.txt",
+"title": "IOTM + Spring Clash Branch",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 140073,
+"by": [
+"NekoPillow",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 1 March 2019"
+},
+{
+"date": "2019-02-20",
+"file": "2019-02-20.txt",
+"title": "Valentine's Week Ends!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 139347,
+"by": [
+"NekoPillow",
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 22 February 2019"
+},
+{
+"date": "2019-02-15",
+"file": "2019-02-15.txt",
+"title": "Rollback V",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 135163,
+"by": [
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 15 February 2019"
+},
+{
+"date": "2019-02-08",
+"file": "2019-02-08.txt",
+"title": "Valentine's Week!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 134433,
+"by": [
+"NekoPillow",
+"Librarian Bird"
+]
+},
+"year": "From the day it was added to the wiki, 8 February 2019"
+},
+{
+"date": "2019-02-07",
+"file": "2019-02-07.txt",
+"title": "Duplicated Items Release (Part 1)",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 134306,
+"by": [
+"Vijuki"
+]
+},
+"year": "From the day it was added to the wiki, 7 February 2019"
+},
+{
+"date": "2019-02-04",
+"file": "2019-02-04.txt",
+"title": "Dragon Invasion!",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 134031,
+"by": [
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 4 February 2019"
+},
+{
+"date": "2019-02-01",
+"file": "2019-02-01.txt",
+"title": "Chinese New Year + Item of the Month",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 133754,
+"by": [
+"NekoPillow"
+]
+},
+"year": "From the day it was added to the wiki, 1 February 2019"
+},
+{
+"date": "2019-01-19",
+"file": "2019-01-19.txt",
+"title": "Item Duplication Issue",
+"source": "The Growtopia Wiki's news box (Template:WPNews)",
+"wiki": {
+"rev": 133635,
+"by": [
+"NekoPillow",
+"LightSwitch"
+]
+},
+"year": "From the day it was added to the wiki, 24 January 2019"
+},
+{
+"date": "2018-07-27",
+"file": "2018-07-27.txt",
+"title": "July 27th: Block Bashers begins!",
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"ocr": true,
+"year": "From the person who shared the screenshot; the June 2018 forum post says Block Bashers will return"
+},
+{
+"date": "2018-06-08",
+"file": "2018-06-08.txt",
+"title": "Pineapple party is over!",
+"ocr": true,
+"source": "Typed from Andi Arifin's video on Flickr (flickr.com/photos/161178684@N06/46182319594), which scrolls through all of it. It was recorded around 13 June, so the WOTD and VOTW are that day's",
+"credit": "Andi Arifin",
+"year": "From its World of the Day, FIVEREALMS (13 June 2018)"
+},
+{
+"date": "2018-06-01",
+"file": "2018-06-01.txt",
+"title": "June 1st: June Update!",
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"ocr": true,
+"short": "top part only",
+"year": "From the June 2018 Update (Raptor Legs, Super Pineapple Party)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/june-update-2018.png",
+"from": "the v2.89 client"
+}
+}
+},
+{
+"date": "2018-03-16",
+"file": "2018-03-16.txt",
+"title": "March 16th: St. Patrick's Day!",
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"ocr": true,
+"short": "top part only",
+"year": "From the person who shared the screenshot, and St. Patrick's Week 2018",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/st-patricks-day-2018.png",
+"from": "the v2.83 client"
+}
+}
+},
+{
+"date": "2017-12-15",
+"file": "2017-12-15.txt",
+"title": "Apology Day Is Over",
+"ocr": true,
+"source": "Typed from a frame of the YouTube video \"First Video With me |GROWTOPIA|\"; anything below the Item of the Month button isn't in it",
+"short": "nearly complete",
+"year": "From Rollback IV and its Apology Day (December 2017)"
+},
+{
+"date": "2017-12-13",
+"file": "2017-12-13.txt",
+"title": "Rollback IV",
+"ocr": true,
+"source": "Typed from two screenshots of the game; anything below the Item of the Month button isn't in them",
+"short": "nearly complete",
+"year": "From the person who shared the screenshots, and Rollback IV (December 2017)",
+"credit": "Tlaloc1"
+},
+{
+"date": "2017-12-01",
+"file": "2017-12-01.txt",
+"title": "Zephyr Helm + Bonus Winterfest Calendar!",
+"ocr": true,
+"source": "Typed from Manne Manet's YouTube video \"Growtopia part 8\" (youtube.com/watch?v=KpuiqEJoPc0); only the top part, the rest isn't in it",
+"short": "top part only",
+"credit": "Manne Manet",
+"year": "From the day the video was uploaded, 2 December 2017, and Growtopia's Facebook post with the same text",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/zephyr-helm-2017.png",
+"from": "Growtopia's Facebook post of 1 December 2017"
+}
+}
+},
+{
+"date": "2017-11-24",
+"file": "2017-11-24.txt",
+"title": "Black Friday!",
+"ocr": true,
+"source": "Typed from Kensuke GT's YouTube video \"Black Friday Event! | Growtopia\" (youtube.com/watch?v=dhwAScGKViI), which scrolls through all of it",
+"credit": "Kensuke GT",
+"year": "From the day the video was uploaded, 24 November 2017 (23 November in the US)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/black-friday-2017.png",
+"from": "the video, so it's a little blurry"
+}
+}
+},
+{
+"date": "2017-08-23",
+"file": "2017-08-23.txt",
+"title": "P.A.W. Day 7 - Super Mod Dance Party!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and Player Appreciation Week 2017",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/player-appreciation-week-2017-day-7.png",
+"from": "the v2.64 client"
+}
+},
+"credit": "Tlaloc1"
+},
+{
+"date": "2017-08-18",
+"file": "2017-08-18.txt",
+"title": "August 18th: International House of Fashion!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and Player Appreciation Week 2017",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/player-appreciation-week-2017-day-2.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2017-08-17",
+"file": "2017-08-17.txt",
+"title": "P.A.W. Day 1 - Burns & Blocks!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and Player Appreciation Week 2017",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/player-appreciation-week-2017-day-1.png",
+"from": "the v2.64 client, with the Day 1 strip from the screenshot"
+}
+},
+"credit": "Tlaloc1"
+},
+{
+"date": "2017-07-24",
+"id": "2017-07-24-beta",
+"file": "2017-07-24-beta.txt",
+"title": "The Balloon Warz event has started!",
+"ocr": true,
+"source": "Typed from two screenshots of the beta server; everything below the signature isn't in them",
+"short": "beta server, nearly complete",
+"year": "From the first Balloon Warz, which reached the real game on 2 August 2017"
+},
+{
+"date": "2017-07-07",
+"file": "2017-07-07.txt",
+"title": "The Summerfest has now ended",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the Item of the Month button isn't in it",
+"short": "nearly complete",
+"year": "From July 2017's Item of the Month, the Royal Lock"
+},
+{
+"date": "2017-06-30",
+"file": "2017-06-30.txt",
+"title": "SummerFest",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the Item of the Month button isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot, and the v2.56 client's banner",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/summerfest-2017.png",
+"from": "the v2.56 client"
+}
+},
+"credit": "Tlaloc1"
+},
+{
+"date": "2017-06-01",
+"file": "2017-06-01.txt",
+"title": "June 1st: The Adventure Pack Strikes Back!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From The Adventure Pack Strikes Back! update (2017)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/adventure-pack-strikes-back-2017.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2017-03-31",
+"file": "2017-03-31.txt",
+"title": "Cooking update",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the end is from GamingWithDennis GT's YouTube video \"Growtopia Reviews: Item of the month 1\" (youtube.com/watch?v=nntgmCvG5OI). Anything below the Item of the Month button isn't in them",
+"short": "nearly complete; seen on 31 March, dated 1 April by the game",
+"credit": "Tlaloc1 and GamingWithDennis GT",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/cooking-2017.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2017-03-17",
+"file": "2017-03-17.txt",
+"title": "March 17th: St. Patrick's Week!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and St. Patrick's Week 2017",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/st-patricks-day-2017.png",
+"from": "the v2.47 client"
+}
+}
+},
+{
+"date": "2017-02-28",
+"file": "2017-02-28.txt",
+"title": "Ubisoft Is Acquiring Growtopia",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only; the full text is in Hamumu's forum post",
+"year": "From the person who shared the screenshot, and Hamumu's forum post of 1 March 2017"
+},
+{
+"date": "2017-01-06",
+"file": "2017-01-06.txt",
+"title": "Jan 6th: ANNIVERSARY WEEK!",
+"ocr": true,
+"source": "Typed from three screenshots of a video; anything below the signature isn't in them",
+"short": "nearly complete",
+"year": "From Growtopia's fourth anniversary (2017)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/four-year-anniversary-2017.png",
+"from": "the v2.45 client"
+}
+}
+},
+{
+"date": "2017-01-01",
+"file": "2017-01-01.txt",
+"title": "HAPPY NEW YEAR!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the buttons at the bottom aren't in it",
+"short": "nearly complete",
+"credit": "Tlaloc1",
+"year": "From the Gazette itself: \"Welcome to 2017\""
+},
+{
+"date": "2016-12-13",
+"file": "2016-12-13.txt",
+"title": "The Grand Tournament hath finished!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; everything below the signature isn't in it",
+"short": "nearly complete",
+"credit": "Tlaloc1",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/grand-tournament-2016.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2016-10-07",
+"file": "2016-10-07.txt",
+"title": "Growassic Park!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the end of the second warning and everything below it aren't in it",
+"short": "nearly complete",
+"year": "From the Growassic Park update, 7 October 2016",
+"credit": "Tlaloc1"
+},
+{
+"date": "2016-09-02",
+"file": "2016-09-02.txt",
+"title": "Systems Update",
+"ocr": true,
+"source": "Typed from two screenshots of the game; the rest isn't in them",
+"short": "cut off after Seed Pack adjustments",
+"year": "From the person who shared the screenshots",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/systems-update-2016.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2016-08-05",
+"file": "2016-08-05.txt",
+"title": "P.A.W. Day 2 - Style",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and Player Appreciation Week 2016",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/player-appreciation-week-2016-day-2.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2016-07-30",
+"file": "2016-07-30.txt",
+"title": "SUMMERFEST IS HERE!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "really 30 June: the game wrote July by mistake and still had the Pet Battles banner; top part only",
+"year": "From Summerfest 2016, which started on 30 June; the corrected Gazette is listed there",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/pet-battles-2016.png",
+"from": "the v2.31 client"
+}
+}
+},
+{
+"date": "2016-07-15",
+"file": "2016-07-15.txt",
+"title": "OH NO! GROWTOPIA IS HAUNTED!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the B.O.O. banner in the v2.35 client (July 2016)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/boo-2016.png",
+"from": "the v2.35 client"
+}
+}
+},
+{
+"date": "2016-06-30",
+"file": "2016-06-30.txt",
+"title": "SUMMERFEST IS HERE!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From Summerfest 2016 (30 June)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/summerfest-2016.png",
+"from": "the v1.64 client"
+}
+}
+},
+{
+"date": "2016-06-11",
+"file": "2016-06-11.txt",
+"title": "Pet Battles are here!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and the Pet Battles update (2016)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/pet-battles-2016.png",
+"from": "the v2.31 client"
+}
+}
+},
+{
+"date": "2016-04-22",
+"file": "2016-04-22.txt",
+"title": "Minor patch today",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot, and the V2.25 client it mentions (2016)"
+},
+{
+"date": "2016-04-02",
+"file": "2016-04-02.txt",
+"title": "The Ultimate Update - Artsy April",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the signature isn't in it",
+"short": "nearly complete",
+"year": "From Artsy April's banner in the v2.24 client (April 2016)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/artsy-april-2016.png",
+"from": "the v2.24 client"
+}
+}
+},
+{
+"date": "2016-04-01",
+"file": "2016-04-01.txt",
+"title": "The Ultimate Update - Orange Shirt (April Fools)",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot; the 2 April 2016 Gazette follows on from it",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/orange-shirt-2016.png",
+"from": "the screenshot"
+}
+},
+"credit": "Tlaloc1"
+},
+{
+"date": "2016-03-19",
+"file": "2016-03-19.txt",
+"title": "St. Patrick's Week has ended!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the buttons at the bottom aren't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2016-03-11",
+"file": "2016-03-11.txt",
+"title": "St. Patrick's Day",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the title and everything below the gem bonus aren't in it",
+"short": "top part only",
+"year": "From Growtopia's Facebook post of 11 March 2016, which has the same 25% gem bonus",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/st-patricks-day-2017.png",
+"from": "the v1.85 client, which has the same banner a year earlier"
+}
+}
+},
+{
+"date": "2016-03-03",
+"file": "2016-03-03.txt",
+"title": "GONE CRABBY!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the Big XP Patch of 1 March 2016, and the v2.20 client's banner",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/gone-crabby-2016.png",
+"from": "the v2.20 client"
+}
+}
+},
+{
+"date": "2016-03-01",
+"file": "2016-03-01.txt",
+"title": "EXP BALANCE PATCH!",
+"ocr": true,
+"source": "Typed from a cropped screenshot of the game; the title and everything below the signature aren't in it",
+"short": "nearly complete",
+"year": "From the Big XP Patch of 1 March 2016"
+},
+{
+"date": "2016-02-29",
+"file": "2016-02-29.txt",
+"title": "BALANCE PATCH!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the signature isn't in it",
+"short": "nearly complete",
+"year": "2016 was a leap year, and the Big XP Patch followed the next day"
+},
+{
+"date": "2016-02-20",
+"file": "2016-02-20.txt",
+"title": "Valentine's Week has ended!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the buttons at the bottom aren't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2016-01-17",
+"file": "2016-01-17.txt",
+"title": "Anniversary week is over!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2015-12-18",
+"file": "2015-12-18.txt",
+"title": "It's WinterFest!",
+"ocr": true,
+"source": "Typed from BrushGaming's YouTube video \"Growtopia - Winterfest [December 18 , 2015]\" (youtube.com/watch?v=UzdIBJg3tIQ), which scrolls through all of it",
+"credit": "BrushGaming",
+"year": "From the video's title; the World of the Day, ELEMANTEL, is from the same day",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/winterfest-2013.png",
+"from": "the v1.81 client, which has the same banner a year earlier"
+}
+}
+},
+{
+"date": "2015-11-18",
+"file": "2015-11-18.txt",
+"title": "Daily Challenges are here!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it. An \"Entering world..\" message covers part of \"Daily Challenges are here!\"",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/daily-challenge-2015.png",
+"from": "the v2.02 client"
+}
+}
+},
+{
+"date": "2015-10-22",
+"file": "2015-10-22.txt",
+"title": "The rumblings of an ancient evil...",
+"ocr": true,
+"source": "Typed from two screenshots of the game; the buttons below \"Growtopia on Facebook\" aren't in them",
+"short": "nearly complete",
+"year": "Worked out: Growtopia first had 45,000 players online in January 2015, and the warnings are worded as in August 2015 (they changed by February 2016)"
+},
+{
+"date": "2015-08-27",
+"file": "2015-08-27.txt",
+"title": "A NEW BETA SYSTEM COMING",
+"ocr": true,
+"source": "Typed from two screenshots of the game; the buttons below \"Growtopia on Facebook\" aren't in them",
+"short": "nearly complete",
+"year": "From the person who shared the screenshots, and the fishing update of 11 September 2015"
+},
+{
+"date": "2015-08-10",
+"file": "2015-08-10.txt",
+"title": "ROLLBACK 3!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2015-07-17",
+"file": "2015-07-17.txt",
+"title": "THE SPORTSBALL PACK IS HERE!",
+"ocr": true,
+"source": "Typed from two screenshots of the game; everything below the last line isn't in them",
+"short": "top part only",
+"year": "From the person who shared the screenshots",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/sportsball-pack-2015.png",
+"from": "the v1.94 client"
+}
+}
+},
+{
+"date": "2015-07-03",
+"file": "2015-07-03.txt",
+"title": "SUMMERFEST WEEK HAS STARTED!!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/summerfest-2016.png",
+"from": "the v1.64 client"
+}
+}
+},
+{
+"date": "2015-06-17",
+"id": "2015-06-17-beta",
+"file": "2015-06-17-beta.txt",
+"title": "BETA TEST! - The new server",
+"ocr": true,
+"source": "Typed from screenshots of the game",
+"short": "new server's test, complete",
+"year": "From the server move of 17 June 2015; its World of the Day and Video of the Week (#50) are from that week too"
+},
+{
+"date": "2015-06-06",
+"file": "2015-06-06.txt",
+"title": "Sponsors and warnings",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the top part and anything below the Facebook button aren't in it",
+"short": "lower part only, top and banner missing",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2015-06-03",
+"file": "2015-06-03.txt",
+"title": "NO JOKE! - Super Pineapple Party",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "30 May's Gazette with the patches up to 3 June, top part only",
+"year": "From the first Super Pineapple Party, which began on 30 May 2015",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/super-pineapple-party-2015.png",
+"from": "the v2.55 client, which has the same banner two years later"
+}
+}
+},
+{
+"date": "2015-05-15",
+"file": "2015-05-15.txt",
+"title": "GET FABULOUS! It's Fashion Week",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the title, any banner and everything below the last line aren't in it",
+"short": "middle part only, banner unknown",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2015-04-10",
+"file": "2015-04-10.txt",
+"title": "EASTER WEEK IS OVER!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the title, any banner and everything below the last line aren't in it",
+"short": "middle part only, banner unknown",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2015-04-02",
+"file": "2015-04-02.txt",
+"title": "EASTER WEEK HAS STARTED!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/easter-week-2015.png",
+"from": "the v1.86 client"
+}
+},
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2015-03-14",
+"file": "2015-03-14.txt",
+"title": "ST. PATRICK'S WEEK HAS STARTED!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it. A volume pop-up covers a few words, shown as [...]",
+"short": "top part only, a few words covered",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/st-patricks-day-2017.png",
+"from": "the v1.85 client"
+}
+}
+},
+{
+"date": "2015-02-13",
+"file": "2015-02-13.txt",
+"title": "HAPPY VALENTINE'S WEEK!",
+"ocr": true,
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/valentines-week-2015.png",
+"from": "the v2.15 client"
+}
+},
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2014-11-29",
+"file": "2014-11-29.txt",
+"title": "The NIGHT OF THE COMET is over!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the v1.78 client of November 2014, which has this banner",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/night-of-the-comet-2014.png",
+"from": "the v1.78 client"
+}
+}
+},
+{
+"date": "2014-10-20",
+"file": "2014-10-20.txt",
+"title": "The Carnival has come to town!",
+"ocr": true,
+"source": "Typed from five screenshots of the game that show it from top to bottom; the buttons' links aren't readable from pictures",
+"short": "complete",
+"year": "From the person who shared the screenshots, and the Carnival banner in the v1.71 client (October 2014)",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/carnival-2014.png",
+"from": "the v1.71 client"
+}
+}
+},
+{
+"date": "2014-09-20",
+"file": "2014-09-20.txt",
+"title": "The ladies of Growtopia have spoken",
+"ocr": true,
+"source": "Typed from eBay-Seller's screenshot on Flickr (flickr.com/photos/8355089@N04/15111367047); only the top part, the rest isn't in it",
+"short": "top part only",
+"credit": "eBay-Seller",
+"year": "From the day the screenshot was uploaded, 20 September 2014"
+},
+{
+"date": "2014-08-25",
+"file": "2014-08-25.txt",
+"title": "Big balance patch",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the top and the rest aren't in it",
+"short": "middle part only",
+"year": "From @growtopiagame's post on the big balance patch (25 August 2014)"
+},
+{
+"date": "2014-08-13",
+"file": "2014-08-13.txt",
+"title": "Player Appreciation Week - SUPER MOD DANCE PARTY!!!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the title, the banner and everything below the last line aren't in it",
+"short": "middle part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/super-mod-dance-party-2014.png",
+"from": "the v1.67 client (the screenshot doesn't show the banner)"
+}
+}
+},
+{
+"date": "2014-07-25",
+"file": "2014-07-25.txt",
+"title": "GAME PACK!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/game-pack-2014.png",
+"from": "the v1.65 client"
+}
+}
+},
+{
+"date": "2014-07-13",
+"file": "2014-07-13.txt",
+"title": "THE MAGIC OF MUSIC!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part. A duct-tape message covers some of it, so a few punctuation marks there are guesses",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/rockin-pack-2014.png",
+"from": "the v1.64 client"
+}
+}
+},
+{
+"date": "2014-05-30",
+"file": "2014-05-30.txt",
+"title": "MAGICAL ADVENTURE TIME!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/unicorn-madness-2014.png",
+"from": "the v1.57 client"
+}
+}
+},
+{
+"date": "2014-05-16",
+"file": "2014-05-16.txt",
+"title": "LIGHTS, CAMERA, ACTION!",
+"ocr": true,
+"source": "Typed from two screenshots of the game; only the top part, the rest isn't in them",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/cinema-pack-2014.png",
+"from": "the screenshot"
+}
+}
+},
+{
+"date": "2014-03-14",
+"file": "2014-03-14.txt",
+"title": "St. Patrick's Week is here!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/st-patricks-day-2017.png",
+"from": "the v1.85 client"
+}
+}
+},
+{
+"date": "2014-01-24",
+"file": "2014-01-24.txt",
+"title": "Shop Pack and World Trading",
+"ocr": true,
+"source": "Typed from two screenshots of the game; anything below the rules button isn't in them",
+"short": "nearly complete",
+"year": "From the Shop Pack update of January 2014, and the v1.51 client's banner",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/shop-pack-2014.png",
+"from": "the v1.51 client"
+}
+}
+},
+{
+"date": "2014-01-17",
+"file": "2014-01-17.txt",
+"title": "Our one year anniversary party is over!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the title and everything below the signature aren't in it",
+"short": "nearly complete",
+"year": "From the Gazette itself: \"Let's make 2014 an amazing year!\"",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/one-year-anniversary-2014.png",
+"from": "the v1.50 client"
+}
+}
+},
+{
+"date": "2014-01-10",
+"file": "2014-01-10.txt",
+"title": "One Year Anniversary!",
+"ocr": true,
+"source": "Typed from two screenshots of the game; anything below the signature isn't in them",
+"short": "nearly complete",
+"year": "From Growtopia's first anniversary, January 2014",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/one-year-anniversary-2014.png",
+"from": "the v1.49 client"
+}
+}
+},
+{
+"date": "2013-12-21",
+"file": "2013-12-21.txt",
+"title": "It's WinterFest in Growtopia!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From Growtopia's Facebook post of 21 December 2013, which has nearly the same text",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/winterfest-2013.png",
+"from": "the v1.81 client, which has the same banner a year later"
+}
+}
+},
+{
+"date": "2013-12-16",
+"file": "2013-12-16.txt",
+"title": "Tiny patch: /ignore",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the Prehistoric Pack, 13 December 2013",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/prehistoric-pack-2013.png",
+"from": "the v1.48 client"
+}
+}
+},
+{
+"date": "2013-12-13",
+"file": "2013-12-13.txt",
+"title": "Prehistoric Pack",
+"ocr": true,
+"source": "Typed from two screenshots of the game; everything below the signature isn't in them",
+"short": "nearly complete",
+"year": "From the Prehistoric Pack update, 13 December 2013",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/prehistoric-pack-2013.png",
+"from": "the v1.48 client"
+}
+}
+},
+{
+"date": "2013-12-06",
+"file": "2013-12-06.txt",
+"title": "A way to change your GrowID",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-10-18",
+"file": "2013-10-18.txt",
+"title": "OUT OF THIS WORLD - Mars Blast and Astro Pack",
+"ocr": true,
+"source": "Typed from two screenshots of the game; everything below the signature isn't in them",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/astro-pack-2013.png",
+"from": "the v1.44 client"
+}
+}
+},
+{
+"date": "2013-10-13",
+"file": "2013-10-13.txt",
+"title": "New mods!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the buttons below \"Growtopia on Facebook\" aren't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-10-08",
+"file": "2013-10-08.txt",
+"title": "Rollback Weekend has ended!",
+"ocr": true,
+"source": "Typed from two screenshots of the game, of 8 and 12 October; the World of the Day is 12 October's",
+"year": "From Growtopia's second rollback, 5 October 2013, and its Facebook post about 16 new items",
+"short": "complete, its World of the Day is 12 October's"
+},
+{
+"date": "2013-09-16",
+"file": "2013-09-16.txt",
+"title": "DO NOT RUN DROP GAMES!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the end, the top isn't in it",
+"short": "end only",
+"year": "The date is from the person who shared the screenshot; lists of Worlds of the Day have 13THFRIDAY on 19 September 2013, and nothing on the 16th"
+},
+{
+"date": "2013-08-31",
+"file": "2013-08-31.txt",
+"title": "A new themed pack is ready to go",
+"ocr": true,
+"source": "Typed from a screenshot of the game with the chat over it; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the V1.40 client of August 2013, and Growtopia's Facebook post of 31 August 2013 about waiting for Apple"
+},
+{
+"date": "2013-08-22",
+"file": "2013-08-22.txt",
+"title": "Dr. Destructo event added",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the end, the top isn't in it",
+"short": "end only",
+"year": "The screenshot has no date: NIAGARA was World of the Day on 22 August 2013, four days after Dr. Destructo arrived"
+},
+{
+"date": "2013-07-06",
+"file": "2013-07-06.txt",
+"title": "Farm Pack",
+"ocr": true,
+"source": "Typed from two screenshots of the game; everything below the signature isn't in them",
+"short": "nearly complete",
+"year": "From the person who shared the screenshots",
+"images": {
+"interface/large/news_banner.rttex": {
+"file": "images/farm-pack-2013.png",
+"from": "the v1.30 client"
+}
+}
+},
+{
+"date": "2013-07-04",
+"file": "2013-07-04.txt",
+"title": "Happy 4th of July!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; everything below the signature isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-06-10",
+"file": "2013-06-10.txt",
+"title": "Seth's back!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the forums button isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-05-16",
+"file": "2013-05-16.txt",
+"title": "Break-in at GrowTech Pharma",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the forums button isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-05-15",
+"file": "2013-05-15.txt",
+"title": "BREAKING NEWS! - Explosion at GrowTech Pharma",
+"ocr": true,
+"source": "Typed from a screenshot of the game; everything below the signature isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-05-01",
+"file": "2013-05-01.txt",
+"title": "SERVER STABLE!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the last line isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-04-20",
+"file": "2013-04-20.txt",
+"title": "To the dungeon with ye! - Dungeon Pack",
+"ocr": true,
+"source": "Typed from a screenshot of the game; everything below the signature isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-04-13",
+"file": "2013-04-13.txt",
+"title": "SCHOOLS IN! - Education Pack",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-04-10",
+"file": "2013-04-10.txt",
+"title": "Meow's World Making Contest winners",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the buttons below \"Growtopia on Facebook\" aren't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-04-09",
+"file": "2013-04-09.txt",
+"title": "Mailbox and Tiny Horsie",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the date line at the top and the buttons below \"Growtopia on Facebook\" aren't in it",
+"short": "top missing",
+"year": "From the person who shared the screenshot; its own date line isn't visible"
+},
+{
+"date": "2013-04-04",
+"file": "2013-04-04.txt",
+"title": "Happy Easter Week!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; everything below the signature isn't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-04-04",
+"id": "2013-04-04-beta",
+"file": "2013-04-04-beta.txt",
+"title": "The Beta Gazette",
+"ocr": true,
+"source": "Typed from a screenshot of the beta server; anything below the forums button isn't in it",
+"short": "beta server, nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-03-25",
+"file": "2013-03-25.txt",
+"title": "Earn a magic wand",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the buttons below the signature aren't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-02-26",
+"file": "2013-02-26.txt",
+"title": "New item today! - Baneful Mask",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the guide's button isn't in it",
+"short": "nearly complete",
+"year": "From the Rollback Plaque of February 2013, and the 24 February 2013 Gazette, which has the same guide button"
+},
+{
+"date": "2013-02-24",
+"file": "2013-02-24.txt",
+"title": "Apology Weekend is over!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; anything below the \"About & Rules\" button isn't in it. A Tapjoy message covers part of it, but the text can be read through it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-02-13",
+"file": "2013-02-13.txt",
+"title": "Valentine's Week is active!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; the signature and everything below it aren't in it",
+"short": "nearly complete",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-01-29",
+"file": "2013-01-29.txt",
+"title": "In-game trading system announced",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
+},
+{
+"date": "2013-01-21",
+"file": "2013-01-21.txt",
+"title": "Welcome to Growtopia!",
+"ocr": true,
+"source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+"short": "top part only",
+"year": "From the person who shared the screenshot"
 }
 ]

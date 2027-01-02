@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wMarch 19th:`` St. Patrick's Week has ended! So back to normal, everybody. Hey, normal is pretty fun though!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bot`` (including just `5idling bots``) even with an alt will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` Ignore broadcasts that mention `5drop games``, `5quitting``, `5giveaways``, `5free stuff`` and `5"casino"``. Nearly all are just scams.  Don't get scammed!|left|24|
+add_spacer|small|
+# A button follows; only its top edge is in the screenshot
+add_quick_exit|

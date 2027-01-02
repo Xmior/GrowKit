@@ -1,0 +1,34 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wJune 8th: `5Pineapple party is over!``|left|
+add_spacer|small|
+add_smalltext|Hello Growtopians!|left|
+add_spacer|small|
+add_smalltext|Alas, the Pineapple Party is over, but we're glad you enjoyed its pineapple magic and devoured 174005001 pineapples along the way! Well done, Growtopians!|left|
+add_spacer|small|
+add_smalltext|Make sure to check out our latest video on the Official Youtube channel!|left|
+# The links behind the YouTube, Item of the Month and VOTW buttons aren't known
+add_url_button|comment|`wOfficial YouTube Channel``|noflags|||0|0|
+add_smalltext|Witness a major twist and take part in the giveaway next week!|left|
+add_spacer|small|
+add_smalltext|Also, feel free to explore other June update features:|left|
+add_smalltext| - New seasonal events have landed with our first four-month extravaganza: Summer Clash! Help out GrowTech during their weekly anomaly hunts, earn seasonal tokens to unlock rewards, and work with your guild for even more prizes! Go your own way with our milestone prizes or battle it out for leaderboard fame! Either way, prepare yourselves for fun! Check out the forum for more details!|left|
+add_smalltext| - Multiple rewards are available, and you'll have to participate in the events as much as you can over the four months of the Summer Season in order to unlock all the prizes!|left|
+add_smalltext| - Item of the Month: Ever wondered what it's like to be in someone else's shoes? What about... a DINOSAUR'S?|left|
+add_spacer|small|
+add_smalltext|- The Growtopia Team|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial YouTube Channel``|noflags|||0|0|
+add_url_button|comment|`wJune's Item of the Month: `9Raptor Legs!``|noflags|||0|0|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games/trust tests`` and betting games (like `5Casinos``) are not allowed and will result in a ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bots`` (even with an alt) will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` `5NEVER enter your GT password on a website (fake moderator apps, free gemz, etc) - it doesn't work and you'll lose all your stuff!``|left|24|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_url_button||`wWOTD:`` `1FIVEREALMS`` `wby`` `#Treonin``|NOFLAGS|OPENWORLD|FIVEREALMS|0|0|
+add_url_button||`wVOTW: `1Growtopia Summer Song for Kids``|NOFLAGS|||0|0|
+end_dialog|gazette||OK|

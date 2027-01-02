@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wSeptember 2nd: `5PvP Card Battle Beta Test!``|left|
+add_spacer|small|
+add_textbox|Welcome to the Beta Servers! Let the battles begin (again) and help us to test the `2PVP Card Battle Feature!`` Explore and let us know what you think! ... and who knows? Maybe you are one of the Bug Hunters to claim a 100,000 Gem bounty? Read more details here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6891147-pvp-card-battle-feature-beta-test|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Check out the Community Creations!|left|
+add_spacer|small|
+add_image_button|community_hub|interface/large/gazette/gazette_3columns_community_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_quick_exit|

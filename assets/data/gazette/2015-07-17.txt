@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 17th:`` `2THE SPORTSBALL PACK IS HERE!`` Show your sporty side by kicking some goals and shooting some hoops with the new pack!  Sweat not included... but one of six `5rare`` items that shoot balls is!|left|
+add_textbox|`wNote:`` Growtopia `5/time`` has been changed from Tokyo to Eastern Time (EDT). A few things may be glitchy for a day or so.|left|
+add_spacer|small|
+add_label_with_icon|small|`5SPONSOR:`` Get your hands dirty with a special gift from `5BLYoshi``|left|24|
+add_label_with_icon|small|`5SPONSOR:`` The ultimate footwear has been invented by the Admins of `5FC``|left|24|
+add_label_with_icon|small|`5SPONSOR: Kizashi``, `5Inforced``, and `5SweGamerHD``'s subscribers have created something that will weigh heavily on you|left|24|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` We will `4NEVER`` ask for your password. Don't...|left|24|
+# The screenshots end here
+add_quick_exit|

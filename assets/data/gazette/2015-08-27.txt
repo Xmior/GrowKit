@@ -1,0 +1,18 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wAugust 27th:`` `5A NEW BETA SYSTEM COMING`` Well, as much fun as it is to keep updates completely secret and just randomly spring them on you in a quite unsafe way, recent issues show that we just can't keep doing that.  We need our stuff tested better. BY YOU.|left|
+add_spacer|small|
+add_textbox|Now, here's the thing: Our beta server is `5fairly weak`` and can probably only handle like 500 players at once max - so we'll probably limit `5/beta`` usage by level or something to start with.|left|
+add_spacer|small|
+add_textbox|So, what magical new features are scary enough that we need to do this?  Well, I'll just blurt it out:  `5Fishing`` is coming. We'll post more info when we're ready for the testing to start.|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games`` and betting games (like `5Casinos``) are not allowed and result in a ban. Don't broadcast about them even to report!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client`` or `5bot`` even with an alt will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` Ignore broadcasts that mention `5drop games``, `5quitting``, `5giveaways``, `5free stuff`` and `5"casino"``. Nearly all are just scams.  Don't get scammed!|left|24|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+# A second button follows; only its top edge is in the screenshot. The link and its question are from the 22 April 2019 Gazette
+add_quick_exit|

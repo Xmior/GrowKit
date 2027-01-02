@@ -1,0 +1,24 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wDecember 1st: `5December Update - Grow Pass & Winterfest Calendar!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Rift Wings, Diamond Builders Bonanza, Winterfest Calendar - 2021
+add_textbox|We bring you a magical gift, one that surely uplifts, introducing the `2Rift Wings`` available from the 11th to 12th of December! YOU will have the power to customize your look; pick out materials, match the colors, select trail effects, and spread your wings, or maybe not! Take flight but be careful not to fall.|left|
+add_spacer|small|
+add_textbox|In case you're gonna miss the `2Rift Wings`` this time around, don't worry, as they will be returning again in the store from 25th to 26th of December!|left|
+add_spacer|small|
+add_textbox|Find out more by reading Morse' Dev Diary!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7097992-rift-wings|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Have you bought yourself a bunch or maybe just one of the new `2Winterfest Calendar`` yet? If so, then today isyour lucky day! The `2Diamond Builders Bonanza`` has returned with all the Ultra shiny Diamond goodies! Make sure to grab it while it lasts, as it will be available every Saturday in December or 24 hours only in limited quantities!|left|
+add_spacer|small|
+add_textbox|The aliens are still roaming around `2Growtopia``! Equip yourself with the `2Alien Scanner`` when harvesting trees and maybe you will find yourself an `2Alien Landing Pod`` hidden in the lush forestsof Growtopia!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update (Part 2) is now open! By completing the survey, you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim {Our reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=EKZKVZiJGMQ
+add_quick_exit|

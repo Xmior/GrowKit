@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_banner_Jan2_2020.png"
+add_textbox|`wJanuary 2nd: `5Store Wars Update!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|A long time ago, in an update very, very close...|left|
+add_spacer|small|
+add_textbox|`8Store Wars`` has arrived with all-new improvements to vending and trades! With our new `2DigiVend Machine``, you can check the LIVE values of your trades to win pricing baffles and create the finest deals possible, all supported by a behind-the-scenes economy scanner that tracks each trade to get an average price!|left|
+add_spacer|small|
+add_textbox|On top of this, we've added an all-new `2Vending Hub`` that lets customers combine the contents of nearby DigiVends for a super-smooth shopping experience! Awesome!|left|
+add_spacer|small|
+add_textbox|Don't forget to check-out the rest of January's Updates (so far!):|left|
+add_spacer|small|
+add_label_with_icon|small|`2January's IOTM:`` Ancient Shards! It is an artifact from a forgotten age that twinkles with mysterious energies! Grab yourself one of these to make a statement for the new year.|left|24|
+add_label_with_icon|small|`2December's Subscriber's Item:`` Chosen by DeusV, the Flower Pot, a fresh flower for new beginnings, and it's YOURS for being a Subscriber in December!|left|24|
+add_spacer|small|
+add_textbox|Also, with a new year comes new surprises! Don't forget that the `2Anniversary Celebration`` is right around the corner!|left|
+add_spacer|small|
+add_textbox|FREEBIE ALERT! TapJoy 2X: Get DOUBLE payouts with TapJoy for 24 hours. Don't miss out on scoring tons of gems!|left|
+add_spacer|small|
+add_textbox|We all look forward to a fantastic New Year with everyone!|left|
+add_spacer|small|
+add_textbox|- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|January's IOTM: `8Ancient Shards!``|left|
+add_quick_exit|

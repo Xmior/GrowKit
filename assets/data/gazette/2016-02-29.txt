@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wFeb 29th:`` `5BALANCE PATCH!`` Today we've made the following minor adjustments to the game:|left|
+add_spacer|small|
+add_label_with_icon|small|`5STORE:`` City Pack price raised to `58,000``|left|24|
+add_label_with_icon|small|`5ATM:`` ATM Machine payouts now go `5straight to your backpack`` (restricts raw gem trading, helps with server performance)|left|24|
+add_label_with_icon|small|`5LOCKE:`` Locke has raised the price of the `5Megaphone`` to `520 Worldlocks`` (goal: less sb activity)|left|24|
+add_label_with_icon|small|`5BROADCASTS:`` Price to `5/broadcast`` is now `5150 Gems`` instead of `5100``, `5/sb`` price also adjusted to match (goal: less sb activity)|left|24|
+add_label_with_icon|small|`5IAP`` All In App Purchase (and Tapjoy free gem offers too) options now give `5more Gems``.  The `5It's Raining Gems`` IAP option now also drops a bonus `5Growtoken`` in your backpack as an extra way to say thanks for supporting us|left|24|
+add_spacer|small|
+# Only the top of this line is in the screenshot; it's the usual signature
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

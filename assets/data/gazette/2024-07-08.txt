@@ -1,0 +1,45 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/gui_shop_grow_pass.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 8th: `5New Login System!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Grow Pass, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|We're pround to introduce our `2New Login System``, which allows you to login to your Growtopia account across all platforms, making cross play and cross progression a true reality for Growtopia!|left|
+add_spacer|small|
+add_textbox|We've heard you Growtopians, this update will allow you to link your `2Steam`` and `2Ubisoft Connect`` accounts with your existing Grow IDs, Apple ID, and Google Accounts!|left|
+add_spacer|small|
+add_textbox|Note: This update will not be available on iOS devices with the initial launch, however, keep your eyes peeled for an update about that!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more about this update!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7228384-new-login-system|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Having doubts, questions, or converns? Don't worry, we got you covered! You can access the FAQs regarding this update from the link down below:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://ubisoft-mobile.helpshift.com/hc/en/26-growtopia/section/494-new-login-system/|Would you like to open this link?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Unleash your wild side and conquer the Growtopian wilderness with style with the July Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Primal Spirit``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Primal Spirit``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Red Itak`` chosen by texxs!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7227773-july-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

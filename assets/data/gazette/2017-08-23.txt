@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 23rd: `5Super Mod Dance Party!``|left|
+add_spacer|small|
+add_smalltext|It's the last day of Player Appreciation Week!|left|
+add_smalltext|Thanks for tagging along and we hope you enjoyed it as much as we did!|left|
+add_smalltext|To end it in style, we're hosting the year's best event ALL day: Super Mod Dance Party!|left|
+add_smalltext|Enjoy yourself and shake it alongside your favorite mods!|left|
+# The screenshot ends here
+add_quick_exit|

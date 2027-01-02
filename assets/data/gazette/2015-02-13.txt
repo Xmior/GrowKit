@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wFeb 13th:`` `5HAPPY VALENTINE'S WEEK!``  Why not give a candy heart to someone you care about?|left|
+add_spacer|small|
+add_label_with_icon|small|`5NEW:`` Valentine's goodies will magically appear on worlds made with love.  New items added too!|left|24|
+add_label_with_icon|small|`5NEW ITEMS SPONSORED BY:`` `#Edvoid20``, `#Afinity``, and `#iKrideez``|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting about a `4drop game`` (or variant like trust test, etc) is illegal and will result in an eventual ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``.|left|24|
+# The screenshot ends here
+add_quick_exit|

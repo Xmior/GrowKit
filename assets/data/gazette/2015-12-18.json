@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "It's WinterFest!",
+ "source": "Typed from BrushGaming's YouTube video \"Growtopia - Winterfest [December 18 , 2015]\" (youtube.com/watch?v=UzdIBJg3tIQ), which scrolls through all of it",
+ "credit": "BrushGaming",
+ "year": "From the video's title; the World of the Day, ELEMANTEL, is from the same day",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/winterfest-2013.png",
+   "from": "the v1.81 client, which has the same banner a year earlier"
+  }
+ }
+}

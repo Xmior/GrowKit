@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wFeb 28th: `5Ubisoft Is Acquiring Growtopia``|left|
+add_spacer|small|
+add_textbox|`1HUGE NEWS, YO!`` `$Ubisoft is acquiring Growtopia!``|left|
+add_spacer|small|
+add_smalltext|Ok, here's the deal. We've known for a while that Growtopia needed more developers, more mods, more marketing, more merch, more everything.|left|
+add_spacer|small|
+add_smalltext|The two of us alone just can't take Growtopia to the incredible heights that we believe it's capable and we weren't cut out to be bosses, we just want to work on our games.|left|
+add_smalltext|We finally found a company that not only "gets" Growtopia, but is allowing us to continue to be part of the game for years to come while at the same time stay at our own companies and be indies. This is amazing, best of both worlds for us.|left|
+add_spacer|small|
+add_smalltext|`9WHAT DOES THIS MEAN TO ME, A PLAYER?``|left|
+# The screenshot ends here. Hamumu's forum post of the same news has the same text and goes on: forums/#vb4-409829
+add_quick_exit|

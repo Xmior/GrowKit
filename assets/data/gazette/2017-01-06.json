@@ -1,0 +1,12 @@
+{
+ "ocr": true,
+ "source": "Typed from three screenshots of a video; anything below the signature isn't in them",
+ "short": "nearly complete",
+ "year": "From Growtopia's fourth anniversary (2017)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/four-year-anniversary-2017.png",
+   "from": "the v2.45 client"
+  }
+ }
+}

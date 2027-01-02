@@ -1,0 +1,16 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 9th: `5New Guardian Survey!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Galaxy Aura, Road to Glory Pack
+add_textbox|We've now opened the `2Guardian applications!`` Just follow the application link below. Note that the application link will be available for 3 days only so hurry up and fill out the survey now! Good luck!|left|
+add_spacer|small|
+add_textbox|Warning: The official Game Guardian Application link will only be available in The Gazette. We will never share the link in any other platforms.|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?570775-Guardian-Application-Now-Open&goto=newpost|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=lSi9FJzCZ6A&t=2s
+add_quick_exit|

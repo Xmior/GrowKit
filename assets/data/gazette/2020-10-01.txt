@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wOctober 1st: `5Wing Week: Neon Wings!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Haunted Jack O' Lantern, Neon Wings, Road to Glory Pack
+add_textbox|Spread your wings and welcome the new annual event, `2Wing Week`` is here! Between October 1st and 7th, we will release 1 specific brand new wing in the game each day, obtainable in the store and available by competing in game activities!|left|
+add_spacer|small|
+add_textbox|Today we're releasing the `2Neon Wings``! Find more details in our joint announcement with ThePsyborg's `2Dev Diary`` here:|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary``|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6913158-wing-week-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Also check out the new Item of the Month Haunted Jack O' Lantern and the Subscriber Item designed by MACMACXD22!|left|
+add_spacer|small|
+add_textbox|And don't forget the new Item of the Month `2Mechanical Butler`` and the Subscriber Item designed by NVISIBLE are out now!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

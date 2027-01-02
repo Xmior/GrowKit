@@ -1,0 +1,34 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wOct 20th:`` The Carnival has come to town!  Visit CARNIVAL to play games and win unique prizes.  But hurry, in a couple days they will move on.  But don't worry, they will randomly visit Growtopia about once a month!|left|
+add_spacer|small|
+add_textbox|`wNOTE:`` `5Carnival`` worlds are `5CARNIVAL1`` through `5CARNIVAL40``.  We had a system so going to `5CARNIVAL`` chose the best world for you but it was buggy and disabled, will be fixed soon.  They are still too crowded and there are some minor bugs, we'll be fixing 'em soon.|left|
+add_spacer|small|
+add_label_with_icon|small|`#NEW:`` The `5Carnival`` will randomly come to town once a month for three or so days!|left|24|
+add_label_with_icon|small|`#SPONSORED:`` `5Orbs of Elixir`` by `5Cukuzz`` & `5PikaPi``|left|24|
+add_label_with_icon|small|`#SPONSORED:`` `5Blazing Electro Wings`` by `5Cukuzz``, `5PikaPi`` & `5Bigcream``|left|24|
+add_label_with_icon|small|`#SPONSORED:`` `5Diamond Wings`` by `5xBone``, `5Paulius`` & `5TheMrSkate``|left|24|
+add_label_with_icon|small|`#SPONSORED:`` `5Diamond Rocket Shoes`` by `5CrimsonSwag``, `5Vitality`` & `5Mitcho25``|left|24|
+add_label_with_icon|small|`#SPONSORED:`` `5Diamond Diaper`` by `5Tiamwatt``, `5Ardims`` & `5Shesherbel``|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting about a `4drop game`` (or variant like trust test, etc) is illegal and will result in an eventual ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``. They just steal your account or worse!|left|24|
+add_label_with_icon|small|`4WARNING:`` We will `4NEVER`` ask for your password. Don't get tricked into giving it out!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_spacer|small|
+add_url_button||`wWOTD: `1GOTRICKORTREAT`` by `#DropsteR````|NOFLAGS|OPENWORLD|GOTRICKORTREAT|0|0|
+add_spacer|small|
+add_url_button||`wVOTW: `1How To Use Dragon In PVP``|NOFLAGS|https://www.youtube.com/watch?v=NI_LW-eJNx8|Watch 'How To Use Dragon Effectively In PVP' by Vange on YouTube?|0|0|
+add_spacer|small|
+end_dialog|gazette||OK|
+add_quick_exit|

@@ -1,0 +1,22 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner and the headline aren't in the screenshot
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2Valentine's Week`` has begun! To celebrate this lovable event, we've added lots of romantic `8(golden!)`` items, plus the chance to get a `8Super Golden Booty Chest!``|left|
+add_spacer|small|
+add_textbox|Also, a new `8BOTD`` has been added, so get breaking (blocks, not hearts!) to nab them! Last but not least, few growtopians have been `8Love Struck`` this week. So, get yourself those new `8Mallets`` and knock them out of it!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/575430-valentine-s-week|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Check out the Community Creations!|left|
+add_spacer|small|
+add_image_button|community_hub|interface/large/gazette/gazette_3columns_community_btn01.rttex|3imageslayout|||
+add_image_button|community_video|interface/large/gazette/gazette_3columns_community_btn03.rttex|3imageslayout|||
+add_layout_spacer|3imageslayout|
+add_quick_exit|

@@ -1,0 +1,16 @@
+set_default_color|`o
+# The top of this Gazette isn't in the screenshot: its date line, any banner and the first news are missing
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|[...]|left|
+add_spacer|small|
+add_label_with_icon|small|`5SPONSOR:`` ZeroRarity, CoffeeGuy, and xAzureHKF will shock you!|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a `4drop game`` (or variant like trust test, etc) is illegal and will result in a ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` 100% of the "free gems hacks" out there are `4fake``. They just steal your account or worse!|left|24|
+add_label_with_icon|small|`4WARNING:`` We will `4NEVER`` ask for your password. Don't get tricked into giving it out!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The link and its question are from the 22 April 2019 Gazette
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_quick_exit|

@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMay 30th:`` `2NO JOKE!`` It's a `9Pineapple Party`` in Growtopia all week!  Eat all the pineapples you can, and then eat some more. That's all there is to it!|left|
+add_spacer|small|
+add_textbox|`wJune 3rd server patch:`` `5Game Generator`` now requires world locked world to function, can't hide on `5Mannequins`` anymore|left|
+add_spacer|small|
+add_textbox|`wJune 2nd server patch:`` Fixed rare issue that could freeze a player on spikes. To help curb scamming, `5World Key`` trades no longer allow loose items in the world.|left|
+# The screenshot ends here
+add_quick_exit|

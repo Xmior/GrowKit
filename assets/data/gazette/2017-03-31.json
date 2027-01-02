@@ -1,0 +1,14 @@
+{
+ "ocr": true,
+ "title": "Cooking update",
+ "source": "Typed from a screenshot of the game; the end is from GamingWithDennis GT's YouTube video \"Growtopia Reviews: Item of the month 1\" (youtube.com/watch?v=nntgmCvG5OI). Anything below the Item of the Month button isn't in them",
+ "short": "nearly complete; seen on 31 March, dated 1 April by the game",
+ "credit": "Tlaloc1 and GamingWithDennis GT",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/cooking-2017.png",
+   "from": "the screenshot"
+  }
+ }
+}

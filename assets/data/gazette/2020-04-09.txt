@@ -1,0 +1,20 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wApril 9th: `5Easter Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Item Of The Month, Easter Basket, Egg Rescue Ticket
+add_textbox|It's `2Easter`` in Growtopia! In addition to the unique items and random events millions of eggs have been hidden all over Growtopia for you to find!|left|
+add_spacer|small|
+add_textbox|Join the hunt and collect eggs in `2EGGRESCUE`` by consuming an Egg Rescue Ticket. Bring them to the Egg Baskets to win prizes!|left|
+add_spacer|small|
+add_textbox|Also, something new has arrived! You can now share a game-generated link on your social media accounts to invite your friends to play the game and receive rewards together!|left|
+add_spacer|small|
+add_textbox|Check out the details in our joint announcement with `5ThePsyborg's Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?573489-Easter-Week-2020-Get-Social|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=lSi9FJzCZ6A&t=2s
+add_quick_exit|

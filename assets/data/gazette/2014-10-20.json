@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "The Carnival has come to town!",
+ "source": "Typed from five screenshots of the game that show it from top to bottom; the buttons' links aren't readable from pictures",
+ "short": "complete",
+ "year": "From the person who shared the screenshots, and the Carnival banner in the v1.71 client (October 2014)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/carnival-2014.png",
+   "from": "the v1.71 client"
+  }
+ }
+}

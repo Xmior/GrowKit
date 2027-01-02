@@ -1,0 +1,40 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wJanuary 21th: `5Lunar New Year Week``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Lunar Chest, REALMOFNIAN, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2Lunar New Year Week`` is finally here! May the `2Year of the Rabbit`` bring you happiness, hope, and success!|left|
+add_spacer|small|
+add_textbox|For this year, grab your `5Chinese Fireworks`` and enter the world `2REALMOFNIAN`` to help scare the Nian back to the mountains! Light your fireworks up as prizes await those who are courageous enough to conquer the realm! Make sure to check the store out for all the information you will need!|left|
+add_spacer|small|
+add_textbox|The `8Zodiac Animals`` will be making a return once again with some exciting new animals to unlock! Don't forget to purchase `2Oriental Spice Spray`` from the store to unlock the awesome `8Zodiac Animals!``|left|
+add_spacer|small|
+add_textbox|Also make sure to check out this year's limited Dragon item, the `8Draconic Crown`` as it's now here to give you the fearsome look you need!|left|
+add_spacer|small|
+add_textbox|And last but certainly not least, the `2Lucky Token Raffle`` is now live! To join, place the `2Year of the Rabbit Lucky Token`` in your world for a chance to win some amazing rewards!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7165234-lunar-new-year-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Start the year strong and release your phenomenal power with January's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Scarf of Chains``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Scarf of Chains``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Worn Obsidian Pickaxe`` chosen by Vismo|left|24|
+add_spacer|small|
+add_textbox|please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7165227-january-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the December Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://twitch.tv/growtopiagameofficial
+add_quick_exit|

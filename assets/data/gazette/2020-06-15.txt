@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJune 4th: `5PVP Card Battle Feature Temporarily Disabled!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Go Anywhere Surfboard, Imperial Starship Blast, Super Pineapple Party Crate
+add_textbox|The server maintenance has been successful, we thank everyone for your patience! As a compensation for the long wait, enjoy the chance of up to `2DOUBLE gem drop for 24 hours!``|left|
+add_spacer|small|
+add_textbox|Don't forget to check out `8June's Item of the Month`` and `8Subscriber's Item`` designed by Armourfnafs!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=4Ryz5GewBaY
+add_quick_exit|

@@ -1,0 +1,11 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`4Notice:`` An exploit was found allowing players to duplicate Diamond Horns. We've fixed this and banned the worst offenders.|left|
+add_textbox|`wJune 1st: `5The Adventure Pack Strikes Back!``|left|
+add_spacer|small|
+add_smalltext|We've got tons of new items and functions for the Adventure Pack this month!|left|
+# Only the top edge of the next line is in the screenshot, so it's left out
+add_quick_exit|

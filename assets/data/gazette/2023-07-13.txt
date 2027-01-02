@@ -1,0 +1,41 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 13th: `5Summerfest``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Beach Party Ticket, SummerFest Starter Pack, SummerFest/2023
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn09.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2Summerfest`` is finally here! Time to rise and ride the waves with surf buddies to get that much needed dose of Vitamin Sea!|left|
+add_spacer|small|
+add_textbox|Get ready to reap what you sow and rise from the ashes with the newest fiery Phoenix Item, the `2Phoenix Sickles``! Dive deep down into the Growtopian oceans and bend the waves with the newest Neptune Item, the `2Neptune Armor``!|left|
+add_spacer|small|
+add_textbox|Mark your calendars because the Phoenix will be rising again this `2Summerfest`` starting from Day 2 onwards! A limited number of old `8Phoenix Items`` will be returning. So, keep your eyes open and check out the store for more information on getting your hands on these lit items!|left|
+add_spacer|small|
+add_textbox|That's not all, we're kicking off `2Summerfest`` this year with a 24-hour sale of the `2SummerFest Starter Pack`` and the `2SummerFest Value Pack``! These sun-sational packs contain a bunch of `2Summerfest`` items that will surely be needed throughout the hot summer!|left|
+add_spacer|small|
+add_textbox|Check out all the sunny details by reading ThePsyborg's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7190046-summerfest-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The fantastical underworld awaits you with the June Grow Pass Items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Mighty Anchor``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Mighty Anchor``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Happy Popsicle Block`` chosen by windowshop|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7188441-july-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia_game_official
+add_quick_exit|

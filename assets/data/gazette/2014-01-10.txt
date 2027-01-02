@@ -1,0 +1,18 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJan 10th:``Can you believe `5Growtopia`` has been running a full year?!  SO LET'S `3P```4A```5R```6T```7Y`` THROUGHOUT THE WEEKEND!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` All IAP purchases will give a bonus `525% of Gems`` (`5limited time``)|left|24|
+add_label_with_icon|small|`2NEW:`` `5Door Mover`` and `5Thermonuclear Blast`` added to the store|left|24|
+add_label_with_icon|small|`2NEW:`` Harvesting any tree has a slim chance of also dropping a `5Skyrocket`` (`5limited time``)|left|24|
+add_label_with_icon|small|`2NEW:`` A new `5Anniversary Party`` event will give out special new party items (`5limited time``)|left|24|
+add_label_with_icon|small|`2NEW:`` Trade confirmation screen added to help reduce trade scams|left|24|
+add_label_with_icon|small|`2NEW:`` Three new achievements added|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a drop/trust game can result in a ban, don't do it!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

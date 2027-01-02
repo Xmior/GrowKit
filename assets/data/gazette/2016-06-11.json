@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "Pet Battles are here!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot, and the Pet Battles update (2016)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/pet-battles-2016.png",
+   "from": "the v2.31 client"
+  }
+ }
+}

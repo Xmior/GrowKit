@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "GONE CRABBY!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the Big XP Patch of 1 March 2016, and the v2.20 client's banner",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/gone-crabby-2016.png",
+   "from": "the v2.20 client"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJune 11th:`` `1Pet Battles are here!`` Haven't you always wanted to see if your Pinamudmallow can beat your friend's Dimarudosaurus? Haven't you always wondered what those words even mean? Now you can find out in the biggest update Growtopia has ever seen! We've added nearly 40 new items and over 70 pet abilities to the game along with a whole pile of new features.|left|
+add_spacer|small|
+add_textbox|`9Pet Battles are an advanced feature!`` We're not going to tell you how to get all the items, but we can tell you that in order to start your first battle, you'll need: a `#Battle Pet Cage``, 6 pets that are capable of becoming battle pets (check `2iNFO`` on them), 40 `#World Locks``, and a `#Battle Leash``. So get a cage and start jamming some pets into it!|left|
+add_quick_exit|

@@ -1,0 +1,12 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wNovember 29th: `5Black Friday Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Celestial Dragon Charm, Road to Glory Pack
+add_textbox|`2Black Friday`` has ended! We hope everyone has made most of its offer! Don't worry, `2Cyber Monday`` is just around the corner.|left|
+add_spacer|small|
+add_textbox|And don't forget the new Item of the Month `2Mechanical Butler`` and the Subscriber Item designed by NVISIBLE are out now!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

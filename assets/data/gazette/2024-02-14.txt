@@ -1,0 +1,36 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "Image 2024-02-14 065040042.png"
+add_textbox|`wFeburary 14th: `5Valentine's Week``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Valentine's Starter Pack, Valentine's Value Pack, Store Packs#Gem Abundance
+add_textbox|Love is in the air, which can only mean one thing! `@Valentine's Week`` is finally here! Get ready to feel the heartbeat of this year's `@Valentine's`` celebration, where romance blooms and friendship flourishes!|left|
+add_spacer|small|
+add_textbox|Calling all love-struck Growtopians! Prepare to be enchanted by the newest addition to your daily routine, the `1Essence of Love Daily Challenge``! Immerse yourself in the heart-melting activities of `@Valentine's Week`` where every action fills your heart with joy and your pockets with lovey rewards!|left|
+add_spacer|small|
+add_textbox|Don't forget to dip your treasures into the `#Well of Love`` and watch the power of love transform them into precious rewards, straight from the depth of affection!|left|
+add_spacer|small|
+add_textbox|We also have the `2Valentine's Starter Pack`` and the `2Valentine's Value Pack`` on sale for the next 24 hours! These heart-warming packs contain a bunch of `8 Golden Booty Chests`` as well as some other lovey dovey goodies to help you get that `9Golden Heart Crystal`` your heart desires!|left|
+add_spacer|small|
+add_textbox|Read ThePsyborg's Dev Diary for the whole fun details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7213548-valentine-s-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Unleash your inner astronaut and thrust your way into adventures with the February Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Rocket Lance``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Rocket Lance``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Half Kakuja Mask`` chosen by Fencey|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7212427-february-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

@@ -1,0 +1,30 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wNovember 24th: `5Black Friday!``|left|
+add_spacer|small|
+add_smalltext|BLACK FRIDAY! We're cranking up the awesome for today only with a chance of up to DOUBLE gem drop rate for breaking blocks, so get to smashing!|left|
+add_spacer|small|
+add_smalltext|Oh, and don't forget we're still celebrating Thanksgiving! Every day this week, you'll have a chance to get special seasonal clothes from breaking blocks - find them all for a gobbly good costume!|left|
+add_spacer|small|
+add_smalltext|Our Thanksgiving Builder Challenge has a new goal, too: Build the world with the biggest shopping cart and fill it to the brim with goodies! Participate in our World Art contest to get an exclusive trophy designed especially for this competition. Head to the Growtopia Forum and Instagram to find out more!|left|
+add_spacer|small|
+add_smalltext|FREEBIE ALERT! `2TapJoy 2X:`` Get DOUBLE payouts with TapJoy for 24 hours. Don't miss out on scoring tons of gems! We're also giving away some `2Lucky Clovers`` on Twitter... See you there!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team``|left|
+add_spacer|small|
+# The links behind the Item of the Month and VOTW buttons aren't known
+add_url_button|comment|`wNovember's Item of the Month: `9Cloak of Falling Waters``|noflags|||0|0|
+add_spacer|small|
+add_label_with_icon|small|`4WARNING:`` `5Drop games/trust tests`` and betting games (like `5Casinos``) are not allowed and will result in a ban!|left|24|
+add_label_with_icon|small|`4WARNING:`` Using any kind of `5hacked client``, `5spamming/text pasting``, or `5bots`` (even with an alt) will likely result in losing `5ALL`` your accounts. Seriously.|left|24|
+add_label_with_icon|small|`4WARNING:`` `5NEVER enter your GT password on a website (fake moderator apps, free gemz, etc) - it doesn't work and you'll lose all your stuff!``|left|24|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+add_url_button||`wWOTD:`` `1SHEEP`` `wby`` `#SportsFan``|NOFLAGS|OPENWORLD|SHEEP|0|0|
+add_url_button||`wVOTW: `1Nobody Can Beat Me Down``|NOFLAGS|||0|0|
+end_dialog|gazette||OK|

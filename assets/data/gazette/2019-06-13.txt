@@ -1,0 +1,40 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_bannerjun132019.png"
+add_textbox|`wJune 13th: `5Blocktor's Orders!``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|Scalpel! Stitches! STAT! Our newest update is here, and it's added a wave of all-new medical maladies! Are you up to the challenge of finding, fighting, and, of course, getting prizes from them? Or maybe you're new to Surgery? No worries! Grab an all-new `8SurgWorld`` Blast from the Store to learn the ropes. We've even added the new Train-E bot to all Surgery packs to help you practice the healing arts! Oh, and don't worry - we've also tweaked the loot balancing for these new scenarios to make sure all those new items don't change your chances of getting the most valuable rewards (like Thingamabobs)!|left|
+add_spacer|small|
+add_textbox|And there's the rest of June's updates, too:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Galactic Destructor``! A futuristic weapon that shoots energy projectiles and devastates blocks!|left|24|
+add_label_with_icon|small|Designed by Placental, the `8Maskie Hood`` will shroud its bearer in stylish shadows! It's the perfect way to stay awesomely anonymous!|left|24|
+add_label_with_icon|small|The Growing Dead return with a complete rebalance of `2Pandemic!``|left|24|
+add_spacer|small|
+add_textbox|Check out the full update here:|left|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia Forums``|noflags|https://www.growtopiagame.com/forums/showthread.php?545570-June-Update|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Also, please check out the new Autofarming with BFG with Autofarmers Punishment Rules here:|left|
+add_spacer|small|
+add_url_button|comment|`wAutofarming Rules!``|noflags|https://www.growtopiagame.com/forums/showthread.php?546074-Autofarming-and-BFG-with-Autofarmers-Punishment-Rules|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|We've also gathered a lot of feedback from you about last month's update, Gross-Out, and after reviving it, we've come up with some interesting ideas to make it more fun and we want YOUR vote to help us decide what to do with it next!|left|
+add_spacer|small|
+add_textbox|Go to this link to check and cast your votes!|left|
+add_spacer|small|
+add_url_button|comment|`wGross-Out Survey!``|noflags|http://www.surveymonkey.com/r/KC5HBDK|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel as we've released a new video, The first ever Growtopia Meet-up!:|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=7YNnNAbVPjo|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|June's IOTM: `8Galactic Destructor!``|left|
+add_quick_exit|

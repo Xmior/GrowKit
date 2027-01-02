@@ -1,0 +1,12 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wAugust 5th:`` `5P.A.W.`` is back, with more new items and feature suggested by our players on the forums.|left|
+add_spacer|small|
+add_textbox|This year we're doing a lot more items because this is the big update for the month. Each day has a special theme.|left|
+add_spacer|small|
+add_textbox|Day 2's theme is `5STYLE`` - We've get 10 stylish new items for you. And what could be more stylish than dying your hair in crazy colors? That's right, the new feature today is Hair Dye!|left|
+add_textbox|Day 1's theme is `5STEAM`` - Four new items and a new /action|left|
+add_quick_exit|

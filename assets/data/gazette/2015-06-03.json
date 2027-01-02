@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "30 May's Gazette with the patches up to 3 June, top part only",
+ "title": "NO JOKE! - Super Pineapple Party",
+ "year": "From the first Super Pineapple Party, which began on 30 May 2015",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/super-pineapple-party-2015.png",
+   "from": "the v2.55 client, which has the same banner two years later"
+  }
+ }
+}

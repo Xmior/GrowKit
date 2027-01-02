@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "Daily Challenges are here!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it. An \"Entering world..\" message covers part of \"Daily Challenges are here!\"",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/daily-challenge-2015.png",
+   "from": "the v2.02 client"
+  }
+ }
+}

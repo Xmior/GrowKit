@@ -1,0 +1,24 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wDecember 17th: `5Winterfest!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Mystic Snow Fox, Winterfest Calendar - 2020, Store_Packs#Gem_Packs
+add_textbox|The happiest time for everyone is here! Well, except for Growch - he's not very fond of it...yet! Help us bring him the holiday cheer, and he might share his gift ideas to us! And make sure to find them before `2Winterfest`` ends!|left|
+add_spacer|small|
+add_textbox|This year, we have the brand-new `8Royal Winter Seals`` branch filled with awesome items and a super special new aura to aim towards! You can choose which branch you want to add your seals to, so it's totally up to you which cool items you aim for!|left|
+add_spacer|small|
+add_textbox|And of course, we've added more ways for you to get more seals! This year, we've also introduced the new `2Winter Wish List`` where Crazy Jim has a list of tasks for you to complete in order to earn `8Winter Wishes`` and `8Special Winter Wishes``, and yes, `8Royal Winter Seals!`` Enjoy!|left|
+add_spacer|small|
+add_textbox|Find more details in our announcement here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6966110-winterfest-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Also, changes were made on the Broadcasting costs.|left|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

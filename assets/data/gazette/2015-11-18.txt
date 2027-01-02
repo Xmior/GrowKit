@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wNov 18th:`` `5Daily Challenges`` are here! Every day, a special challenge will begin that lasts two hours.|left|
+add_spacer|small|
+add_textbox|The top three winners will receive `5unique prizes`` to celebrate their awesomeness! Oh, this update adds...|left|
+# The text goes on, but only the top edge of the next line is in the screenshot
+add_quick_exit|

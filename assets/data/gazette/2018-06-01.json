@@ -1,0 +1,12 @@
+{
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "ocr": true,
+ "short": "top part only",
+ "year": "From the June 2018 Update (Raptor Legs, Super Pineapple Party)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/june-update-2018.png",
+   "from": "the v2.89 client"
+  }
+ }
+}

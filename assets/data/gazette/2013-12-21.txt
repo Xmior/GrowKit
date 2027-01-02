@@ -1,0 +1,11 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+# An "Entering world.." message covers the middle of this line; it was read through it, and the Facebook post of the same day says the same
+add_textbox|`wDec 21st:`` It's `5WinterFest`` in Growtopia until December 31st!|left|
+add_spacer|small|
+add_textbox|It's a magical season of gifts and wonder...  for everyone except the `4Growch``! Which is really too bad considering he invented a bunch of `5cool new items``, and he won't share them with Growtopia.|left|
+# The screenshot ends here
+add_quick_exit|

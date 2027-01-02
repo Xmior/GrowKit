@@ -1,0 +1,52 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "StPatricks24News.png"
+add_textbox|`wMarch 14th: `5St. Patrick's Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: St Patricks Pack, Store Packs#Gem Abundance, Royal Grow Pass
+add_textbox|Hear ye, hear ye, Growtopians far and wide,|left|
+add_spacer|small|
+add_textbox|A grand week's upon us, with `2St. Patrick`` as our guide,|left|
+add_spacer|small|
+add_textbox|The greenest weeks is starting, full of luck and pride.|left|
+add_spacer|small|
+add_textbox|The `2Lucky Hat's`` upon us, filling gems with light,|left|
+add_spacer|small|
+add_textbox|Complete the `2Blarney Worlds``, through parkour's thrilling fight,|left|
+add_spacer|small|
+add_textbox|And kiss the `2Blarney Stone`` to make your fortunes right.|left|
+add_spacer|small|
+add_textbox|Ten worlds await, each a challenge bold and grand,|left|
+add_spacer|small|
+add_textbox|At each world's end, the `2Blarney Stone`` will stand,|left|
+add_spacer|small|
+add_textbox|Pucker up and kiss it, as tradition does demand.|left|
+add_spacer|small|
+add_textbox|The `2Blarney Bonanza's`` here, with rewards anew,|left|
+add_spacer|small|
+add_textbox|Each kiss contributes to a global tally true,|left|
+add_spacer|small|
+add_textbox|Unlocking greeny items, for a time that's all too few.|left|
+add_spacer|small|
+add_textbox|Make sure to read ThePsyborg's Dev Diary below for all the lucky details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7215724-st-patrick-s-week-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Wield the power of angels and become the ultimate fashion diety with the March Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Celestial Tendrils``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Celestial Tendrils``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Digital Ninja Mask`` chosen by Porkfit!|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7212427-february-update-2024|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the February Update is still open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

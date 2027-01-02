@@ -1,0 +1,11 @@
+set_default_color|`o
+# The screenshot starts below the title, so a banner (if there was one) isn't known
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wMay 15th:`` `5GET FABULOUS!`` It's `5Fashion Week`` in Growtopia!  A multitude of chic new designs will have you looking en vogue in no time!|left|
+add_spacer|small|
+add_textbox|`wWe've also made a subtle rule change today:  You can no longer punch people when they are standing on a white door. (to stop people from punching people into warps, a trick token scammers use)``|left|
+add_spacer|small|
+add_label_with_icon|small|`5NEW: Fashion Pack`` added to the store, includes rare `5Spotlight``|left|24|
+add_label_with_icon|small|`5SPONSOR:`` Something furry sponsored by `5Werkon`` and `5Compulsory``|left|24|
+add_quick_exit|

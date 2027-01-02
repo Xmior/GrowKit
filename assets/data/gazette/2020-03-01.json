@@ -1,0 +1,19 @@
+{
+ "source": "The Growtopia Wiki's news box (Template:WPNews)",
+ "title": "March Update!",
+ "wiki": {
+  "rev": 171147,
+  "by": [
+   "Awesome187",
+   "Vijuki",
+   "NekoPillow"
+  ]
+ },
+ "year": "From the day it was added to the wiki, 8 March 2020",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "CDNContent50",
+   "from": "cache CDNContent50 (1 day earlier)"
+  }
+ }
+}

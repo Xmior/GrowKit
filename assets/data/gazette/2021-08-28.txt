@@ -1,0 +1,19 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 26th: `5Player Appreciation Week Day 6 - LOCKE-D AND LOADED!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Zodiac Ring, Zodiac Wings, Growtoken Store
+add_textbox|Just like that, this year's Pretty Awesome Week has come to an end! We hope you enjoyed all the new features and items this week has offered. See you next year!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Crystal Crown`` and koreaTOFU's Subscriber Item `8Gem Mask`` are still available! Go check them out! The Growtopia Survey for `2Player Appreciation Week 2021`` is now open! By completing the survey you will receive `23 Growtokens`` if you have Advanced Account Protection enabled. Claim your reward and complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|Make sure to read Morse's daily Dev Diary for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7063472-player-appreciation-week-2021-update#post7063484|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

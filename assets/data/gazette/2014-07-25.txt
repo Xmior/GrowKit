@@ -1,0 +1,8 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJuly 25th:`` `5GAME PACK!`` Today we announce the coolest and most complex game addition we've ever done - world owners can now create their own real PVP games.  Teams, capture the flag, death match and more are now possible!|left|
+# The screenshot ends here
+add_quick_exit|

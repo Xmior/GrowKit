@@ -1,0 +1,30 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wFebruary 15th: `5Rollback V``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|As you might know, we have performed a rollback in order to make the game available again. Unfortunately, it was the only option due to a large-scale, cascading disk failure.|left|
+add_spacer|small|
+add_textbox|We have restored your accounts to the 12th of February (approximately 15:00 Growtopia Time), which implies that, sadly, all the progress done after the mentioned date has been lost.|left|
+add_spacer|small|
+add_textbox|However, your IAP won't be lost and those gems will be re-added to your account - in fact, they will be doubled as compensation!|left|
+add_spacer|small|
+add_textbox|We have also started `2Apology Days`` to help you catch up on the progress lost:|left|
+add_spacer|small|
+add_label_with_icon|small|Increased changes of getting gems and seeds while smashing blocks;|left|24|
+add_label_with_icon|small|IAPs will give 25% more gems;|left|24|
+add_label_with_icon|small|The Rollback Plaque V will be available in the game for a limited time.|left|24|
+add_label_with_icon|small|`2Valentines`` event will continue for three extra days AFTER the Apology event is over.|left|24|
+add_spacer|small|
+add_textbox|For more details, please check the latest Forum announcement here:|left|
+add_spacer|small|
+add_url_button|comment|`wRollback Announcement!``|noflags|https://www.growtopiagame.com/forums/showthread.php?532683-Official-Rollback-Announcement-(14th-February-2019)|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|We're sorry for the inconvenience caused and we appreciate your understanding on this matter.|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|February's IOTM: `8Dragon Warrior's Shield!``|left|
+add_quick_exit|

@@ -1,0 +1,42 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "0701newsbanner.png"
+add_textbox|`wJuly 1st: `5July Update!``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|July is here and we have plenty of new stuff for you (plus more awesome updates later this month)!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Turn into a caped hero with the `8Nightking's Cape``!|left|24|
+add_label_with_icon|small|July's Subscriber's Item: The epic `8Executioner's Axe`` designed by rsrssh.|left|24|
+add_label_with_icon|small|Sponsored Item: Another incredible player finished all the Epic Quests! Look futuristic in `8EzCookOven's Robotic Tentacles`` sponsored by EZCookOven.|left|24|
+add_label_with_icon|small|New Featured Content Creators: We scouted for the best content creators we have out there basing the selection of the content creators we have out there basing the selection of the new batch on the quality of their contents. We also updated the Content Creator rules and guidelines here:|left|24|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia Forums``|noflags|https://www.growtopiagame.com/forums/showthread.php?538529-Content-Creators-FAQ|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|So without further ado, meet this cycle's Featured Content Creators:|left|
+add_spacer|small|
+add_label_with_icon|small|Aipan|left|24|
+add_label_with_icon|small|MrAmos|left|24|
+add_label_with_icon|small|iiGoPro|left|24|
+add_label_with_icon|small|Wizard Gaming|left|24|
+add_label_with_icon|small|Daily GT Memes|left|24|
+add_label_with_icon|small|Grxwtopia|left|24|
+add_spacer|small|
+add_textbox|Check out the full update here:|left|
+add_spacer|small|
+add_url_button|comment|`wGrowtopia Forums``|noflags|https://www.growtopiagame.com/forums/showthread.php?549692-July-Update&p=4034424#post4034424|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Also, Summerfest is ongoing! Don't miss out on the opportunity to get a Phoenix Hair! Only 500 of these will EVER exist, so hit the beach and continue the hunt!|left|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel as we've released a new video, The first ever Growtopia Meet-up!:|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=7YNnNAbVPjo|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|July's IOTM: `8Nightking's Cape!``|left|
+add_quick_exit|

@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wAugust 10th:`` `2ROLLBACK 3!``  Our hardware upgrade went badly and our data center actually ended up frying our RAID arrays. Sadly we had to restore to a 24 hour old backup, so everyone must play that time again.  We are truly sorry for the inconvenience!|left|
+add_spacer|small|
+add_textbox|To make up to you, here's what we did:|left|
+add_spacer|small|
+add_label_with_icon|small|`52X:`` All purchases and Tapjoy offers during the 24 hours we lost have been restored with `wDOUBLE`` the gems.|left|24|
+add_label_with_icon|small|`5PLAQUE 3:`` The Rollback 3 Plaque can only be created during the next 24 hours.  (Hint:  Cave Background + Sign!)|left|24|
+add_label_with_icon|small|`5LUCKY:`` All players will have the Lucky Mod applied for the next 24 hours or so!|left|24|
+add_label_with_icon|small|`525% MORE:`` All IAP gives 25% more gems for the next 24 hours or so|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_quick_exit|

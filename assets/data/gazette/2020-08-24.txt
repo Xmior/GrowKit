@@ -1,0 +1,14 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wAugust 24th: `5Player Appreciation Week Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Golem's Gift, Road to Glory Pack
+add_textbox|Sadly, our Pretty Awesome Week has ended! We hope you enjoyed the new features and items this week has offered!|left|
+add_spacer|small|
+add_textbox|And with that, the Growtopia Survey for August is now available! Complete the survey on your mobile device to let us know what you think about the update!|left|
+add_spacer|small|
+add_textbox|And since we all know that everyone is waiting for the Carnival to open again, we've decided to open it before the month of August ends - it's the usual 3 days, but don't worry, we promise to have more days for it next month!|left|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

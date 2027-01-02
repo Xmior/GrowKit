@@ -1,0 +1,22 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wFebruary 8th: `5Valentine's Week!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|Our Chinese New Year festivities have ended and Valentine's Week has begun! It's that precious time when true love blooms, secret admirers reveal their feelings, and blocks - not hearts - are broken! To celebrate, we've added lots of romantic new items, plus the chance to spread the love with Valentine's cards! Together, we can bring joy to the hearts of every Growtopian! Don't forget to check out the rest of the January updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Dragon Warrior's Shield!|left|24|
+add_label_with_icon|small|Dragon Invasion Update! You can find details on the full update here:|left|24|
+add_spacer|small|
+add_url_button|comment|`wForum Post``|noflags|https://www.growtopiagame.com/forums/showthread.php?531192-Dragon-Invasion-Update-Dev-Diary|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|We also unlocked most of the items made unusable due to the duplication issue. You can view the full details here:|left|
+add_spacer|small|
+add_url_button|comment|`wForum Post``|noflags|https://www.growtopiagame.com/forums/showthread.php?529055-Item-Duplication-Glitch-(01-19)|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|XOXO. Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|- The Growtopia Team|left|
+add_quick_exit|

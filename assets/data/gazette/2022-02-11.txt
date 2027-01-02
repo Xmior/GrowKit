@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wFebruary 11th: `5Valentine's Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Valentine's Goodies, Well fo Love, Gems#Gem_Abundance
+add_textbox|Can you feel the love in the air? Well, we do too, because `2Valentine's Week`` has just begun! Celebrate this romantic week while stacking your `8Golden Booty Chests`` in the `8Well of Love`` to get some lovely and exciting items! Also, don't forget to use those `8Pure Love Essences`` as we heard that they make you feel pretty lucky!|left|
+add_spacer|small|
+add_textbox|Not just that, we have a small surprise for you! Bundled with every purchase of "Gem Abundance", "Gem Bounty", and "It's Rainin' Gems" will be some `2Super Golden Booty Chests`` to help you find that `8Golden Heart Crystal`` you're looking for!|left|
+add_spacer|small|
+add_textbox|Make sure to read the Dev Diary below for all the alluring details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7115531-valentines-week-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Glide and smash the glass ceiling with this February's Grow Pass Item of the Season, `2Shattered Wings`` and its royal version, `2Royal Shattered Wings``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Baby Seal Hat``, chosen by MagiMeee! Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update (Part 1) is now open! By completing the survey, you will receive `21 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=RZ1p_vB7Atw&feature=youtu.be
+add_quick_exit|

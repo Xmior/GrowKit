@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 18th: `5Marvelous Missions!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Grow Air Balloon, Road to Glory Pack, Store Packs#Gem Packs
+add_textbox|St. Patrick's week just ended, and now you can get ready for some exciting missions, rewards, and a whole lot of fun with our newest feature, the `2Marvelous Missions!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with Morse's `2Dev Diary`` here.|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7006237-marvelous-missions|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|And the Growtopia Survey for the March Update is now open! Complete the survey on your mobile device to let us know what you think!|left|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Grow Air Balloon`` and Atatip's Subscriber Item `8Feathered Pauldrons`` are out now as well!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

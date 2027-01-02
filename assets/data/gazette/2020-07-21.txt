@@ -1,0 +1,16 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJuly 21st: `5Apology Week Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Pegasus Wings, Road to Glory Pack
+add_textbox|`2Apology Week`` is over and we hope you enjoyed it. We are currently still retrieving the duplicated items, but we've made great progress so far. Any new update can be found on the forums!|left|
+add_spacer|small|
+add_textbox|Don't forget to check out the new `8Item of the Month`` and the `8Subscriber Item`` designed by CowCrash!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/showthread.php?585967-Apology-Week!&p=4296820#post4296820|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://www.youtube.com/watch?v=QbKfv73GM4w
+add_quick_exit|

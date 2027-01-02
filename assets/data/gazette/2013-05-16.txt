@@ -1,0 +1,19 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wMay 16th:`` `5GrowTech Pharma`` has had a break in.  More info coming soon...|left|
+add_spacer|small|
+add_label_with_icon|small|`2RECENLY ADDED:`` `5Password Door`` - it works like it sounds.  Should open up some new creative possibilities.|left|24|
+add_label_with_icon|small|`2MAGIC:`` `5Taco Dog`` has mysteriously changed into the `5Turtle Hat``|left|24|
+add_label_with_icon|small|Check the forums, `#Meow`` usually has a contest or two going.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The buttons' links and questions can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+add_spacer|small|
+add_url_button|gazette_visitforum|`wVisit Growtopia Forums``|noflags|https://www.growtopiagame.com/forums|Visit the Growtopia forums?|0|0|
+# The screenshot ends here
+add_quick_exit|

@@ -1,0 +1,13 @@
+set_default_color|`w
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`oJan 29th -`` Ok, it's now official, we are adding an `2in-game trading system``.|left|
+add_textbox|Until then, remember, only trade with people you trust. We do not ban scammers or replace items, it's considered part of the game.|left|
+add_textbox|But scammers beware, `#@HeroMan`` appears when least expected, and man, he brings the `4pain``.  `$So scam at your own risk.``|left|
+add_spacer|small|
+add_label_with_icon|small|Fixed exploit where it was possible for a user to set his own skin color|left|24|
+add_label_with_icon|small|Can no longer wallpaper behind bedrock or white doors|left|24|
+add_label_with_icon|small|`#/broadcast`` now costs `$25 Gems``, to cut back on the spam|left|24|
+add_label_with_icon|small|Please welcome `#@Seil`` and `#@Play``, your new Growtopia...|left|24|
+# The screenshot ends here
+add_quick_exit|

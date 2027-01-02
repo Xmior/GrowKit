@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMay 1st: `5Item of the Month!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Plasma Heart, Store Packs#Gem Bounty, Road to Glory Pack
+add_textbox|The new Item of the Month `8Plasma Heart`` and Harmony's Subscriber Item `8Pink Platforms`` are out now! Go check them out!|left|
+add_spacer|small|
+add_textbox|Find more details about the May update in `2Ubidev's Changelog and Fixes`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6978049-changelog-and-fixes-2021|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|May 1st brings extra gems! `2TapJoy`` payouts have been doubled permanently!|left|
+add_spacer|small|
+add_textbox|The Growtopia Survey for the `2Grow4Good`` charity event is now open! Complete the survey on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

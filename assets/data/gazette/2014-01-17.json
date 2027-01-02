@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; the title and everything below the signature aren't in it",
+ "short": "nearly complete",
+ "title": "Our one year anniversary party is over!",
+ "year": "From the Gazette itself: \"Let's make 2014 an amazing year!\"",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/one-year-anniversary-2014.png",
+   "from": "the v1.50 client"
+  }
+ }
+}

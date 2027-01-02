@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "GAME PACK!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/game-pack-2014.png",
+   "from": "the v1.65 client"
+  }
+ }
+}

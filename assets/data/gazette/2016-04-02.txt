@@ -1,0 +1,13 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wApril 2nd:`` `5The Ultimate Update`` - Oops, I guess we forgot these other items we also made for April.  It's `5Artsy April``!|left|
+add_spacer|small|
+add_textbox|Get ready to paint the town red, blue, or whatever color you like with amazing new art-related items!|left|
+add_spacer|small|
+add_textbox|`4HEY:`` As with all new cool features, people will use it to scam. So don't trust the color of seeds or items to tell what something is, only use the trade system!|left|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_quick_exit|

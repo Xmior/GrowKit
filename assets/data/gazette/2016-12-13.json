@@ -1,0 +1,14 @@
+{
+ "ocr": true,
+ "title": "The Grand Tournament hath finished!",
+ "source": "Typed from a screenshot of the game; everything below the signature isn't in it",
+ "short": "nearly complete",
+ "credit": "Tlaloc1",
+ "year": "From the person who shared the screenshot",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/grand-tournament-2016.png",
+   "from": "the screenshot"
+  }
+ }
+}

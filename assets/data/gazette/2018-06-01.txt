@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJune 1st: June Update!``|left|
+add_spacer|small|
+add_spacer|small|
+add_spacer|small|
+add_textbox|Summer is finally here! Get your cool shades on and tanning oil ready, because it's time to celebrate the season with our hot-hot June Update!|left|
+add_quick_exit|

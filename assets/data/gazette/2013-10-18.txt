@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wOctober 18th:`` `5OUT OF THIS WORLD`` - Two new items in the store today: `5Mars Blast`` (create a low gravity martian world) and the `5Astro Pack`` so you can take your magical journey in style!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW IN STORE:`` `5Mars Blast`` and `5Astro Pack``|left|24|
+add_label_with_icon|small|`2TWEAK:`` `5Forcefields`` no longer drop seeds, this was a bug as it's creatable in a lab|left|24|
+add_label_with_icon|small|`5TIP:`` If you drop stuff in a public area, or give it to someone for ANY reason, you can lose it or get scammed!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "WonderWeek2023Day7.png"
+add_textbox|`wOctober 15th: `5Wonder Week: Crack-a-lackin Kraken!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Crack-a-lackin Kraken, Gems, Wonder Provider
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready for a wonderful and exciting week ahead as `2Wonder Week`` is back yet again this year from October 9th to 15th!|left|
+add_spacer|small|
+add_textbox|Yo! It's day 7! Hold onto your ships as the `8Crack-a-lackin Kraken`` has just been released! Get this tentacled titan and make a large krak-tucular splash while roaming around the Growtopian sea!|left|
+add_spacer|small|
+add_textbox|Get the `8Wonder Provider`` and discover a plethora of amazing new items for seven days straight, and maybe you might just find your new favorite! Loved something from the previous years but missed out on it? Worry not as the `8Chest of Wonders`` is available to help you with just that!|left|
+add_spacer|small|
+add_textbox|Wondering what else is wonderful? Make sure to read ThePsyborg's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7200315-wonder-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Show that natural glow and bloom from inside and out with these October Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Petals of Purity``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Petals of Purity``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Rebel Shades`` chosen by Demogorgon|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7198790-october-update-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the September Update is now open! By completing the survey, you will receive `21 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

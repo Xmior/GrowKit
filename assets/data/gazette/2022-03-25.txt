@@ -1,0 +1,26 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wMarch 25th: `5Equinox Weekend!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Equinox Scarf, Equinox Box, Gems#Gem_Abundance
+add_textbox|Feel the power of all four seasons muffled together in the new `2Equinox Scarf``! Also, switch up the colors and mix it up with some new seasonal clothing items straight from the `2Equinox Box``. Head to the store and check them out right now, as they will only be available from the `225th to 27th of March``!|left|
+add_spacer|small|
+add_textbox|Note that to avoid refund fraud, the Equinox Scarf has been made untradeable until the 28th of July, 2022.|left|
+add_spacer|small|
+add_textbox|Read all the celestial details in Morse's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7121204-equinox-weekend?p=7124543#post7124543|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Feel the vicious power of the wolves with March's Grow Pass Item of the Season, `2Alpha Wolf`` and its royal version, `2Royal Alpha Wolf``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Joyful Bun Hair``, chosen by Kitty!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7118802-march-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the February Update is now open! By completing the survey, you will receive `22 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=RZ1p_vB7Atw&feature=youtu.be
+add_quick_exit|

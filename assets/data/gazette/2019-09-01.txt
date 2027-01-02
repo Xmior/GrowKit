@@ -1,0 +1,25 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "News_banner1sep19.png"
+add_textbox|`wSeptember 1st: `5Item of the Month and Subscriber Item!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|September has begun! We jam-packed this month with awesome contents! Let's start it off with:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Riding World Lock`` - this world lock can take you anywhere!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8Masquerade Ball Mask`` designed by Ch4knuGT, Machine|left|24|
+add_spacer|small|
+add_textbox|And that's not all! We have more cool stuff coming your way so stay tuned!|left|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|September's IOTM: `8Riding World Lock!``|left|
+add_quick_exit|

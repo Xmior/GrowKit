@@ -1,0 +1,18 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wNovember 14th: `5The Aliens Have Landed``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Alien Scanners, Store_Packs#Gem_Abundance, Store_Packs#Gem_Bounty
+add_textbox|After travelling through hyperspace, some Curious Space Critters finally arrived for a short visit to `2Growtopia``! Equip yourself with the `2Alien Scanner`` when harvesting trees and look out for `2Alien Landing Pods`` hidden in the lush forests of Growtopia.|left|
+add_spacer|small|
+add_textbox|You never know what you might find! Will it be a piece from the lost Growtopian City? Or, something from an unknown Alien Civilization?|left|
+add_spacer|small|
+add_textbox|Please make sure to read Morse's Dev Diary to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7092035-aliens-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=EKZKVZiJGMQ
+add_quick_exit|

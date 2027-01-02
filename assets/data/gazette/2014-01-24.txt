@@ -1,0 +1,20 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wJan 24th:`` Market owners of Growtopia rejoice - the new `5Shop Pack`` has everything you need to display your wares in style! Congratulations to `5DeathTiger`` for being the first to guess it!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `5Shop Pack`` added to the store, includes a `5Mannequin`` and the rare `5Security Camera`` to spy on customers when you aren't there|left|24|
+add_label_with_icon|small|`2NEW:`` `5World Trading`` is finally possible!  Wrench your `5World Lock`` to see how.|left|24|
+add_label_with_icon|small|`2BALANCE:`` Items of rarity 5-30 or less now give fewer gems - but Purple Blocks and Coral are now easier to break in exchange!|left|24|
+add_label_with_icon|small|`4WARNING:`` Running or broadcasting (even to report) about a drop/trust game can result in a ban, don't do it!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The Facebook button's link and question can't be read from a picture: they're the ones later Gazettes use
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_spacer|small|
+add_button|rules|`wHelp - Rules - Privacy Policy``|noflags|0|0|
+# The screenshots end here
+add_quick_exit|

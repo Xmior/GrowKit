@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "SUMMERFEST IS HERE!",
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "really 30 June: the game wrote July by mistake and still had the Pet Battles banner; top part only",
+ "year": "From Summerfest 2016, which started on 30 June; the corrected Gazette is listed there",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/pet-battles-2016.png",
+   "from": "the v2.31 client"
+  }
+ }
+}

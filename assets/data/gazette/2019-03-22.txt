@@ -1,0 +1,33 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_textbox|`wMarch 22nd: `5St. Patrick's Week Ends``|left|
+add_spacer|small|
+add_textbox|Dear Growtopians,|left|
+add_spacer|small|
+add_textbox|The fest of St. Patrick is finally over! We sure made some good noise and had fun till the end. See you all again next year!|left|
+add_spacer|small|
+add_textbox|Unfortunately, due to the recent string of fraudulent refunds and other illegal activities, starting April 1st, all premium Subscription Tokens will be untradeable. Please see full details of the changes here:|left|
+add_spacer|small|
+add_url_button|comment|`wSubscription Token Update!``|noflags|https://www.growtopiagame.com/forums/showthread.php?536940-Changes-in-the-Subscription-Tokens|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|Oh, and don't forget to check out the rest of the March updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: Morty the Elephant.|left|24|
+add_label_with_icon|small|New Spring Clash with first two branches available!|left|24|
+add_label_with_icon|small|Mentor and Apprentices.|left|24|
+add_spacer|small|
+add_textbox|See full details of the update here:|left|
+add_spacer|small|
+add_url_button|comment|`wMarch Updates!``|noflags|https://www.growtopiagame.com/forums/showthread.php?534443-March-Update-Dev-Diary|Would you like to open this in the forums?|0|0|
+add_spacer|small|
+add_textbox|And don't forget to check out our official YouTube channel as we've released a new video: `2The Casino Hunt``!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=oClwPsR6GWU|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|March's IOTM: `8Morty the Elephant!``|left|
+add_quick_exit|

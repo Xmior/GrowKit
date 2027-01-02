@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wApril 15th: `5Grow4Good Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Grow X Rocket Wings, Grow4Good Pass, One Winged Angel
+add_textbox|We are launching `2Grow4Good Week`` in cooperation with `2Operation Smile``, a nonprofit organization changing the lives of children all over the world - one smile at a time.|left|
+add_spacer|small|
+add_textbox|Show kindness, complete daily tasks by assisting players, and reach 'he Global Contribution Milestones with your fellow Growtopians to receive generosity badges, all while extending your help to mend smiles of children with cleft lip and cleft palate. Find joy by reading the `2Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7022252-grow-4-good-week|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Grow X Rocket Wings`` and March's Subscriber Item `8Dashing Dolphin Hat`` chosen by ALEXALORE are out now as well!|left|
+add_spacer|small|
+add_textbox|And the Growtopia Survey for the March Update is now open! Complete the survey on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

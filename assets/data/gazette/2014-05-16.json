@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from two screenshots of the game; only the top part, the rest isn't in them",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot",
+ "title": "LIGHTS, CAMERA, ACTION!",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/cinema-pack-2014.png",
+   "from": "the screenshot"
+  }
+ }
+}

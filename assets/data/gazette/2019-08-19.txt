@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "2019_Day_1.png"
+add_textbox|`wAugust 1st: `5Player Appreciation Week Day 1 - So Shiny!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|It's Player Appreciation Week 2019, Day 1!|left|
+add_spacer|small|
+add_textbox|Ah, PAW! A week of festivities, items, and features suggested by YOU, our awesome players. Every day will bring something new tothe game, so keep coming back for more fun! For today, we've started the celebration with some shiny new blocks and an update to the Tournament worlds' auto-balance system, plus we've added some feature updates and a few more items for you to discover! Woohoo!|left|
+add_spacer|small|
+add_textbox|Oh, and don't miss out on the rest of the August updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Astro Shades!`` Look cool at the speed of light!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8The Burnished Sword``, designed by GusBhas!|left|24|
+add_spacer|small|
+add_textbox|Hungry for more? Stay tuned, because we have all kinds of fun to come, including the glory of the always-popular Player Appreciation Week! Oh, and don't miss the rest of July's Updates:|left|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video plus the announcement of our HUUUGE giveaway winners!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|August's IOTM: `8Astro Shades!``|left|
+add_quick_exit|

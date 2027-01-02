@@ -1,0 +1,42 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "jan2023_iots.png"
+add_textbox|`wDecember 15th: `5Winterfest!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Royal Grow Pass, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Chill out, Growtopians! `2Winterfest 2023`` is finally here and it's snow joke! The legendary `0GROWCH`` is feeling a bit chilly this year and needs your help to warm his heart and melt his icy demeanor - quite literally!|left|
+add_spacer|small|
+add_textbox|Cracl, pop and unwrap your way to winter royalty with the magic of the `1Royal Winter Seals``! Craft your own winter tale and choose your destiny by directing your seals to the branch that speaks to your frosty heart!|left|
+add_spacer|small|
+add_textbox|Bundle up and dive into a blizzard of surprises with the `8WinterFest Starter Pack``, available for just the next 24 hours! That's not all, you can get the `8WinterFest Event Pack`` from the store throughout the entire duration of the event to unlock a bunch of the most essential festive goodies!|left|
+add_spacer|small|
+add_textbox|Don't miss out on the joyous double whammy of `4Merry Monday`` and `4Festive Friday`` during `2Winterfest``! It's the gift that keeps on granting you these `9Special Winter Wishes``!|left|
+add_spacer|small|
+add_textbox|Learn more about the coldest event of the year by reading MystikCorpse's Dev Diary!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7205299-winterfest-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Transform your Growtopian adventures and unleash your inner power with the December Grow Pass items!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Beastformer``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Bestformer``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Traditional Thawb`` chosen by 30I|left|24|
+add_spacer|small|
+add_textbox|The season of giving has just started and with that always comes the famous `2Winterfest Calendar``! Dive into the festive season with daily surprises and delightful gifts that will leave you breathless! Make sure to grab one while you can from the store as the stock is limited!|left|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7204012-december-update-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

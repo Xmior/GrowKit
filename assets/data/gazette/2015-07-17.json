@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "THE SPORTSBALL PACK IS HERE!",
+ "source": "Typed from two screenshots of the game; everything below the last line isn't in them",
+ "short": "top part only",
+ "year": "From the person who shared the screenshots",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/sportsball-pack-2015.png",
+   "from": "the v1.94 client"
+  }
+ }
+}

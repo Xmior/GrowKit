@@ -1,0 +1,39 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/wtr_lvl3_ncuewb.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wAugust 29th: `5Player Appreciation Week Day 3 - Trade Scam? More Like Trade-Scan!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season/2023, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|`2PAW Day 3`` brings you the `2Trade-Scan`` which allows you to check the value of items before trading them! Never do a bad deal again and make the most of your rare items!|left|
+add_spacer|small|
+add_textbox|Things are heating up, so relish your cosmetic powers with the `8Eldritch Flame Aura``, available now from `2Locke The Salesman``!|left|
+add_spacer|small|
+add_textbox|A large selection of `2Voucher Dayz`` items will be on sale along with the all new `2Riding Toilet``, so make sure to check the store out as they are only going to be available for 24 hours!|left|
+add_spacer|small|
+add_textbox|Check out all the details in ThePsyborg's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7195050-player-appreciation-week-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Get ready to drop some sick beats this summer, so turn up the volume and feel the vibes with the August Grow Pass Items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Soundwave Helm``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Soundwave Helm``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Axolotl Bucket Hat`` chosen by yiN|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7192210-august-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the July Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.tiktok.com/@growtopia
+add_quick_exit|

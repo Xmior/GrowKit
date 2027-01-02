@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "Systems Update",
+ "source": "Typed from two screenshots of the game; the rest isn't in them",
+ "short": "cut off after Seed Pack adjustments",
+ "year": "From the person who shared the screenshots",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/systems-update-2016.png",
+   "from": "the screenshot"
+  }
+ }
+}

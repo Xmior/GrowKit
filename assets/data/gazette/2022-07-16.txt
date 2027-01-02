@@ -1,0 +1,32 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wJuly 16th: `5Voucher Dayz!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Voucher Dayz/2022, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn04.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready to rock and roll through the Summer with the `2Strange Eddie Set``, the new Voucher Dayz Item! Purchase selected Gem Packs from the store to earn vouchers and redeem them against special store packs and exclusive cosmetic items. Get more than what you pay for during this event from the 16th to the 17th of July! Enjoy!|left|
+add_spacer|small|
+add_textbox|Make sure to read the announcement below for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7144318-voucher-dayz-%C3%A2%E2%82%AC%E2%80%9C-july-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Summon the power of the strongest winds and become one of the most powerful beings with July's Item of the Season `2Staff of Gale`` and its royal version, `2Royal Staff of Gale``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Safari Hat``, chosen by Expedidor!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7142120-july-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Freebie alert! `2TapJoy 2X``: Get double payouts with TapJoy from the 15th to the 18th of July! Don't miss out on scoring tons of gems!|left|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update (Part 1) is still open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=ZLDx2qbqx7w&feature=youtu.be
+add_quick_exit|

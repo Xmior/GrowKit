@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 4th`` - `#Happy Easter Week``!  It's over tomorrow, so grab those magic eggs while you can!|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `#Magic Eggs`` are spawning `5EVERYWHERE`` until tomorrow!  What are they good for?  Figure it out! (`3Limited time!``)|left|24|
+add_label_with_icon|small|`2NEW:`` The `#Easter Basket`` is now available in the store (`3Limited time``)|left|24|
+add_label_with_icon|small|`5BALANCE:`` `#/broadcast`` cost set to `$50 Gems``|left|24|
+add_label_with_icon|small|`4BALANCE:`` To cut down on scamming (and tons of 'I got scammed' emails) Those silly `5"Drop all your stuff to somehow win stuff"`` games are now declared `4ILLEGAL``.  Mods have been given permission to mute/curse/tape anyone advertising or running one.|left|24|
+add_label_with_icon|small|`2COMING SOON:`` This weekend we'll be introducing some new items.  Check Facebook for a sneak peak.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

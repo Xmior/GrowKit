@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "title": "The Ultimate Update - Artsy April",
+ "source": "Typed from a screenshot of the game; anything below the signature isn't in it",
+ "short": "nearly complete",
+ "year": "From Artsy April's banner in the v2.24 client (April 2016)",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/artsy-april-2016.png",
+   "from": "the v2.24 client"
+  }
+ }
+}

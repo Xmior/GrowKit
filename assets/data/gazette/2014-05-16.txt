@@ -1,0 +1,10 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+add_textbox|`wMay 16th:`` `5LIGHTS, CAMERA, ACTION!``  Today we introduce the `5Cinema Pack``. Everything you need to setup your own movie studio and theater!|left|
+add_spacer|small|
+add_textbox|`5NEW:`` To celebrate the creativity of Growtopians we're announcing a new prestigious weekly award called a `5Growie`` that we'll give to the...|left|
+# The screenshots end here
+add_quick_exit|

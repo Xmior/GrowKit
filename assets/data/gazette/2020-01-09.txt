@@ -1,0 +1,24 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "Anniversary_lol.jpg"
+add_textbox|`wJanuary 9th: `5Anniversary Week!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians!|left|
+add_spacer|small|
+add_textbox|January 9th marks our `8SEVENTH ANNIVERSARY`` and we'd like to welcome and invite you all to celebrate this momentous occasion, along with all of your friends!|left|
+add_spacer|small|
+add_textbox|We'll be adding a bunch of items into the mix this year, with all kinds of over-the-top prizes waiting for you, fine party people! Oh, and don't forget our new anniversary prize for long-running Growtopians!|left|
+add_spacer|small|
+add_textbox|Don't forget to check out the rest of January's updates:|left|
+add_spacer|small|
+add_label_with_icon|small|`2January's IOTM:`` `8Ancient Shards`` - Sparkly and supernatural!|left|24|
+add_label_with_icon|small|`2December's Subscriber Item:`` `8The Flower Pot`` - Delicate and refined!|left|24|
+add_label_with_icon|small|`2Store Wars Update:`` Check LIVE values of your trades with the all-new `8DigiVend Machine``, use `8Vending Hubs`` to combine the contents of nearby DigiVends, and enjoy extra trade value info with our global economy scanner for a super-smooth shopping experience!|left|24|
+add_spacer|small|
+add_textbox|We are looking forward to a fantastic New Year with everyone!|left|
+add_spacer|small|
+add_textbox|- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|January's IOTM: `8Ancient Shards!``|left|
+add_quick_exit|

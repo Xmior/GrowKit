@@ -1,0 +1,13 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the v1.78 client of November 2014, which has this banner",
+ "title": "The NIGHT OF THE COMET is over!",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/night-of-the-comet-2014.png",
+   "from": "the v1.78 client"
+  }
+ }
+}

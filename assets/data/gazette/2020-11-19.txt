@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wNovember 19th: `5Thanksgiving Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Celestial Dragon Charm, Turkey Hunting Pack, Weather Machine - Celebrity Hills
+add_textbox|Gobble up Growtopians, Thanksgiving has returned! Celebrate this turkeytastic season with a gorgeous roast! Before you can do that, make sure to catch Turkeys across your worlds!|left|
+add_spacer|small|
+add_textbox|We promise you, this year's new Thanksgiving item sucks a lot! Introducing the `8Turkey Sucker``! As the name implies, it allows you to capture Turkeys in a breeze. But be aware, it may break with a chance to receive the new `8Organic Turkey`` granting you the chance to obtain exclusive new items!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with `2ThePsyborg's Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6949141-thanksgiving-week-2020|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+add_textbox|And don't forget the new Item of the Month `2Mechanical Butler`` and the Subscriber Item designed by NVISIBLE are out now!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

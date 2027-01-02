@@ -1,0 +1,29 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "paw_4_2019.png"
+add_textbox|`wAugust 22nd: `5Player Appreciation Week Day 4 - Sassy Samurai vs Vivacious Valkyrie!``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|It's Player Appreciation Week 2019, Day 4!|left|
+add_spacer|small|
+add_textbox|Travel back in time with the new Samurai and Valkyrie sets! Who will win? Why, YOU, of course, because you're going to look so dang good!|left|
+add_spacer|small|
+add_textbox|Also, check out the Store - Gem packs have been updated with `2MORE GEMS`` at no extra cost! Enjoy extra wealth for the same prices... permanently!|left|
+add_spacer|small|
+add_textbox|Oh, and don't miss out on the rest of the August updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Astro Shades!`` Look cool at the speed of light!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8The Burnished Sword``, designed by GusBhas!|left|24|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video plus the announcement of our HUUUGE giveaway winners!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|August's IOTM: `8Astro Shades!``|left|
+add_quick_exit|

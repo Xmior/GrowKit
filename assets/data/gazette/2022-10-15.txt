@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "WW 2022 DAY1.png"
+add_textbox|`wOctober 15th: `5Wonder Week: Lightning Wings!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Item Of The Season/2022, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Get ready for a wonderful and exciting week ahead as `2Wonder Week`` is making an appearance yet again this year from October 15th to 21st!|left|
+add_spacer|small|
+add_textbox|First off, it's time to take off with some electrifying wings! Shock the world with `2Lightning Wings`` that can literally electrocute you!|left|
+add_spacer|small|
+add_textbox|Not just that, we also bring you the all new `2Wonder Provider``! This wonderous machine will give you a bunch of awesome `2Wonder Week`` themed blocks or maybe some special wonder-y items, once every 24 hours! Grab it while you can as it's only available in the store starting today till the end of Wonder Week!|left|
+add_spacer|small|
+add_textbox|Wondering what else is wonderful? Make sure to read Morse's Dev Diary below!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156746-wonder-week-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Get that digital glow and neon powers with October's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Growtronic Halo``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Growtronic Halo``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Sprout Hat`` choosen by PAEDRIP|left|24|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7155566-october-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the September Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://youtu.be/xvjgUBs8EvM
+add_quick_exit|

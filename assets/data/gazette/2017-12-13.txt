@@ -1,0 +1,26 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wDecember 13th: `5Rollback IV``|left|
+add_spacer|small|
+add_smalltext|Dear Growtopians,|left|
+add_spacer|small|
+add_smalltext|As you might know, we have done a rollback in order to make the game available again. We have tried our best to avoid this, but, unfortunately that was not possible.|left|
+add_spacer|small|
+add_smalltext|We have restored your accounts to the 10th of December, which implies that, sadly, all the progress done after the mentioned date has been lost. Your purchases won't be lost, however, and those gems will be re-added to your account - in fact, they will be doubled as compensation.|left|
+add_spacer|small|
+add_smalltext|We have also started an Apology Day to help you catch up on the progress lost:|left|
+add_smalltext|* Increased chances of getting gems and seeds while smashing blocks.|left|
+add_smalltext|* IAPs will give 25% more gems.|left|
+add_smalltext|* The Rollback Plaque IV will be available in the game for a limited time.|left|
+add_spacer|small|
+add_smalltext|For more details, please check the latest Forum announcements.|left|
+add_spacer|small|
+add_smalltext|We're sorry for the inconvenience caused and we appreciate your understanding on this matter.|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team``|left|
+add_spacer|small|
+# The button runs off the window in the game too, so its last words and its link aren't known
+add_url_button|comment|`wDecember's Item of the Month: `9Zephyr Helm + Bonus Winterfe...``|noflags|||0|0|
+# The screenshots end here
+add_quick_exit|

@@ -1,0 +1,16 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|`wApril 20th`` - `2To the dungeon with ye!`` That's right, build a first rate dark and dank chamber to keep your enemies (and sometimes bothersome relatives?) in with the brand new `wDungeon Pack``!|left|
+add_spacer|small|
+add_textbox|`2Concerning lag and capacity:`` Seth is nearly finished with a huge server upgrade, hopefully this is the last weekend where we have to turn away players.  Hang in there, and sorry for the lag!|left|
+add_spacer|small|
+add_textbox|`wCheck out today's changes:``|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` `#Dungeon Pack`` - Spendy but comes with a ton of items including a rare `5Iron Mask``. It has skeletons, need I say more?|left|24|
+add_label_with_icon|small|`2RULES:`` Modified rules to clearly state that bots/macro programs are not allowed as we've been getting questions about this.|left|24|
+add_label_with_icon|small|Check the forums, `#Meow`` usually has a contest or two going!|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+# The screenshot ends here
+add_quick_exit|

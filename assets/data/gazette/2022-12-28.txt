@@ -1,0 +1,44 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wDecember 28th: `5Icicle Lance!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Wnterfest Calendar - 2022, Gems, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn02.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The holiday celebrations are not yet over! Get your hands on the `2Icicle Lance`` and swing it around to cool your foes, available for today only in the store!|left|
+add_spacer|small|
+add_textbox|Make sure to read our announcement below for more info!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7165177-snow-monarch-s-mantle|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|`2Winterfest 2022`` is finally here, the most wonderful time of the year! Except for Growch, he's not too enthusiastic about it! However, you can give him a visit to cheer him up, maybe he will surprise you with some festive gifts!|left|
+add_spacer|small|
+add_textbox|Not just that, this year, we have a brand-new `8Royal Winter Seals`` branch filled with some magnificent items and new icy powerful fists to work towards! You can choose which branch you want to add your seals to, so it's totally up to you which cool items you aim for!|left|
+add_spacer|small|
+add_textbox|Read Morse's Dev Diary for some magical icy details here!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156808-winterfest-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The wind blows a little bit colder so keep yourself warm with December's Grow Pass items. Also, make sure to check out the newest Subscriber's Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Red Panda Spirit``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Red Panda Spirit``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Tattered Cloak`` chosen by Luzk|left|24|
+add_spacer|small|
+add_textbox|Please make sure to read Psyborg's `2Dev Diary`` to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156798-december-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the November Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=Q-bNLb2_gB0
+add_quick_exit|

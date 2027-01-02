@@ -1,0 +1,38 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the closest CDN cache still has another Gazette's
+add_textbox|`wFebruary 25th: `5UbiWeek 2023 - Day 2``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Archangel Wings, Royal Grow Pass, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|Brace yourselves for the biggest crossover event of the year, `2UbiWeek 2023``! This time around, we're coming at you with an epic line-up of game multiverses making their way to Growtopia! Experience living your Ubisoft fantasy in Growtopia starting today February 24th until March 2nd, with special limited releases each day!|left|
+add_spacer|small|
+add_textbox|Also, be on the lookout for `2UbiTokens``! Collect and combine a hundred of these special tokens to receive a reward! Collecting `2UbiTokens`` as a community will help unlock the store sale of the `2UbiCrate``! So, make sure to keep an eye on the store for that!|left|
+add_spacer|small|
+add_textbox|It's `2UbiWeek Day 2`` so without further ado, join us in a quest for victory and battle against the dark forces using the light of truth within the `2Archangel Wings``! Emerge victorious in style with the `2Archangel Cosmetic Set`` for strength is not enough, but with magic it will be!|left|
+add_spacer|small|
+add_textbox|Make sure to read our joint announcement and Morse's Dev Diary below for more details!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7176744-ubiweek-2023|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Fly high in the sky with honor and glory with February's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Wings of Glory``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Wings of Glory``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Delicate Desk Lamp`` chosen by Wikael|left|24|
+add_spacer|small|
+add_textbox|Please make sure to check our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7172895-february-2023-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the January Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://twitch.tv/growtopiagameofficial
+add_quick_exit|

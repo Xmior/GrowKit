@@ -1,0 +1,30 @@
+{
+ "ocr": true,
+ "title": "Halloween!",
+ "source": "Typed from the cover of the video \"Growtopia Halloween Profit 2023\" on YouTube (youtube.com/watch?v=nDH_a1H3JIU); the rest is from the Growtopia Wiki's news box (Template:WPNews)",
+ "year": "From the day the video was uploaded, 19 October 2023",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "near": "2023-10-27",
+   "from": "the CDN cache of 31 October 2023"
+  },
+  "interface/large/gazette/gazette_3columns_btn03.rttex": {
+   "near": "2023-10-27",
+   "from": "the CDN cache of 31 October 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn10.rttex": {
+   "near": "2023-10-27",
+   "from": "the CDN cache of 31 October 2023"
+  },
+  "interface/large/gazette/gazette_3columns_feature_btn03.rttex": {
+   "near": "2023-10-27",
+   "from": "the CDN cache of 31 October 2023"
+  }
+ },
+ "wiki": {
+  "rev": 239568,
+  "by": [
+   "Vijuki"
+  ]
+ }
+}

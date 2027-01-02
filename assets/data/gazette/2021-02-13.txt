@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wFebruary 13th: `5Valentine's Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Perilous Pirate Ship, Valentine's Goodies, Well of Love
+add_textbox|Our Lunar New Year celebration has ended and Valentine's Week has begun! Celebrate this romantic week with the new `8Well of Love`` where you can stack up your `8Golden Booty Chest`` and receive a new consumable that will double your chance of getting `8Golden Heart Crystals``!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with ThePsyborg's `2Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6998008-valentines-week-2021|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Perilous Pirate Ship`` and Dispersing's Subscriber Item `8Stylish Draped Trench Coat`` are out now as well!|left|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

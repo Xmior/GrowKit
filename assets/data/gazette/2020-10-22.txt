@@ -1,0 +1,22 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wOctober 22nd: `5Halloween Week!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Celestial Dragon Charm, Road to Glory Pack
+add_textbox|The new `8Item of the Month`` and the `8Subscriber Item`` designed by AppleJuz are out now! Go check them out!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/6935924-november-2020-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|`8Sponsored Items: JackBowe's Koala`` has landed in Growtopia, can you help rescue it from the devastating fires?|left|
+add_spacer|small|
+add_textbox|`2Freebie Alert!`` TapJoy 2X: Get double payouts with TapJoy on the 1st and 2nd of every month starting today. Don't miss out on scoring tons of gems!|left|
+add_spacer|small|
+add_textbox|Don't forget to join our `2Official Growtopia Discord Server`` on `2discord.gg/growtopia`` or click the link below!|left|
+add_spacer|small|
+add_textbox|And don't forget the new Item of the Month `2Mechanical Butler`` and the Subscriber Item designed by NVISIBLE are out now!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=BC5OLHgY4AA&feature=youtu.be
+add_quick_exit|

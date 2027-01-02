@@ -1,0 +1,21 @@
+set_default_color|`o
+# The screenshot starts below the title: the date line is missing
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_textbox|[...]|left|
+add_spacer|small|
+add_textbox|Check out today's changes:|left|
+add_spacer|small|
+add_label_with_icon|small|`2NEW:`` Five new splicable items added including a functional `#Mailbox``.|left|24|
+add_label_with_icon|small|`2NEW:`` `#Tiny Horsie`` added to the store, for those that wish to travel in true style.. of a sort.|left|24|
+add_label_with_icon|small|`2CONTEST`` `#Meow's Art Contest`` is almost over, check the forums to submit your world.. she'll be giving out wands!|left|24|
+add_label_with_icon|small|`5BALANCE:`` `#/broadcast`` cost set to `$100 Gems`` for the weekend rush.|left|24|
+add_label_with_icon|small|`5BALANCE:`` `#Red Brick`` harvest rates tweaked.|left|24|
+add_label_with_icon|small|`5MODS:`` `#Jens`` and `#Solorien`` were added to the mod team!  Well, `#Solorien`` always was but now she's more active.|left|24|
+add_label_with_icon|small|`5BALANCE:`` 'Drop games' (a scammer trick) are not allowed.|left|24|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The link and its question are from the 22 April 2019 Gazette
+add_url_button|comment|`wGrowtopia on Facebook``|noflags|https://growtopiagame.com/facebook|Open the Growtopia Facebook page in your browser?|0|0|
+add_quick_exit|

@@ -1,0 +1,34 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "Thanksgiving 2022.png"
+add_textbox|`wNovember 19th: `5Thanksgiving Week!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Turkey Hunting Pack, Item of The Season/2022, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn10.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn01.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn07.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|The `2Thanksgiving`` bell is ringing! Invite your friends and family to catch some good, organic turkey! Come join the celebration and solve starvation with turkey inflation! Who knows, maybe you will even win the competition. So, prepare to hunt a lot of turkeys to unlock `2Sgt. Stuffin's Revenge``, for those who deal the most damage are rewarded with rare prizes!|left|
+add_spacer|small|
+add_textbox|Find more details by reading ThyPsyborg's Dev Diary!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156773-thanksgiving-week-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Rule the desert and become the master of the dunes with November's Grow Pass items! Also, make sure to check out the newest Subscriber Item of the Month!|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Season: `2Cape of Dunes``|left|24|
+add_label_with_icon|small|Royal Item of the Season: `2Royal Cape of Dunes``|left|24|
+add_label_with_icon|small|Subscriber Item: `8Mask of Courage`` chosen by PMT|left|24|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7156750-november-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the October Update is now open! By completing the survey, you will receive `22 Growtokens`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=Q-bNLb2_gB0
+add_quick_exit|

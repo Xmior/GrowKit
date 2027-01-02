@@ -1,0 +1,17 @@
+{
+ "source": "The Growtopia Wiki's news box (Template:WPNews)",
+ "title": "Item of the Month!",
+ "wiki": {
+  "rev": 185572,
+  "by": [
+   "LightSwitch"
+  ]
+ },
+ "year": "From the day it was added to the wiki, 1 September 2020",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "cache": "10858",
+   "from": "cache 10858 (same day)"
+  }
+ }
+}

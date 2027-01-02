@@ -1,0 +1,14 @@
+{
+ "ocr": true,
+ "source": "Typed from a screenshot of the game; only the top part, the rest isn't in it",
+ "short": "top part only",
+ "year": "From the person who shared the screenshot, and Player Appreciation Week 2017",
+ "title": "P.A.W. Day 7 - Super Mod Dance Party!",
+ "images": {
+  "interface/large/news_banner.rttex": {
+   "file": "images/player-appreciation-week-2017-day-7.png",
+   "from": "the v2.64 client"
+  }
+ },
+ "credit": "Tlaloc1"
+}

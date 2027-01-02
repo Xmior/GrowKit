@@ -1,0 +1,20 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: no CDN cache of these days is known
+add_textbox|`wApril 8th: `5Easter Week Ends!``|left|
+add_spacer|small|
+# Picture buttons come here. The wiki's led to its pages on: Grow X Rocket Wings, Store_Packs#Gem_Packs, Road to Glory Pack
+add_textbox|The Easter celebration has come to an end and we are really glad that so many of you have taken part in it!|left|
+add_spacer|small|
+add_textbox|For us to know your insights on which topics you want to discuss the most for `2Player Appreciation Week 2021``, we'd like you to fill up this quick survey. Complete the survey on your mobile device to let us know what you think and what you want!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7017358-april-easter-week-2021-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The new Item of the Month `8Grow X Rocket Wings`` and March's Subscriber Item `8Dashing Dolphin Hat`` chosen by ALEXALORE are out now as well!|left|
+add_spacer|small|
+add_textbox|And the Growtopia Survey for the March Update is now open! Complete the survey on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=GaCsg9qp5yw
+add_quick_exit|

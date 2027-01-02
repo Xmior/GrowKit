@@ -1,0 +1,37 @@
+set_default_color|`$
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|bannerlayout|||
+add_spacer|small|
+add_textbox|`wJuly 28th: `5Summerfest!``|left|
+add_spacer|small|
+# The pictures' numbers are the wiki's. Its buttons led to its pages on: Beach Blast Bingo!, SummerFest Starter Pack, Gems
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn08.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn03.rttex|3imageslayout|||
+add_image_button|iotm_layout|interface/large/gazette/gazette_3columns_feature_btn05.rttex|3imageslayout|||
+add_spacer|small|
+add_textbox|About time for `2SummerFest`` to start again! The sun is out and shining, and it requires you to do the same! So, head down to the beach with your friends and take your daily dose of Vitamin Sea!|left|
+add_spacer|small|
+add_textbox|Now get going and start smashing these `2Super Summer Surprises`` because we're turning up the summer heat with the new Phoenix Item, the `2Phoenix Feet``! Not just that, maybe you will be one of the lucky ones to get the new Neptune Item, the `2Neptune Crown``!|left|
+add_spacer|small|
+add_textbox|The Phoenix will also be rising again this `2Summerfest`` with a limited number of old `8Phoenix Items`` returning back this Summerfest starting from Day 2! So, make sure to comeback tomorrow to find more information about that!|left|
+add_spacer|small|
+add_textbox|Also, we got some hot news for you, we have the `2Summerfest Starter Pack`` on sale for the next 24 hours! This sun-sational pack contains a bunch of Summerfest treats and a pair of cool glasses to protect you from the sun!|left|
+add_spacer|small|
+add_textbox|Find more details in our joint announcement with `2Morse's Dev Diary`` here:|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7143221-summerfest-update-2022|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|Summon the power of the strongest winds and become one of the most powerful beings with July's Item of the Season `2Staff of Gale`` and its royal version, `2Royal Staff of Gale``! Also, don't forget to check out the newest Subscriber's Item of the Month, the `8Safari Hat``, chosen by Expedidor!|left|
+add_spacer|small|
+add_textbox|Please make sure to read our announcement to find out more!|left|
+add_spacer|small|
+add_image_button|forum_announcement|interface/large/gazette/gazette_3columns_forum_btn01.rttex|3imageslayout|https://www.growtopiagame.com/forums/forum/general/announcements/7142120-july-2022-update|Would you like to open this in the forums?|
+add_layout_spacer|3imageslayout|
+add_layout_spacer|3imageslayout|
+add_spacer|small|
+add_textbox|The Growtopia survey for the June Update (Part 2) is now open! By completing the survey, you will receive `21 Growtoken`` if you have Advanced Account Protection enabled. Complete the survey and claim your reward on your mobile device to let us know what you think!|left|
+# Community buttons come here: Community Hub, https://discord.gg/growtopia, https://www.youtube.com/watch?v=ZLDx2qbqx7w&feature=youtu.be
+add_quick_exit|

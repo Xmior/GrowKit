@@ -1,0 +1,14 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_image_button|banner|interface/large/news_banner.rttex|noflags|||
+add_spacer|small|
+# A volume pop-up covers the middle of the first paragraph: [...] marks words that can't be read
+add_textbox|`wMarch 14th:`` `5ST. PATRICK'S WEEK HAS STARTED!`` Kiss the Blarney Stone in `5BLARNEY1`` [...] `5BLARNEY8`` to earn `5Blarney Pebbles`` and random prizes. Complete all eight in one day to score something [...] special.|left|
+add_spacer|small|
+add_textbox|`wFeb 22nd:`` We've patched the server today with some bug fixes and balance changes with the villain card battle system.|left|
+add_spacer|small|
+add_label_with_icon|small|`5NEW: St. Patrick's Day`` items, events, achievements, Blarney Worlds (`5limited time``)|left|24|
+add_label_with_icon|small|`5NEW:`` A new villain: `5Paddy O'Malice`` - beat him to...|left|24|
+# Only the top half of that last line is in the screenshot
+add_quick_exit|

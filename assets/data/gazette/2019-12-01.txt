@@ -1,0 +1,20 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner, the headline and the first lines aren't in the screenshot
+add_textbox|Get ready for 3 DAYS of water-fueled warfare, and may the best team win!|left|
+add_spacer|small|
+add_textbox|That's not all, the new Subscriber Item is already out: the `8Defiant Jester's Mask!`` A reward for anyone who held a monthly subscription in November, this mask is for court entertainers with deadly serious skills!|left|
+add_spacer|small|
+add_textbox|`2FREEBIE ALERT! TapJoy 2X:`` Get DOUBLE payouts with TapJoy for 24 hours. Dont miss out on scoring tons of gems!|left|
+add_spacer|small|
+add_textbox|And of course, Winterfest is just around the corner! Get ready to make Growch happy again!|left|
+add_spacer|small|
+add_textbox|Happy gaming!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team``|left|
+add_spacer|small|
+add_spacer|small|
+# Only the top edge of this button is in the screenshot; its words are worked out from it
+add_url_button|comment|`wDecember's IOTM: `8Dueling Star Fighters!````|noflags|||0|0|
+add_quick_exit|

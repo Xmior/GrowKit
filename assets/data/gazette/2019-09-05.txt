@@ -1,0 +1,27 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|5016|
+add_spacer|small|
+# The banner isn't here: the wiki had it as "TimeTossed.png"
+add_textbox|`wSeptember 5th: `5Time-Tossed``|left|
+add_spacer|small|
+add_textbox|Hello Growtopians,|left|
+add_spacer|small|
+add_textbox|Time's gone all wibbly-wobbly! All-new blocks and items alike have been thrown out of their proper periods and scattered throughout Growtopia's games, landing... oh... just about everywhere! That's not all, either - it seems something ELSE has tumbled into Our time, an ancient god from a long-past empire; perhaps if you can find his relics, he'll grant you a portion of his power...|left|
+add_spacer|small|
+add_textbox|Oh, and don't miss out on the rest of the recent September updates:|left|
+add_spacer|small|
+add_label_with_icon|small|Item of the Month: `8Riding World Lock`` - this world lock can take you anywhere!|left|24|
+add_label_with_icon|small|August's Subscriber's Item: `8Masquerade Ball Mask`` designed by Ch4knuGT, Machine|left|24|
+add_spacer|small|
+add_textbox|And that's not all! We have more cool stuff coming your way so stay tuned!|left|
+add_spacer|small|
+add_textbox|Lastly, don't forget to check out our official YouTube channel for another Casino Hunt video!|left|
+add_spacer|small|
+add_url_button|comment|`wOfficial Youtube Channel``|noflags|https://www.youtube.com/watch?v=RNtuQ48lW7A|Would you like to open this link?|0|0|
+add_spacer|small|
+add_textbox|Happy gaming, everyone!|left|
+add_spacer|small|
+add_textbox|`$- The Growtopia Team|left|
+add_spacer|small|
+add_textbox|September's IOTM: `8Riding World Lock!``|left|
+add_quick_exit|

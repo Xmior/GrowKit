@@ -1,0 +1,15 @@
+set_default_color|`o
+add_label_with_icon|big|`wThe Growtopia Gazette``|left|18|
+add_spacer|small|
+add_spacer|small|
+add_textbox|`wJuly 07th: `5The Summerfest has now ended, but we will have more surprises for you to celebrate all season!``|left|
+add_spacer|small|
+add_smalltext|Don't just sit around waiting, there are plenty of things to do until then.|left|
+add_spacer|small|
+add_spacer|small|
+add_textbox|`$- @Seth and @Hamumu``|left|
+add_spacer|small|
+# The button's link can't be read from a picture
+add_url_button|comment|`wJuly Item of the Month: `9Royal Lock``|noflags|||0|0|
+# The screenshot ends here
+add_quick_exit|
